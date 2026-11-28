@@ -441,3 +441,18 @@ assert.equal(timeline.validateLocationCatalog(data,{records:validCatalog.records
 assert.equal(timeline.validateLocationCatalog(data,validCatalog,new Set(["places/dungeon.md"])).valid,false,"A missing fiche route must be rejected.");
 process.stdout.write("PASS DanMachi timeline: temporal model, location reference validation, unknown/provisional states and catalog type/path/duplicate guards.\n");
 
+
+
+// DMR-063 Part 6 regression contract: Chapter 05, "Reinicio".
+const dmr063P6EventId = "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001";
+const dmr063P6Event = data.events.find(event => event.id === dmr063P6EventId);
+assert.ok(dmr063P6Event, "Chapter 05 must index Eina's request for Ais to protect Bell as a distinct event.");
+assert.equal(dmr063P6Event.temporal.kind, "relative_order");
+assert.equal(dmr063P6Event.temporal.relation, "before");
+assert.ok(dmr063P6Event.sources.some(source => source.label.includes("DMR-063") && source.url.includes("#L7171")), "The new event must cite the DMR-063 Markdown source at the exact Chapter 05 locator.");
+const dmr063P6Catalog = JSON.parse(fs.readFileSync(path.join(root, "lore", "danmachi", "catalog.json"), "utf8"));
+assert.equal(dmr063P6Catalog.records.filter(record => record.id === dmr063P6EventId).length, 1, "The Eina/Ais event must have exactly one catalog record.");
+for (const id of ["CHAR-GEDO", "CHAR-KANU"]) {
+  assert.equal(dmr063P6Catalog.records.filter(record => record.id === id).length, 1, id + " must have one stable character record.");
+}
+assert.equal(data.events.length, 65, "Chapter 05 adds one distinct timeline event without duplicating the nine existing records.");
