@@ -353,7 +353,7 @@ assert.equal(legacyReport.valid,true,"legacy v1 data must remain loadable throug
 assert.equal(legacyReport.legacyTemporalModel,true);
 assert.equal(timeline.temporalKindLabel(null),"Tiempo sin normalizar");
 assert.equal(report.locationCount,3);
-assert.equal(report.locationRefCount,58);
+assert.equal(report.locationRefCount,59);
 assert.equal(report.unknownEventCount,9,"Six existing unknown-location candidates plus three Hestia status updates without a catalogued home location remain spatially unknown.");
 assert.equal(report.provisionalEventCount,10);
 assert.equal(data.events.length,65,"All 65 indexed event IDs must remain.");

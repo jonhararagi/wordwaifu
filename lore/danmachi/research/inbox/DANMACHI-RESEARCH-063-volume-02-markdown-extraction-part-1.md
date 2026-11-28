@@ -508,7 +508,7 @@ Han pasado exactamente dos días sin contacto. Bell vuelve a encontrar a Lili fr
 - **Lugares:** solo se reutilizan Orario, Babel y Dungeon; no se crean ubicaciones nuevas.
 - **Cronología:** la petición de Eina a Ais se sitúa antes del combate del piso 10 en orden relativo; los interludios Eina/Hestia se conservan como escenas intercaladas. El reencuentro queda exactamente dos días después de la separación.
 - **Fuentes:** DMR-063-SRC-001 se añade como procedencia independiente en cada registro modificado. DMR-060 permanece preservado como fuente histórica separada.
-- **Métricas recalculadas:** catálogo 258 registros; 87 personajes; 82 fichas de eventos; cronología 65 eventos; 58 referencias de lugar; 28 IDs reservados; 263 relaciones explícitas.
+- **Métricas recalculadas:** catálogo 258 registros; 87 personajes; 82 fichas de eventos; cronología 65 eventos; 59 referencias de lugar; 28 IDs reservados; 263 relaciones explícitas.
 - **Duplicados:** ninguno entre el conjunto de IDs enumerado por el encargo y los registros creados. Los nueve eventos existentes se reutilizaron.
 
 ### Checkpoint vigente · después de la Parte 6
