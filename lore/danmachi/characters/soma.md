@@ -43,3 +43,12 @@ Loki atribuye al vino perfeccionado un efecto embriagador temporal. En su relato
 - Evento: [Eina consulta a Riveria y Loki sobre el vino de Soma Familia](../events/timeline/EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001.md).
 - Límite: esto es testimonio de Loki dentro de la novela, no una verificación omnisciente.
 - Fuente: DMR-063-SRC-001, Markdown lines 6627–6859; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · referencia al pasado de Lili y a la responsabilidad de Soma · DMR-063
+
+Lili cuenta que sus padres Hobbit pertenecían a Soma Familia y murieron durante una expedición al Dungeon destinada a conseguir dinero para el vino Soma. Al recordar su infancia, describe a Soma como una deidad distante y dice que no parecía interesado en ella ni en lo que ocurría dentro de la Familia. La propia Lili se pregunta si Soma conoce el trato que reciben sus miembros y reconoce que quizá sea injusto odiarlo; estos pasajes muestran su percepción y conflicto, no prueban qué sabía Soma ni que ordenara los abusos (Markdown lines 7809–7851).
+
+- **Eventos relacionados:** [Los padres de Lili mueren en el Dungeon](../events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md); [Kanu y miembros de Soma abandonan a Lili como cebo](../events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md).
+- **Límite:** no se añade una intención, intervención directa, conocimiento omnisciente ni orden de Soma. Las acciones de Kanu y de su grupo no se atribuyen automáticamente a la deidad.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 7809–7851 y 8125–8397; traducción privada sin cotejo japonés.

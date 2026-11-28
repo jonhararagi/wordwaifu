@@ -411,3 +411,16 @@ Más tarde Bell visita la tienda de Miach Familia y compra a Naaza una poción d
 - Eventos existentes ampliados: adquisición de Firebolt/Grimorio, compra de la poción a Naaza y confrontación de Bell con los aventureros que increpan a Lili. No se crean IDs duplicados.
 - Límites: no identificar al dueño original del Grimorio; no vincular con certeza el libro a Freya; no atribuir a los hombres de la Plaza una afiliación no confirmada; no convertir la frase de Naaza en una relación formal.
 - Fuente: DMR-063-SRC-001, Markdown lines 5641–6103; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · descenso al piso 10, traición de Lili y rescate · DMR-063
+
+Bell acepta la propuesta de Lili de bajar al piso 10 aun cuando no puede verificar las circunstancias que ella atribuye a Soma Familia. Recibe de ella una espada corta negra de mayor alcance que la Daga de Hestia y la prueba durante el combate contra los Ogros. En el piso 10 aprende a lidiar con el Arsenal del Dungeon y derrota a dos Ogros, el primero con la espada corta y el segundo con dos lanzamientos consecutivos de Firebolt (Markdown lines 6999–7157 y 7303–7585).
+
+Tras el abandono de Lili, Bell encuentra carne usada como cebo y cuatro Ogros que se aproximan. La ve tomar la Daga de Hestia y marcharse, pero decide no reducirla a una enemiga; su preocupación por la desaparición de Lili persiste (lines 7587–7713). Más tarde, cuando los miembros de Soma Familia la arrojan como cebo ante las Hormigas Asesinas, Bell interviene con Firebolt, la encuentra herida y la ayuda a recuperarse. Usa una poción de Poder Mental adquirida a Naaza por 8.700 Varisu, y combate con Firebolt y sus dagas (lines 8391–8563).
+
+La reconciliación es emocional y no solo táctica: escucha la confesión de Lili sobre los engaños y robos, le dice que la ayuda porque es ella y porque no quiere que desaparezca, y la sostiene mientras llora y se disculpa (lines 8583–8707). En su conversación anterior con Hestia, Bell había explicado que veía a Lili como alguien muy sola y que quería ayudarla porque Hestia lo había ayudado cuando él mismo estaba solo (lines 8411–8431).
+
+- **Eventos:** [Bell y Lili combaten Ogros y afrontan la emboscada del piso 10](../events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md); [Lili toma la Daga de Hestia y abandona a Bell](../events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md); [Bell rescata a Lili y ambos se reconcilian](../events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md); [Bell y Lili se reencuentran en Babel](../events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md).
+- **Límite:** no se añade nivel, estadística ni experiencia por estos combates. Bell desconoce aquí todos los detalles del pasado de Lili hasta que ella los confiesa.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 6999–7157, 7303–7713 y 8391–8707; traducción privada sin cotejo japonés.

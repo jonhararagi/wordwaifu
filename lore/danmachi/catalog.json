@@ -3736,6 +3736,54 @@
       "status": "source_checked_translation_unverified",
       "priority": "high",
       "name": "Loki actualiza el Estado de Ais y confirma que alcanzó el nivel 6"
+    },
+    {
+      "id": "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001",
+      "path": "events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md",
+      "type": "event",
+      "tags": [
+        "Eina Tulle",
+        "Ais Wallenstein",
+        "Bell Cranel",
+        "Soma Familia",
+        "protección",
+        "volumen 2",
+        "CONT-MAIN-LN"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Eina solicita a Ais que ayude a proteger a Bell"
+    },
+    {
+      "id": "CHAR-GEDO",
+      "path": "characters/gedo.md",
+      "type": "character",
+      "tags": [
+        "Gedo",
+        "Liliruca Arde",
+        "Dungeon",
+        "Volumen 2",
+        "CONT-MAIN-LN"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Gedo"
+    },
+    {
+      "id": "CHAR-KANU",
+      "path": "characters/kanu.md",
+      "type": "character",
+      "tags": [
+        "Kanu",
+        "Soma Familia",
+        "Liliruca Arde",
+        "Dungeon",
+        "Volumen 2",
+        "CONT-MAIN-LN"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Kanu"
     }
   ],
   "reservedIds": [

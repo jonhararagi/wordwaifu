@@ -143,3 +143,19 @@ Estos tres eventos son distintos de los sucesos posteriores ya indexados en V2. 
 - EVT-DM-V02-BELL-WITNESSES-LILI-HARASSMENT-001 — ampliado con la propuesta de tender una trampa a Lili y la negativa de Bell (5959–6103), sin duplicar ID.
 - EVT-DM-V02-BELL-FIREBOLT-ACQUISITION-001 — ampliado con la identificación del Grimorio y la confesión a Seal/Mia (5641–5853).
 - Nueva ficha: CHAR-NAAZA. El encuentro del comerciante Gnomo y el cliente Hobbit queda como pista ambigua, sin fichas especulativas.
+
+
+## Volumen 2 · DMR-063 · Capítulo 05 «Reinicio» · líneas 6919–8795
+
+- [Eina solicita a Ais que ayude a proteger a Bell](../events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md) · 7171–7301 · evento nuevo.
+- [Bell y Lili combaten Ogros y afrontan la emboscada del piso 10](../events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md) · 6999–7157, 7303–7585.
+- [Lili toma la Daga de Hestia y abandona a Bell](../events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md) · 7587–7713.
+- [Lili revela su identidad Hobbit](../events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md) · 7715–7867.
+- [Los padres de Lili mueren en el Dungeon](../events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md) · 7809–7817 · ampliación de procedencia.
+- [Eina advierte a Hestia sobre Lili](../events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md) · 7871–7923 y 8401–8449.
+- [Gedo captura a Lili](../events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md) · 7925–8123.
+- [Kanu y miembros de Soma abandonan a Lili como cebo](../events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md) · 8125–8397.
+- [Bell rescata a Lili y ambos se reconcilian](../events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md) · 8391–8707.
+- [Bell y Lili se reencuentran en Babel y vuelven a formar equipo](../events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md) · 8711–8793.
+
+Siguiente checkpoint: epílogo, línea 8797. DMR-060 conserva sus referencias PDF independientes; esta entrada se basa exclusivamente en DMR-063-SRC-001, Markdown original, CONT-MAIN-LN.

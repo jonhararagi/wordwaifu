@@ -3701,6 +3701,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 7809–7817; Los padres de Lili pertenecían a Soma Familia; murieron durante una expedición al Dungeon para obtener recursos para el vino Soma. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -3714,7 +3720,8 @@
         "qualifier": "Acontecimiento pasado de la infancia de Lili; ocurrió antes de su vida como Ayudante con Bell. No se conoce el intervalo.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -3734,7 +3741,8 @@
           "context": "El texto dice que los padres murieron atacados por monstruos mientras buscaban recursos en el Dungeon; no especifica el piso.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -3779,6 +3787,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 6999–7157; 7303–7585; Preparación del descenso, espada corta entregada por Lili, niebla y Arsenal del Dungeon, derrota de dos Ogros y desaparición de Lili. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -3792,7 +3806,8 @@
         "qualifier": "Después del encuentro de Bell con los aventureros que increpan a Lili; el texto describe «unos días» para atravesar los pisos 8 y 9 y un intervalo de un día entre la demostración de Firebolt y la incursión.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -3812,7 +3827,8 @@
           "context": "La lucha ocurre en el piso 10 del Dungeon.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -3857,6 +3873,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 7587–7713; Bell descubre el cebo, se aproxima un grupo de cuatro Ogros y Lili toma la Daga de Hestia antes de abandonar a Bell. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -3870,7 +3892,8 @@
         "qualifier": "Ocurre durante la continuación de la emboscada.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -3890,7 +3913,8 @@
           "context": "La separación sucede durante la emboscada del piso 10.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -3929,6 +3953,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 7715–7867; Lili revela que es Hobbit, usa Cinder Ella y narra los robos, el trato sufrido en Soma Familia y su desconfianza hacia los aventureros. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -3942,7 +3972,8 @@
         "qualifier": "La transformación ocurre después de abandonar a Bell; continúa su huida por el Dungeon.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -3962,7 +3993,8 @@
           "context": "El pasaje la sitúa en el trayecto desde el piso 10 hacia los pisos superiores del Dungeon.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -4007,6 +4039,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 7871–7923; 8401–8449; Eina advierte a Hestia y pide que convenza a Bell; después Hestia explica por qué Bell no abandonará a Lili. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -4020,7 +4058,8 @@
         "qualifier": "La escena de Hestia y Eina se intercala con la huida de Lili; no se cuantifica una diferencia temporal.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -4040,7 +4079,8 @@
           "context": "La conversación ocurre durante una inspección del Gremio en la tienda donde Hestia trabaja, en Orario.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -4067,7 +4107,8 @@
         {
           "name": "Gedo",
           "kind": "character",
-          "role": "antiguo objetivo de robo que organiza la emboscada"
+          "role": "antiguo objetivo de robo que organiza la emboscada",
+          "id": "CHAR-GEDO"
         }
       ],
       "relatedEntities": [],
@@ -4084,6 +4125,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 7925–8123; Lili utiliza una ballesta contra un Goblin y Gedo la embosca, golpea y despoja de su equipo. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -4097,7 +4144,8 @@
         "qualifier": "La captura sucede al final de la huida de Lili; el texto no indica cuánto tiempo pasó.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -4117,7 +4165,8 @@
           "context": "El texto identifica el séptimo piso como escenario de la emboscada.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -4144,12 +4193,14 @@
         {
           "name": "Kanu",
           "kind": "character",
-          "role": "miembro de Soma Familia que dirige la traición"
+          "role": "miembro de Soma Familia que dirige la traición",
+          "id": "CHAR-KANU"
         },
         {
           "name": "Gedo",
           "kind": "character",
-          "role": "también es traicionado por Kanu"
+          "role": "también es traicionado por Kanu",
+          "id": "CHAR-GEDO"
         },
         {
           "name": "Miembros no individualizados de Soma Familia",
@@ -4157,7 +4208,14 @@
           "role": "ayudan a Kanu a escapar"
         }
       ],
-      "relatedEntities": [],
+      "relatedEntities": [
+        {
+          "id": "FAM-SOMA",
+          "name": "Soma Familia",
+          "kind": "familia",
+          "role": "Familia a la que pertenecen Kanu y los demás aventureros del grupo"
+        }
+      ],
       "detailPath": "events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md",
       "sources": [
         {
@@ -4171,6 +4229,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 8125–8397; Kanu y otros miembros de Soma traicionan a Gedo, obtienen la llave de la caja fuerte y arrojan a Lili como cebo. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -4184,7 +4248,8 @@
         "qualifier": "Ocurre después de la captura de Lili; la traición continúa dentro de la misma crisis.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -4204,7 +4269,8 @@
           "context": "La traición y el uso de Lili como cebo suceden en el séptimo piso del Dungeon.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -4249,6 +4315,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 8391–8707; Bell rescata a Lili, usa Firebolt y una poción de Poder Mental, escucha su confesión y se reconcilia con ella. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -4262,7 +4334,8 @@
         "qualifier": "Después de que Kanu y miembros de Soma abandonan a Lili como cebo; Bell interviene durante la misma secuencia.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -4282,7 +4355,8 @@
           "context": "La escena sucede en el Dungeon entre Hormigas Asesinas.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -4327,6 +4401,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 8711–8793; Dos días después Bell y Lili se reencuentran en la puerta oeste de Babel y reinician su equipo. Traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
         }
       ],
       "temporal": {
@@ -4339,7 +4419,8 @@
         "precision": "exact",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
         ]
       },
       "narrativeOrigin": {
@@ -4359,7 +4440,8 @@
           "context": "El reencuentro ocurre en la puerta oeste de Babel, Orario.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
           ]
         }
       ]
@@ -5361,6 +5443,101 @@
           "context": "Actualización del Estado de Ais en la sede de Loki Familia, registrada a escala de ciudad.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001",
+      "recordId": "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001",
+      "eraId": "ERA-05-MAIN-START",
+      "sortIndex": 738,
+      "title": "Eina solicita a Ais que ayude a proteger a Bell",
+      "dateLabel": "Volumen 2 · Capítulo 05 · mañana de la incursión al piso 10; fecha absoluta desconocida.",
+      "continuityScopes": [
+        "CONT-MAIN-LN"
+      ],
+      "evidenceStatus": "source_checked_translation_unverified",
+      "summary": "Durante una inspección del Gremio en Orario, Eina encuentra a Ais y observa a cuatro aventureros escondidos; tres de sus armaduras muestran el emblema de Soma Familia. Al distinguir fragmentos de una conversación que menciona a Arde, pide a Ais que ayude a Bell. Ais acepta; el texto no presenta aquí una intervención posterior.",
+      "participants": [
+        {
+          "id": "DM-CHAR-EINA",
+          "name": "Eina Tulle",
+          "kind": "character",
+          "role": "detecta el riesgo y solicita ayuda"
+        },
+        {
+          "id": "DM-CHAR-AIS",
+          "name": "Ais Wallenstein",
+          "kind": "character",
+          "role": "acepta ayudar a Bell"
+        },
+        {
+          "id": "DM-CHAR-BELL",
+          "name": "Bell Cranel",
+          "kind": "character",
+          "role": "objetivo de la ayuda solicitada"
+        },
+        {
+          "name": "Cuatro aventureros no identificados",
+          "kind": "unidentified_group",
+          "role": "se esconden; solo tres armaduras muestran el emblema de Soma Familia"
+        }
+      ],
+      "relatedEntities": [
+        {
+          "id": "FAM-SOMA",
+          "name": "Soma Familia",
+          "kind": "familia",
+          "role": "tres de las cuatro armaduras ocultas muestran su emblema"
+        }
+      ],
+      "detailPath": "events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md",
+      "sources": [
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, Capítulo 05",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md#L7171-L7301",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 7171–7301; traducción privada sin cotejo japonés. Imágenes/Base64 no inspeccionadas."
+        },
+        {
+          "label": "Registro individual EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md",
+          "kind": "internal",
+          "note": "Ficha individual con localizador y límites de evidencia."
+        }
+      ],
+      "temporal": {
+        "kind": "relative_order",
+        "relation": "before",
+        "referenceIds": [
+          "EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001"
+        ],
+        "distanceKnown": false,
+        "precision": "order_only",
+        "qualifier": "La escena intercalada precede al bloque narrativo del combate en el piso 10; no se conoce intervalo de calendario.",
+        "sourceUrls": [
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md#L7171-L7301",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md"
+        ]
+      },
+      "narrativeOrigin": {
+        "kind": "published_reference"
+      },
+      "locationAssessment": {
+        "status": "verified",
+        "spatialPrecision": "city_level",
+        "reason": "Eina y Ais se encuentran en Orario durante el trayecto de Eina hacia Babel; no se proporciona dirección ni coordenadas."
+      },
+      "locationRefs": [
+        {
+          "locationId": "LOC-ORARIO",
+          "relationship": "event_place",
+          "verificationStatus": "verified",
+          "spatialPrecision": "city_level",
+          "context": "Encuentro de Eina y Ais en Orario durante la mañana de la inspección.",
+          "sourceUrls": [
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md#L7171-L7301"
           ]
         }
       ]

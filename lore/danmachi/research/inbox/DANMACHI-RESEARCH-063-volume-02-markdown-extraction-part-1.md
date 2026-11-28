@@ -6,9 +6,9 @@ status: source_checked_translation_unverified
 continuity_scope: CONT-MAIN-LN
 source_refs:
   - DMR-063-SRC-001
-tags: [volume-02, markdown-only, parts-1-5, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
+tags: [volume-02, markdown-only, parts-1-6, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
 ---
-# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–5
+# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–6
 
 ## Alcance y método
 
@@ -422,3 +422,100 @@ Ais acepta que Loki actualice su Estado. Tras el procedimiento, Loki anuncia que
 - Volumen 2 permanece PARTIAL / IN_PROGRESS.
 - Fuente original: blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, sin modificar.
 - Continuidad: CONT-MAIN-LN.
+
+
+## Parte 6 · Capítulo 05 — «Reinicio» · líneas 6919–8795
+
+### Alcance y procedencia
+
+- Fuente exclusiva: `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md`, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`.
+- Intervalo narrativo procesado: líneas 6919–8795. El encabezado «Capítulo 05 – Reinicio» está en 6917; la siguiente sección/epílogo comienza en 8797.
+- Continuidad: `CONT-MAIN-LN`. No se utilizaron PDF, DMR-060, anime, juego, Astrea Record, otras traducciones ni AU para completar afirmaciones.
+- Las imágenes incrustadas/Base64 no se inspeccionaron ni se reconstruyeron mediante OCR. La revisión visual queda pendiente.
+- La traducción española del Markdown no se cotejó con japonés; los estados conservan esa limitación.
+
+### Desglose de acontecimientos
+
+#### Descenso al piso 10 y nuevo equipo · líneas 6999–7157; 7303–7585
+
+Lili propone bajar al décimo piso y explica que necesita una suma importante por circunstancias relacionadas con su Familia, sin especificarlas. Bell acepta aunque conserva dudas sobre la confianza que debe depositar en ella. Lili le entrega una espada corta negra de unos 50 cm, de mayor alcance que la Daga de Hestia, cuya hoja mide unos 20 cm en la comparación de la escena. Bell acepta probarla y la guarda en su brazalete, pero mantiene la Daga de Hestia.
+
+Los pisos 8 y 9 tienen habitaciones más grandes, pasos más estrechos y techos bajos. El décimo piso contiene niebla que reduce la visibilidad y una iluminación más tenue. El entorno incluye árboles muertos que los monstruos pueden usar como armas del Arsenal del Dungeon. Bell derrota a un Ogro con la espada corta y, ante un segundo, el primer Firebolt no basta; un segundo lanzamiento consecutivo lo derrota. Después Bell advierte que Lili ha desaparecido.
+
+- **Evento ampliado:** `EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001`.
+- **Límite:** no se añaden niveles, estadísticas ni experiencia ausentes del Markdown.
+
+#### Petición de Eina a Ais · líneas 7171–7301
+
+Durante una inspección del Gremio, Eina encuentra a Ais en Orario. Observa cuatro aventureros ocultos; identifica el emblema de Soma Familia en tres armaduras y solo alcanza a distinguir fragmentos de su conversación, entre ellos referencias a «deshacerse de» y a Arde. Eina pide a Ais que ayude a Bell. Ais acepta y menciona que todavía no se ha disculpado con él.
+
+- **Evento nuevo:** `EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001`.
+- **Límite:** cuatro individuos están escondidos, pero solo tres emblemas se identifican como Soma Familia. No se reconstruye el plan completo ni se inventan sus nombres.
+
+#### La traición de Lili y su identidad · líneas 7587–7867
+
+Bell encuentra carne preparada como cebo y cuatro Ogros acercándose. Una flecha golpea la bolsa que contiene la Daga de Hestia. Lili recoge la bolsa, toma la daga y abandona a Bell. Después la narración revela que su apariencia Beastman era un disfraz. Lili es Hobbit y utiliza Cinder Ella para transformar su aspecto y escapar de aventureros a quienes robaba. Se había acercado a Bell para apropiarse de la Daga de Hestia.
+
+El relato retrospectivo explica su infancia: sus padres Hobbit pertenecían a Soma Familia, la presionaban para obtener dinero y murieron en el Dungeon buscando recursos para el vino Soma. Lili quedó aislada, fue intimidada por miembros de la Familia y experimentó engaños, pérdida de paga y abandono por parte de otros aventureros. Tras intentar una vida normal, miembros de Soma la encontraron, le robaron los ahorros y destruyeron su residencia. Lili quiere reunir dinero para conseguir su libertad y desconfía de los aventureros a partir de esas experiencias.
+
+- **Eventos ampliados:** `EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001`, `EVT-DM-V02-LILI-ABANDONS-BELL-001` y `EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001`.
+- **Límite:** las dudas de Lili sobre lo que Soma conoce no demuestran qué sabe la deidad ni que ordenara los abusos. La traición de Lili contra Bell queda separada de la traición que sufre después.
+
+#### Eina y Hestia · líneas 7871–7923 y 8401–8449
+
+Durante una inspección en la tienda de Babel, Eina advierte a Hestia sobre Lili y Soma Familia. Eina considera que Bell debería romper el contacto y solicita a Hestia que lo convenza. Hestia escucha en silencio; en esa escena todavía no acepta expresamente la solicitud.
+
+Después de que Bell acude a rescatar a Lili, Hestia explica a Eina que Bell no la abandonará. Recuerda que Bell le dijo que Lili parecía muy sola y que quería ayudarla, tal como Hestia lo había ayudado a él cuando se encontraba solo en Orario.
+
+- **Evento ampliado:** `EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001`.
+- **Límite:** la opinión de Eina, la decisión de Bell y el recuerdo de Hestia se mantienen como perspectivas distintas.
+
+#### Gedo captura a Lili · líneas 7925–8123
+
+Lili atraviesa los pisos superiores y usa una pequeña ballesta de mano para alcanzar a un Goblin en el ojo. En el séptimo piso, Gedo organiza una emboscada con colaboradores apostados en rutas clave. Gedo, aventurero humano al que Lili había robado, la hace tropezar, la golpea repetidamente y le quita su equipo, incluida una espada mágica.
+
+- **Evento ampliado:** `EVT-DM-V02-GEDO-CAPTURES-LILI-001`.
+- **Ficha nueva:** `CHAR-GEDO`, limitada a los datos que ofrece el capítulo.
+
+#### Kanu y la traición de Soma Familia · líneas 8125–8397
+
+Kanu, Beastman de mediana edad y miembro de Soma Familia, exige a Gedo que entregue lo robado. Kanu y otros miembros utilizan tres fragmentos de Hormigas Asesinas heridas para atraer a más monstruos mediante la hormona que liberan. Gedo huye y abandona las pertenencias. Kanu finge rescatar a Lili, obtiene la llave de una caja fuerte de alquiler que contiene joyas de Gnomo y luego la arroja como cebo ante las Hormigas Asesinas para escapar. La escena muestra la desesperación de Lili y el reconocimiento de que desea vivir con alguien que la necesite.
+
+- **Evento ampliado:** `EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001`.
+- **Ficha nueva:** `CHAR-KANU`; la afiliación a Soma Familia se conserva, sin inventar nivel ni cargo.
+- **Límite:** la conducta del grupo no se generaliza a toda Soma Familia ni se atribuye una orden a Soma.
+
+#### Bell rescata a Lili y se reconcilian · líneas 8391–8707
+
+Bell interrumpe el ataque con Firebolt, encuentra a Lili y le da una poción de recuperación. Lili le entrega la Daga de Hestia. Bell combate con Firebolt, una poción de recuperación de Poder Mental que costó 8.700 Varisu y sus dagas. Lili confiesa el reparto desigual de dinero, los precios exagerados y el intento de robar la daga. Bell primero responde torpemente que la ayuda porque es una chica, pero después precisa que la ayuda porque es ella y porque no quiere que desaparezca. Lili llora, lo abraza y se disculpa. La reconciliación conserva su dimensión emocional: Lili reconoce su soledad y el deseo de vivir con otra persona.
+
+- **Evento ampliado:** `EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001`.
+- **Límite:** la traducción menciona «12 veces en total» al describir las mentiras sobre precios; no se fuerza una interpretación más precisa que la fuente.
+
+#### Reencuentro y nuevo acuerdo · líneas 8711–8793
+
+Han pasado exactamente dos días sin contacto. Bell vuelve a encontrar a Lili frente a la puerta oeste de Babel y le ofrece trabajar otra vez con él. Lili acepta y ambos reinician su equipo de dos personas.
+
+- **Evento ampliado:** `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`.
+- **Temporalidad:** se conserva el intervalo exacto de dos días; no se calculan fechas de calendario.
+
+### Reconciliación de registros
+
+- **Nueve acontecimientos existentes ampliados:** muerte de los padres de Lili; emboscada de Ogros en el piso 10; abandono de Bell por Lili; revelación de la identidad Hobbit; conversación Eina/Hestia; captura por Gedo; traición de Kanu y Soma Familia; rescate/reconciliación de Bell y Lili; recontratación frente a Babel.
+- **Un acontecimiento nuevo:** petición de Eina a Ais, `EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001`.
+- **Personajes reutilizados:** Bell, Liliruca, Eina, Ais, Hestia y Soma; Familia Soma reutilizada.
+- **Fichas nuevas:** Gedo y Kanu, sin apellidos, niveles ni cargos inventados.
+- **Lugares:** solo se reutilizan Orario, Babel y Dungeon; no se crean ubicaciones nuevas.
+- **Cronología:** la petición de Eina a Ais se sitúa antes del combate del piso 10 en orden relativo; los interludios Eina/Hestia se conservan como escenas intercaladas. El reencuentro queda exactamente dos días después de la separación.
+- **Fuentes:** DMR-063-SRC-001 se añade como procedencia independiente en cada registro modificado. DMR-060 permanece preservado como fuente histórica separada.
+- **Métricas recalculadas:** catálogo 258 registros; 87 personajes; 82 fichas de eventos; cronología 65 eventos; 58 referencias de lugar; 28 IDs reservados; 263 relaciones explícitas.
+- **Duplicados:** ninguno entre el conjunto de IDs enumerado por el encargo y los registros creados. Los nueve eventos existentes se reutilizaron.
+
+### Checkpoint vigente · después de la Parte 6
+
+- Capítulo 05 completo hasta la línea narrativa 8795.
+- Próximo punto narrativo: **8797**, inicio del epílogo.
+- DMR-063 documenta Partes 1–6; el Volumen 2 continúa `PARTIAL / IN_PROGRESS`.
+- Fuente original intacta, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`.
+- Continuidad `CONT-MAIN-LN` únicamente.
+- Imágenes/Base64 sin inspección y traducción sin cotejo japonés.

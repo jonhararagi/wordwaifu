@@ -128,3 +128,12 @@ En el Capítulo 04, Loki propone actualizar el Estado de Ais, que no se había a
 - Distinción temporal: el rumor que circuló una semana después del combate contra Udaeus permanece como acontecimiento previo y separado. Esta escena contiene la confirmación posterior.
 - Límite: el fragmento solo da el nivel 6; no aporta valores numéricos de atributos.
 - Fuente: DMR-063-SRC-001, Markdown lines 6399–6499 y 6881–6913; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · acepta ayudar a Bell a petición de Eina · DMR-063
+
+Durante la mañana en que Bell y Lili se disponen a bajar al piso 10, Ais encuentra a Eina en Orario. Eina le recuerda que salvó a Bell durante el incidente del Minotauro y le pide ayuda porque ha visto a aventureros sospechosos; tres de las cuatro armaduras observadas muestran el emblema de Soma Familia. Ais acepta ayudar a Bell y dice que todavía no se ha disculpado con él. Cuando Eina transmite el agradecimiento de Bell, Ais sonríe ligeramente (Markdown lines 7197–7301).
+
+- **Evento:** [Eina solicita a Ais que ayude a proteger a Bell](../events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md).
+- **Límite:** el pasaje acredita la aceptación de Ais, no una intervención posterior ni un combate en esta escena. Su frase sobre una disculpa se conserva sin resolver su referente.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 7171–7301; traducción privada sin cotejo japonés.

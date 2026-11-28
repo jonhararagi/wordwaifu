@@ -143,3 +143,18 @@ En la Plaza Central, Bell vuelve a encontrar a Lili rodeada por aventureros. Un 
 - Evento: la escena amplía [Bell ve a Lili rodeada por aventureros y es confrontado](../events/timeline/EVT-DM-V02-BELL-WITNESSES-LILI-HARASSMENT-001.md), sin crear un segundo ID.
 - Límites: no se confirma que los tres hombres pertenezcan a Soma Familia ni que la descripción de la supuesta Hobbit ladrona identifique inequívocamente a Lili. El hombre sigue sin nombre.
 - Fuente: DMR-063-SRC-001, Markdown lines 5959–6103; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · «Reinicio» · pasado, traición, rescate y reconciliación · DMR-063
+
+Antes de bajar al piso 10, Lili propone la expedición porque Bell parece tener fuerza suficiente para avanzar. Dice que necesita una suma importante por circunstancias relacionadas con su Familia, sin explicarlas todavía. Le entrega a Bell una espada corta negra de unos 50 cm para ampliar su alcance frente a monstruos de gran tamaño (Markdown lines 6999–7157).
+
+La narración revela que su apariencia Beastman era un disfraz conseguido mediante Cinder Ella. Lili es Hobbit; empleaba la transformación para ocultar su identidad y escapar de aventureros a quienes robaba. Había elegido a Bell por la Daga de Hestia y se había acercado a él fingiendo ser una Ayudante necesitada (lines 7715–7765). Su pasado explica la desconfianza que expresa: nació de padres Hobbit de Soma Familia, fue descuidada por ellos, quedó aislada y fue intimidada por miembros de la Familia. Tras obtener Cinder Ella, tuvo que sobrevivir como Ayudante porque no tenía aptitud para combatir; otros aventureros la acusaron falsamente, retuvieron su paga y la dejaron en peligro. Intentó escapar y llevar una vida normal, pero antiguos compañeros destruyeron esa estabilidad. Su objetivo era reunir dinero para obtener su libertad de Soma Familia (lines 7809–7867 y 7953–7961).
+
+Después de abandonar a Bell, utiliza una pequeña ballesta de mano para incapacitar a un Goblin y continúa hasta el séptimo piso, donde Gedo la embosca, la golpea y le roba el equipo. Kanu y otros miembros de Soma Familia toman el control de la situación, reclaman sus bienes y terminan arrojándola como cebo a las Hormigas Asesinas. En ese momento Lili reconoce que, aunque se había acostumbrado a estar sola, quería vivir con alguien que la necesitara (lines 7925–8397).
+
+Bell la rescata. Lili devuelve la Daga de Hestia y confiesa el reparto desigual de ingresos, los precios exagerados y su intento de robarle. Bell le dice que la ayudó porque se trata de ella y que no quiere que desaparezca. Lili llora, lo abraza y se disculpa (lines 8391–8707). Dos días después, acepta su invitación para volver a ser su Ayudante; ambos reinician el equipo (lines 8711–8793).
+
+- **Eventos:** [Lili revela su identidad Hobbit y el pasado detrás de Cinder Ella](../events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md); [Gedo captura a Lili](../events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md); [Kanu y miembros de Soma la abandonan como cebo](../events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md); [Bell la rescata y ambos se reconcilian](../events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md); [reencuentro y nuevo acuerdo](../events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md).
+- **Límite:** los pensamientos de Lili sobre Soma no demuestran qué sabía la deidad ni que ordenara los abusos. La experiencia de Lili con ciertos miembros no caracteriza automáticamente a cada integrante de Soma Familia.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 6999–7157 y 7587–8793; traducción privada sin cotejo japonés.

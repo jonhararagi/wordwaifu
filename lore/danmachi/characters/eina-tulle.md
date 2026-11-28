@@ -142,3 +142,12 @@ Eina pregunta directamente a Loki por Soma. La explicación de la diosa relacion
 - Evento: [Eina consulta a Riveria y Loki sobre el vino de Soma Familia](../events/timeline/EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001.md).
 - Límite: la explicación sobre Soma y los efectos del vino es el relato de Loki; no es una verificación independiente.
 - Fuente: DMR-063-SRC-001, Markdown lines 6109–6395, 6415–6435 y 6515–6859; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · Eina solicita la ayuda de Ais para proteger a Bell · DMR-063
+
+Durante una inspección del Gremio en Orario, Eina se encuentra con Ais cerca de la ruta hacia Babel. Observa a cuatro aventureros escondidos detrás de un árbol; tres de sus armaduras llevan el emblema de Soma Familia. Mediante lectura de labios distingue fragmentos de una conversación que incluye referencias a «deshacerse de» y a Arde. Como teme que Bell y Lili estén en peligro, pide a Ais que ayude a Bell y le explica lo que ha observado. Ais acepta (Markdown lines 7171–7301).
+
+- **Evento:** [Eina solicita a Ais que ayude a proteger a Bell](../events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md).
+- **Distinción:** este hecho precede a la incursión del piso 10 y no debe confundirse con la conversación posterior entre Eina y Hestia. La petición a Ais es aceptada; la fuente no narra aquí el desenlace de una intervención.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 7171–7301; traducción privada sin cotejo japonés.
