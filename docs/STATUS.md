@@ -1,3 +1,18 @@
+## Addendum de continuidad DMR-063 — 2026-11-28 · Parte 6
+
+Base de trabajo: `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Rama: `work/dmr-063-volume2-markdown-part4-2026-11-22`. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
+
+- DMR-063 cubre ahora Partes 1–6. El Capítulo 05 «Reinicio» queda extraído desde la primera línea narrativa 6919 hasta 8795. El próximo punto narrativo es la línea **8797**, inicio del epílogo.
+- Se amplían los nueve eventos ya existentes, sin duplicar IDs: muerte de los padres de Lili; emboscada de Ogros del piso 10; abandono de Bell; revelación Hobbit; conversación Eina/Hestia; captura por Gedo; traición de Kanu/Soma Familia; rescate/reconciliación; reencuentro y nuevo acuerdo.
+- Se agrega el evento `EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001`. Se crean las fichas `CHAR-GEDO` y `CHAR-KANU`, limitadas a lo expresado por la fuente.
+- La procedencia `DMR-063-SRC-001` se añade a los registros ampliados; DMR-060 conserva sus localizadores PDF y no se usa para completar el Markdown. Continuidad `CONT-MAIN-LN`.
+- Métricas calculadas desde catálogo y cronología: 258 registros activos (87 personajes, 82 fichas de eventos), 65 eventos de timeline, 28 IDs reservados, 263 relaciones explícitas y 58 referencias de lugar. Roster 63 y expedientes UI 93 continúan sin cambios.
+- El Markdown original (blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`) permanece intacto. No se inspeccionaron imágenes/Base64 ni se cotejó la traducción española con japonés.
+- El commit funcional inicial `4509d9b7d4fa7079947c419e1b2f716285baa2e1` mostró dos desajustes de verificación: los tests aún esperaban 64 eventos y el bloque generado de métricas no estaba sincronizado. Se corrigen en este cambio; los nuevos workflows deberán verificarse por su SHA exacto.
+- El Volumen 2 permanece `PARTIAL / IN_PROGRESS`. No modificar `main`, no fusionar ni cerrar la PR sin autorización.
+
+---
+
 ## Addendum de continuidad DMR-063 — 2026-11-24 · Parte 5
 
 Base de trabajo: main ffd989c39ed9d9c076223bcb24c42f3a41b931ce. Rama: work/dmr-063-volume2-markdown-part4-2026-11-22. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
@@ -174,12 +189,12 @@ Continuar DMR-063 exclusivamente desde la línea Markdown 3687 de `lore/danmachi
 
 
 <!-- DANMACHI-METRICS:BEGIN -->
-- **Corpus DanMachi:** 255 registros activos; 28 IDs reservados; 109 documentos de apoyo.
+- **Corpus DanMachi:** 258 registros activos; 28 IDs reservados; 109 documentos de apoyo.
 - **Grafo de conocimiento:** 263 relaciones explícitas; 263/263 con ambos extremos activos y distintos; IDs de relación únicos.
 - **Roster de adaptación:** 63 identidades; 63/63 tienen registro, ruta Markdown e expediente UI con el mismo ID.
 - **Expedientes de interfaz:** 93 perfiles; 93/93 enlazados a catálogo y Markdown por ID.
-- **Tipos en el catálogo:** 85 personajes; 5 grupos; 14 deidades con registro de personaje.
-- **Marcadas `complete`:** 0/85 registros `character`; esto no define el universo de personajes esperados ni autoriza un porcentaje global de canon.
+- **Tipos en el catálogo:** 87 personajes; 5 grupos; 14 deidades con registro de personaje.
+- **Marcadas `complete`:** 0/87 registros `character`; esto no define el universo de personajes esperados ni autoriza un porcentaje global de canon.
 <!-- DANMACHI-METRICS:END -->
 
 ## DMR-045 — lectores BinB enlazados desde la tienda oficial de SB Creative (2026-10-25)

@@ -14,8 +14,8 @@ assert.equal(report.valid,true,report.errors.join("\n"));
 assert.equal(report.temporalModelVersion,1);
 assert.equal(report.legacyTemporalModel,false);
 assert.equal(report.eraCount,10);
-assert.equal(report.eventCount,64);
-assert.equal(report.temporalEventCount,64);
+assert.equal(report.eventCount,65);
+assert.equal(report.temporalEventCount,65);
 assert.equal(data.anchor.id,"T0-BELL-ARRIVAL");
 assert.equal(data.anchor.eventId,"EVT-DM-BELL-ARRIVAL-001");
 
@@ -41,6 +41,7 @@ const expectedKinds={
  "EVT-DM-V02-BELL-WITNESSES-LILI-HARASSMENT-001":"relative_order",
  "EVT-DM-V02-LILI-OBSERVES-BELL-FIREBOLT-001":"relative_offset",
  "EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001":"relative_order",
+ "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001":"relative_order",
  "EVT-DM-V02-LILI-ABANDONS-BELL-001":"relative_order",
  "EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001":"relative_order",
  "EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001":"relative_order",
@@ -150,10 +151,11 @@ const expectedLabels={
  "EVT-DM-V02-LILI-SAVES-BELL-WITH-MAGIC-SWORD-001":"Volumen 2 · Capítulo 03 · fecha absoluta desconocida.",
  "EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001":"Volumen 2 · Capítulo 03 · quinto piso; retorno desde piso 37 de alrededor de tres días.",
  "EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001":"Volumen 2 · Capítulo 04 · investigación de Eina en Orario; fecha absoluta desconocida.",
- "EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001":"Volumen 2 · Capítulo 04 · actualización del Estado en la sede de Loki Familia; fecha absoluta desconocida."
+ "EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001":"Volumen 2 · Capítulo 04 · actualización del Estado en la sede de Loki Familia; fecha absoluta desconocida.",
+ "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001":"Volumen 2 · Capítulo 05 · mañana de la incursión al piso 10; fecha absoluta desconocida."
 };
 const events=new Map(data.events.map(e=>[e.id,e]));
-assert.deepEqual([...events.keys()].sort(),Object.keys(expectedKinds).sort(),"All 64 timeline event IDs must be retained exactly.");
+assert.deepEqual([...events.keys()].sort(),Object.keys(expectedKinds).sort(),"All 65 timeline event IDs must be retained exactly.");
 for(const [id,kind] of Object.entries(expectedKinds)){
  const event=events.get(id);
  assert.equal(event.temporal.kind,kind,id+" temporal variant");
@@ -354,7 +356,7 @@ assert.equal(report.locationCount,3);
 assert.equal(report.locationRefCount,58);
 assert.equal(report.unknownEventCount,9,"Six existing unknown-location candidates plus three Hestia status updates without a catalogued home location remain spatially unknown.");
 assert.equal(report.provisionalEventCount,10);
-assert.equal(data.events.length,64,"All 64 indexed event IDs must remain.");
+assert.equal(data.events.length,65,"All 65 indexed event IDs must remain.");
 const banquet=events.get("EVT-DM-V01-GANESHA-GOD-BANQUET-001");
 const festivalPrep=events.get("EVT-DM-V01-BELL-OBSERVES-MONSTER-FESTIVAL-PREPARATIONS-001");
 assert.equal(festivalPrep.temporal.kind,"relative_offset");
