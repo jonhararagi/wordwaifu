@@ -6,9 +6,9 @@ status: source_checked_translation_unverified
 continuity_scope: CONT-MAIN-LN
 source_refs:
   - DMR-063-SRC-001
-tags: [volume-02, markdown-only, parts-1-7, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
+tags: [volume-02, markdown-only, parts-1-8, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
 ---
-# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–7
+# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–8
 
 ## Alcance y método
 
@@ -519,18 +519,55 @@ Han pasado exactamente dos días sin contacto. Bell vuelve a encontrar a Lili fr
 - [x] Ampliar la ficha del evento, la entrada de cronología, el índice de acontecimientos y el perfil de Ais con el localizador Markdown 8801–8839.
 - [x] Mantener la secuencia relativa posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`; no inventar fecha absoluta, encuentro dialogado ni relación permanente.
 - [x] Registrar la búsqueda de Bell a petición de Eina, el hallazgo de la protección defensiva color jade desgastada y la interpretación de Ais como pista. La mención final al «conejo blanco» no se convierte en una identidad independiente ni en confirmación explícita de encuentro.
-- [x] Identificar tres imágenes JPEG/Base64 en las líneas 8841, 8843 y 8845; no se inspeccionaron y no se derivaron hechos de ellas.
+- [x] Identificar las tres imágenes JPEG/Base64 de las líneas 8841, 8843 y 8845; inspeccionadas en Parte 8, sin derivar hechos narrativos ni duplicar registros.
 - [x] Conservar las notas al pie globales del documento (líneas 8849–8861) sin convertirlas en acontecimientos.
 - **Reconciliación:** el registro del Protector de Jade ya existía en DMR-060. El catálogo conserva 258 registros; 87 personajes; 82 fichas de eventos; 28 IDs reservados; 263 relaciones. La cronología conserva 65 eventos únicos, 3 ubicaciones únicas y 59 referencias de ubicación. No se introdujeron duplicados.
 - **Límite de fuente:** las líneas 8794–8795 pertenecen al cierre anterior y quedan fuera del intervalo autorizado de Parte 7. El Markdown original no se modificó.
-- **Pendiente visual:** inspección de las tres imágenes del epílogo y auditoría visual heredada del resto del volumen.
-- **Pendiente lingüístico:** cotejo de la traducción española con el japonés. El estado de lectura de la fuente no acredita fidelidad de traducción.
+- **Resultado visual (Parte 8):** las tres imágenes del epílogo fueron inspeccionadas; integridad JPEG/Base64 y contenido observables documentados. Esto no equivale a una inspección página por página del PDF de 246 folios.
+- **Resultado lingüístico (Parte 8):** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; no se encontró texto japonés verificable en las fuentes versionadas o registradas.
 - **Continuidad:** `CONT-MAIN-LN` únicamente. DMR-060 conserva sus referencias PDF independientes y no se usa para completar vacíos de DMR-063.
 
 ### Checkpoint vigente · después de la Parte 7
 
 - Capítulo 05 y epílogo procesados; el intervalo narrativo final comprobado llega a la línea 8839 y el expediente de fuente cubre 8797–8862.
 - No queda otro bloque narrativo del Volumen 2 pendiente dentro de este Markdown.
-- DMR-063 documenta Partes 1–7; el Volumen 2 continúa `PARTIAL / IN_PROGRESS` hasta cerrar la inspección visual y el cotejo de traducción pendientes.
+- DMR-063 documenta Partes 1–8; el Volumen 2 continúa `PARTIAL / IN_PROGRESS` porque el cotejo japonés-español sigue bloqueado por ausencia de fuente original.
 - Fuente original intacta, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`.
-- Próximo trabajo: auditoría visual de imágenes/Base64 y cotejo lingüístico; no inventar una nueva línea narrativa.
+- Próximo trabajo: conseguir una fuente japonesa autorizada y verificable del epílogo; no reabrir la extracción narrativa ya validada.
+
+
+## DMR-063 · Parte 8 · Auditoría visual y lingüística (2026-11-29)
+
+### A. Auditoría visual
+
+**Resultado del conjunto de tres imágenes: PASS.** Se recuperaron desde el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, se decodificaron y se inspeccionaron visualmente. Los tres Base64 son canónicos y completos; los JPEG contienen SOI `FFD8`, EOI `FFD9` y un segmento de imagen válido.
+
+| Identificador / línea | Integridad | Contenido observable | Relación con el epílogo / lore | Certeza |
+|---|---|---|---|---|
+| DMR-063-VIS-001 · 8841 | JPEG 800×1200, 369.273 bytes; Base64 492.364 caracteres | Ficha monocroma con rótulo «Liliruca Arde»: Soma Familia, Hobbit, Ayudante, piso alcanzado 11, daga/arco/flecha, 300 Varisu. Describe los Guantes de Ayudante y señala marrón como color favorito de Lili. | Anexo suplementario de personaje/equipo, no escena del epílogo. Coherente con DMR-060 PDF p.244; no crea evento. | Alta para rótulos legibles e identificación impresa. |
+| DMR-063-VIS-002 · 8843 | JPEG 800×1200, 162.064 bytes; Base64 216.088 caracteres | Ficha de Estado Lv.1: Fuerza I42, Resistencia I42, Destreza H143, Agilidad G285, Magia F317; incluye Cinder Ella, cantos de transformación/liberación, Héroe Anónimo y Ballesta Pequeña (diseñada para Hobbits, Goibniu Familia). | Anexo de Estado, magia y equipo. El panel no imprime el nombre de su titular: atribución a Liliruca solo moderada por continuidad visual. No asignar propiedad individual de la ballesta ni crear entidad/evento. | Alta para datos visibles; moderada para asociación personal. |
+| DMR-063-VIS-003 · 8845 | JPEG 976×1268, 233.058 bytes; Base64 310.744 caracteres | Cubierta del Volumen 2, título japonés `ダンジョンに出会いを求めるのは間違っているだろうか 2`, Fujino Omori, sello GA y créditos superpuestos Sorotrans / Mugetsu123; marca Kurosaki-Vizard Translation. | Identifica cubierta/edición y créditos visibles, pero no contiene texto narrativo japonés del epílogo. No crea evento. | Alta para el contenido visual y créditos legibles. |
+
+Las imágenes son anexos posteriores al texto narrativo (8801–8839). Esta comprobación solo cubre los tres JPEG incrustados en Markdown; no equivale a una inspección visual página por página de los 246 folios del PDF privado.
+
+### B. Auditoría lingüística japonés-español
+
+`LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
+
+No se encontraron transcripciones o archivos del texto japonés del Volumen 2 en el árbol versionado de la rama de PR #236 ni en `main`. Las búsquedas del repositorio con el título japonés y el autor tampoco devolvieron fuentes. El registro DMR-060 identifica una traducción española privada/no editorial; DMR-063 es una transcripción de esa traducción. Ambos mantienen la fidelidad al japonés sin verificar.
+
+La cubierta de 8845 muestra título y créditos, no el pasaje del epílogo. No se compararon frases, nombres, tratamientos, pronombres, tiempos verbales ni omisiones; no se detectaron ni propusieron correcciones porque falta la fuente. Para desbloquear la auditoría se requiere texto japonés verificable y autorizado del epílogo equivalente a Markdown lines 8801–8839, con edición y localizador.
+
+### C. Reconciliación y cierre de integridad
+
+- El blob de la fuente sigue siendo idéntico en rama y `main`: `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`; no se modificó el Markdown original.
+- Se conserva un solo `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, con procedencias DMR-060 y DMR-063; su relación temporal continúa después de `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`.
+- Métricas verificadas en los JSON de la rama: catálogo 258 registros, 87 personajes, 82 fichas de eventos, 28 IDs reservados, 109 documentos y 263 relaciones; cronología 65 eventos, 3 ubicaciones y 59 referencias de ubicación. No se hallaron IDs duplicados en las colecciones comprobadas.
+- Las imágenes no justifican nuevos personajes, acontecimientos, ubicaciones, relaciones ni IDs.
+
+### D. Resultado de Parte 8
+
+- Auditoría visual de las tres imágenes: `PASS`.
+- Auditoría lingüística: `BLOCKED`, fuente japonesa ausente.
+- DMR-063 / Volumen 2: `PARTIAL / IN_PROGRESS`; no se declara documentalmente completo.
+- Test automatizado de integridad y CI para el nuevo HEAD: pendiente de ejecución.
