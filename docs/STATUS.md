@@ -1674,3 +1674,16 @@ El cotejo inicial cubre PDF pp.1–24. Se confirmó visualmente la correspondenc
 - **Integridad recalculada:** catálogo 258 registros (87 personajes y 82 fichas de eventos), 28 IDs reservados y 263 relaciones; cronología 65 eventos únicos, 3 ubicaciones únicas y 59 referencias de ubicación. Duplicados introducidos: 0.
 - **Pendientes:** tres imágenes JPEG/Base64 del epílogo (líneas 8841, 8843 y 8845) identificadas pero no inspeccionadas; traducción española sin cotejo japonés.
 - **Estado:** extracción narrativa DMR-063 Parte 7 completada; Volumen 2 permanece `PARTIAL / IN_PROGRESS` hasta la auditoría visual y lingüística.
+
+
+
+## DMR-063 · Parte 8 · Auditoría visual y lingüística (2026-11-29)
+
+**Estado global: PARTIAL / IN_PROGRESS.**
+
+- **Visual: PASS para los tres recursos JPEG incrustados en Markdown.** Línea 8841: JPEG 800×1200 / 369.273 bytes, ficha nominativa de Liliruca Arde y Guantes de Ayudante. Línea 8843: JPEG 800×1200 / 162.064 bytes, ficha de Estado Lv.1, Cinder Ella, Héroe Anónimo y Ballesta Pequeña; el panel no imprime el nombre de su titular, por lo que su atribución personal es moderada. Línea 8845: JPEG 976×1268 / 233.058 bytes, cubierta japonesa del Volumen 2 y créditos de esta copia. Los tres Base64 son canónicos, todos los JPEG tienen SOI/EOI correctos y dimensiones válidas.
+- Las imágenes son anexos de ficha/cubierta posteriores al texto narrativo del epílogo (8801–8839); no se derivaron acontecimientos ni entidades nuevas. La revisión de estos tres recursos no equivale a una inspección página por página de los 246 folios del PDF.
+- **Lingüística: `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.** No se encontró el texto japonés narrativo del Volumen 2 en el árbol Git de la rama de PR #236 ni de `main`. DMR-060 y DMR-063 registran una traducción privada española sin cotejo. La cubierta de 8845 no contiene el original narrativo. Se necesita una fuente japonesa autorizada y verificable del epílogo, equivalente a Markdown lines 8801–8839, con edición y localizador. No se fingió comparación ni se corrigió la traducción.
+- **Integridad:** blob Markdown original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e` idéntico en rama y `main`; evento único `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, con DMR-060 y DMR-063 preservados. Catálogo: 258 registros, 87 personajes, 82 eventos/fichas, 28 IDs reservados, 109 documentos y 263 relaciones; cronología: 65 eventos, 3 ubicaciones y 59 referencias de ubicación; sin IDs duplicados detectados.
+- Se añadió `tests/test_danmachi_dmr063_visual_assets.cjs` para validar el SHA Git del Markdown fuente, las tres cadenas Base64, marcadores JPEG, dimensiones y lectura temporal. El workflow DanMachi Lore incluye el test. El resultado CI debe verificarse sobre el HEAD final.
+- **Veredicto:** visual PASS; lingüística BLOCKED; DMR-063 y Volumen 2 no pueden declararse documentalmente completos.
