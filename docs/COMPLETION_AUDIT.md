@@ -129,14 +129,38 @@ El visor nuevo procesa Markdown como texto y nodos DOM, no ejecuta el contenido 
 La selección de fase de Story Forge antes consultaba de nuevo todos los capítulos por cada posición. El arreglo asigna fases y beats con un contador por fase. Benchmark informativo en GitHub Actions (Node/Ubuntu, nueve ejecuciones por tamaño): 100 capítulos, mediana 0,81 ms; 250, 1,61 ms; 500, 2,20 ms. Este resultado es una medición del runner, no una garantía cross-device ni evidencia de consumo eléctrico. Al no aparecer una carga pesada en este benchmark, la decisión actual es mantener este generador en CPU/hilo principal y no pagar la complejidad de worker/GPU sin evidencia de bloqueo.
 
 
-## DMR-063 · Auditoría de Parte 7 · epílogo (2026-11-29)
+## DMR-063 · Parte 8 · Auditoría visual y lingüística (2026-11-29)
 
-**Resultado documental: PARTIAL**, con extracción narrativa del epílogo completada.
+**Resultado documental global: PARTIAL.** La auditoría visual de los tres recursos solicitados está completa; el cotejo lingüístico permanece bloqueado por ausencia de una fuente japonesa verificable.
 
-- Fuente Markdown: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, líneas 8797–8862.
-- Texto narrativo revisado: líneas 8801–8839. El cierre incluye tres imágenes JPEG/Base64 en 8841, 8843 y 8845; su presencia fue registrada, pero no se realizó inspección visual.
-- Reconciliación: se amplió el evento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 y añadiendo DMR-063 como fuente independiente.
-- Integridad: 258 registros de catálogo, 65 eventos cronológicos, 59 referencias de ubicación, 28 IDs reservados y 263 relaciones; IDs duplicados introducidos: 0.
-- Traducción: no cotejada con japonés. No elevar la extracción de Markdown a verificación de traducción ni declarar el Volumen 2 completo.
-- CI de esta revisión: debe verificarse sobre el HEAD resultante de la rama; no se anticipa un resultado.
+### Auditoría visual
 
+| Línea | Integridad | Contenido observado | Conclusión |
+|---|---|---|---|
+| 8841 · DMR-063-VIS-001 | Base64 canónico; JPEG SOI/EOI válidos; 800×1200; 369.273 bytes | Ficha impresa de Liliruca Arde: Soma Familia, Hobbit, Ayudante, piso 11, daga/arco/flecha, 300 Varisu; descripción de Guantes de Ayudante y color marrón favorito. | Ficha suplementaria, no escena del epílogo. Certeza alta para los rótulos visibles. |
+| 8843 · DMR-063-VIS-002 | Base64 canónico; JPEG SOI/EOI válidos; 800×1200; 162.064 bytes | Estado Lv.1 (Fuerza I42, Resistencia I42, Destreza H143, Agilidad G285, Magia F317), Cinder Ella, cantos, Héroe Anónimo y Ballesta Pequeña para Hobbits. | Ficha suplementaria. El panel no imprime el nombre de su titular; asociación con Liliruca de certeza moderada. No asignar propiedad individual de la ballesta. |
+| 8845 · DMR-063-VIS-003 | Base64 canónico; JPEG SOI/EOI válidos; 976×1268; 233.058 bytes | Cubierta japonesa del Volumen 2, título `ダンジョンに出会いを求めるのは間違っているだろうか 2`, Fujino Omori, sello GA y créditos Sorotrans / Mugetsu123; marca Kurosaki-Vizard Translation. | Identificación visual de cubierta y créditos; no contiene el texto narrativo japonés requerido. |
+
+No se derivaron personajes, eventos, fechas, encuentros ni relaciones nuevos a partir de las imágenes. Esta auditoría cubre las tres imágenes incrustadas del Markdown, no una inspección página por página de los 246 folios del PDF privado.
+
+### Auditoría lingüística
+
+`LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
+
+La búsqueda del árbol de Git en la rama de PR #236 y en `main`, más búsquedas de cadenas japonesas asociadas al título y autor, no encontró un texto original japonés del Volumen 2. El registro DMR-060 identifica una traducción española privada/no editorial; DMR-063 es transcripción de esa traducción, y ambos advierten que su fidelidad al japonés no se ha comprobado. La cubierta de 8845 no proporciona el pasaje fuente.
+
+No se compararon frases ni se declararon discrepancias o correcciones. Para continuar se necesita texto japonés autorizado y verificable del epílogo correspondiente a Markdown lines 8801–8839, con edición y localizador.
+
+### Integridad y regresión
+
+- Fuente original: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, idéntico en la rama de PR y en `main`; el Markdown fuente no se modificó.
+- Evento del Protector de Jade: una sola ficha/ID `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`; fuentes DMR-060 y DMR-063 conservadas; orden relativo posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`.
+- Métricas comprobadas: catálogo 258 registros, 87 personajes, 82 eventos, 28 IDs reservados, 109 documentos y 263 relaciones; cronología 65 eventos, 3 ubicaciones y 59 referencias de ubicación; no se detectaron IDs duplicados.
+- Se añadió `tests/test_danmachi_dmr063_visual_assets.cjs` y se conectó a DanMachi Lore CI. Debe comprobarse el resultado sobre el HEAD final de Parte 8.
+
+### Veredicto
+
+- Implementación documental: PARTIAL hasta que termine CI sobre el HEAD final.
+- Auditoría visual de las tres imágenes Markdown: PASS.
+- Auditoría lingüística: BLOCKED por ausencia de fuente japonesa.
+- DMR-063 / Volumen 2: no documentalmente completo.
