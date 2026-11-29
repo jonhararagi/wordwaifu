@@ -4819,14 +4819,19 @@ verification_status: stub
 - source_blob_sha_at_checkpoint: 9b884520a3b5aa30d25b8b2dfc8721d54b52464e
 - repository_head_at_checkpoint: 338f79f0bde5495bf57df72e53dbaba782291dd3
 - locator_type: markdown_line
-- locator: Líneas 13–1391; inicio narrativo en línea 13; límite antes del encabezado del Capítulo 02 en línea 1395.
+- locator: Líneas Markdown 13–8862; texto narrativo comprobado hasta 8839; notas y recursos suplementarios al final.
+- visual_asset_locators:
+  - Línea 8841 — ficha visual de Liliruca Arde y Guantes de Ayudante; inspeccionada.
+  - Línea 8843 — ficha de Estado, Cinder Ella, Héroe Anónimo y Ballesta Pequeña; inspeccionada.
+  - Línea 8845 — cubierta japonesa del Volumen 2 con créditos de traducción; inspeccionada, no es texto narrativo japonés.
 - claims_supported: []
 - events_supported:
   - EVT-DM-V02-BELL-DEFEATS-ANT-KILLER-001
   - EVT-DM-V02-BELL-EINA-ARMOR-SHOPPING-001
   - EVT-DM-V02-BELL-FIRST-MEETS-LILI-001
+  - EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001
 - continuity_scope: CONT-MAIN-LN
-- reliability_note: Se utilizó exclusivamente el texto del Markdown del repositorio. Las líneas con imágenes incrustadas/Base64 no se inspeccionaron ni se usaron. La traducción privada no se ha cotejado con el japonés; el registro acredita lo que dice el Markdown, no la fidelidad de la traducción.
+- reliability_note: Se utilizó el texto del Markdown del repositorio y se inspeccionaron visualmente los tres recursos JPEG/Base64 del final (líneas 8841, 8843 y 8845). Son anexos de ficha/cubierta, no escenas narrativas. La traducción española privada no se ha cotejado con el japonés; el registro acredita el contenido del Markdown y de sus imágenes, no la fidelidad de la traducción.
 - conflicting_sources: []
 - rights_note: Conservar paráfrasis y localizadores; no reproducir pasajes extensos.
 - verified_by: DANMACHI-RESEARCH-063
