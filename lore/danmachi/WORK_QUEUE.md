@@ -2267,7 +2267,7 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - [x] Reconciliar evento, fuentes, catálogo y cronología; no se añadieron eventos ni IDs.
 - [x] Buscar el original japonés en los árboles Git de la rama y `main`, el registro de fuentes y las búsquedas de código del repositorio.
 - [ ] Cotejo japonés-español: **BLOCKED**; falta el texto japonés verificable del epílogo con edición y localizador.
-- [ ] Confirmar DanMachi Lore CI y Validate WordWaifu sobre el HEAD final de Parte 8.
+- [x] Confirmar DanMachi Lore CI y Validate WordWaifu sobre el SHA de validación `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: CI PASS sobre `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: [DanMachi Lore #2480](https://github.com/jonhararagi/wordwaifu/actions/runs/46290740505), [Validate WordWaifu #4233 (push)](https://github.com/jonhararagi/wordwaifu/actions/runs/46290735690) y [Validate WordWaifu #4234 (pull_request)](https://github.com/jonhararagi/wordwaifu/actions/runs/46290740463).
 - **Resultado visual:** PASS para las tres imágenes incrustadas.
 - **Resultado lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
 - **Estado global:** DMR-063 / Volumen 2 continúan `PARTIAL / IN_PROGRESS`; no declarar documentalmente completo hasta obtener y cotejar la fuente japonesa.
