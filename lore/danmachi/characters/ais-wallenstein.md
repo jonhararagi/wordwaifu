@@ -137,3 +137,13 @@ Durante la mañana en que Bell y Lili se disponen a bajar al piso 10, Ais encuen
 - **Evento:** [Eina solicita a Ais que ayude a proteger a Bell](../events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md).
 - **Límite:** el pasaje acredita la aceptación de Ais, no una intervención posterior ni un combate en esta escena. Su frase sobre una disculpa se conserva sin resolver su referente.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 7171–7301; traducción privada sin cotejo japonés.
+
+
+## DMR-063 · Volumen 2 · epílogo (CONT-MAIN-LN)
+
+En el epílogo del Volumen 2, Ais busca a Bell en el décimo piso por la solicitud previa de Eina. Tras volver a perder su rastro, encuentra entre la hierba la protección defensiva color jade que toma como pista para seguir buscando (Markdown lines 8801–8839). Este texto amplía el acontecimiento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`; no crea otra identidad ni una relación permanente.
+
+- La traducción usa la variante «Aizu»; no se trata como personaje distinto.
+- La frase final menciona a un «conejo blanco», pero no se registra como identificación nominal explícita de Bell ni como confirmación de un encuentro.
+- La traducción española no se ha cotejado con japonés; las imágenes incrustadas en lines 8841, 8843 y 8845 no se han inspeccionado.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 8801–8839.

@@ -458,3 +458,17 @@ for (const id of ["CHAR-GEDO", "CHAR-KANU"]) {
   assert.equal(dmr063P6Catalog.records.filter(record => record.id === id).length, 1, id + " must have one stable character record.");
 }
 assert.equal(data.events.length, 65, "Chapter 05 adds one distinct timeline event without duplicating the nine existing records.");
+
+
+ 
+// DMR-063 Part 7 regression contract: Volume 2 epilogue.
+const dmr063P7EventId = "EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001";
+const dmr063P7Event = data.events.find(event => event.id === dmr063P7EventId);
+assert.ok(dmr063P7Event, "The epilogue must reuse the existing Jade Protector event.");
+assert.ok(dmr063P7Event.sources.some(source => source.label.includes("DMR-063") && source.url.includes("#L8801-L8839")), "The existing Jade Protector event must cite the exact DMR-063 epilogue locator.");
+assert.ok(dmr063P7Event.sources.some(source => source.label.includes("DMR-060")), "The independent historical DMR-060 source must be preserved.");
+assert.equal(dmr063P7Event.temporal.relation, "after");
+assert.equal(dmr063P7Event.temporal.referenceIds[0], "EVT-DM-V02-BELL-AND-LILI-REHIRE-001");
+assert.ok(dmr063P7Event.locationRefs.some(location => location.locationId === "LOC-DUNGEON" && location.spatialPrecision === "floor_context"));
+assert.equal(dmr063P6Catalog.records.filter(record => record.id === dmr063P7EventId).length, 1, "The Jade Protector event must have exactly one catalog record.");
+assert.equal(data.events.length, 65, "The epilogue enriches an existing event and must not increase the timeline event count.");

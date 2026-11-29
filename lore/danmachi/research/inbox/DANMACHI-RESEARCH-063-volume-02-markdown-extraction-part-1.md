@@ -6,9 +6,9 @@ status: source_checked_translation_unverified
 continuity_scope: CONT-MAIN-LN
 source_refs:
   - DMR-063-SRC-001
-tags: [volume-02, markdown-only, parts-1-6, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
+tags: [volume-02, markdown-only, parts-1-7, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
 ---
-# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–6
+# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–7
 
 ## Alcance y método
 
@@ -511,11 +511,26 @@ Han pasado exactamente dos días sin contacto. Bell vuelve a encontrar a Lili fr
 - **Métricas recalculadas:** catálogo 258 registros; 87 personajes; 82 fichas de eventos; cronología 65 eventos; 59 referencias de lugar; 28 IDs reservados; 263 relaciones explícitas.
 - **Duplicados:** ninguno entre el conjunto de IDs enumerado por el encargo y los registros creados. Los nueve eventos existentes se reutilizaron.
 
-### Checkpoint vigente · después de la Parte 6
+## Volumen 2 · DMR-063 · Parte 7: epílogo «Detrás de las Escenas» · líneas 8797–8862
 
-- Capítulo 05 completo hasta la línea narrativa 8795.
-- Próximo punto narrativo: **8797**, inicio del epílogo.
-- DMR-063 documenta Partes 1–6; el Volumen 2 continúa `PARTIAL / IN_PROGRESS`.
+- [x] Recuperar el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e` y comprobar que la versión de la rama y `main` conserva exactamente ese mismo blob.
+- [x] Leer el intervalo completo 8797–8862. El epílogo abre en la línea 8797; el texto narrativo se extiende por 8801–8839; el documento termina tras las notas al pie de 8849–8861 y una línea final vacía.
+- [x] Reconciliar el acontecimiento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` con la evidencia DMR-063, sin crear un ID nuevo ni retirar DMR-060.
+- [x] Ampliar la ficha del evento, la entrada de cronología, el índice de acontecimientos y el perfil de Ais con el localizador Markdown 8801–8839.
+- [x] Mantener la secuencia relativa posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`; no inventar fecha absoluta, encuentro dialogado ni relación permanente.
+- [x] Registrar la búsqueda de Bell a petición de Eina, el hallazgo de la protección defensiva color jade desgastada y la interpretación de Ais como pista. La mención final al «conejo blanco» no se convierte en una identidad independiente ni en confirmación explícita de encuentro.
+- [x] Identificar tres imágenes JPEG/Base64 en las líneas 8841, 8843 y 8845; no se inspeccionaron y no se derivaron hechos de ellas.
+- [x] Conservar las notas al pie globales del documento (líneas 8849–8861) sin convertirlas en acontecimientos.
+- **Reconciliación:** el registro del Protector de Jade ya existía en DMR-060. El catálogo conserva 258 registros; 87 personajes; 82 fichas de eventos; 28 IDs reservados; 263 relaciones. La cronología conserva 65 eventos únicos, 3 ubicaciones únicas y 59 referencias de ubicación. No se introdujeron duplicados.
+- **Límite de fuente:** las líneas 8794–8795 pertenecen al cierre anterior y quedan fuera del intervalo autorizado de Parte 7. El Markdown original no se modificó.
+- **Pendiente visual:** inspección de las tres imágenes del epílogo y auditoría visual heredada del resto del volumen.
+- **Pendiente lingüístico:** cotejo de la traducción española con el japonés. El estado de lectura de la fuente no acredita fidelidad de traducción.
+- **Continuidad:** `CONT-MAIN-LN` únicamente. DMR-060 conserva sus referencias PDF independientes y no se usa para completar vacíos de DMR-063.
+
+### Checkpoint vigente · después de la Parte 7
+
+- Capítulo 05 y epílogo procesados; el intervalo narrativo final comprobado llega a la línea 8839 y el expediente de fuente cubre 8797–8862.
+- No queda otro bloque narrativo del Volumen 2 pendiente dentro de este Markdown.
+- DMR-063 documenta Partes 1–7; el Volumen 2 continúa `PARTIAL / IN_PROGRESS` hasta cerrar la inspección visual y el cotejo de traducción pendientes.
 - Fuente original intacta, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`.
-- Continuidad `CONT-MAIN-LN` únicamente.
-- Imágenes/Base64 sin inspección y traducción sin cotejo japonés.
+- Próximo trabajo: auditoría visual de imágenes/Base64 y cotejo lingüístico; no inventar una nueva línea narrativa.

@@ -1665,3 +1665,12 @@ El cotejo inicial cubre PDF pp.1–24. Se confirmó visualmente la correspondenc
 - **Continuidad y traducción:** `CONT-MAIN-LN` únicamente. La traducción española no se ha cotejado independientemente con el japonés.
 - **Próximo punto:** Capítulo 03, línea 3471. DMR-063 y Volumen 2 permanecen `PARTIAL / IN_PROGRESS`.
 - **CI del HEAD de entrada `9e1693ec8f8d2679611b58cbcf12cc004aacc988`:** DanMachi Lore and Retrieval Integrity [run #43693946402](https://github.com/jonhararagi/wordwaifu/actions/runs/43693946402) y Validate WordWaifu [run #43693946516](https://github.com/jonhararagi/wordwaifu/actions/runs/43693946516), ambos `success` para ese SHA. El CI del nuevo SHA de esta reconciliación debe consultarse por separado.
+
+
+## DMR-063 · Parte 7 · epílogo del Volumen 2 (2026-11-29)
+
+- **Fuente comprobada:** Markdown original, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`; intervalo leído 8797–8862. El texto narrativo del epílogo ocupa 8801–8839.
+- **Reconciliación:** se amplió el acontecimiento preexistente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` con DMR-063. DMR-060 permanece como fuente PDF independiente. No se creó un evento, personaje, lugar o relación nuevo.
+- **Integridad recalculada:** catálogo 258 registros (87 personajes y 82 fichas de eventos), 28 IDs reservados y 263 relaciones; cronología 65 eventos únicos, 3 ubicaciones únicas y 59 referencias de ubicación. Duplicados introducidos: 0.
+- **Pendientes:** tres imágenes JPEG/Base64 del epílogo (líneas 8841, 8843 y 8845) identificadas pero no inspeccionadas; traducción española sin cotejo japonés.
+- **Estado:** extracción narrativa DMR-063 Parte 7 completada; Volumen 2 permanece `PARTIAL / IN_PROGRESS` hasta la auditoría visual y lingüística.

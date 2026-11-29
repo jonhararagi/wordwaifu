@@ -4457,19 +4457,19 @@
         "CONT-MAIN-LN"
       ],
       "evidenceStatus": "source_checked_translation_unverified",
-      "summary": "Ais busca a Bell por el piso 10 a petición de Eina y encuentra el Protector de Jade desgastado entre la hierba. El epílogo no fija la distancia temporal exacta desde el reencuentro de Bell y Lili.",
+      "summary": "Ais busca a Bell por la solicitud previa de Eina. En el décimo piso reúne información sobre el aventurero de cabello blanco y localiza a Bell, pero sus recorridos vuelven a no coincidir. Después encuentra entre la hierba una protección defensiva color jade, desgastada, y la toma como pista. El epílogo termina con la mención de un «conejo blanco» que entra en la zona de césped, sin confirmar un encuentro dialogado ni nombrar explícitamente a Bell en esa última frase. El intervalo temporal exacto desde el reencuentro de Bell y Lili sigue desconocido.",
       "participants": [
         {
           "id": "DM-CHAR-AIS",
           "name": "Ais Wallenstein",
           "kind": "character",
-          "role": "encuentra el objeto"
+          "role": "busca a Bell y encuentra el Protector de Jade"
         },
         {
           "id": "DM-CHAR-BELL",
           "name": "Bell Cranel",
           "kind": "character",
-          "role": "propietario del Protector de Jade"
+          "role": "aventurero que Ais intenta localizar; propietario del Protector de Jade, sin encuentro directo confirmado al cierre"
         }
       ],
       "relatedEntities": [],
@@ -4486,6 +4486,12 @@
           "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001.md",
           "kind": "internal",
           "note": "Ficha con localizador físico y límites de traducción."
+        },
+        {
+          "label": "DMR-063 · Volumen 2, Markdown del repositorio, epílogo",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md#L8801-L8839",
+          "kind": "repository_markdown",
+          "note": "DMR-063-SRC-001 · Markdown lines 8801–8839. La protección se reconcilia con el Protector de Jade ya registrado; traducción privada sin cotejo japonés. Tres imágenes JPEG/Base64 posteriores (lines 8841, 8843 y 8845) no fueron inspeccionadas."
         }
       ],
       "temporal": {
@@ -4499,7 +4505,8 @@
         "qualifier": "El epílogo aparece después del reencuentro; el intervalo exacto es desconocido.",
         "sourceUrls": [
           "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001.md"
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001.md",
+          "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md#L8801-L8839"
         ]
       },
       "narrativeOrigin": {
@@ -4519,7 +4526,8 @@
           "context": "Ais encuentra el objeto en el piso 10 del Dungeon.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md",
-            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001.md"
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/events/timeline/EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001.md",
+            "https://github.com/jonhararagi/wordwaifu/blob/main/lore/danmachi/volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md#L8801-L8839"
           ]
         }
       ]

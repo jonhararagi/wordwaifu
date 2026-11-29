@@ -346,3 +346,10 @@ Al cerrar cada tarea, sobrescribir `docs/DONE.md` con el punto de continuidad vi
 - El proyecto anterior se guarda/verifica antes de cambiar; el candidato se valida y persiste antes de reemplazar el estado en memoria.
 - Chromium CI PASS: [#37966133138](https://github.com/jonhararagi/wordwaifu/actions/runs/37966133138). Verifica creación, IDs únicos, cambio en ambos sentidos y que Asteria conserva sus cuatro personajes.
 - El primer test detectó un selector DOM singular usado como colección; se corrigió y la última ejecución terminó en PASS.
+
+### DMR-063 · Parte 7 — DONE · extracción narrativa del epílogo
+
+- El epílogo del Volumen 2 quedó leído desde la línea 8797 hasta el final documental (8862); el texto narrativo ocupa 8801–8839.
+- Se reutiliza `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, ya existente por DMR-060, ampliándolo con la fuente DMR-063. No se crean duplicados.
+- No hay más líneas narrativas pendientes en el Markdown del Volumen 2 dentro de esta extracción.
+- **Siguiente gate:** inspección visual de las imágenes/Base64 y cotejo de la traducción española con el japonés. Hasta completar esos gates, el volumen sigue `PARTIAL / IN_PROGRESS`.

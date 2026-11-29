@@ -127,3 +127,16 @@ El visor nuevo procesa Markdown como texto y nodos DOM, no ejecuta el contenido 
 ### Métrica de CPU antes de agregar paralelismo
 
 La selección de fase de Story Forge antes consultaba de nuevo todos los capítulos por cada posición. El arreglo asigna fases y beats con un contador por fase. Benchmark informativo en GitHub Actions (Node/Ubuntu, nueve ejecuciones por tamaño): 100 capítulos, mediana 0,81 ms; 250, 1,61 ms; 500, 2,20 ms. Este resultado es una medición del runner, no una garantía cross-device ni evidencia de consumo eléctrico. Al no aparecer una carga pesada en este benchmark, la decisión actual es mantener este generador en CPU/hilo principal y no pagar la complejidad de worker/GPU sin evidencia de bloqueo.
+
+
+## DMR-063 · Auditoría de Parte 7 · epílogo (2026-11-29)
+
+**Resultado documental: PARTIAL**, con extracción narrativa del epílogo completada.
+
+- Fuente Markdown: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, líneas 8797–8862.
+- Texto narrativo revisado: líneas 8801–8839. El cierre incluye tres imágenes JPEG/Base64 en 8841, 8843 y 8845; su presencia fue registrada, pero no se realizó inspección visual.
+- Reconciliación: se amplió el evento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 y añadiendo DMR-063 como fuente independiente.
+- Integridad: 258 registros de catálogo, 65 eventos cronológicos, 59 referencias de ubicación, 28 IDs reservados y 263 relaciones; IDs duplicados introducidos: 0.
+- Traducción: no cotejada con japonés. No elevar la extracción de Markdown a verificación de traducción ni declarar el Volumen 2 completo.
+- CI de esta revisión: debe verificarse sobre el HEAD resultante de la rama; no se anticipa un resultado.
+

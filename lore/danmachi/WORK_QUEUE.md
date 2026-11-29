@@ -2245,3 +2245,18 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - [ ] Continuar después del separador, desde la línea 3687.
 - **Pendientes:** resultado del enfrentamiento en el alcance de este bloque; referente de los tres meses; matiz de «Rey Solitario del Dungeon»/«Jefe Nivel B»; variante «Bate»/«Bete»; identidad de los dos Ayudantes; título del capítulo separado en dos encabezados; traducción sin cotejo japonés.
 - **Límite:** fuente original y DMR-060 intactos; únicamente CONT-MAIN-LN. Volumen 2 permanece `PARTIAL / IN_PROGRESS`.
+
+
+## DMR-063 — Parte 7 · epílogo (2026-11-29)
+
+- [x] Recuperar el estado real de PR #236 y confirmar rama/HEAD/main antes de editar.
+- [x] Recuperar por Git blob la fuente original, verificar el mismo SHA en la rama y en `main`, y leer el intervalo completo 8797–8862.
+- [x] Extraer el epílogo: Ais busca a Bell a petición de Eina, vuelve a perder su rastro y encuentra la protección defensiva color jade desgastada que toma como pista.
+- [x] Reutilizar `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`; añadir DMR-063 como fuente independiente y conservar los localizadores DMR-060.
+- [x] Actualizar ficha del evento, cronología, índice de eventos, perfil de Ais, expediente de investigación y documentación de continuidad.
+- [x] Añadir prueba de regresión para la fuente DMR-063 y la unicidad del evento existente.
+- [x] Recalcular métricas: 258 registros, 65 eventos, 59 referencias de ubicación, 28 IDs reservados y 263 relaciones; sin duplicados.
+- [ ] Inspeccionar visualmente las tres imágenes JPEG/Base64 de las líneas 8841, 8843 y 8845, y completar la auditoría visual heredada del volumen.
+- [ ] Cotejar la traducción española con el japonés.
+- **Estado:** extracción narrativa completada; Volumen 2 sigue `PARTIAL / IN_PROGRESS` hasta completar los pendientes visuales y lingüísticos. No queda un nuevo bloque narrativo pendiente en este Markdown.
+
