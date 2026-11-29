@@ -49,7 +49,7 @@ La correspondencia del objeto con el Protector de Jade ya registrado se conserva
 - No afirmar que Bell y Ais se reúnen, conversan o confirman mutuamente su presencia.
 - No convertir las impresiones de Ais sobre la urgencia de Bell en motivaciones confirmadas.
 - No tratar «Aizu» como una identidad diferente de Ais; se conserva como variante textual de la traducción.
-- Las tres imágenes JPEG/Base64 del epílogo, en Markdown lines 8841, 8843 y 8845, están identificadas pero no se han inspeccionado visualmente. No se extraen afirmaciones de ellas.
+- Las tres imágenes JPEG/Base64 al final del Markdown (lines 8841, 8843 y 8845) se inspeccionaron en Parte 8. Son fichas suplementarias y una cubierta; no representan una escena adicional ni alteran los hechos de este acontecimiento.
 - No se añade fecha de calendario, relación permanente ni ubicación nueva.
 
 ## Fuente
