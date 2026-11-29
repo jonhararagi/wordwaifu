@@ -570,4 +570,4 @@ La cubierta de 8845 muestra título y créditos, no el pasaje del epílogo. No s
 - Auditoría visual de las tres imágenes: `PASS`.
 - Auditoría lingüística: `BLOCKED`, fuente japonesa ausente.
 - DMR-063 / Volumen 2: `PARTIAL / IN_PROGRESS`; no se declara documentalmente completo.
-- Test automatizado de integridad y CI para el nuevo HEAD: pendiente de ejecución.
+- Test automatizado `tests/test_danmachi_dmr063_visual_assets.cjs`: PASS. CI sobre SHA `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: DanMachi Lore and Retrieval Integrity #2480 PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290740505); Validate WordWaifu #4233 push PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290735690) y #4234 pull_request PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290740463), todos sobre SHA `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`.
