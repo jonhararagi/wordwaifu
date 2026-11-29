@@ -2250,13 +2250,25 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 ## DMR-063 — Parte 7 · epílogo (2026-11-29)
 
 - [x] Recuperar el estado real de PR #236 y confirmar rama/HEAD/main antes de editar.
-- [x] Recuperar por Git blob la fuente original, verificar el mismo SHA en la rama y en `main`, y leer el intervalo completo 8797–8862.
-- [x] Extraer el epílogo: Ais busca a Bell a petición de Eina, vuelve a perder su rastro y encuentra la protección defensiva color jade desgastada que toma como pista.
-- [x] Reutilizar `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`; añadir DMR-063 como fuente independiente y conservar los localizadores DMR-060.
-- [x] Actualizar ficha del evento, cronología, índice de eventos, perfil de Ais, expediente de investigación y documentación de continuidad.
-- [x] Añadir prueba de regresión para la fuente DMR-063 y la unicidad del evento existente.
-- [x] Recalcular métricas: 258 registros, 65 eventos, 59 referencias de ubicación, 28 IDs reservados y 263 relaciones; sin duplicados.
-- [ ] Inspeccionar visualmente las tres imágenes JPEG/Base64 de las líneas 8841, 8843 y 8845, y completar la auditoría visual heredada del volumen.
-- [ ] Cotejar la traducción española con el japonés.
-- **Estado:** extracción narrativa completada; Volumen 2 sigue `PARTIAL / IN_PROGRESS` hasta completar los pendientes visuales y lingüísticos. No queda un nuevo bloque narrativo pendiente en este Markdown.
+- [x] Recuperar por Git blob la fuente original, comprobar que rama y `main` contienen el blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, y leer el intervalo 8797–8862.
+- [x] Procesar texto narrativo del epílogo (8801–8839) y reconciliar el evento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 y DMR-063 como fuentes independientes.
+- [x] Mantener la secuencia posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`; no crear encuentro dialogado, fecha absoluta ni relación permanente.
+- [x] Identificar tres recursos JPEG/Base64 al final del documento, en 8841, 8843 y 8845; su inspección visual quedó completada en Parte 8.
+- [x] Conservar las notas al pie 8849–8861 sin convertirlas en acontecimientos.
+- **Cierre narrativo:** no queda otro bloque narrativo pendiente en este Markdown. El original permanece intacto.
+- **Límite:** inspeccionar estos tres recursos no equivale a una auditoría visual página por página de los 246 folios del PDF privado.
+
+## DMR-063 — Parte 8 · Auditoría visual y lingüística (2026-11-29)
+
+- [x] Confirmar que PR #236 sigue abierta y sin fusionar, rama `work/dmr-063-volume2-markdown-part4-2026-11-22`, HEAD de entrada `6ab31c144555272128a19b13d09df7739a660ee0`; `main` en `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
+- [x] Recuperar el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e` y comprobar que el Markdown de la rama y `main` sigue idéntico.
+- [x] Decodificar y abrir las tres imágenes: línea 8841 (ficha Liliruca/Guantes de Ayudante), 8843 (Estado, Cinder Ella, Héroe Anónimo y Ballesta Pequeña) y 8845 (cubierta japonesa y créditos).
+- [x] Validar Base64 canónico, marcadores JPEG, tamaño y dimensiones. Añadir `tests/test_danmachi_dmr063_visual_assets.cjs` y conectarlo a DanMachi Lore CI.
+- [x] Reconciliar evento, fuentes, catálogo y cronología; no se añadieron eventos ni IDs.
+- [x] Buscar el original japonés en los árboles Git de la rama y `main`, el registro de fuentes y las búsquedas de código del repositorio.
+- [ ] Cotejo japonés-español: **BLOCKED**; falta el texto japonés verificable del epílogo con edición y localizador.
+- [ ] Confirmar DanMachi Lore CI y Validate WordWaifu sobre el HEAD final de Parte 8.
+- **Resultado visual:** PASS para las tres imágenes incrustadas.
+- **Resultado lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
+- **Estado global:** DMR-063 / Volumen 2 continúan `PARTIAL / IN_PROGRESS`; no declarar documentalmente completo hasta obtener y cotejar la fuente japonesa.
 
