@@ -347,9 +347,11 @@ Al cerrar cada tarea, sobrescribir `docs/DONE.md` con el punto de continuidad vi
 - Chromium CI PASS: [#37966133138](https://github.com/jonhararagi/wordwaifu/actions/runs/37966133138). Verifica creación, IDs únicos, cambio en ambos sentidos y que Asteria conserva sus cuatro personajes.
 - El primer test detectó un selector DOM singular usado como colección; se corrigió y la última ejecución terminó en PASS.
 
-### DMR-063 · Parte 7 — DONE · extracción narrativa del epílogo
+### DMR-063 · Parte 8 — PARTIAL · auditoría visual completada, cotejo japonés bloqueado
 
-- El epílogo del Volumen 2 quedó leído desde la línea 8797 hasta el final documental (8862); el texto narrativo ocupa 8801–8839.
-- Se reutiliza `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, ya existente por DMR-060, ampliándolo con la fuente DMR-063. No se crean duplicados.
-- No hay más líneas narrativas pendientes en el Markdown del Volumen 2 dentro de esta extracción.
-- **Siguiente gate:** inspección visual de las imágenes/Base64 y cotejo de la traducción española con el japonés. Hasta completar esos gates, el volumen sigue `PARTIAL / IN_PROGRESS`.
+- Se inspeccionaron las tres imágenes JPEG/Base64 del epílogo (Markdown lines 8841, 8843 y 8845); las tres son válidas. Sus contenidos, dimensiones y niveles de certeza quedaron registrados en el expediente DMR-063.
+- Se añadió `tests/test_danmachi_dmr063_visual_assets.cjs` para proteger el blob original y validar Base64, estructura JPEG y dimensiones. DanMachi Lore CI incluye el test.
+- El árbol Git de la rama de PR #236 y de `main` no contiene el texto japonés del Volumen 2. La cubierta visible en la tercera imagen no aporta el pasaje narrativo requerido.
+- Auditoría visual de los tres recursos Markdown: PASS. Auditoría lingüística: `BLOCKED_SOURCE_UNAVAILABLE`. DMR-063 y Volumen 2 permanecen `PARTIAL / IN_PROGRESS`.
+- Próximo gate: obtener una fuente japonesa autorizada y verificable del epílogo, con edición y localizador. No tocar `main` ni fusionar PR #236 sin autorización expresa.
+
