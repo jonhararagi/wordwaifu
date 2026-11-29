@@ -156,11 +156,11 @@ No se compararon frases ni se declararon discrepancias o correcciones. Para cont
 - Fuente original: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, idéntico en la rama de PR y en `main`; el Markdown fuente no se modificó.
 - Evento del Protector de Jade: una sola ficha/ID `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`; fuentes DMR-060 y DMR-063 conservadas; orden relativo posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`.
 - Métricas comprobadas: catálogo 258 registros, 87 personajes, 82 eventos, 28 IDs reservados, 109 documentos y 263 relaciones; cronología 65 eventos, 3 ubicaciones y 59 referencias de ubicación; no se detectaron IDs duplicados.
-- Se añadió `tests/test_danmachi_dmr063_visual_assets.cjs` y se conectó a DanMachi Lore CI. Debe comprobarse el resultado sobre el HEAD final de Parte 8.
+- Se añadió `tests/test_danmachi_dmr063_visual_assets.cjs`; el paso dedicado, el modelo temporal, el catálogo y Browser smoke terminaron en PASS. CI PASS sobre `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: [DanMachi Lore #2480](https://github.com/jonhararagi/wordwaifu/actions/runs/46290740505), [Validate WordWaifu #4233 (push)](https://github.com/jonhararagi/wordwaifu/actions/runs/46290735690) y [Validate WordWaifu #4234 (pull_request)](https://github.com/jonhararagi/wordwaifu/actions/runs/46290740463).
 
 ### Veredicto
 
-- Implementación documental: PARTIAL hasta que termine CI sobre el HEAD final.
+- Implementación documental: PASS; cambios, test dedicado y suites CI terminaron correctamente sobre el SHA de validación indicado arriba.
 - Auditoría visual de las tres imágenes Markdown: PASS.
 - Auditoría lingüística: BLOCKED por ausencia de fuente japonesa.
 - DMR-063 / Volumen 2: no documentalmente completo.
