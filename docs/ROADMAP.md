@@ -1,3 +1,20 @@
+## Snapshot operativo vigente — 2026-12-01 · DMR-063
+
+**Estado de trabajo:** PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar, con base `main`. El SHA de `main` comprobado en esta revisión es `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Esta actualización es exclusivamente documental y conserva la rama de trabajo existente.
+
+- **Cobertura narrativa:** DMR-063 Partes 1–7 completan el texto del Markdown del Volumen 2. El Capítulo 05 «Reinicio» ocupa 6919–8795. El epílogo se procesó desde 8797 hasta 8862; el texto narrativo está en 8801–8839 y las notas al pie en 8849–8861.
+- **Parte 7:** se amplió el único registro `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` con `DMR-063-SRC-001` (Markdown 8801–8839), conservando `DMR-060-SRC-001` como localizador PDF independiente. El Markdown describe una protección defensiva color jade y su uso como pista; no confirma un encuentro dialogado entre Ais y Bell ni nombra expresamente el objeto en esas líneas. No se creó un evento, personaje, objeto, lugar ni relación nuevos.
+- **Parte 8:** auditoría visual PASS para los tres JPEG incrustados en 8841, 8843 y 8845. La inspección de esos recursos no equivale a revisar página por página los 246 folios del PDF.
+- **Procedencia:** el blob de la fuente original permanece `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, idéntico en la rama y en `main`. La fuente no fue modificada.
+- **Métricas recalculadas:** catálogo 258 registros (87 personajes y 82 fichas de eventos), 28 IDs reservados, 109 documentos y 263 relaciones; cronología 65 eventos únicos, 3 ubicaciones y 59 referencias de ubicación. IDs duplicados detectados: 0. El ID del Protector de Jade aparece una sola vez en el catálogo y una sola vez en la cronología.
+- **CI de implementación, sobre HEAD `4b2220f0ad7d30750ea016e98293870aa71dfbd1`:** [DanMachi Lore and Retrieval Integrity #2484](https://github.com/jonhararagi/wordwaifu/actions/runs/46291053236) y [Validate WordWaifu #4243](https://github.com/jonhararagi/wordwaifu/actions/runs/46291053251), ambos `success` sobre el mismo SHA. El primero incluye el paso `Test DMR-063 embedded JPEG and source integrity`, completado en success.
+- **Pendiente lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. El repositorio no contiene una fuente japonesa narrativa verificable del epílogo para cotejar las líneas 8801–8839. No se afirma fidelidad japonés-español ni se corrige la traducción por inferencia.
+- **Estado global:** DMR-063 tiene cubierta la extracción narrativa del Markdown y la auditoría visual de los anexos; la verificación lingüística sigue bloqueada. El Volumen 2 permanece `PARTIAL / IN_PROGRESS`.
+
+El snapshot del 19 de noviembre que sigue se conserva como histórico y no representa el estado operativo actual.
+
+---
+
 ## Addendum de continuidad DMR-063 — 2026-11-28 · Parte 6
 
 Base de trabajo: `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Rama: `work/dmr-063-volume2-markdown-part4-2026-11-22`. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
@@ -35,7 +52,7 @@ Base de partida: main SHA ffd989c39ed9d9c076223bcb24c42f3a41b931ce. DMR-063 avan
 
 # Hoja de ruta
 
-## Snapshot vigente — 2026-11-19
+## Snapshot histórico — 2026-11-19
 
 **Base de referencia:** `main` en `f19207beda7a3e1619bdab7111e008dcc64603c1`. Los snapshots 2026-10-18 que siguen son históricos y no describen por sí solos el estado actual.
 
