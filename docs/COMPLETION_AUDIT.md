@@ -1,4 +1,22 @@
-## Addendum de continuidad DMR-063 — 2026-11-28 · Parte 6
+## Cierre de alcance narrativo · DMR-063 Volumen 2 · 2026-12-01
+
+**Resultado documental:** extracción narrativa Partes 1–7 registrada para el Markdown original del Volumen 2; la Parte 8 completó la inspección visual de los tres recursos JPEG incrustados. La PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236) permanece abierta y sin fusionar; `main` conserva `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
+
+- **Último tramo narrativo:** Capítulo 05, líneas 6919–8795; epílogo con texto narrativo 8801–8839 y límite documental 8862. Las notas 8849–8861 se preservan sin convertirlas en acontecimientos.
+- **Acontecimiento del Protector de Jade:** se amplió el único ID `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` con DMR-063, sin quitar DMR-060. Ais busca a Bell, encuentra una protección color jade y la toma como pista; el cierre no confirma encuentro dialogado ni identificación explícita del «conejo blanco».
+- **Protección entregada por Eina:** la ficha existente `OBJ-DM-BELL-JADE-WRIST-GUARD-001` recibió el localizador 8801–8839 como referencia contextual no concluyente. La identidad entre la pieza del epílogo y el regalo no se da por demostrada solo por coincidencia descriptiva.
+- **Fuente:** el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e` se mantiene idéntico en rama y `main`; no se modificó el Markdown.
+- **Integridad recalculada:** 258 registros de catálogo, 87 personajes, 82 fichas de eventos, 28 IDs reservados, 109 documentos, 263 relaciones; 65 eventos de cronología, 3 ubicaciones y 59 referencias de ubicación. No se detectaron IDs duplicados.
+- **Visual:** PASS para los JPEG/Base64 en las líneas 8841, 8843 y 8845; no supone auditoría visual integral del PDF.
+- **Lingüística:** BLOCKED, `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; no hay texto japonés narrativo verificable del epílogo en los árboles Git examinados. No se declara fidelidad de traducción.
+- **CI de implementación:** DanMachi Lore #2484 y Validate WordWaifu #4243, ambos success sobre `4b2220f0ad7d30750ea016e98293870aa71dfbd1`. Los checks de cambios documentales posteriores se registran separadamente y se evalúan en su HEAD correspondiente.
+- **Veredicto:** extracción narrativa del Markdown completada según el alcance DMR-063; completitud documental total y lingüística del Volumen 2 no declaradas. Estado del Volumen 2: `PARTIAL / IN_PROGRESS`.
+
+El addendum de Parte 6 que sigue queda preservado como historial, no como resultado actual.
+
+---
+
+## Addendum histórico de continuidad DMR-063 — 2026-11-28 · Parte 6
 
 Base de trabajo: `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Rama: `work/dmr-063-volume2-markdown-part4-2026-11-22`. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
 
