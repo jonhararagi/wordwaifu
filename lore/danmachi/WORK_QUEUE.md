@@ -2253,6 +2253,7 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - [x] Recuperar por Git blob la fuente original, comprobar que rama y `main` contienen el blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, y leer el intervalo 8797–8862.
 - [x] Procesar texto narrativo del epílogo (8801–8839) y reconciliar el evento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 y DMR-063 como fuentes independientes.
 - [x] Mantener la secuencia posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`; no crear encuentro dialogado, fecha absoluta ni relación permanente.
+- [x] Auditar la ficha existente `OBJ-DM-BELL-JADE-WRIST-GUARD-001`; añadir el localizador del epílogo 8801–8839 como referencia contextual no concluyente y preservar la distinción con la protección entregada por Eina, sin fusionar identidades por inferencia.
 - [x] Identificar tres recursos JPEG/Base64 al final del documento, en 8841, 8843 y 8845; su inspección visual quedó completada en Parte 8.
 - [x] Conservar las notas al pie 8849–8861 sin convertirlas en acontecimientos.
 - **Cierre narrativo:** no queda otro bloque narrativo pendiente en este Markdown. El original permanece intacto.
