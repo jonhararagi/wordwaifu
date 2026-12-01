@@ -1,4 +1,24 @@
-## Addendum de continuidad DMR-063 — 2026-11-28 · Parte 6
+## Snapshot operativo vigente — 2026-12-01 · DMR-063
+
+**PR:** [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta, sin fusionar, base `main`.  
+**main:** `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.  
+**Rama:** `work/dmr-063-volume2-markdown-part4-2026-11-22`.
+
+- **Cobertura DMR-063:** Partes 1–7 cubren la extracción narrativa del Markdown. Capítulo 05 «Reinicio»: 6919–8795. Epílogo: intervalo documental 8797–8862; texto narrativo 8801–8839; notas al pie 8849–8861.
+- **Parte 7:** se reutiliza el único evento `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 PDF pp.242–243 y DMR-063 Markdown 8801–8839 como procedencias independientes. No se registra un encuentro dialogado Ais–Bell.
+- **Objeto relacionado:** `OBJ-DM-BELL-JADE-WRIST-GUARD-001` conserva su ficha. El localizador del epílogo se añadió solo como referencia contextual no concluyente; el texto no identifica expresamente la protección hallada como el regalo de Eina.
+- **Parte 8:** inspección visual PASS de los tres JPEG/Base64 en 8841, 8843 y 8845. Esto no equivale a revisar página por página los 246 folios del PDF.
+- **Integridad de fuente:** blob Markdown `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, idéntico en rama y `main`; archivo original intacto.
+- **Métricas recalculadas:** catálogo 258 registros (87 personajes, 82 fichas de eventos), 28 IDs reservados, 109 documentos, 263 relaciones; cronología 65 eventos únicos, 3 ubicaciones y 59 referencias de ubicación. IDs duplicados: 0.
+- **Validación de implementación:** DanMachi Lore #2484 y Validate WordWaifu #4243 terminaron en success sobre SHA `4b2220f0ad7d30750ea016e98293870aa71dfbd1`. Los checks de los commits documentales posteriores deben leerse por su propio SHA, no heredan ese PASS.
+- **Pendiente lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; falta una fuente japonesa autorizada/verificable del epílogo para cotejar la traducción española de 8801–8839.
+- **Estado global:** DMR-063 tiene cubierta la extracción narrativa del Markdown y la auditoría de los tres recursos visuales. El Volumen 2 permanece `PARTIAL / IN_PROGRESS`.
+
+El addendum de Parte 6 que sigue se conserva como registro histórico de su checkpoint, no como estado operativo actual.
+
+---
+
+## Addendum histórico de continuidad DMR-063 — 2026-11-28 · Parte 6
 
 Base de trabajo: `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Rama: `work/dmr-063-volume2-markdown-part4-2026-11-22`. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
 
