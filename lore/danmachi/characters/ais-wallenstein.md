@@ -111,3 +111,39 @@ El Markdown del Capítulo 03 muestra a Ais derrotando más de diez Spartoi en el
 - **Fuente:** DMR-063-SRC-001, Markdown lines 3471–3681.
 - **Límite:** estas líneas no muestran el resultado del enfrentamiento. El evento ya existente conserva por separado su procedencia DMR-060; esta nota no usa DMR-063 para afirmar la victoria.
 - **Continuidad:** CONT-MAIN-LN. Las etiquetas y perfiles de adaptación permanecen en sus continuidades originales.
+
+## CONT-MAIN-LN · Volumen 2 · encuentra a Bell tras Firebolt · DMR-063
+
+A su regreso desde el piso 37, Ais y Riveria encuentran a Bell inconsciente en el quinto piso del Dungeon. Riveria interpreta su estado como agotamiento de Mind por uso imprudente de magia. Ais reconoce a Bell por el incidente del Minotauro, expresa que quiere compensarlo y permanece con él. Bell despierta y huye avergonzado al reconocerla (Markdown lines 5395–5573).
+
+- Evento: EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001.
+- Límite: el retorno desde el piso 37 tomó alrededor de tres días según la traducción. No se infiere fecha absoluta ni vínculo romántico confirmado.
+- Fuente: DMR-063-SRC-001, Markdown lines 5395–5573; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 2 · actualización de Estado tras una expedición
+
+En el Capítulo 04, Loki propone actualizar el Estado de Ais, que no se había actualizado desde su regreso de la expedición. Ais acepta y, al concluir el procedimiento, Loki anuncia que alcanzó el nivel 6 (Markdown lines 6881–6913).
+
+- Evento: [Loki actualiza el Estado de Ais y confirma que alcanzó el nivel 6](../events/timeline/EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001.md).
+- Distinción temporal: el rumor que circuló una semana después del combate contra Udaeus permanece como acontecimiento previo y separado. Esta escena contiene la confirmación posterior.
+- Límite: el fragmento solo da el nivel 6; no aporta valores numéricos de atributos.
+- Fuente: DMR-063-SRC-001, Markdown lines 6399–6499 y 6881–6913; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · acepta ayudar a Bell a petición de Eina · DMR-063
+
+Durante la mañana en que Bell y Lili se disponen a bajar al piso 10, Ais encuentra a Eina en Orario. Eina le recuerda que salvó a Bell durante el incidente del Minotauro y le pide ayuda porque ha visto a aventureros sospechosos; tres de las cuatro armaduras observadas muestran el emblema de Soma Familia. Ais acepta ayudar a Bell y dice que todavía no se ha disculpado con él. Cuando Eina transmite el agradecimiento de Bell, Ais sonríe ligeramente (Markdown lines 7197–7301).
+
+- **Evento:** [Eina solicita a Ais que ayude a proteger a Bell](../events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md).
+- **Límite:** el pasaje acredita la aceptación de Ais, no una intervención posterior ni un combate en esta escena. Su frase sobre una disculpa se conserva sin resolver su referente.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 7171–7301; traducción privada sin cotejo japonés.
+
+
+## DMR-063 · Volumen 2 · epílogo (CONT-MAIN-LN)
+
+En el epílogo del Volumen 2, Ais busca a Bell en el décimo piso por la solicitud previa de Eina. Tras volver a perder su rastro, encuentra entre la hierba la protección defensiva color jade que toma como pista para seguir buscando (Markdown lines 8801–8839). Este texto amplía el acontecimiento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`; no crea otra identidad ni una relación permanente.
+
+- La traducción usa la variante «Aizu»; no se trata como personaje distinto.
+- La frase final menciona a un «conejo blanco», pero no se registra como identificación nominal explícita de Bell ni como confirmación de un encuentro.
+- La traducción española no se ha cotejado con japonés; las imágenes incrustadas en lines 8841, 8843 y 8845 no se han inspeccionado.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 8801–8839.

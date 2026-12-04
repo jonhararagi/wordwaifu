@@ -226,3 +226,14 @@ Hestia interpreta la invitación desde su ilusión romántica y se prepara para 
 - **Evento:** salida de Bell y Hestia interrumpida (../events/timeline/EVT-DM-V02-BELL-HESTIA-EVENING-OUTING-INTERRUPTED-001.md).
 - **Límite:** el texto presenta el encuentro como una invitación a comer y una salida que Hestia vive como cita; no confirma exclusividad, noviazgo ni que la comida se realice esa noche.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 2873–3470, con detalle de trabajo en 2883–2891 y cuidado durante la resaca en 3015–3065; traducción privada no cotejada con japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · Eina le informa sobre Lili y recuerda la decisión de Bell · DMR-063
+
+Durante la inspección del Gremio en la tienda de Babel donde trabaja Hestia, Eina le pide hablar en privado acerca de Lili y Soma Familia. Eina quiere que Hestia ayude a convencer a Bell para romper el contacto con la Ayudante. En ese primer intercambio Hestia escucha sin responder expresamente a la petición (Markdown lines 7871–7923).
+
+Después de que Bell interviene para rescatar a Lili, Hestia explica a Eina que Bell no la abandonará. Recuerda que la noche anterior Bell le dijo que Lili parecía estar muy sola y que quería ayudarla, incluso si sus sospechas fueran ciertas, porque Hestia lo había ayudado cuando él mismo estaba solo en Orario. Hestia describe a Bell como terco y afirma que no cambiará de decisión (lines 8401–8449).
+
+- **Evento:** [Eina advierte a Hestia sobre Lili y solicita su ayuda](../events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md).
+- **Límite:** la primera escena no contiene una aceptación explícita de Hestia. La segunda recoge la explicación que Hestia atribuye a Bell; no convierte las sospechas de Eina en hechos confirmados.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 7871–7923 y 8401–8449; traducción privada sin cotejo japonés.

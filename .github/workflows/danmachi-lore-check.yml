@@ -33,6 +33,7 @@ jobs:
           node --check src/lore-corpus.js
           node --check src/danmachi-timeline.js
           node --check tests/test_danmachi_timeline.cjs
+          node --check tests/test_danmachi_dmr063_visual_assets.cjs
           node --check lore/danmachi/tools/check-timeline.mjs
           node --check scripts/sync-danmachi-status.mjs
           node --check src/character-archive.js
@@ -50,6 +51,8 @@ jobs:
         run: node tests/test_lore_corpus.cjs
       - name: Test DanMachi timeline hierarchy and continuity separation
         run: node tests/test_danmachi_timeline.cjs
+      - name: Test DMR-063 embedded JPEG and source integrity
+        run: node tests/test_danmachi_dmr063_visual_assets.cjs
       - name: Validate DanMachi temporal model and event links
         run: node lore/danmachi/tools/check-timeline.mjs
       - name: Test roster-generated claim ID uniqueness

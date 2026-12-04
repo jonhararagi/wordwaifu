@@ -382,3 +382,45 @@ El mismo perfil enumera la Armadura de Conejo MK-II y el Protector de Jade (line
 - **Equipo:** Armadura de Conejo MK-II y Protector de Jade. Se reutiliza `OBJ-DM-BELL-JADE-WRIST-GUARD-001` para el Protector de Jade. La identidad de Armadura de Conejo MK-II respecto de la armadura ligera comprada antes no queda resuelta; véase `OBJ-DM-BELL-LIGHT-ARMOR-001`.
 
 **Límites:** no convertir los datos del panel en conocimiento consciente de Bell; no normalizar «Welf Crosso» con «Welf Crozzo» ni fusionar objetos sin evidencia textual suficiente.
+
+## Snapshot de Estado tras la lectura del Grimorio · DMR-063 · CONT-MAIN-LN
+
+**Fuente:** DMR-063-SRC-001, Volumen 2, Markdown lines 5065–5127.
+
+Después de que Bell lee el libro que Seal le presta, Hestia detecta que ha aprendido Magia. El snapshot registra Firebolt y la descripción «Magia de Lanzamiento Rápido». La ventana de Habilidad aparece vacía.
+
+| Atributo | Valor anterior | Valor nuevo |
+|---|---:|---:|
+| Fuerza | B 701 | B 734 |
+| Resistencia | G 287 | F 355 |
+| Destreza | B 715 | B 719 |
+| Agilidad | B 799 | A 817 |
+| Magia | I 0 | I 0 |
+
+Este snapshot es independiente del Estado al cierre del Capítulo 02 y de las actualizaciones anteriores. No sobrescribe ninguno. Hestia plantea como hipótesis que Firebolt podría no requerir canto porque el Estado no muestra uno; la escena no acredita una regla universal.
+
+- Eventos relacionados: adquisición de Firebolt; prueba y agotamiento de Mind; hallazgo y atención por Ais/Riveria.
+- DMR-063 usa exclusivamente el Markdown del repositorio y no coteja este snapshot con la edición japonesa.
+
+## CONT-MAIN-LN · Volumen 2 · Capítulo 04: Grimorio, Naaza y la propuesta contra Lili
+
+Tras huir avergonzado de Ais, Bell regresa a la sede de Hestia Familia. A la mañana siguiente Hestia identifica como Grimorio el libro que Seal le había prestado y explica que el efecto se consume con una sola lectura. Bell decide confesar lo ocurrido. En la Señora de la Abundancia cuenta a Seal que tomó prestado el libro creyendo que alguien lo había olvidado; Mia confirma que ya fue leído y le aconseja no atormentarse. Seal le entrega una cesta antes de que se marche. El pasaje no identifica al propietario original ni demuestra una devolución a esa persona (Markdown lines 5641–5853).
+
+Más tarde Bell visita la tienda de Miach Familia y compra a Naaza una poción de Poder Mental junto con dos pociones normales. Tres días antes había agotado sus pociones de recuperación habituales. Después, en la Plaza Central, un aventurero sin nombre intenta reclutar a Bell para fingir que se asocia con Lili y abandonarla en el Dungeon. Bell rechaza la propuesta de forma tajante y defiende a Lili (lines 5855–6103).
+
+- Eventos existentes ampliados: adquisición de Firebolt/Grimorio, compra de la poción a Naaza y confrontación de Bell con los aventureros que increpan a Lili. No se crean IDs duplicados.
+- Límites: no identificar al dueño original del Grimorio; no vincular con certeza el libro a Freya; no atribuir a los hombres de la Plaza una afiliación no confirmada; no convertir la frase de Naaza en una relación formal.
+- Fuente: DMR-063-SRC-001, Markdown lines 5641–6103; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · descenso al piso 10, traición de Lili y rescate · DMR-063
+
+Bell acepta la propuesta de Lili de bajar al piso 10 aun cuando no puede verificar las circunstancias que ella atribuye a Soma Familia. Recibe de ella una espada corta negra de mayor alcance que la Daga de Hestia y la prueba durante el combate contra los Ogros. En el piso 10 aprende a lidiar con el Arsenal del Dungeon y derrota a dos Ogros, el primero con la espada corta y el segundo con dos lanzamientos consecutivos de Firebolt (Markdown lines 6999–7157 y 7303–7585).
+
+Tras el abandono de Lili, Bell encuentra carne usada como cebo y cuatro Ogros que se aproximan. La ve tomar la Daga de Hestia y marcharse, pero decide no reducirla a una enemiga; su preocupación por la desaparición de Lili persiste (lines 7587–7713). Más tarde, cuando los miembros de Soma Familia la arrojan como cebo ante las Hormigas Asesinas, Bell interviene con Firebolt, la encuentra herida y la ayuda a recuperarse. Usa una poción de Poder Mental adquirida a Naaza por 8.700 Varisu, y combate con Firebolt y sus dagas (lines 8391–8563).
+
+La reconciliación es emocional y no solo táctica: escucha la confesión de Lili sobre los engaños y robos, le dice que la ayuda porque es ella y porque no quiere que desaparezca, y la sostiene mientras llora y se disculpa (lines 8583–8707). En su conversación anterior con Hestia, Bell había explicado que veía a Lili como alguien muy sola y que quería ayudarla porque Hestia lo había ayudado cuando él mismo estaba solo (lines 8411–8431).
+
+- **Eventos:** [Bell y Lili combaten Ogros y afrontan la emboscada del piso 10](../events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md); [Lili toma la Daga de Hestia y abandona a Bell](../events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md); [Bell rescata a Lili y ambos se reconcilian](../events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md); [Bell y Lili se reencuentran en Babel](../events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md).
+- **Límite:** no se añade nivel, estadística ni experiencia por estos combates. Bell desconoce aquí todos los detalles del pasado de Lili hasta que ella los confiesa.
+- **Fuente:** DMR-063-SRC-001, Markdown lines 6999–7157, 7303–7713 y 8391–8707; traducción privada sin cotejo japonés.

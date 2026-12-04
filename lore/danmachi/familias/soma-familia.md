@@ -57,3 +57,23 @@ Lili afirma que pertenece a Soma Familia y que sus miembros la excluyen de la re
 - **Continuidad:** CONT-MAIN-LN.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 1405–1447, 1985–2027 y 2643–2694.
 - **Límites:** no inferir política institucional de Soma, culpabilidad colectiva, jerarquías no nombradas ni una relación personal con la deidad Soma.
+
+## CONT-MAIN-LN · Volumen 2 · explicación de Loki sobre el vino
+
+La conversación de Eina con Loki aporta un testimonio directo sobre el funcionamiento que la diosa atribuye a Soma Familia. Loki dice que Soma está obsesionado con elaborar el vino perfeccionado, que cultiva sus ingredientes y que el sistema de recompensas condiciona qué miembros pueden acceder a la bebida. Según Loki, el vino produce un efecto embriagador de corta duración y el consumo repetido puede alimentar el deseo de obtener más, lo que intensifica la competencia por los recursos (DMR-063-SRC-001, Markdown lines 6627–6801).
+
+- Evento: [Eina consulta a Riveria y Loki sobre el vino de Soma Familia](../events/timeline/EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001.md).
+- Límite: no se afirma que cada miembro de Soma Familia tenga dependencia; el detalle permanece atribuido a su testimonio.
+- Fuente: DMR-063-SRC-001, Markdown lines 6627–6859; traducción privada sin cotejo japonés.
+
+
+## CONT-MAIN-LN · Volumen 2 · pasado de Lili y acciones de miembros concretos · DMR-063
+
+Lili cuenta que sus padres Hobbit pertenecían a Soma Familia y que desde su nacimiento se esperaba que ella se uniera a la misma. Describe haber sido aislada e intimidada por miembros de la Familia, y afirma que algunos aventureros le quitaban las recompensas, la acusaban falsamente y la abandonaban en el Dungeon. También relata que, tras intentar vivir fuera de la Familia, antiguos compañeros encontraron su residencia, robaron sus ahorros y destruyeron el lugar (Markdown lines 7809–7841). Estos hechos se documentan como experiencia narrada por Lili y no se generalizan a cada miembro.
+
+En el episodio del séptimo piso, Kanu y otros aventureros identificados como miembros de Soma Familia intervienen en la captura de Lili por Gedo. Kanu exige bienes, obtiene la llave de su caja fuerte y ordena usarla como cebo ante las Hormigas Asesinas. La escena demuestra la conducta de ese grupo concreto, incluida su traición a Gedo y Lili, no una política formal aprobada por toda la Familia (lines 8111–8397).
+
+- **Eventos:** [Gedo captura a Lili](../events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md); [Kanu y miembros de Soma abandonan a Lili como cebo](../events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md).
+- **Personaje documentado:** [Kanu](../characters/kanu.md), miembro nombrado del grupo que actúa en el séptimo piso. No se le asigna cargo formal.
+- **Límite:** Eina también observa cuatro aventureros ocultos en Orario, pero solo tres armaduras muestran el emblema de Soma Familia; no se identifican sus nombres ni se confirma que sean los mismos individuos del séptimo piso (Markdown lines 7249–7263).
+- **Fuente:** DMR-063-SRC-001, Markdown lines 7809–7841, 8111–8397 y 7249–7263; traducción privada sin cotejo japonés.

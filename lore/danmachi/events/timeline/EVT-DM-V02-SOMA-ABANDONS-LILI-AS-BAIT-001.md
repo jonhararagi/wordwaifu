@@ -8,8 +8,10 @@ time_anchor: relative_sequence
 source_verification: user_supplied_private_translation_not_crosschecked
 source_refs:
   - DMR-060-SRC-001
+  - DMR-063-SRC-001
 source_locators:
   - PDF pp. 224–229
+  - Markdown lines 8125–8397
 spoiler_level: major
 ---
 
@@ -48,3 +50,14 @@ Kanu y otros miembros de Soma Familia traicionan a Lili y también a Gedo. Le ex
 - Gedo también es traicionado por Kanu; el episodio no demuestra una alianza formal anterior entre ellos.
 - El rescate de Bell comienza después y se registra en EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.
 - No asignar fecha de calendario ni añadir un piso, coste o participante que el pasaje no identifique.
+
+
+## CONT-MAIN-LN · DMR-063 · Kanu, la traición y la soledad de Lili
+
+Kanu, identificado como miembro de Soma Familia y descrito como un Beastman de mediana edad, llega con otros aventureros de la Familia. En lugar de ayudar a Lili, exige que Gedo entregue todo lo que le había robado. Kanu y sus compañeros muestran fragmentos de tres Hormigas Asesinas gravemente heridas; la fuente explica que, al morir, estos monstruos liberan una hormona que atrae a otros ejemplares. Gedo abandona las pertenencias en el suelo y huye cuando el grupo queda rodeado.
+
+Kanu elimina una Hormiga Asesina que se aproxima a Lili y finge haber venido a rescatarla por ser compañeros de Familia. En realidad, exige que le entregue sus bienes. Lili le da la llave de una caja fuerte alquilada en una tienda de Gnomos al este de Orario, donde guarda joyas de Gnomo. Kanu la carga y, al comprobar que más de veinte monstruos rodean la habitación, le ordena actuar como cebo. Él y los demás la arrojan por encima de las Hormigas Asesinas para abrirse camino y escapar.
+
+El abandono deja a Lili herida y rodeada, sin ruta de salida. La escena se detiene en su desesperación y en el reconocimiento de que, pese a acostumbrarse a estar sola, desea vivir con alguien que la necesite. La traición de Kanu y sus compañeros se registra como un episodio distinto de la traición anterior de Lili contra Bell. No se generaliza la conducta de este grupo a toda Soma Familia.
+
+**Límite de procedencia:** DMR-063-SRC-001 acredita únicamente lo expresado en el Markdown y en la traducción española privada consultada; no se ha cotejado con el japonés. DMR-060 permanece como procedencia independiente y no se usa para completar vacíos de esta extracción.

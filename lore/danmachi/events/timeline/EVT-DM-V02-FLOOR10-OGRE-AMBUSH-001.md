@@ -6,8 +6,13 @@ status: source_checked_translation_unverified
 continuity_scope: CONT-MAIN-LN
 time_anchor: volume_02_internal_order_absolute_date_unknown
 source_verification: user_supplied_private_translation_not_crosschecked
-source_refs: [DMR-060-SRC-001]
-source_locators: ["PDF pp. 195–212"]
+source_refs:
+  - DMR-060-SRC-001
+  - DMR-063-SRC-001
+source_locators:
+  - PDF pp. 195–212
+  - Markdown lines 6999–7157
+  - Markdown lines 7303–7585
 spoiler_level: major
 ---
 # Bell y Lili combaten Ogros y descubren la emboscada del piso 10
@@ -43,3 +48,16 @@ Bell y Lili llegan al piso 10. Bell derrota dos Ogros: el primero con la espada 
 - No atribuir a Lili el plan de atraer Ogros a Bell sin el pasaje que sigue.
 - No llamar Ogros a todos los monstruos posteriores si la novela distingue Hormigas Asesinas y otras especies.
 - «Unos días» para atravesar los pisos 8–9 permanece como intervalo impreciso.
+
+
+## CONT-MAIN-LN · DMR-063 · preparación, equipo y combate en el piso 10
+
+Antes de descender, Lili propone el piso 10 porque considera que Bell ya tiene fuerza suficiente. Explica que necesita una suma grande por circunstancias relacionadas con su Familia, pero no ofrece detalles. Bell acepta pese a seguir preocupado por la confianza que debe depositar en ella. Lili le entrega una espada corta negra de unos 50 cm, frente a los 20 cm de la hoja de la Daga de Hestia, para darle mayor alcance contra monstruos grandes. Bell acepta probarla y la guarda en el brazalete; conserva la Daga de Hestia en su bolsa.
+
+Los pisos 8 y 9 presentan habitaciones mayores, pasos estrechos, techos más bajos, musgo y hierba; Goblins y Kobolds aparecen en variantes más fuertes. El piso 10 añade niebla blanca que reduce la visibilidad y una iluminación menos intensa. Bell observa árboles muertos del entorno: el Dungeon puede proporcionar a sus monstruos armas naturales mediante el Arsenal del Dungeon, que se regenera después de ser destruido.
+
+Bell combate por primera vez contra un Ogro de más de tres metros, de gran tamaño y cabeza de cerdo. Esquiva el garrote hecho con un árbol, hiere el abdomen, corta una pierna con la espada corta y remata atravesando la cabeza (líneas 7373–7523). Un segundo Ogro aparece. El primer Firebolt lo hiere, pero no lo derrota; Bell lanza un segundo Firebolt consecutivo y lo mata. La Piedra Mágica del monstruo desaparece con el cuerpo (líneas 7525–7561). Tras celebrar la victoria, Bell descubre que Lili ha desaparecido (7581–7585).
+
+No se añaden estadísticas, niveles, experiencia ni cantidades no indicadas por el Markdown.
+
+**Límite de procedencia:** DMR-063-SRC-001 acredita únicamente lo expresado en el Markdown y en la traducción española privada consultada; no se ha cotejado con el japonés. DMR-060 permanece como procedencia independiente y no se usa para completar vacíos de esta extracción.

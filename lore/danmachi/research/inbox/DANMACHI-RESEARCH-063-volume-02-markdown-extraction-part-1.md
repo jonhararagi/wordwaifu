@@ -6,9 +6,9 @@ status: source_checked_translation_unverified
 continuity_scope: CONT-MAIN-LN
 source_refs:
   - DMR-063-SRC-001
-tags: [volume-02, markdown-only, parts-1-3, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
+tags: [volume-02, markdown-only, parts-1-8, Bell, Eina, Liliruca, Ryuu, Ant Killer, Spartoi, Udaeus]
 ---
-# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–3
+# DANMACHI-RESEARCH-063 — Volumen 2: extracción Markdown, Partes 1–8
 
 ## Alcance y método
 
@@ -229,3 +229,345 @@ El texto indica que, una semana después, se extendió por las calles de Orario 
 - **Estado de DMR-063:** Partes 1, 2 y primer bloque de Parte 3 documentadas; expediente abierto.
 - **Estado global del Volumen 2:** `PARTIAL / IN_PROGRESS`.
 - **Fuente original:** blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, sin modificación.
+
+
+## Parte 4 · Capítulo 03, continuación y cierre · líneas 3687–5575
+
+**Alcance:** continuación desde la primera línea narrativa pendiente 3687 hasta la última línea del Capítulo 03, 5575. El encabezado del Capítulo 04 aparece en 5577 y su texto comienza en 5579.
+
+### Bell y Lili después de varias jornadas · líneas 3687–3895
+
+Bell y Lili terminan una jornada de exploración. Lili consulta su reloj y señala que ya es medianoche; llevan varios días trabajando juntos desde que iniciaron el contrato. Bell reconoce que su eficiencia de caza aumentó gracias al apoyo de Lili. El texto confirma que en esta etapa reparten las ganancias por igual, sin convertirlo en una regla contractual permanente fuera del pasaje.
+
+Al salir y pasar por Babel, hablan de la torre, sus pisos superiores, la Guild y el uso de Babel como residencia de los dioses. Bell pregunta por el destino de las almas y Lili expone su comprensión de la muerte y del juicio divino. Recuerda que hubo un momento en que quiso morir y se preguntó si una próxima vida podría ser mejor. Bell reacciona con preocupación; Lili aclara que aquello pertenece al pasado y afirma que ahora tiene vitalidad y quiere regresar a su Familia.
+
+- El texto no explica la causa completa de aquel deseo pasado ni permite diagnosticar a Lili.
+- Bell siente algo parecido a un temblor al bajar las escaleras, pero Lili no percibe movimiento (3691–3703); el origen no se identifica.
+
+### Freya observa a Bell y decide dejar un libro · líneas 3897–4103; aparición posterior · 4211–4297
+
+Desde una habitación de Babel, Freya observa a Bell en la calle y describe la impresión excepcional que le produce su alma y su crecimiento. Recuerda que la ventana de Magia de Bell estaba vacía y considera que quizá esté cerca de poder utilizarla. Decide seguir observándolo en vez de reclamarlo de inmediato. Ottar está presente. Freya toma un libro grueso, considera entregárselo a Ottar y finalmente decide dejarlo en la tienda de la calle donde conoció a Bell.
+
+Más tarde, en la Señora de la Abundancia, el personal comenta que Seal ha preparado comidas para Bell. Aparece un libro en el asiento especial que Seal había reservado para él. Mia indica que se mantenga visible para que su propietario pueda recuperarlo; el local lo trata como un objeto olvidado por un cliente desconocido.
+
+- La secuencia sugiere que el libro que Freya decide dejar y el que aparece después son el mismo volumen, pero el pasaje no identifica ambos objetos de forma inequívoca. No se registra la autoría de Freya como hecho confirmado.
+
+### Bell y Lili sobreviven a una emboscada · líneas 4301–4475
+
+En el séptimo piso, Bell se prepara para atacar una Ant Killer sin advertir que un Needle Rabbit se aproxima desde un ángulo ciego. La protección de rodilla de su armadura evita que reciba el golpe directamente, pero el impacto y la intervención de dos Ant Killers lo desequilibran. El Protector de Jade le protege la cara, aunque el brazo recibe el golpe. Bell reconoce que la situación pudo matarlo y queda paralizado por el miedo.
+
+Lili interviene con una pequeña Espada Mágica roja y lanza una bola de fuego contra uno de los monstruos. Bell recupera la iniciativa, derrota a las dos Ant Killers y elimina al Needle Rabbit con su daga. Después agradece a Lili y reconoce que su descuido lo puso en peligro.
+
+- Evento nuevo: EVT-DM-V02-LILI-SAVES-BELL-WITH-MAGIC-SWORD-001.
+- Bell, Liliruca, Ant Killer, Daga de Hestia, armadura de Bell, Protector de Jade y Dungeon conservan sus IDs.
+- Needle Rabbit se menciona sin crear una ficha individual; la Espada Mágica no recibe ID de objeto porque el pasaje no da nombre propio, fabricante, coste ni ficha individual.
+- No se deducen límite de usos, precio ni durabilidad exacta del arma.
+
+### Lili explica la reunión mensual de Soma Familia · líneas 4477–4607
+
+Lili cuenta que acudió a una reunión mensual de Soma Familia. Según su explicación, allí se comunica a los miembros la cuota de ingresos que deberán alcanzar durante el mes siguiente. Lili cuestiona la dureza de esa exigencia para Ayudantes y aventureros novatos. También explica que el vino enviado al mercado puede considerarse producción fallida y aun así resultar sabroso; presenta la elaboración del vino como el interés principal de Soma y a la Familia como la estructura que la sostiene.
+
+- Son explicaciones de Lili en esta conversación, no una auditoría independiente de cada miembro de Soma Familia.
+- El pasaje no especifica sanciones, montos individuales, cuotas exactas ni un mecanismo concreto de coacción. No se generaliza la conducta de algunos miembros a toda la Familia.
+
+### Bell devuelve la cesta a Seal y recibe el libro · líneas 4611–4787
+
+Tras dos días, Bell reconoce que lleva un tiempo sin ir al Dungeon. Lili le había comunicado que algo había ocurrido y no podría acompañarlo; Bell tampoco había ido al día siguiente y se siente desmotivado. Al decidir limpiar la residencia recuerda la cesta prestada por Seal, que todavía no había devuelto.
+
+Bell visita la Señora de la Abundancia, se disculpa por retener la cesta durante varios días y Seal acepta sus disculpas. Bell pregunta por el libro que está detrás de él. Seal explica que un cliente desconocido lo dejó en el local y, tras conversar con Bell, se lo ofrece para que lo lea. Dice que también quiere poder ayudarlo. Bell acepta el préstamo.
+
+### Lectura del libro y nuevo snapshot de Bell · líneas 4791–5215
+
+Bell abre el libro blanco, sin título impreso en la cubierta. La obra contiene un título extravagante relacionado con una chica mágica y capítulos sobre magia moderna. Expone una división entre magia innata y adquirida; describe la magia adquirida como ligada a la Gracia de Dios, a la experiencia y a los intereses, deseos y sentimientos interiores. El texto adopta un diálogo con una imagen/máscara que refleja el rostro de Bell y le pregunta qué significa la magia para él. Bell asocia la magia con llamas, con hacerse más fuerte y ágil para alcanzar a la persona que admira y con convertirse en un héroe reconocido por ella. Después su conciencia se oscurece.
+
+Bell despierta en la residencia cuando Hestia lo llama. Cree que se había quedado dormido leyendo, pero conserva recuerdos imprecisos y una sensación similar a un sueño. El libro permanece abierto sobre la mesa. Hestia menciona que le gustaría leerlo más tarde.
+
+Durante la actualización de Estado, Hestia observa que Bell ha aprendido Magia. El snapshot registra:
+
+| Atributo | Antes | Después |
+|---|---:|---:|
+| Fuerza | B 701 | B 734 |
+| Resistencia | G 287 | F 355 |
+| Destreza | B 715 | B 719 |
+| Agilidad | B 799 | A 817 |
+| Magia | I 0 | I 0 |
+
+La ventana de Magia registra Firebolt y la descripción «Magia de Lanzamiento Rápido». La ventana de Habilidad aparece vacía. Hestia especula que quizá no necesite canto porque el Estado no muestra uno, pero lo plantea como hipótesis.
+
+- Este snapshot es independiente del Estado al cierre del Capítulo 02 y no reemplaza actualizaciones anteriores.
+- La pérdida de conciencia y los recuerdos imprecisos no demuestran control mental ni alteración permanente de voluntad. La teoría de Hestia no se convierte en regla universal.
+
+### Primera prueba de Firebolt y agotamiento de Mind · líneas 5217–5391
+
+Aunque Hestia le recomienda probar la magia al día siguiente, Bell sale de la residencia esa misma noche. En el primer piso del Dungeon lanza Firebolt contra un Goblin; la descarga con forma de rayo de llamas carboniza al monstruo. Bell continúa lanzando la magia mientras avanza hasta el quinto piso.
+
+El uso repetido le provoca mareo y pérdida de conciencia. El texto no da un coste numérico por lanzamiento ni una cantidad máxima segura de usos.
+
+- El evento preexistente EVT-DM-V02-BELL-FIREBOLT-TEST-001 se amplía con estos localizadores; no se crea una segunda adquisición de Firebolt.
+
+### Ais y Riveria encuentran a Bell · líneas 5395–5573
+
+Ais y Riveria regresan desde el piso 37 y llegan al quinto piso. El texto dice que el trayecto les tomó alrededor de tres días. Encuentran a Bell inconsciente y sin heridas externas. Riveria examina su estado y concluye que parece agotamiento mental por uso imprudente de magia; explica que la magia consume Mind y que este recurso puede agotarse, de manera comparable a la resistencia.
+
+Ais reconoce a Bell por el incidente del Minotauro y expresa que quiere compensarlo. Riveria le propone permanecer con él y protegerlo mientras ella se retira. Bell despierta con la cabeza apoyada en el regazo de Ais, la confunde brevemente con su madre y después la reconoce. Se avergüenza y huye; Ais se pregunta por qué siempre escapa.
+
+- Evento nuevo: EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001, separado del combate de Ais contra Udaeus y del evento de prueba de Firebolt.
+- Ais, Riveria, Bell y Dungeon conservan sus registros. No se crea relación romántica ni vínculo permanente nuevo.
+- El Markdown usa «Aizu» para Ais y «Riviera» para Riveria. Se conservan como variantes de la traducción, no como personajes o aliases independientes.
+
+## Reconciliación funcional de la Parte 4
+
+- Personajes reutilizados: Bell, Liliruca, Freya, Ottar, Seal, Hestia, Ais y Riveria.
+- Familias y lugares reutilizados: Hestia Familia, Soma Familia, Loki Familia, Babel, Orario, Señora de la Abundancia y Dungeon.
+- Monstruos y equipo: se reutilizan Ant Killer, Daga de Hestia, armadura de Bell y Protector de Jade. Needle Rabbit y la Espada Mágica roja de Lili se mencionan sin crear registros especulativos.
+- Eventos nuevos: EVT-DM-V02-FREYA-OBSERVES-BELL-AND-LEAVES-BOOK-001; EVT-DM-V02-LILI-SAVES-BELL-WITH-MAGIC-SWORD-001; EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001.
+- Eventos existentes ampliados: adquisición de Firebolt y prueba/agote de Mind. DMR-060 conserva su procedencia independiente; DMR-063 aporta solo sus localizadores Markdown.
+- Cronología: se conserva el orden narrativo y la referencia aproximada de tres días para el regreso de Ais/Riveria; no se asignan fechas de calendario.
+- Continuidad: exclusivamente CONT-MAIN-LN para hechos nuevos.
+
+## Pendientes específicos de la Parte 4
+
+1. Causa de la sensación de temblor de Bell al bajar las escaleras (3691–3703): no identificada.
+2. El deseo pasado de Lili de morir se menciona sin explicar por completo su causa; ella misma lo sitúa en el pasado.
+3. Términos exactos de las cuotas de Soma Familia, montos y posibles sanciones: no detallados.
+4. Nombre propio, fabricante, precio, durabilidad y límite de uso de la Espada Mágica de Lili: desconocidos.
+5. Needle Rabbit aparece, pero no se crea una ficha individual ni se completan propiedades no descritas.
+6. La identidad del libro que Freya decide dejar y el que aparece en el asiento de Bell es una inferencia narrativa fuerte, no una identificación expresa.
+7. El título editorial exacto del libro no se normaliza a partir de la traducción del Markdown.
+8. Capacidades y límites precisos de los ojos de Freya: no extrapolados más allá de esta escena.
+9. Costo numérico de Mind por lanzamiento de Firebolt y cantidad exacta de lanzamientos antes del colapso: no cuantificados.
+10. El tiempo de retorno de Ais y Riveria desde el piso 37 se expresa como «alrededor de tres días»; no se convierte en intervalo exacto.
+11. Las variantes «Aizu» y «Riviera» se conservan como formas de esta traducción.
+12. Las líneas con imágenes incrustadas/Base64 no se inspeccionaron visualmente ni se usaron para atribuir identidades, equipo o información adicional.
+13. La traducción española del Markdown continúa sin cotejo independiente con el original japonés.
+
+## Checkpoint histórico · después de la Parte 4
+
+- Última línea narrativa procesada: 5573; última línea del bloque incluido: 5575.
+- Capítulo 03: cubierto desde la continuación de 3687 hasta 5575.
+- Siguiente encabezado: Capítulo 04 – Vino de Dios, línea 5577.
+- Primera línea narrativa pendiente: **5579**.
+- Siguiente tarea: continuar exclusivamente desde 5579 del mismo Markdown. No repetir Partes 1–4 ni reabrir 3471–5575.
+- Estado del Volumen 2: PARTIAL / IN_PROGRESS. Capítulo 04 y capítulos posteriores siguen pendientes.
+- Fuente original: el blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e no se modifica.
+- Continuidad: CONT-MAIN-LN.
+
+---
+## Parte 5 · Capítulo 04 — Vino de Dios · líneas 5579–6913
+
+### Intercambio ambiguo en la tienda de un Gnomo · 5579–5637
+Un cliente Hobbit masculino negocia con un comerciante Gnomo y obtiene un artículo o servicio relacionado con resistencia al veneno por 48.000 Varisu. La conversación deriva hacia rumores sobre una mujer Hobbit acusada de robar objetos y dejar sin equipo a aventureros. La identidad de los tres interlocutores no se determina. No se asigna el rumor a Lili ni se crean fichas o eventos especulativos.
+
+### Hestia identifica el Grimorio y Bell confiesa a Seal · 5641–5853
+A la mañana siguiente, Hestia reconoce como Grimorio el libro que Seal prestó a Bell. Explica que es un objeto excepcional y que su efecto se consume tras una lectura (5671–5729). Bell decide confesar lo ocurrido a Seal. En la Señora de la Abundancia explica que tomó prestado el volumen al creer que alguien lo había olvidado. Mia confirma que ya fue leído y aconseja a Bell no atormentarse; Seal le entrega una cesta al despedirlo (5763–5853).
+
+- Se amplía EVT-DM-V02-BELL-FIREBOLT-ACQUISITION-001, que ya documenta la lectura del mismo libro y la obtención de Firebolt.
+- No se identifica al propietario original ni se confirma su devolución física. La conexión entre el Grimorio y el libro que Freya decide dejar permanece como inferencia.
+
+### Bell compra a Naaza una poción de recuperación de Mind · 5855–5957
+Bell recuerda que agotó sus pociones normales tres días antes. En la tienda de Miach Familia encuentra a Naaza, identificada expresamente como integrante de la Familia y encargada del local en ausencia de Miach. Naaza explica que la magia consume Poder Mental y que el exceso puede causar desmayos. Ofrece una poción temprana de recuperación de Mind por 8.700 Varisu, más dos pociones normales por 9.000 Varisu en total. Bell acepta para emergencias. Naaza dice «Te amo» y Bell se sonroja.
+
+- Se amplía EVT-DM-V02-BELL-BUYS-MIND-POTION-NAZA-001, conservando DMR-060 y DMR-063 como procedencias independientes.
+- Se crea CHAR-NAAZA y se enlaza con Miach Familia. No se infiere una relación formal a partir de la frase de despedida.
+
+### Bell rechaza la propuesta para tenderle una trampa a Lili · 5959–6103
+Bell ve a Lili rodeada por tres aventureros. Un hombre que reconoce de un encuentro previo en un callejón intenta reclutarlo para fingir que se une a Lili y luego abandonarla en el Dungeon. Bell rechaza la propuesta. Lili solo dice que también recibió una propuesta de reclutamiento y la rechazó.
+
+- Se amplía EVT-DM-V02-BELL-WITNESSES-LILI-HARASSMENT-001, sin duplicar el acontecimiento.
+- No se confirma la afiliación de los tres hombres ni que la supuesta Hobbit ladrona sea Lili.
+
+### Eina investiga el vino de Soma y consulta a Riveria y Loki · 6109–6859
+Eina investiga la anomalía de Soma Familia. En Lee Tail ve una botella de vino de Soma a 60.000 Varisu. Allí se encuentra con Riveria, amiga suya desde la infancia según la traducción. Riveria comenta que varios miembros de Loki Familia disfrutan del vino sin mostrar el comportamiento que Eina investiga y la invita a la sede de su Familia (6109–6499).
+
+Loki cuenta que probó el vino y quedó cautivada, que buscó la bebida perfeccionada y que Soma se negó a compartirla. Según Loki, Soma cultiva los ingredientes y su Familia gira en torno a su obsesión por producir el vino. Explica un sistema de recompensas que condiciona el acceso de los miembros y atribuye al vino perfeccionado un efecto embriagador temporal; el consumo repetido puede alimentar el deseo de obtener más y la competencia por recursos (6515–6801). Cierra con una metáfora sobre los miembros fuertes que se aprovechan de los débiles y los dejan sin equipo (6823–6859).
+
+- Nuevo evento: EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001.
+- La explicación sobre los efectos y el sistema de recompensas queda atribuida a Loki. No se aplica a todos los integrantes ni se trata como comprobación omnisciente. La advertencia metafórica no identifica directamente a Lili.
+
+### Loki actualiza el Estado de Ais y confirma el nivel 6 · 6881–6913
+Ais acepta que Loki actualice su Estado. Tras el procedimiento, Loki anuncia que Ais alcanzó el nivel 6.
+
+- Nuevo evento: EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001.
+- Esta confirmación posterior se registra aparte del rumor de nivel 6 una semana después del combate contra Udaeus. El rumor conserva su ID y su condición.
+- No se inventan valores numéricos de atributos.
+
+## Reconciliación funcional de la Parte 5
+- Se reutilizan Bell, Hestia, Seal, Mia, Eina, Riveria, Loki, Ais, Lili, Soma, Soma Familia y Miach Familia.
+- Nueva ficha: CHAR-NAAZA.
+- Eventos existentes ampliados: Firebolt/Grimorio; compra a Naaza; confrontación de Bell con quienes increpan a Lili.
+- Eventos nuevos: EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001 y EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001.
+- Fuente exclusiva DMR-063-SRC-001, Markdown del repositorio y continuidad CONT-MAIN-LN. DMR-060 conserva sus localizadores PDF por separado.
+
+## Pendientes de la Parte 5
+1. Identidad del cliente Hobbit y del comerciante Gnomo: no indicada.
+2. Especificación completa del objeto o servicio de resistencia al veneno: no establecida.
+3. Identidad de la mujer Hobbit de los rumores: no demostrada ni vinculada a Lili.
+4. Propietario original y destino físico del Grimorio: no confirmados.
+5. Identidad entre el Grimorio y el libro que Freya decide dejar: inferencia.
+6. Intención completa de Naaza al decir «Te amo»: abierta.
+7. Afiliación de los tres hombres de la Plaza: no confirmada.
+8. Identidad del aventurero que intenta reclutar a Bell: sigue sin nombre.
+9. Los efectos del vino y el sistema de recompensas proceden del relato de Loki.
+10. La advertencia sobre la pérdida de equipo es metafórica y no identifica víctima.
+11. La actualización confirma Lv.6, pero no ofrece un cuadro numérico.
+12. No se asignan fechas absolutas a los sucesos.
+13. Aizu y Riviera se conservan como variantes de esta traducción.
+14. Imágenes/Base64 no inspeccionadas y traducción sin cotejo japonés.
+
+## Checkpoint vigente · después de la Parte 5
+- Capítulo 04: procesado desde la línea narrativa 5579 hasta 6913.
+- Encabezado del Capítulo 05, Reinicio: línea 6917.
+- Primera línea narrativa pendiente: **6919**.
+- Continuar exclusivamente desde 6919; no repetir Partes 1–5 ni reabrir 5579–6913.
+- Volumen 2 permanece PARTIAL / IN_PROGRESS.
+- Fuente original: blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, sin modificar.
+- Continuidad: CONT-MAIN-LN.
+
+
+## Parte 6 · Capítulo 05 — «Reinicio» · líneas 6919–8795
+
+### Alcance y procedencia
+
+- Fuente exclusiva: `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md`, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`.
+- Intervalo narrativo procesado: líneas 6919–8795. El encabezado «Capítulo 05 – Reinicio» está en 6917; la siguiente sección/epílogo comienza en 8797.
+- Continuidad: `CONT-MAIN-LN`. No se utilizaron PDF, DMR-060, anime, juego, Astrea Record, otras traducciones ni AU para completar afirmaciones.
+- Las imágenes incrustadas/Base64 no se inspeccionaron ni se reconstruyeron mediante OCR. La revisión visual queda pendiente.
+- La traducción española del Markdown no se cotejó con japonés; los estados conservan esa limitación.
+
+### Desglose de acontecimientos
+
+#### Descenso al piso 10 y nuevo equipo · líneas 6999–7157; 7303–7585
+
+Lili propone bajar al décimo piso y explica que necesita una suma importante por circunstancias relacionadas con su Familia, sin especificarlas. Bell acepta aunque conserva dudas sobre la confianza que debe depositar en ella. Lili le entrega una espada corta negra de unos 50 cm, de mayor alcance que la Daga de Hestia, cuya hoja mide unos 20 cm en la comparación de la escena. Bell acepta probarla y la guarda en su brazalete, pero mantiene la Daga de Hestia.
+
+Los pisos 8 y 9 tienen habitaciones más grandes, pasos más estrechos y techos bajos. El décimo piso contiene niebla que reduce la visibilidad y una iluminación más tenue. El entorno incluye árboles muertos que los monstruos pueden usar como armas del Arsenal del Dungeon. Bell derrota a un Ogro con la espada corta y, ante un segundo, el primer Firebolt no basta; un segundo lanzamiento consecutivo lo derrota. Después Bell advierte que Lili ha desaparecido.
+
+- **Evento ampliado:** `EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001`.
+- **Límite:** no se añaden niveles, estadísticas ni experiencia ausentes del Markdown.
+
+#### Petición de Eina a Ais · líneas 7171–7301
+
+Durante una inspección del Gremio, Eina encuentra a Ais en Orario. Observa cuatro aventureros ocultos; identifica el emblema de Soma Familia en tres armaduras y solo alcanza a distinguir fragmentos de su conversación, entre ellos referencias a «deshacerse de» y a Arde. Eina pide a Ais que ayude a Bell. Ais acepta y menciona que todavía no se ha disculpado con él.
+
+- **Evento nuevo:** `EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001`.
+- **Límite:** cuatro individuos están escondidos, pero solo tres emblemas se identifican como Soma Familia. No se reconstruye el plan completo ni se inventan sus nombres.
+
+#### La traición de Lili y su identidad · líneas 7587–7867
+
+Bell encuentra carne preparada como cebo y cuatro Ogros acercándose. Una flecha golpea la bolsa que contiene la Daga de Hestia. Lili recoge la bolsa, toma la daga y abandona a Bell. Después la narración revela que su apariencia Beastman era un disfraz. Lili es Hobbit y utiliza Cinder Ella para transformar su aspecto y escapar de aventureros a quienes robaba. Se había acercado a Bell para apropiarse de la Daga de Hestia.
+
+El relato retrospectivo explica su infancia: sus padres Hobbit pertenecían a Soma Familia, la presionaban para obtener dinero y murieron en el Dungeon buscando recursos para el vino Soma. Lili quedó aislada, fue intimidada por miembros de la Familia y experimentó engaños, pérdida de paga y abandono por parte de otros aventureros. Tras intentar una vida normal, miembros de Soma la encontraron, le robaron los ahorros y destruyeron su residencia. Lili quiere reunir dinero para conseguir su libertad y desconfía de los aventureros a partir de esas experiencias.
+
+- **Eventos ampliados:** `EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001`, `EVT-DM-V02-LILI-ABANDONS-BELL-001` y `EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001`.
+- **Límite:** las dudas de Lili sobre lo que Soma conoce no demuestran qué sabe la deidad ni que ordenara los abusos. La traición de Lili contra Bell queda separada de la traición que sufre después.
+
+#### Eina y Hestia · líneas 7871–7923 y 8401–8449
+
+Durante una inspección en la tienda de Babel, Eina advierte a Hestia sobre Lili y Soma Familia. Eina considera que Bell debería romper el contacto y solicita a Hestia que lo convenza. Hestia escucha en silencio; en esa escena todavía no acepta expresamente la solicitud.
+
+Después de que Bell acude a rescatar a Lili, Hestia explica a Eina que Bell no la abandonará. Recuerda que Bell le dijo que Lili parecía muy sola y que quería ayudarla, tal como Hestia lo había ayudado a él cuando se encontraba solo en Orario.
+
+- **Evento ampliado:** `EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001`.
+- **Límite:** la opinión de Eina, la decisión de Bell y el recuerdo de Hestia se mantienen como perspectivas distintas.
+
+#### Gedo captura a Lili · líneas 7925–8123
+
+Lili atraviesa los pisos superiores y usa una pequeña ballesta de mano para alcanzar a un Goblin en el ojo. En el séptimo piso, Gedo organiza una emboscada con colaboradores apostados en rutas clave. Gedo, aventurero humano al que Lili había robado, la hace tropezar, la golpea repetidamente y le quita su equipo, incluida una espada mágica.
+
+- **Evento ampliado:** `EVT-DM-V02-GEDO-CAPTURES-LILI-001`.
+- **Ficha nueva:** `CHAR-GEDO`, limitada a los datos que ofrece el capítulo.
+
+#### Kanu y la traición de Soma Familia · líneas 8125–8397
+
+Kanu, Beastman de mediana edad y miembro de Soma Familia, exige a Gedo que entregue lo robado. Kanu y otros miembros utilizan tres fragmentos de Hormigas Asesinas heridas para atraer a más monstruos mediante la hormona que liberan. Gedo huye y abandona las pertenencias. Kanu finge rescatar a Lili, obtiene la llave de una caja fuerte de alquiler que contiene joyas de Gnomo y luego la arroja como cebo ante las Hormigas Asesinas para escapar. La escena muestra la desesperación de Lili y el reconocimiento de que desea vivir con alguien que la necesite.
+
+- **Evento ampliado:** `EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001`.
+- **Ficha nueva:** `CHAR-KANU`; la afiliación a Soma Familia se conserva, sin inventar nivel ni cargo.
+- **Límite:** la conducta del grupo no se generaliza a toda Soma Familia ni se atribuye una orden a Soma.
+
+#### Bell rescata a Lili y se reconcilian · líneas 8391–8707
+
+Bell interrumpe el ataque con Firebolt, encuentra a Lili y le da una poción de recuperación. Lili le entrega la Daga de Hestia. Bell combate con Firebolt, una poción de recuperación de Poder Mental que costó 8.700 Varisu y sus dagas. Lili confiesa el reparto desigual de dinero, los precios exagerados y el intento de robar la daga. Bell primero responde torpemente que la ayuda porque es una chica, pero después precisa que la ayuda porque es ella y porque no quiere que desaparezca. Lili llora, lo abraza y se disculpa. La reconciliación conserva su dimensión emocional: Lili reconoce su soledad y el deseo de vivir con otra persona.
+
+- **Evento ampliado:** `EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001`.
+- **Límite:** la traducción menciona «12 veces en total» al describir las mentiras sobre precios; no se fuerza una interpretación más precisa que la fuente.
+
+#### Reencuentro y nuevo acuerdo · líneas 8711–8793
+
+Han pasado exactamente dos días sin contacto. Bell vuelve a encontrar a Lili frente a la puerta oeste de Babel y le ofrece trabajar otra vez con él. Lili acepta y ambos reinician su equipo de dos personas.
+
+- **Evento ampliado:** `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`.
+- **Temporalidad:** se conserva el intervalo exacto de dos días; no se calculan fechas de calendario.
+
+### Reconciliación de registros
+
+- **Nueve acontecimientos existentes ampliados:** muerte de los padres de Lili; emboscada de Ogros en el piso 10; abandono de Bell por Lili; revelación de la identidad Hobbit; conversación Eina/Hestia; captura por Gedo; traición de Kanu y Soma Familia; rescate/reconciliación de Bell y Lili; recontratación frente a Babel.
+- **Un acontecimiento nuevo:** petición de Eina a Ais, `EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001`.
+- **Personajes reutilizados:** Bell, Liliruca, Eina, Ais, Hestia y Soma; Familia Soma reutilizada.
+- **Fichas nuevas:** Gedo y Kanu, sin apellidos, niveles ni cargos inventados.
+- **Lugares:** solo se reutilizan Orario, Babel y Dungeon; no se crean ubicaciones nuevas.
+- **Cronología:** la petición de Eina a Ais se sitúa antes del combate del piso 10 en orden relativo; los interludios Eina/Hestia se conservan como escenas intercaladas. El reencuentro queda exactamente dos días después de la separación.
+- **Fuentes:** DMR-063-SRC-001 se añade como procedencia independiente en cada registro modificado. DMR-060 permanece preservado como fuente histórica separada.
+- **Métricas recalculadas:** catálogo 258 registros; 87 personajes; 82 fichas de eventos; cronología 65 eventos; 59 referencias de lugar; 28 IDs reservados; 263 relaciones explícitas.
+- **Duplicados:** ninguno entre el conjunto de IDs enumerado por el encargo y los registros creados. Los nueve eventos existentes se reutilizaron.
+
+## Volumen 2 · DMR-063 · Parte 7: epílogo «Detrás de las Escenas» · líneas 8797–8862
+
+- [x] Recuperar el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e` y comprobar que la versión de la rama y `main` conserva exactamente ese mismo blob.
+- [x] Leer el intervalo completo 8797–8862. El epílogo abre en la línea 8797; el texto narrativo se extiende por 8801–8839; el documento termina tras las notas al pie de 8849–8861 y una línea final vacía.
+- [x] Reconciliar el acontecimiento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` con la evidencia DMR-063, sin crear un ID nuevo ni retirar DMR-060.
+- [x] Ampliar la ficha del evento, la entrada de cronología, el índice de acontecimientos y el perfil de Ais con el localizador Markdown 8801–8839.
+- [x] Mantener la secuencia relativa posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`; no inventar fecha absoluta, encuentro dialogado ni relación permanente.
+- [x] Registrar la búsqueda de Bell a petición de Eina, el hallazgo de la protección defensiva color jade desgastada y la interpretación de Ais como pista. La mención final al «conejo blanco» no se convierte en una identidad independiente ni en confirmación explícita de encuentro.
+- [x] Identificar las tres imágenes JPEG/Base64 de las líneas 8841, 8843 y 8845; inspeccionadas en Parte 8, sin derivar hechos narrativos ni duplicar registros.
+- [x] Conservar las notas al pie globales del documento (líneas 8849–8861) sin convertirlas en acontecimientos.
+- **Reconciliación:** el registro del Protector de Jade ya existía en DMR-060. El catálogo conserva 258 registros; 87 personajes; 82 fichas de eventos; 28 IDs reservados; 263 relaciones. La cronología conserva 65 eventos únicos, 3 ubicaciones únicas y 59 referencias de ubicación. No se introdujeron duplicados.
+- **Límite de fuente:** las líneas 8794–8795 pertenecen al cierre anterior y quedan fuera del intervalo autorizado de Parte 7. El Markdown original no se modificó.
+- **Resultado visual (Parte 8):** las tres imágenes del epílogo fueron inspeccionadas; integridad JPEG/Base64 y contenido observables documentados. Esto no equivale a una inspección página por página del PDF de 246 folios.
+- **Resultado lingüístico (Parte 8):** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; no se encontró texto japonés verificable en las fuentes versionadas o registradas.
+- **Continuidad:** `CONT-MAIN-LN` únicamente. DMR-060 conserva sus referencias PDF independientes y no se usa para completar vacíos de DMR-063.
+
+### Checkpoint vigente · después de la Parte 7
+
+- Capítulo 05 y epílogo procesados; el intervalo narrativo final comprobado llega a la línea 8839 y el expediente de fuente cubre 8797–8862.
+- No queda otro bloque narrativo del Volumen 2 pendiente dentro de este Markdown.
+- DMR-063 documenta Partes 1–8; el Volumen 2 continúa `PARTIAL / IN_PROGRESS` porque el cotejo japonés-español sigue bloqueado por ausencia de fuente original.
+- Fuente original intacta, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`.
+- Próximo trabajo: conseguir una fuente japonesa autorizada y verificable del epílogo; no reabrir la extracción narrativa ya validada.
+
+
+## DMR-063 · Parte 8 · Auditoría visual y lingüística (2026-11-29)
+
+### A. Auditoría visual
+
+**Resultado del conjunto de tres imágenes: PASS.** Se recuperaron desde el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, se decodificaron y se inspeccionaron visualmente. Los tres Base64 son canónicos y completos; los JPEG contienen SOI `FFD8`, EOI `FFD9` y un segmento de imagen válido.
+
+| Identificador / línea | Integridad | Contenido observable | Relación con el epílogo / lore | Certeza |
+|---|---|---|---|---|
+| DMR-063-VIS-001 · 8841 | JPEG 800×1200, 369.273 bytes; Base64 492.364 caracteres | Ficha monocroma con rótulo «Liliruca Arde»: Soma Familia, Hobbit, Ayudante, piso alcanzado 11, daga/arco/flecha, 300 Varisu. Describe los Guantes de Ayudante y señala marrón como color favorito de Lili. | Anexo suplementario de personaje/equipo, no escena del epílogo. Coherente con DMR-060 PDF p.244; no crea evento. | Alta para rótulos legibles e identificación impresa. |
+| DMR-063-VIS-002 · 8843 | JPEG 800×1200, 162.064 bytes; Base64 216.088 caracteres | Ficha de Estado Lv.1: Fuerza I42, Resistencia I42, Destreza H143, Agilidad G285, Magia F317; incluye Cinder Ella, cantos de transformación/liberación, Héroe Anónimo y Ballesta Pequeña (diseñada para Hobbits, Goibniu Familia). | Anexo de Estado, magia y equipo. El panel no imprime el nombre de su titular: atribución a Liliruca solo moderada por continuidad visual. No asignar propiedad individual de la ballesta ni crear entidad/evento. | Alta para datos visibles; moderada para asociación personal. |
+| DMR-063-VIS-003 · 8845 | JPEG 976×1268, 233.058 bytes; Base64 310.744 caracteres | Cubierta del Volumen 2, título japonés `ダンジョンに出会いを求めるのは間違っているだろうか 2`, Fujino Omori, sello GA y créditos superpuestos Sorotrans / Mugetsu123; marca Kurosaki-Vizard Translation. | Identifica cubierta/edición y créditos visibles, pero no contiene texto narrativo japonés del epílogo. No crea evento. | Alta para el contenido visual y créditos legibles. |
+
+Las imágenes son anexos posteriores al texto narrativo (8801–8839). Esta comprobación solo cubre los tres JPEG incrustados en Markdown; no equivale a una inspección visual página por página de los 246 folios del PDF privado.
+
+### B. Auditoría lingüística japonés-español
+
+`LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
+
+No se encontraron transcripciones o archivos del texto japonés del Volumen 2 en el árbol versionado de la rama de PR #236 ni en `main`. Las búsquedas del repositorio con el título japonés y el autor tampoco devolvieron fuentes. El registro DMR-060 identifica una traducción española privada/no editorial; DMR-063 es una transcripción de esa traducción. Ambos mantienen la fidelidad al japonés sin verificar.
+
+La cubierta de 8845 muestra título y créditos, no el pasaje del epílogo. No se compararon frases, nombres, tratamientos, pronombres, tiempos verbales ni omisiones; no se detectaron ni propusieron correcciones porque falta la fuente. Para desbloquear la auditoría se requiere texto japonés verificable y autorizado del epílogo equivalente a Markdown lines 8801–8839, con edición y localizador.
+
+### C. Reconciliación y cierre de integridad
+
+- El blob de la fuente sigue siendo idéntico en rama y `main`: `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`; no se modificó el Markdown original.
+- Se conserva un solo `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, con procedencias DMR-060 y DMR-063; su relación temporal continúa después de `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`.
+- Métricas verificadas en los JSON de la rama: catálogo 258 registros, 87 personajes, 82 fichas de eventos, 28 IDs reservados, 109 documentos y 263 relaciones; cronología 65 eventos, 3 ubicaciones y 59 referencias de ubicación. No se hallaron IDs duplicados en las colecciones comprobadas.
+- Las imágenes no justifican nuevos personajes, acontecimientos, ubicaciones, relaciones ni IDs.
+
+### D. Resultado de Parte 8
+
+- Auditoría visual de las tres imágenes: `PASS`.
+- Auditoría lingüística: `BLOCKED`, fuente japonesa ausente.
+- DMR-063 / Volumen 2: `PARTIAL / IN_PROGRESS`; no se declara documentalmente completo.
+- Test automatizado `tests/test_danmachi_dmr063_visual_assets.cjs`: PASS. CI sobre SHA `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: DanMachi Lore and Retrieval Integrity #2480 PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290740505); Validate WordWaifu #4233 push PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290735690) y #4234 pull_request PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290740463), todos sobre SHA `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`.
