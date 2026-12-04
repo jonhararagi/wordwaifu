@@ -1,3 +1,22 @@
+## Auditoría final de integración · DMR-063 Parte 9 · 2026-12-04
+
+## Auditoría final de integración · DMR-063 Parte 9 · 2026-12-04
+
+**Estado remoto comprobado:** PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236) abierta, sin fusionar; rama `work/dmr-063-volume2-markdown-part4-2026-11-22`; HEAD auditado `319f78bb9a150867c96afeda5770954f24d0e60e`; base `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Comparación GitHub: 77 commits adelante, 0 detrás; `mergeable=true` en la consulta de PR.
+
+- **Cobertura:** Partes 1–8 preservadas. No se repitió extracción narrativa ni se modificó el Markdown fuente.
+- **Fuente:** `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md`, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`; el árbol Git de la rama conserva ese blob. El archivo fuente permanece intacto.
+- **Métricas recalculadas en el HEAD auditado:** 258 registros de catálogo; 87 registros de tipo `character` y 14 de tipo `deity_character` (categoría separada); 82 registros de tipo `event`; 65 eventos cronológicos con 65 IDs únicos; 263 relaciones explícitas; 28 IDs reservados únicos; 109 documentos; 3 ubicaciones y 59 referencias de ubicación. No hay IDs duplicados dentro de los registros del catálogo, dentro de las reservas ni dentro de la cronología. El evento `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` aparece una vez en catálogo y una vez en cronología.
+- **Procedencia:** se conservan DMR-060 y DMR-063 como fuentes independientes del evento del Protector de Jade. La ficha `OBJ-DM-BELL-JADE-WRIST-GUARD-001` mantiene la mención del epílogo como referencia contextual no concluyente; no se afirma identidad por inferencia.
+- **CI sobre HEAD `319f78bb9a150867c96afeda5770954f24d0e60e`:** DanMachi Lore and Retrieval Integrity #2488 [PASS](https://github.com/jonhararagi/wordwaifu/actions/runs/46588272045); Validate WordWaifu PR #4252 [PASS](https://github.com/jonhararagi/wordwaifu/actions/runs/46588272207); Validate WordWaifu Push #4251 [PASS](https://github.com/jonhararagi/wordwaifu/actions/runs/46588263118). Los tres jobs terminaron en success. El workflow de lore ejecutó con éxito el test dedicado de integridad JPEG/Base64.
+- **Lingüística:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. No se encontró en el árbol Git ni en el registro de fuentes el texto japonés autorizado/verificable correspondiente al epílogo. Falta el pasaje original japonés de las líneas traducidas 8801–8839, con edición y localizador. La cubierta japonesa de la línea 8845 no es el texto narrativo. No se inventó fuente ni se afirmó equivalencia.
+- **Visual:** PASS para las tres imágenes JPEG incrustadas en las líneas 8841, 8843 y 8845. Se conserva el límite: no se inspeccionaron página por página los 246 folios del PDF; no declarar auditoría visual integral del PDF.
+- **Alcance del diff:** cambios de continuidad y lore DanMachi, fichas relacionadas, catálogo/cronología, documentación DMR-063 y test dedicado/workflow. Sin cambios ajenos al alcance identificados en la comparación de la PR.
+- **Integración:** no se modificó `main`; no se fusionó ni cerró la PR. La validación descrita corresponde al HEAD anterior a este addendum; cualquier commit documental posterior requiere sus propios checks.
+
+**Dictamen de esta revisión:** integridad documental y CI PASS en el HEAD indicado; auditoría lingüística BLOCKED por fuente ausente. El volumen 2 conserva estado `PARTIAL / IN_PROGRESS` hasta el cotejo japonés. No fusionar sin autorización expresa.
+
+
 ## Addendum de continuidad DMR-063 — 2026-11-28 · Parte 6
 
 Base de trabajo: `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Rama: `work/dmr-063-volume2-markdown-part4-2026-11-22`. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
