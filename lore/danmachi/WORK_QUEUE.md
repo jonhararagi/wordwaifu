@@ -1,7 +1,5 @@
 ## Auditoría final de integración · DMR-063 Parte 9 · 2026-12-04
 
-## Auditoría final de integración · DMR-063 Parte 9 · 2026-12-04
-
 **Estado remoto comprobado:** PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236) abierta, sin fusionar; rama `work/dmr-063-volume2-markdown-part4-2026-11-22`; HEAD auditado `319f78bb9a150867c96afeda5770954f24d0e60e`; base `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Comparación GitHub: 77 commits adelante, 0 detrás; `mergeable=true` en la consulta de PR.
 
 - **Cobertura:** Partes 1–8 preservadas. No se repitió extracción narrativa ni se modificó el Markdown fuente.
