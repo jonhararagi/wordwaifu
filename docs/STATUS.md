@@ -1,20 +1,22 @@
-## Snapshot operativo vigente — 2026-12-01 · DMR-063
+## DMR-063 · Parte 10 · Auditoría final de integración — 2026-12-04
 
-**PR:** [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta, sin fusionar, base `main`.  
-**main:** `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.  
-**Rama:** `work/dmr-063-volume2-markdown-part4-2026-11-22`.
+**PR #236:** abierta, no fusionada, `draft=false`, `mergeable=true`. Rama `work/dmr-063-volume2-markdown-part4-2026-11-22`. HEAD de implementación auditado antes de este addendum: `79da540764833309b0528936ab1e6f99c8bfc83f`. `main`: `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
 
-- **Cobertura DMR-063:** Partes 1–7 cubren la extracción narrativa del Markdown. Capítulo 05 «Reinicio»: 6919–8795. Epílogo: intervalo documental 8797–8862; texto narrativo 8801–8839; notas al pie 8849–8861.
-- **Parte 7:** se reutiliza el único evento `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 PDF pp.242–243 y DMR-063 Markdown 8801–8839 como procedencias independientes. No se registra un encuentro dialogado Ais–Bell.
-- **Objeto relacionado:** `OBJ-DM-BELL-JADE-WRIST-GUARD-001` conserva su ficha. El localizador del epílogo se añadió solo como referencia contextual no concluyente; el texto no identifica expresamente la protección hallada como el regalo de Eina.
-- **Parte 8:** inspección visual PASS de los tres JPEG/Base64 en 8841, 8843 y 8845. Esto no equivale a revisar página por página los 246 folios del PDF.
-- **Integridad de fuente:** blob Markdown `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, idéntico en rama y `main`; archivo original intacto.
-- **Métricas recalculadas:** catálogo 258 registros (87 personajes, 82 fichas de eventos), 28 IDs reservados, 109 documentos, 263 relaciones; cronología 65 eventos únicos, 3 ubicaciones y 59 referencias de ubicación. IDs duplicados: 0.
-- **Validación de implementación:** DanMachi Lore #2484 y Validate WordWaifu #4243 terminaron en success sobre SHA `4b2220f0ad7d30750ea016e98293870aa71dfbd1`. Los checks de los commits documentales posteriores deben leerse por su propio SHA, no heredan ese PASS.
-- **Pendiente lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; falta una fuente japonesa autorizada/verificable del epílogo para cotejar la traducción española de 8801–8839.
-- **Estado global:** DMR-063 tiene cubierta la extracción narrativa del Markdown y la auditoría de los tres recursos visuales. El Volumen 2 permanece `PARTIAL / IN_PROGRESS`.
+- **Comparación GitHub:** 82 commits adelante, 0 detrás; merge base idéntico a `main`. Diff de 47 archivos, 2.568 adiciones y 84 eliminaciones. Todos los nombres modificados pertenecen al corpus DanMachi, documentos de continuidad, fichas y catálogo/cronología, pruebas y workflow de integridad. El Markdown fuente original no figura entre los archivos modificados.
+- **CI exacto sobre `79da540764833309b0528936ab1e6f99c8bfc83f`:** Validate WordWaifu push #4259 ([run 47281985650](https://github.com/jonhararagi/wordwaifu/actions/runs/47281985650)) — `completed/success`; Validate WordWaifu pull_request #4260 ([run 47281994276](https://github.com/jonhararagi/wordwaifu/actions/runs/47281994276)) — `completed/success`; DanMachi Lore and Retrieval Integrity #2491 ([run 47281994159](https://github.com/jonhararagi/wordwaifu/actions/runs/47281994159)) — `completed/success`.
+- **Jobs/pasos:** los dos runs Validate tienen un job `validate`, 28 pasos cada uno, todos `completed/success`; DanMachi Lore tiene un job `Catalog, retrieval and browser smoke`, 29 pasos, todos `completed/success`, incluido `Test DMR-063 embedded JPEG and source integrity`. No se repitieron ejecuciones. La lista de combined status checks vino vacía y no se interpretó como PASS ni como fallo. La consulta de ejecuciones por SHA no mostró otra ejecución posterior que sustituyera estos tres resultados.
+- **Métricas recalculadas directamente desde `catalog.json` y `eras-and-events.json`:** catálogo 258 registros: 87 `character`, 14 `deity_character` (categoría separada) y 82 `event`; cronología 65 eventos y 65 IDs únicos; 263 relaciones explícitas; 28 IDs reservados únicos; 109 documentos; 3 ubicaciones y 59 referencias de ubicación. Duplicados de IDs: 0 en registros del catálogo, reservas y cronología.
+- **Protector de Jade:** `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` aparece una vez en catálogo y una vez en cronología. Se mantienen DMR-060 y DMR-063 como procedencias separadas. La ficha `OBJ-DM-BELL-JADE-WRIST-GUARD-001` conserva el localizador 8801–8839 como referencia contextual no concluyente; no se afirma una identidad no confirmada.
+- **Fuente original:** `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md` conserva el blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, verificado idéntico en la rama y en `main`; 8.862 líneas. No fue modificado y no forma parte del diff.
+- **Visual:** PASS para las tres imágenes JPEG/Base64 de las líneas 8841, 8843 y 8845; el test automatizado valida blob fuente, Base64 canónico, marcadores JPEG, dimensiones y reconstrucción/lectura. Esto no equivale a inspeccionar visualmente página por página los 246 folios del PDF.
+- **Lingüística:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. Falta el texto japonés narrativo autorizado, una edición identificable y un localizador verificable para cotejar las líneas 8801–8839. No se infieren equivalencias ni se reconstruye el original.
+- **Reviews:** 0 reviews, 0 hilos de revisión y 0 comentarios generales; no hay observaciones bloqueantes registradas ni aprobaciones formales que declarar. La ausencia de comentarios no se presenta como aprobación.
+- **Estado de contenido:** extracción del Markdown del Volumen 2 completada dentro del alcance DMR-063; el Volumen 2 permanece `PARTIAL / IN_PROGRESS` hasta resolver el cotejo japonés. La auditoría lingüística bloqueada no es un fallo de CI.
+- **Protección de integración:** `main` conserva su SHA; no se fusionó ni cerró la PR, no se habilitó auto-merge ni se eliminaron ramas. El merge queda sujeto a autorización expresa del propietario del proyecto.
 
-El addendum de Parte 6 que sigue se conserva como registro histórico de su checkpoint, no como estado operativo actual.
+Este snapshot documenta el HEAD de implementación auditado (`79da540…`). El commit que incorpora estos addenda es documental y se valida por separado sobre su propio SHA.
+
+Los addenda de checkpoints anteriores se conservan a continuación como historial.
 
 ---
 
