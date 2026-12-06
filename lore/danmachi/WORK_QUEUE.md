@@ -2308,3 +2308,18 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - **Resultado lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
 - **Estado global:** DMR-063 / Volumen 2 continúan `PARTIAL / IN_PROGRESS`; no declarar documentalmente completo hasta obtener y cotejar la fuente japonesa.
 
+
+
+## DMR-063 · Parte 12 · Auditoría de continuidad (2026-12-06)
+
+- [x] Consultar el estado remoto de PR #236, rama, main, divergencia y mergeability antes de escribir.
+- [x] Confirmar PR abierta y no fusionada; HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87, main ffd989c39ed9d9c076223bcb24c42f3a41b931ce; comparación 83 ahead / 0 behind.
+- [x] Comprobar que el Markdown original conserva el blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e en main y en la rama; 8.862 líneas y ruta ausente del diff de PR.
+- [x] Reconciliar los encabezados y rangos reales de prólogo, capítulos 01–05 y epílogo con el expediente DMR-063 existente. No repetir extracción ni crear capítulos/IDs paralelos.
+- [x] Confirmar referencias de anexos del epílogo: JPEG/Base64 8841, 8843, 8845; notas 8849–8861. La inspección visual de los tres recursos ya consta en Parte 8.
+- [x] Hacer revisión ortográfica/gramatical de superficie del español del epílogo y registrar hallazgos en el expediente sin modificar la fuente.
+- [x] Mantener separados los errores ortográficos observables, las observaciones estilísticas y las posibles ambigüedades semánticas.
+- [ ] Cotejo japonés-español del epílogo: BLOCKED_SOURCE_UNAVAILABLE hasta obtener texto japonés autorizado/verificable, edición y localizador.
+- [ ] Merge de PR #236: pendiente de autorización expresa; no ejecutar merge ni cierre antes de recibirla.
+- **CI del HEAD de entrada:** 3/3 workflows en completed/success sobre 9aabaf657340a9e9b9741d1a3fc18702bf330b87; la actualización documental de Parte 12 requiere validar su propio HEAD y no hereda estos resultados.
+- **Estado global:** DMR-063 / Volumen 2 PARTIAL / IN_PROGRESS.

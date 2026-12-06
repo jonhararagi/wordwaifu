@@ -203,3 +203,14 @@ No se compararon frases ni se declararon discrepancias o correcciones. Para cont
 - **Integración:** no se modificó `main`; no se fusionó ni cerró la PR. La validación descrita corresponde al HEAD anterior a este addendum; cualquier commit documental posterior requiere sus propios checks.
 
 **Dictamen de esta revisión:** integridad documental y CI PASS en el HEAD indicado; auditoría lingüística BLOCKED por fuente ausente. El volumen 2 conserva estado `PARTIAL / IN_PROGRESS` hasta el cotejo japonés. No fusionar sin autorización expresa.
+
+
+## DMR-063 · Parte 12 · Revisión de continuidad — 2026-12-06
+
+La auditoría vigente y sus localizadores están documentados en el expediente existente lore/danmachi/research/inbox/DANMACHI-RESEARCH-063-volume-02-markdown-extraction-part-1.md (Parte 12). No se creó un expediente duplicado.
+
+- Fuente Markdown: blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, idéntico en main y en la rama de PR #236; 8.862 líneas, intacto y fuera del diff.
+- Cobertura y rangos: prólogo y capítulos 01–05 reconciliados; epílogo 8797–8862, narración 8801–8839, tres JPEG en 8841/8843/8845 y notas 8849–8861.
+- Revisión ortográfica interna del español: hallazgos identificados y documentados; no se editó el original. El cotejo de traducción sigue bloqueado por falta de texto japonés verificable.
+- PR #236 permanece abierta y mergeable. El CI 3/3 PASS del HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87 está enlazado en el expediente; no se transfiere al nuevo commit documental.
+- **Cierre global:** PARTIAL / IN_PROGRESS; no declarar Volumen 2 COMPLETED hasta resolver el cotejo lingüístico pendiente. Merge no realizado; autorización expresa pendiente.

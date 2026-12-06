@@ -571,3 +571,70 @@ La cubierta de 8845 muestra título y créditos, no el pasaje del epílogo. No s
 - Auditoría lingüística: `BLOCKED`, fuente japonesa ausente.
 - DMR-063 / Volumen 2: `PARTIAL / IN_PROGRESS`; no se declara documentalmente completo.
 - Test automatizado `tests/test_danmachi_dmr063_visual_assets.cjs`: PASS. CI sobre SHA `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: DanMachi Lore and Retrieval Integrity #2480 PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290740505); Validate WordWaifu #4233 push PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290735690) y #4234 pull_request PASS (https://github.com/jonhararagi/wordwaifu/actions/runs/46290740463), todos sobre SHA `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`.
+
+
+## DMR-063 · Parte 12 · Auditoría de continuidad desde el Markdown (2026-12-06)
+
+### A. Estado de la fuente y trazabilidad
+
+- Fuente exclusiva: lore/danmachi/volumes/main/Volumen [02] • DanMachi.md.
+- Blob verificado en main y en la rama de trabajo: 9b884520a3b5aa30d25b8b2dfc8721d54b52464e. El archivo conserva 8.862 líneas.
+- La ruta del Markdown original no aparece entre los 47 archivos del diff de PR #236. No se modificó el texto narrativo ni los anexos.
+- main al iniciar esta auditoría: ffd989c39ed9d9c076223bcb24c42f3a41b931ce. HEAD de la rama auditada: 9aabaf657340a9e9b9741d1a3fc18702bf330b87.
+
+### B. Rangos verificados contra el archivo actual
+
+| Unidad | Encabezado Markdown | Cobertura narrativa / documental |
+|---|---:|---:|
+| Prólogo «Las Burlas de los Débiles» | 13 | 13–74 |
+| Capítulo 01 «Tras el Encuentro, un Ayudante» | 75 | 75–1391 |
+| Capítulo 02 «Las Circunstancias de la Ayudante» | 1395 | 1395–3470 |
+| Capítulo 03 «La Magia es una Magia que Invoca una Almohada de Regazo» | 3471 y 3473 | 3471–5575 |
+| Capítulo 04 «Vino de Dios» | 5577 | 5579–6913 |
+| Capítulo 05 «Reinicio» | 6917 | 6919–8795 |
+| Epílogo «Detrás de las Escenas» | 8797 | documento 8797–8862; narración 8801–8839 |
+
+- La Parte 1 documenta en un único bloque el prólogo y el Capítulo 01 (13–1391); el encabezado real del Capítulo 01 está en 75.
+- El Capítulo 03 mantiene su título partido en dos encabezados consecutivos (3471 y 3473), anomalía de formato ya registrada en la Parte 3. No es un capítulo duplicado y no se corrigió el original.
+- El Capítulo 03 se cubrió consecutivamente en Parte 3 (3471–3685) y Parte 4 (3687–5575). El Capítulo 04 comienza con su encabezado en 5577 y su primera línea narrativa en 5579.
+- El Capítulo 05 comienza con encabezado en 6917 y narración en 6919. El epílogo empieza en 8797; no queda un capítulo narrativo posterior sin registrar en este Markdown.
+- Recursos del epílogo: JPEG/Base64 en 8841, 8843 y 8845. Notas al pie/documentales: 8849–8861. La última línea 8862 está vacía. Los tres JPEG ya fueron inspeccionados y sus propiedades de integridad se validan mediante el test dedicado; esto no representa una inspección página por página de los 246 folios del PDF privado.
+
+### C. Revisión lingüística de superficie del español
+
+**Resultado de la subauditoría ortográfica/gramatical interna: PASS como identificación de hallazgos. Resultado global del cotejo lingüístico: BLOCKED.**
+
+Esta revisión usa únicamente el texto español presente en el Markdown. Permite detectar grafías y concordancias visibles, pero no determina si son errores de traducción ni permite reconstruir el sentido japonés. Se registran las siguientes correcciones candidatas, sin aplicarlas:
+
+| Línea | Forma actual | Observación de superficie |
+|---:|---|---|
+| 8797 | «Epilogo» | La forma ortográfica es «Epílogo». |
+| 8807 | «quedo atrapada» | En pasado: «quedó atrapada». |
+| 8817 | «Entonces, ¿Qué debería hacer…?» | La interrogativa integrada después de la coma va normalmente en minúscula: «¿qué…?». |
+| 8821 | «quedo … en sus pensamiento» | «quedó» lleva tilde y «pensamientos» debe concordar en plural. |
+| 8827 | «parecia haber caído» | «parecía» lleva tilde. |
+| 8829 | «parecia haberse desgastado» | «parecía» lleva tilde. |
+| 8831 | «¿Por qué esta en este lugar?» | Como verbo estar: «¿Por qué está…?». |
+| 8839 | «salto rápidamente» | En pasado: «saltó rápidamente». |
+| 8851 | « usare / termino / ingles » | En la nota: «usaré / término / inglés». |
+| 8855 | «deje / ingles» | En la nota: «dejé / inglés». |
+| 8859 | «deje / ingles / cual» | En la nota: «dejé / inglés / cuál». |
+
+Observaciones que no se clasifican como errores confirmados:
+- Línea 8803: la secuencia «cadáveres … y todavía luchaban en el suelo» presenta una posible contradicción semántica. No se decide si el referente está mal traducido ni se propone sustituir el verbo sin una fuente japonesa.
+- Líneas 8805, 8807 y 8815: hay construcciones de fluidez discutible o repetición («tenía … tenía»), pero pueden ser calcos o decisiones estilísticas de la traducción. Se conservan como observaciones, no como correcciones firmes.
+- Las notas de 8849–8861 son comentarios del traductor y no acontecimientos narrativos. Sus correcciones ortográficas candidatas no deben alterar el lore.
+
+**Límite lingüístico:** LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE. Sigue sin existir en el árbol versionado o en el expediente una transcripción japonesa narrativa autorizada/verificable del epílogo, con edición y localizador, que permita cotejar 8801–8839. La revisión española de superficie no reemplaza ese cotejo. El texto fuente permanece intacto y las sugerencias no se aplicaron.
+
+### D. Integración y CI del HEAD previo a este addendum
+
+- PR #236: abierta, no fusionada, draft=false, mergeable=true; no se ejecutó el merge.
+- Comparación GitHub: 83 commits por delante de main, 0 por detrás; 47 archivos modificados, 2.598 adiciones y 85 eliminaciones. La fuente Markdown no forma parte del diff.
+- Validate WordWaifu push #4261, run 47349309360: completed/success, intento 2, job validate con 28 pasos exitosos. https://github.com/jonhararagi/wordwaifu/actions/runs/47349309360
+- Validate WordWaifu pull_request #4262, run 47349320798: completed/success, job validate con 28 pasos exitosos. https://github.com/jonhararagi/wordwaifu/actions/runs/47349320798
+- DanMachi Lore and Retrieval Integrity #2492, run 47349320823: completed/success, job Catalog/retrieval/browser smoke con 29 pasos exitosos. https://github.com/jonhararagi/wordwaifu/actions/runs/47349320823
+- Esos tres resultados corresponden al HEAD 9aabaf657340a9e9b9741d1a3fc18702bf330b87; no se heredan a un commit documental posterior.
+- No se fusionó ni cerró la PR. La integración continúa sujeta a autorización expresa del propietario del proyecto.
+
+**Dictamen:** continuidad del Markdown, rangos y trazabilidad: PASS. Revisión ortográfica superficial: PASS como identificación de observaciones, sin modificar la fuente. Cotejo japonés-español: BLOCKED. DMR-063 / Volumen 2: PARTIAL / IN_PROGRESS.

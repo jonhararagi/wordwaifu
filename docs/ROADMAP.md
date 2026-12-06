@@ -394,3 +394,15 @@ Al cerrar cada tarea, sobrescribir `docs/DONE.md` con el punto de continuidad vi
 - **Integración:** no se modificó `main`; no se fusionó ni cerró la PR. La validación descrita corresponde al HEAD anterior a este addendum; cualquier commit documental posterior requiere sus propios checks.
 
 **Dictamen de esta revisión:** integridad documental y CI PASS en el HEAD indicado; auditoría lingüística BLOCKED por fuente ausente. El volumen 2 conserva estado `PARTIAL / IN_PROGRESS` hasta el cotejo japonés. No fusionar sin autorización expresa.
+
+
+## DMR-063 · Parte 12 · Auditoría de continuidad — 2026-12-06
+
+**PR #236:** OPEN, no fusionada, draft=false, mergeable=true. Rama work/dmr-063-volume2-markdown-part4-2026-11-22. HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87; main ffd989c39ed9d9c076223bcb24c42f3a41b931ce. GitHub compara 83 commits ahead, 0 behind; 47 archivos, 2.598 adiciones y 85 eliminaciones.
+
+- **Fuente:** blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, idéntico en rama y main, 8.862 líneas. La ruta Markdown no figura en el diff. No se tocó el texto original.
+- **Cobertura verificada:** prólogo 13–74; Cap. 01 75–1391; Cap. 02 1395–3470; Cap. 03 3471–5575 (título dividido en encabezados 3471/3473); Cap. 04 encabezado 5577, narración 5579–6913; Cap. 05 encabezado 6917, narración 6919–8795; epílogo 8797–8862, narración 8801–8839.
+- **Anexos:** JPEG/Base64 8841, 8843, 8845; notas 8849–8861. La auditoría visual de esos tres recursos permanece PASS.
+- **Lengua:** subauditoría ortográfica superficial del español documentada, sin cambios en el original. Cotejo lingüístico japonés-español sigue BLOCKED_SOURCE_UNAVAILABLE por falta de fuente narrativa japonesa verificable.
+- **CI del HEAD de entrada:** Validate push #4261 47349309360, Validate pull_request #4262 47349320798, DanMachi Lore #2492 47349320823: 3/3 completed/success. Los checks del nuevo commit documental deben verificarse por separado.
+- **Dictamen:** trazabilidad/rangos PASS; revisión ortográfica de superficie PASS como identificación de hallazgos; cotejo japonés-español BLOCKED; Volumen 2 PARTIAL / IN_PROGRESS. No se ejecutó el merge: requiere autorización expresa.

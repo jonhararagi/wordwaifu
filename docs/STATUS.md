@@ -1726,3 +1726,14 @@ El cotejo inicial cubre PDF pp.1–24. Se confirmó visualmente la correspondenc
 - **Integración:** no se modificó `main`; no se fusionó ni cerró la PR. La validación descrita corresponde al HEAD anterior a este addendum; cualquier commit documental posterior requiere sus propios checks.
 
 **Dictamen de esta revisión:** integridad documental y CI PASS en el HEAD indicado; auditoría lingüística BLOCKED por fuente ausente. El volumen 2 conserva estado `PARTIAL / IN_PROGRESS` hasta el cotejo japonés. No fusionar sin autorización expresa.
+
+
+## DMR-063 · Parte 12 · Estado al 2026-12-06
+
+- PR #236 permanece OPEN y sin fusionar. Rama work/dmr-063-volume2-markdown-part4-2026-11-22; HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87; main ffd989c39ed9d9c076223bcb24c42f3a41b931ce; comparación 83 ahead / 0 behind; mergeable=true.
+- Fuente primaria: lore/danmachi/volumes/main/Volumen [02] • DanMachi.md, blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, idéntico en main y en la rama, 8.862 líneas. No aparece en el diff de PR y no fue modificado.
+- Rangos comprobados: prólogo 13–74; Capítulo 01 75–1391; Capítulo 02 1395–3470; Capítulo 03 encabezado 3471/3473 y cobertura 3471–5575; Capítulo 04 encabezado 5577, narración 5579–6913; Capítulo 05 encabezado 6917, narración 6919–8795; epílogo 8797–8862, narración 8801–8839.
+- Anexos del epílogo: recursos 8841, 8843 y 8845; notas 8849–8861. La auditoría visual de los tres JPEG sigue PASS.
+- Revisión superficial del español: hallazgos ortográficos/gramaticales documentados en el expediente DMR-063; fuente narrativa intacta. El cotejo japonés-español permanece LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE.
+- CI en el HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87: Validate push #4261, Validate pull_request #4262 y DanMachi Lore #2492, los tres completed/success. La actualización documental de Parte 12 necesita sus propios checks.
+- **Estado DMR-063 / Volumen 2:** PARTIAL / IN_PROGRESS. **Integración:** no ejecutada; autorización expresa pendiente.
