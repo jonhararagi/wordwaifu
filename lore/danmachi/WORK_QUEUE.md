@@ -2323,3 +2323,17 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - [ ] Merge de PR #236: pendiente de autorización expresa; no ejecutar merge ni cierre antes de recibirla.
 - **CI del HEAD de entrada:** 3/3 workflows en completed/success sobre 9aabaf657340a9e9b9741d1a3fc18702bf330b87; la actualización documental de Parte 12 requiere validar su propio HEAD y no hereda estos resultados.
 - **Estado global:** DMR-063 / Volumen 2 PARTIAL / IN_PROGRESS.
+
+## DMR-063 · Parte 13 · Verificación de continuidad (2026-12-08)
+
+- [x] Consultar PR #236, rama de origen, base, HEAD, SHA de main, divergencia y mergeability en GitHub.
+- [x] Confirmar PR OPEN, draft=false, mergeable=true, mergeable_state=clean; HEAD de entrada ff821d6f0eab04dacf471d4711e342da7686b410; main ffd989c39ed9d9c076223bcb24c42f3a41b931ce; **84 ahead / 0 behind**.
+- [x] Verificar los tres workflows sobre el SHA exacto: Validate push #4263 [run 47613784961](https://github.com/jonhararagi/wordwaifu/actions/runs/47613784961), Validate pull_request #4264 [run 47613788840](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788840) y DanMachi Lore #2493 [run 47613788817](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788817): **3/3 completed/success**.
+- [x] Verificar blob original 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas, idéntico en rama y main y ausente del diff.
+- [x] Validar JPEG/Base64 de líneas 8841, 8843 y 8845; conservar sus dimensiones y referencias.
+- [x] Recalcular catálogo, cronología, relaciones, IDs, rutas documentales y referencias de ubicación; no se detectan duplicados ni destinos inválidos.
+- [x] Confirmar una aparición de EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001 en catálogo y una en cronología, conservando procedencias DMR-060 y DMR-063.
+- [ ] Cotejo japonés-español: **BLOCKED_SOURCE_UNAVAILABLE**, pendiente del texto japonés autorizado/verificable de las líneas 8801–8839, con edición y localizador.
+- [ ] Merge de PR #236: pendiente de autorización expresa; no ejecutar merge, cierre ni eliminación de rama.
+- **CI del HEAD de entrada:** PASS (3/3). La actualización documental de Parte 13 crea un HEAD nuevo y requiere validar sus propios checks antes del dictamen final de ese HEAD.
+- **Estado global del Volumen 2:** PARTIAL / IN_PROGRESS.

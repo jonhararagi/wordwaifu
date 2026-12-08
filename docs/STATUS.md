@@ -1737,3 +1737,13 @@ El cotejo inicial cubre PDF pp.1–24. Se confirmó visualmente la correspondenc
 - Revisión superficial del español: hallazgos ortográficos/gramaticales documentados en el expediente DMR-063; fuente narrativa intacta. El cotejo japonés-español permanece LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE.
 - CI en el HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87: Validate push #4261, Validate pull_request #4262 y DanMachi Lore #2492, los tres completed/success. La actualización documental de Parte 12 necesita sus propios checks.
 - **Estado DMR-063 / Volumen 2:** PARTIAL / IN_PROGRESS. **Integración:** no ejecutada; autorización expresa pendiente.
+
+## DMR-063 · Parte 13 · Estado verificado — 2026-12-08
+
+La auditoría remota de PR #236 confirmó OPEN, sin merge, draft=false, mergeable=true y mergeable_state=clean. HEAD de entrada ff821d6f0eab04dacf471d4711e342da7686b410, rama work/dmr-063-volume2-markdown-part4-2026-11-22, base main en ffd989c39ed9d9c076223bcb24c42f3a41b931ce; comparación **84 ahead / 0 behind**.
+
+Los workflows Validate WordWaifu (push) #4263 [47613784961](https://github.com/jonhararagi/wordwaifu/actions/runs/47613784961), Validate WordWaifu (pull_request) #4264 [47613788840](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788840) y DanMachi Lore #2493 [47613788817](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788817) terminaron completed/success sobre el mismo SHA: **CI PASS (3/3)**.
+
+El Markdown original conserva el blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas, idéntico en rama y main y ausente del diff. Los tres JPEG del epílogo se validaron y los conteos estructurales se mantuvieron: catálogo 258 (87 personajes, 14 deidades, 82 fichas de eventos), cronología 65, reservas 28, relaciones 263, documentos 109, ubicaciones 3 y referencias 59. No se detectaron IDs duplicados, destinos de relaciones inválidos ni rutas rotas en las estructuras auditadas. El evento del Protector de Jade aparece una vez en cada estructura y conserva DMR-060/DMR-063.
+
+LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE. Falta la fuente narrativa japonesa autorizada para 8801–8839, con edición y localizador. El Volumen 2 sigue **PARTIAL / IN_PROGRESS**. La integración es técnicamente READY FOR MERGE en el HEAD auditado, pero requiere autorización expresa. No se realizó merge ni cierre. El commit documental de esta Parte 13 tendrá un HEAD propio y debe pasar CI por separado.

@@ -214,3 +214,16 @@ La auditoría vigente y sus localizadores están documentados en el expediente e
 - Revisión ortográfica interna del español: hallazgos identificados y documentados; no se editó el original. El cotejo de traducción sigue bloqueado por falta de texto japonés verificable.
 - PR #236 permanece abierta y mergeable. El CI 3/3 PASS del HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87 está enlazado en el expediente; no se transfiere al nuevo commit documental.
 - **Cierre global:** PARTIAL / IN_PROGRESS; no declarar Volumen 2 COMPLETED hasta resolver el cotejo lingüístico pendiente. Merge no realizado; autorización expresa pendiente.
+
+## DMR-063 · Parte 13 · Auditoría de cierre de alcance — 2026-12-08
+
+**Resultado del alcance auditado sobre el HEAD de entrada** ff821d6f0eab04dacf471d4711e342da7686b410:
+
+- PR #236 OPEN, no fusionada, draft=false, mergeable=true, mergeable_state=clean; 84 ahead / 0 behind respecto de main ffd989c39ed9d9c076223bcb24c42f3a41b931ce.
+- CI exacto: Validate push #4263 [47613784961](https://github.com/jonhararagi/wordwaifu/actions/runs/47613784961), Validate pull_request #4264 [47613788840](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788840) y DanMachi Lore #2493 [47613788817](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788817): **3/3 completed/success** sobre el mismo SHA.
+- La fuente Markdown conserva el blob original 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas, idéntico en main y rama, sin cambios en el diff.
+- Los tres recursos JPEG del epílogo mantienen Base64 decodificable, marcadores JPEG y dimensiones 800×1200, 800×1200 y 976×1268.
+- Integridad estructural: 258 registros de catálogo (87 personajes, 14 deidades, 82 fichas de eventos), 65 eventos cronológicos únicos, 28 IDs reservados, 263 relaciones con extremos válidos, 109 documentos, 3 ubicaciones y 59 referencias válidas. El evento del Protector de Jade aparece una vez en catálogo y una vez en cronología; DMR-060 y DMR-063 siguen independientes.
+- No se declara terminada la auditoría lingüística: LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE. Falta el original japonés autorizado/verificable de 8801–8839, con edición y localizador.
+
+**Dictamen:** el alcance técnico/documental auditado pasa y queda READY FOR MERGE en el HEAD de entrada; autorización expresa pendiente. El Volumen 2 permanece PARTIAL / IN_PROGRESS. No se realizó merge, cierre ni eliminación de rama. El commit que incorpora este addendum requiere su propio CI exacto antes de declarar verificado el nuevo HEAD.

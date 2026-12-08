@@ -638,3 +638,73 @@ Observaciones que no se clasifican como errores confirmados:
 - No se fusionó ni cerró la PR. La integración continúa sujeta a autorización expresa del propietario del proyecto.
 
 **Dictamen:** continuidad del Markdown, rangos y trazabilidad: PASS. Revisión ortográfica superficial: PASS como identificación de observaciones, sin modificar la fuente. Cotejo japonés-español: BLOCKED. DMR-063 / Volumen 2: PARTIAL / IN_PROGRESS.
+
+## DMR-063 · Parte 13 · Auditoría de HEAD documental y CI — 2026-12-08
+
+### A. Estado remoto auditado
+
+Snapshot de entrada antes de esta actualización documental:
+
+- PR #236: **OPEN**, no fusionada, draft=false, mergeable=true, mergeable_state=clean.
+- Rama: work/dmr-063-volume2-markdown-part4-2026-11-22; base: main.
+- HEAD de entrada: ff821d6f0eab04dacf471d4711e342da7686b410.
+- SHA de main: ffd989c39ed9d9c076223bcb24c42f3a41b931ce.
+- Comparación GitHub: **84 commits ahead, 0 behind**; merge base igual a main.
+- La PR mantiene 47 archivos en su diff agregado. El Markdown narrativo original no aparece en los archivos modificados.
+- El commit de continuidad ff821d6f0eab04dacf471d4711e342da7686b410 fue inspeccionado individualmente: **exactamente cinco archivos**, 116 adiciones y 0 eliminaciones:
+  1. docs/COMPLETION_AUDIT.md
+  2. docs/ROADMAP.md
+  3. docs/STATUS.md
+  4. lore/danmachi/WORK_QUEUE.md
+  5. este expediente DMR-063.
+- No hay commits posteriores al HEAD de entrada en la rama en el momento de la consulta.
+
+### B. CI del HEAD exacto de entrada
+
+Los tres workflows terminaron en completed/success, todos sobre ff821d6f0eab04dacf471d4711e342da7686b410, sin pasos fallidos:
+
+| Workflow | Workflow ID | Ejecución | Evento | Resultado registrado por GitHub (UTC) |
+|---|---:|---:|---|---|
+| Validate WordWaifu | 379206233 | #4263 · [47613784961](https://github.com/jonhararagi/wordwaifu/actions/runs/47613784961) | push | completed/success · 2026-12-06 05:36:41 |
+| Validate WordWaifu | 379206233 | #4264 · [47613788840](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788840) | pull_request | completed/success · 2026-12-06 05:36:47 |
+| DanMachi Lore and Retrieval Integrity | 381227019 | #2493 · [47613788817](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788817) | pull_request | completed/success · 2026-12-06 05:36:42 |
+
+Los dos jobs validate finalizaron con 28 pasos exitosos cada uno. El job Catalog, retrieval and browser smoke finalizó con 29 pasos exitosos e incluyó Test DMR-063 embedded JPEG and source integrity. Los tres runs fueron del intento 1. Los tiempos indicados son el campo updated_at del run ya completado.
+
+**CI del HEAD de entrada: PASS (3/3).** No se reutilizaron ejecuciones de SHAs anteriores.
+
+### C. Fuente narrativa y anexos
+
+- Archivo: lore/danmachi/volumes/main/Volumen [02] • DanMachi.md.
+- Blob verificado en la rama y en main: 9b884520a3b5aa30d25b8b2dfc8721d54b52464e.
+- Extensión: **8.862 líneas**. La ruta no forma parte del diff de la PR. No se modificó el texto ni se aplicaron correcciones ortográficas.
+- Encabezados comprobados: prólogo línea 13; Capítulos 01–05 en 75, 1395, 3471, 5577 y 6917; epílogo en 8797. Se conservan los rangos narrativos ya reconciliados: Cap. 01 75–1391; Cap. 02 1395–3470; Cap. 03 3471–5575; Cap. 04 5579–6913; Cap. 05 6919–8795; epílogo 8797–8862, narración 8801–8839.
+- Los tres recursos JPEG/Base64 del epílogo se decodificaron y validaron en sus líneas originales:
+  - Línea 8841: JPEG válido, 800×1200, 369.273 bytes decodificados.
+  - Línea 8843: JPEG válido, 800×1200, 162.064 bytes decodificados.
+  - Línea 8845: JPEG válido, 976×1268, 233.058 bytes decodificados.
+  Los tres conservan marcadores JPEG SOI/EOI y dimensiones identificables. La inspección visual previa de los recursos permanece documentada en Parte 8; esto no afirma una inspección página por página de los 246 folios del PDF.
+
+### D. Catálogo, cronología y referencias
+
+Las estructuras se recalcularon desde ff821d6f0eab04dacf471d4711e342da7686b410:
+
+- Catálogo: **258 registros**, incluidos 87 character, 14 deity_character y 82 event.
+- IDs reservados: **28**; relaciones explícitas: **263**; documentos registrados: **109**.
+- Cronología: **65 eventos**, 65 IDs únicos; **3 ubicaciones** y **59 referencias de ubicación**.
+- IDs duplicados en registros de catálogo, IDs reservados o eventos cronológicos: **0**. No hay colisiones entre IDs de registros y reservas.
+- Los 65 eventos de cronología tienen registro correspondiente en el catálogo. Los 263 extremos from/to de relaciones apuntan a registros existentes. Las rutas de los registros, documentos y fichas de eventos comprobadas existen en el árbol Git; las 59 referencias apuntan a ubicaciones registradas.
+- EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001: una aparición en catálogo y una en cronología. Conserva ambas procedencias independientes, DMR-060 y DMR-063.
+- La ficha del Protector de Jade mantiene el epílogo como referencia contextual no concluyente. La mención al «conejo blanco» no se convirtió en identificación, encuentro ni conclusión que el texto no confirme.
+
+### E. Auditoría lingüística
+
+LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE
+
+Continúa faltando el texto japonés narrativo autorizado y verificable de las líneas españolas 8801–8839, con edición y localizador. Se conserva la revisión superficial del español y sus observaciones ortográficas/estilísticas, sin aplicar correcciones al Markdown original. No se valida la traducción ni se inventan equivalencias japonesas. El Volumen 2 sigue **PARTIAL / IN_PROGRESS**, no COMPLETED.
+
+### F. Dictamen e integración
+
+Sobre el HEAD de entrada ff821d6f0eab04dacf471d4711e342da7686b410: auditoría remota, CI, preservación de fuente e integridad estructural **PASS**; técnicamente **READY FOR MERGE**. La integración continúa requiriendo autorización expresa del propietario del proyecto.
+
+Esta Parte 13 actualiza este expediente y los cuatro documentos de continuidad existentes en un único commit documental. Ese commit genera un HEAD posterior al auditado arriba y debe recibir sus propias ejecuciones de CI antes de considerarse verificado. No se ejecuta merge, cierre de PR, eliminación de rama ni auto-merge.

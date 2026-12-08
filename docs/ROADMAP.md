@@ -406,3 +406,13 @@ Al cerrar cada tarea, sobrescribir `docs/DONE.md` con el punto de continuidad vi
 - **Lengua:** subauditoría ortográfica superficial del español documentada, sin cambios en el original. Cotejo lingüístico japonés-español sigue BLOCKED_SOURCE_UNAVAILABLE por falta de fuente narrativa japonesa verificable.
 - **CI del HEAD de entrada:** Validate push #4261 47349309360, Validate pull_request #4262 47349320798, DanMachi Lore #2492 47349320823: 3/3 completed/success. Los checks del nuevo commit documental deben verificarse por separado.
 - **Dictamen:** trazabilidad/rangos PASS; revisión ortográfica de superficie PASS como identificación de hallazgos; cotejo japonés-español BLOCKED; Volumen 2 PARTIAL / IN_PROGRESS. No se ejecutó el merge: requiere autorización expresa.
+
+## DMR-063 · Parte 13 · Hito de auditoría (2026-12-08)
+
+**Hito completado sobre el HEAD de entrada** ff821d6f0eab04dacf471d4711e342da7686b410: PR #236 abierta, técnicamente integrable (mergeable=true, mergeable_state=clean), 84 commits ahead y 0 behind respecto de main ffd989c39ed9d9c076223bcb24c42f3a41b931ce.
+
+**Validación:** Validate WordWaifu push #4263 [run 47613784961](https://github.com/jonhararagi/wordwaifu/actions/runs/47613784961), Validate WordWaifu pull_request #4264 [run 47613788840](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788840) y DanMachi Lore #2493 [run 47613788817](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788817): **3/3 PASS** en el mismo SHA.
+
+**Integridad:** fuente narrativa original intacta (blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas); tres JPEG del epílogo válidos; catálogo, cronología, relaciones, rutas y referencias sin regresiones nuevas detectadas. Conteos: 258 registros, 65 eventos cronológicos, 28 reservas, 263 relaciones, 109 documentos, 3 ubicaciones y 59 referencias.
+
+**Puerta pendiente:** LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE. Se necesita el pasaje japonés autorizado de 8801–8839, con edición y localizador. Mantener Volumen 2 en **PARTIAL / IN_PROGRESS**; no marcar COMPLETED. La PR queda **READY FOR MERGE / AUTHORIZATION REQUIRED**. Este hito no autoriza ni ejecuta el merge. Los checks del nuevo commit documental de Parte 13 deben verificarse sobre su propio SHA.
