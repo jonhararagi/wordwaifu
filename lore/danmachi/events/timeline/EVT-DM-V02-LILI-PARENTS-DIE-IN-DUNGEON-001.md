@@ -8,8 +8,10 @@ time_anchor: relative_sequence
 source_verification: user_supplied_private_translation_not_crosschecked
 source_refs:
   - DMR-060-SRC-001
+  - DMR-063-SRC-001
 source_locators:
   - PDF p. 216
+  - Markdown lines 7809–7817
 spoiler_level: major
 ---
 
@@ -44,3 +46,10 @@ La narración recuerda que los padres Hobbit de Lili pertenecían a Soma Familia
 - No asignar un piso, nivel, fecha, monstruo específico ni duración de la expedición.
 - El pasaje no demuestra que Soma ordenara personalmente la expedición o conociera el destino de los padres.
 - No asignar fecha de calendario ni añadir un piso, coste o participante que el pasaje no identifique.
+
+
+## CONT-MAIN-LN · DMR-063 · ampliación desde el recuerdo de Lili
+
+El Capítulo 05 vuelve a narrar el pasado de Lili: nació de una pareja Hobbit que pertenecía a Soma Familia y se esperaba que ella ingresara en la misma Familia. Sus padres no la cuidaban adecuadamente y la presionaban para conseguir dinero. Murieron por un ataque de monstruos durante una expedición al Dungeon cuyo objetivo era conseguir recursos para el vino Soma. La fuente no identifica piso, monstruo ni fecha. Lili añade que después quedó aislada dentro de la Familia.
+
+**Límite de procedencia:** DMR-063-SRC-001 acredita únicamente lo expresado en el Markdown y en la traducción española privada consultada; no se ha cotejado con el japonés. DMR-060 permanece como procedencia independiente y no se usa para completar vacíos de esta extracción.

@@ -1,3 +1,81 @@
+## DMR-063 · Parte 10 · Auditoría final de integración — 2026-12-04
+
+**PR #236:** abierta, no fusionada, `draft=false`, `mergeable=true`. Rama `work/dmr-063-volume2-markdown-part4-2026-11-22`. HEAD de implementación auditado antes de este addendum: `79da540764833309b0528936ab1e6f99c8bfc83f`. `main`: `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
+
+- **Comparación GitHub:** 82 commits adelante, 0 detrás; merge base idéntico a `main`. Diff de 47 archivos, 2.568 adiciones y 84 eliminaciones. Todos los nombres modificados pertenecen al corpus DanMachi, documentos de continuidad, fichas y catálogo/cronología, pruebas y workflow de integridad. El Markdown fuente original no figura entre los archivos modificados.
+- **CI exacto sobre `79da540764833309b0528936ab1e6f99c8bfc83f`:** Validate WordWaifu push #4259 ([run 47281985650](https://github.com/jonhararagi/wordwaifu/actions/runs/47281985650)) — `completed/success`; Validate WordWaifu pull_request #4260 ([run 47281994276](https://github.com/jonhararagi/wordwaifu/actions/runs/47281994276)) — `completed/success`; DanMachi Lore and Retrieval Integrity #2491 ([run 47281994159](https://github.com/jonhararagi/wordwaifu/actions/runs/47281994159)) — `completed/success`.
+- **Jobs/pasos:** los dos runs Validate tienen un job `validate`, 28 pasos cada uno, todos `completed/success`; DanMachi Lore tiene un job `Catalog, retrieval and browser smoke`, 29 pasos, todos `completed/success`, incluido `Test DMR-063 embedded JPEG and source integrity`. No se repitieron ejecuciones. La lista de combined status checks vino vacía y no se interpretó como PASS ni como fallo. La consulta de ejecuciones por SHA no mostró otra ejecución posterior que sustituyera estos tres resultados.
+- **Métricas recalculadas directamente desde `catalog.json` y `eras-and-events.json`:** catálogo 258 registros: 87 `character`, 14 `deity_character` (categoría separada) y 82 `event`; cronología 65 eventos y 65 IDs únicos; 263 relaciones explícitas; 28 IDs reservados únicos; 109 documentos; 3 ubicaciones y 59 referencias de ubicación. Duplicados de IDs: 0 en registros del catálogo, reservas y cronología.
+- **Protector de Jade:** `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` aparece una vez en catálogo y una vez en cronología. Se mantienen DMR-060 y DMR-063 como procedencias separadas. La ficha `OBJ-DM-BELL-JADE-WRIST-GUARD-001` conserva el localizador 8801–8839 como referencia contextual no concluyente; no se afirma una identidad no confirmada.
+- **Fuente original:** `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md` conserva el blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, verificado idéntico en la rama y en `main`; 8.862 líneas. No fue modificado y no forma parte del diff.
+- **Visual:** PASS para las tres imágenes JPEG/Base64 de las líneas 8841, 8843 y 8845; el test automatizado valida blob fuente, Base64 canónico, marcadores JPEG, dimensiones y reconstrucción/lectura. Esto no equivale a inspeccionar visualmente página por página los 246 folios del PDF.
+- **Lingüística:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. Falta el texto japonés narrativo autorizado, una edición identificable y un localizador verificable para cotejar las líneas 8801–8839. No se infieren equivalencias ni se reconstruye el original.
+- **Reviews:** 0 reviews, 0 hilos de revisión y 0 comentarios generales; no hay observaciones bloqueantes registradas ni aprobaciones formales que declarar. La ausencia de comentarios no se presenta como aprobación.
+- **Estado de contenido:** extracción del Markdown del Volumen 2 completada dentro del alcance DMR-063; el Volumen 2 permanece `PARTIAL / IN_PROGRESS` hasta resolver el cotejo japonés. La auditoría lingüística bloqueada no es un fallo de CI.
+- **Protección de integración:** `main` conserva su SHA; no se fusionó ni cerró la PR, no se habilitó auto-merge ni se eliminaron ramas. El merge queda sujeto a autorización expresa del propietario del proyecto.
+
+Este snapshot documenta el HEAD de implementación auditado (`79da540…`). El commit que incorpora estos addenda es documental y se valida por separado sobre su propio SHA.
+
+## Registro histórico · Auditoría final de integración · DMR-063 Parte 9 · 2026-12-04
+
+**Estado remoto comprobado:** PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236) abierta, sin fusionar; rama `work/dmr-063-volume2-markdown-part4-2026-11-22`; HEAD auditado `319f78bb9a150867c96afeda5770954f24d0e60e`; base `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Comparación GitHub: 77 commits adelante, 0 detrás; `mergeable=true` en la consulta de PR.
+
+- **Cobertura:** Partes 1–8 preservadas. No se repitió extracción narrativa ni se modificó el Markdown fuente.
+- **Fuente:** `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md`, blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`; el árbol Git de la rama conserva ese blob. El archivo fuente permanece intacto.
+- **Métricas recalculadas en el HEAD auditado:** 258 registros de catálogo; 87 registros de tipo `character` y 14 de tipo `deity_character` (categoría separada); 82 registros de tipo `event`; 65 eventos cronológicos con 65 IDs únicos; 263 relaciones explícitas; 28 IDs reservados únicos; 109 documentos; 3 ubicaciones y 59 referencias de ubicación. No hay IDs duplicados dentro de los registros del catálogo, dentro de las reservas ni dentro de la cronología. El evento `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` aparece una vez en catálogo y una vez en cronología.
+- **Procedencia:** se conservan DMR-060 y DMR-063 como fuentes independientes del evento del Protector de Jade. La ficha `OBJ-DM-BELL-JADE-WRIST-GUARD-001` mantiene la mención del epílogo como referencia contextual no concluyente; no se afirma identidad por inferencia.
+- **CI sobre HEAD `319f78bb9a150867c96afeda5770954f24d0e60e`:** DanMachi Lore and Retrieval Integrity #2488 [PASS](https://github.com/jonhararagi/wordwaifu/actions/runs/46588272045); Validate WordWaifu PR #4252 [PASS](https://github.com/jonhararagi/wordwaifu/actions/runs/46588272207); Validate WordWaifu Push #4251 [PASS](https://github.com/jonhararagi/wordwaifu/actions/runs/46588263118). Los tres jobs terminaron en success. El workflow de lore ejecutó con éxito el test dedicado de integridad JPEG/Base64.
+- **Lingüística:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. No se encontró en el árbol Git ni en el registro de fuentes el texto japonés autorizado/verificable correspondiente al epílogo. Falta el pasaje original japonés de las líneas traducidas 8801–8839, con edición y localizador. La cubierta japonesa de la línea 8845 no es el texto narrativo. No se inventó fuente ni se afirmó equivalencia.
+- **Visual:** PASS para las tres imágenes JPEG incrustadas en las líneas 8841, 8843 y 8845. Se conserva el límite: no se inspeccionaron página por página los 246 folios del PDF; no declarar auditoría visual integral del PDF.
+- **Alcance del diff:** cambios de continuidad y lore DanMachi, fichas relacionadas, catálogo/cronología, documentación DMR-063 y test dedicado/workflow. Sin cambios ajenos al alcance identificados en la comparación de la PR.
+- **Integración:** no se modificó `main`; no se fusionó ni cerró la PR. La validación descrita corresponde al HEAD anterior a este addendum; cualquier commit documental posterior requiere sus propios checks.
+
+**Dictamen de esta revisión:** integridad documental y CI PASS en el HEAD indicado; auditoría lingüística BLOCKED por fuente ausente. El volumen 2 conserva estado `PARTIAL / IN_PROGRESS` hasta el cotejo japonés. No fusionar sin autorización expresa.
+
+
+## Addendum de continuidad DMR-063 — 2026-11-28 · Parte 6
+
+Base de trabajo: `main` `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`. Rama: `work/dmr-063-volume2-markdown-part4-2026-11-22`. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
+
+- DMR-063 cubre ahora Partes 1–6. El Capítulo 05 «Reinicio» queda extraído desde la primera línea narrativa 6919 hasta 8795. El próximo punto narrativo es la línea **8797**, inicio del epílogo.
+- Se amplían los nueve eventos ya existentes, sin duplicar IDs: muerte de los padres de Lili; emboscada de Ogros del piso 10; abandono de Bell; revelación Hobbit; conversación Eina/Hestia; captura por Gedo; traición de Kanu/Soma Familia; rescate/reconciliación; reencuentro y nuevo acuerdo.
+- Se agrega el evento `EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001`. Se crean las fichas `CHAR-GEDO` y `CHAR-KANU`, limitadas a lo expresado por la fuente.
+- La procedencia `DMR-063-SRC-001` se añade a los registros ampliados; DMR-060 conserva sus localizadores PDF y no se usa para completar el Markdown. Continuidad `CONT-MAIN-LN`.
+- Métricas calculadas desde catálogo y cronología: 258 registros activos (87 personajes, 82 fichas de eventos), 65 eventos de timeline, 28 IDs reservados, 263 relaciones explícitas y 59 referencias de lugar. Roster 63 y expedientes UI 93 continúan sin cambios.
+- El Markdown original (blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`) permanece intacto. No se inspeccionaron imágenes/Base64 ni se cotejó la traducción española con japonés.
+- El commit funcional inicial `4509d9b7d4fa7079947c419e1b2f716285baa2e1` mostró dos desajustes de verificación: los tests aún esperaban 64 eventos y el bloque generado de métricas no estaba sincronizado. Se corrigen en este cambio; los nuevos workflows deberán verificarse por su SHA exacto.
+- El Volumen 2 permanece `PARTIAL / IN_PROGRESS`. No modificar `main`, no fusionar ni cerrar la PR sin autorización.
+
+---
+
+## Addendum de continuidad DMR-063 — 2026-11-24 · Parte 5
+
+Base de trabajo: main ffd989c39ed9d9c076223bcb24c42f3a41b931ce. Rama: work/dmr-063-volume2-markdown-part4-2026-11-22. PR: [#236](https://github.com/jonhararagi/wordwaifu/pull/236), abierta y sin fusionar.
+
+- DMR-063 cubre Partes 1–5: prólogo/Capítulo 01 (13–1391), Capítulo 02 (1395–3470), Capítulo 03 (3471–5575) y Capítulo 04 (5579–6913).
+- Capítulo 05 comienza en 6917; primera línea narrativa pendiente 6919.
+- Eventos nuevos: EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001 y EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001.
+- Se amplían sin duplicar IDs los eventos existentes del Grimorio/Firebolt, la compra de la poción de Mind a Naaza y la confrontación de Bell con quienes increpan a Lili.
+- Se crea CHAR-NAAZA. Catálogo: 255 registros. Cronología: 64 eventos y 58 referencias de lugar.
+- La confirmación de Lv.6 de Ais se mantiene separada del rumor anterior. El relato de Loki sobre el vino conserva atribución.
+- Fuente exclusiva: blob Markdown 9b884520a3b5aa30d25b8b2dfc8721d54b52464e; CONT-MAIN-LN. No se modificó la fuente, no se inspeccionaron imágenes ni se cotejó la traducción con japonés.
+- CI de esta revisión: pendiente de comprobar sobre el nuevo SHA. El PASS de Partes 1–4 no se extrapola.
+- main no se modifica. No fusionar ni cerrar PR #236 sin autorización expresa.
+
+---
+
+## Reconciliación operativa crítica — 2026-11-22
+
+**Base de partida:** main en ffd989c39ed9d9c076223bcb24c42f3a41b931ce. **Rama:** work/dmr-063-volume2-markdown-part4-2026-11-22.
+
+- DMR-063 Parte 4 documenta la continuación y cierre del Capítulo 03, Markdown lines 3687–5575.
+- Capítulo 04 comienza en 5577; primera línea narrativa pendiente **5579**.
+- No repetir Partes 1–4 ni procesar de nuevo 3471–5575. Continuar únicamente desde 5579 del Markdown original.
+- El Volumen 2 sigue PARTIAL / IN_PROGRESS. Capítulo 04 y posteriores aún no están extraídos.
+- Se amplían adquisición/prueba de Firebolt sin duplicar IDs. Se añaden tres eventos: EVT-DM-V02-FREYA-OBSERVES-BELL-AND-LEAVES-BOOK-001, EVT-DM-V02-LILI-SAVES-BELL-WITH-MAGIC-SWORD-001 y EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001.
+- DMR-060 sigue separado. DMR-063 es Markdown-only y CONT-MAIN-LN; no usa PDF, imágenes ni otras continuidades para llenar huecos.
+- **Validación:** HEAD `887f4bda089dfa75ea6c1528b769ba62b19d35d0`; Validate WordWaifu #45099349265 PASS y DanMachi Lore and Retrieval Integrity #45099349289 PASS. PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236) está abierta y mergeable; main no se modificó. No fusionar ni cerrar sin autorización expresa.
+
 # Cola de trabajo para futuras tandas de lore
 
 Esta cola sigue la cobertura cronológica, desde las eras antiguas hasta el último volumen principal publicado que se pueda verificar. Las tareas se dividen para no mezclar épocas, fuentes o continuidades. Ningún número de volumen ni final se inventará para llenar huecos.
@@ -38,7 +116,7 @@ Conteos aproximados de palabras tras excluir las cargas base64 de imágenes y el
 | Volumen | Archivo fuente | Palabras aprox. | Imágenes incrustadas | Estado de análisis |
 |---|---|---:|---:|---|
 | 1 | `Volumen [01] • DanMachi.md` | 63.168 | 16 | DMR-061: P1 PDF↔DMR-061/DMR-062/destinos funcionales pp.9–156 reconciliada; P2/P3 pp.9–156 completas; tres pasadas pp.157–214 conservadas. DMR-062 MD↔PDF: cotejo físico/textual/visual de todos los folios narrativos pp.1–214 documentado en 13 tandas; IMAGE_MISSING pp.12, 15, 22, 37, 40, 70, 73 y 86; FORMATTING_LOSS y demás hallazgos aceptados detallados en DMR-062; TRANSLATION_AMBIGUITY p.18 sigue abierta. PDF físico: 215 folios (p.8 blanca; p.215 créditos). DMR-061, DMR-062 y V1 siguen PARTIAL / IN_PROGRESS. Siguiente: reconciliar los hallazgos globales pendientes sin repetir páginas ni modificar las fuentes originales. El checkpoint Markdown-only de V2 queda documentado por separado en DMR-063. |
-| 2 | `Volumen [02] • DanMachi.md` | 74.125 | 19 | DMR-060 conserva su extracción anterior separada. DMR-063 documenta el prólogo y Capítulo 01 (Markdown lines 13–1391), Capítulo 02 (1395–3470) y el primer bloque de Capítulo 03 (3471–3685): cuatro eventos nuevos de Capítulo 02, reconciliación de Bell, Lili, Ryuu, Seal, Hestia y Soma Familia, más el contexto de Ais/Udaeus y el rumor de nivel 6. `CONT-MAIN-LN`; fuente exclusiva Markdown. V2 permanece PARTIAL / IN_PROGRESS. **Siguiente línea narrativa: 3687**; no repetir Partes 1–3 ni usar DMR-060/PDF como fuente de esta línea de trabajo. |
+| 2 | `Volumen [02] • DanMachi.md` | 74.125 | 19 | DMR-060 conserva su extracción anterior separada. DMR-063 documenta prólogo y Capítulo 01 (13–1391), Capítulo 02 (1395–3470) y Capítulo 03 completo (3471–5575, Partes 3–4). Parte 4 desde 3687: Freya y el libro, rescate de Bell por Lili con Espada Mágica, reunión mensual de Soma, adquisición/prueba de Firebolt y encuentro de Ais/Riveria con Bell. CONT-MAIN-LN; fuente exclusiva Markdown, traducción sin cotejo japonés. V2 permanece PARTIAL / IN_PROGRESS. **Siguiente línea narrativa: 5579**, tras el encabezado del Capítulo 04 en 5577. No repetir Partes 1–4 ni usar DMR-060/PDF como fuente. |
 | 3 | `Volumen [03] • DanMachi.md` | 53.883 | 21 | Fuente cargada; análisis integral pendiente. |
 | 4 | `Volumen [04] • DanMachi.md` | 64.892 | 23 | Fuente cargada; análisis integral pendiente. |
 | 5 | `Volumen [05] • DanMachi.md` | 83.074 | 23 | Fuente cargada; análisis integral pendiente. |
@@ -2199,6 +2277,78 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - [x] Añadir procedencia DMR-063 a los dos eventos sin modificar DMR-060 ni atribuir a las líneas 3471–3681 un desenlace que no muestran.
 - [x] Crear fichas nuevas para Spartoi y Udaeus al comprobar que no existían IDs activos ni reservados equivalentes.
 - [x] Actualizar catálogo, cronología, índice de monstruos, índice de acontecimientos, perfil de Ais, expediente de Loki Familia y continuidad operativa.
-- [ ] Continuar después del separador, desde la línea 3687.
+- [x] Continuar después del separador, desde la línea 3687; completado en DMR-063 Parte 4 (líneas 3687–5575).
 - **Pendientes:** resultado del enfrentamiento en el alcance de este bloque; referente de los tres meses; matiz de «Rey Solitario del Dungeon»/«Jefe Nivel B»; variante «Bate»/«Bete»; identidad de los dos Ayudantes; título del capítulo separado en dos encabezados; traducción sin cotejo japonés.
 - **Límite:** fuente original y DMR-060 intactos; únicamente CONT-MAIN-LN. Volumen 2 permanece `PARTIAL / IN_PROGRESS`.
+
+
+## DMR-063 — Parte 7 · epílogo (2026-11-29)
+
+- [x] Recuperar el estado real de PR #236 y confirmar rama/HEAD/main antes de editar.
+- [x] Recuperar por Git blob la fuente original, comprobar que rama y `main` contienen el blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, y leer el intervalo 8797–8862.
+- [x] Procesar texto narrativo del epílogo (8801–8839) y reconciliar el evento existente `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`, conservando DMR-060 y DMR-063 como fuentes independientes.
+- [x] Mantener la secuencia posterior a `EVT-DM-V02-BELL-AND-LILI-REHIRE-001`; no crear encuentro dialogado, fecha absoluta ni relación permanente.
+- [x] Auditar la ficha existente `OBJ-DM-BELL-JADE-WRIST-GUARD-001`; añadir el localizador del epílogo 8801–8839 como referencia contextual no concluyente y preservar la distinción con la protección entregada por Eina, sin fusionar identidades por inferencia.
+- [x] Identificar tres recursos JPEG/Base64 al final del documento, en 8841, 8843 y 8845; su inspección visual quedó completada en Parte 8.
+- [x] Conservar las notas al pie 8849–8861 sin convertirlas en acontecimientos.
+- **Cierre narrativo:** no queda otro bloque narrativo pendiente en este Markdown. El original permanece intacto.
+- **Límite:** inspeccionar estos tres recursos no equivale a una auditoría visual página por página de los 246 folios del PDF privado.
+
+## DMR-063 — Parte 8 · Auditoría visual y lingüística (2026-11-29)
+
+- [x] Confirmar que PR #236 sigue abierta y sin fusionar, rama `work/dmr-063-volume2-markdown-part4-2026-11-22`, HEAD de entrada `6ab31c144555272128a19b13d09df7739a660ee0`; `main` en `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
+- [x] Recuperar el blob original `9b884520a3b5aa30d25b8b2dfc8721d54b52464e` y comprobar que el Markdown de la rama y `main` sigue idéntico.
+- [x] Decodificar y abrir las tres imágenes: línea 8841 (ficha Liliruca/Guantes de Ayudante), 8843 (Estado, Cinder Ella, Héroe Anónimo y Ballesta Pequeña) y 8845 (cubierta japonesa y créditos).
+- [x] Validar Base64 canónico, marcadores JPEG, tamaño y dimensiones. Añadir `tests/test_danmachi_dmr063_visual_assets.cjs` y conectarlo a DanMachi Lore CI.
+- [x] Reconciliar evento, fuentes, catálogo y cronología; no se añadieron eventos ni IDs.
+- [x] Buscar el original japonés en los árboles Git de la rama y `main`, el registro de fuentes y las búsquedas de código del repositorio.
+- [ ] Cotejo japonés-español: **BLOCKED**; falta el texto japonés verificable del epílogo con edición y localizador.
+- [x] Confirmar DanMachi Lore CI y Validate WordWaifu sobre el SHA de validación `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: CI PASS sobre `1fafee59c11d6c7721a1b2f8b9e9f03306db8306`: [DanMachi Lore #2480](https://github.com/jonhararagi/wordwaifu/actions/runs/46290740505), [Validate WordWaifu #4233 (push)](https://github.com/jonhararagi/wordwaifu/actions/runs/46290735690) y [Validate WordWaifu #4234 (pull_request)](https://github.com/jonhararagi/wordwaifu/actions/runs/46290740463).
+- **Resultado visual:** PASS para las tres imágenes incrustadas.
+- **Resultado lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`.
+- **Estado global:** DMR-063 / Volumen 2 continúan `PARTIAL / IN_PROGRESS`; no declarar documentalmente completo hasta obtener y cotejar la fuente japonesa.
+
+
+
+## DMR-063 · Parte 12 · Auditoría de continuidad (2026-12-06)
+
+- [x] Consultar el estado remoto de PR #236, rama, main, divergencia y mergeability antes de escribir.
+- [x] Confirmar PR abierta y no fusionada; HEAD de entrada 9aabaf657340a9e9b9741d1a3fc18702bf330b87, main ffd989c39ed9d9c076223bcb24c42f3a41b931ce; comparación 83 ahead / 0 behind.
+- [x] Comprobar que el Markdown original conserva el blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e en main y en la rama; 8.862 líneas y ruta ausente del diff de PR.
+- [x] Reconciliar los encabezados y rangos reales de prólogo, capítulos 01–05 y epílogo con el expediente DMR-063 existente. No repetir extracción ni crear capítulos/IDs paralelos.
+- [x] Confirmar referencias de anexos del epílogo: JPEG/Base64 8841, 8843, 8845; notas 8849–8861. La inspección visual de los tres recursos ya consta en Parte 8.
+- [x] Hacer revisión ortográfica/gramatical de superficie del español del epílogo y registrar hallazgos en el expediente sin modificar la fuente.
+- [x] Mantener separados los errores ortográficos observables, las observaciones estilísticas y las posibles ambigüedades semánticas.
+- [ ] Cotejo japonés-español del epílogo: BLOCKED_SOURCE_UNAVAILABLE hasta obtener texto japonés autorizado/verificable, edición y localizador.
+- [ ] Merge de PR #236: pendiente de autorización expresa; no ejecutar merge ni cierre antes de recibirla.
+- **CI del HEAD de entrada:** 3/3 workflows en completed/success sobre 9aabaf657340a9e9b9741d1a3fc18702bf330b87; la actualización documental de Parte 12 requiere validar su propio HEAD y no hereda estos resultados.
+- **Estado global:** DMR-063 / Volumen 2 PARTIAL / IN_PROGRESS.
+
+## DMR-063 · Parte 13 · Verificación de continuidad (2026-12-08)
+
+- [x] Consultar PR #236, rama de origen, base, HEAD, SHA de main, divergencia y mergeability en GitHub.
+- [x] Confirmar PR OPEN, draft=false, mergeable=true, mergeable_state=clean; HEAD de entrada ff821d6f0eab04dacf471d4711e342da7686b410; main ffd989c39ed9d9c076223bcb24c42f3a41b931ce; **84 ahead / 0 behind**.
+- [x] Verificar los tres workflows sobre el SHA exacto: Validate push #4263 [run 47613784961](https://github.com/jonhararagi/wordwaifu/actions/runs/47613784961), Validate pull_request #4264 [run 47613788840](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788840) y DanMachi Lore #2493 [run 47613788817](https://github.com/jonhararagi/wordwaifu/actions/runs/47613788817): **3/3 completed/success**.
+- [x] Verificar blob original 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas, idéntico en rama y main y ausente del diff.
+- [x] Validar JPEG/Base64 de líneas 8841, 8843 y 8845; conservar sus dimensiones y referencias.
+- [x] Recalcular catálogo, cronología, relaciones, IDs, rutas documentales y referencias de ubicación; no se detectan duplicados ni destinos inválidos.
+- [x] Confirmar una aparición de EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001 en catálogo y una en cronología, conservando procedencias DMR-060 y DMR-063.
+- [ ] Cotejo japonés-español: **BLOCKED_SOURCE_UNAVAILABLE**, pendiente del texto japonés autorizado/verificable de las líneas 8801–8839, con edición y localizador.
+- [ ] Merge de PR #236: pendiente de autorización expresa; no ejecutar merge, cierre ni eliminación de rama.
+- **CI del HEAD de entrada:** PASS (3/3). La actualización documental de Parte 13 crea un HEAD nuevo y requiere validar sus propios checks antes del dictamen final de ese HEAD.
+- **Estado global del Volumen 2:** PARTIAL / IN_PROGRESS.
+
+## DMR-063 · Parte 13 · Actualización final de auditoría y puerta de squash — 2026-12-08
+
+- [x] Reconsultar PR #236: OPEN, rama y base correctas, `mergeable=true`, `mergeable_state=clean`, Draft=false, 85 ahead / 0 behind.
+- [x] Verificar CI PASS (3/3) sobre HEAD `4f8793aef5ba244a14adce84e2aa903c43345f71`:
+- Validate WordWaifu (push) #4265: https://github.com/jonhararagi/wordwaifu/actions/runs/48018093618 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- Validate WordWaifu (pull_request) #4266: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102791 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- DanMachi Lore and Retrieval Integrity #2494: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102608 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71; incluye el paso "Test DMR-063 embedded JPEG and source integrity" en success.
+- [x] Confirmar fuente Markdown intacta: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, 8.862 líneas, mismo blob en main y rama, ausente del diff.
+- [x] Recalcular integridad: 258 registros (87 personajes, 14 deidades, 82 fichas de eventos), 28 IDs reservados, 263 relaciones, 109 documentos, 65 eventos únicos, 3 ubicaciones y 59 referencias; cero duplicados o referencias inválidas.
+- [x] Mantener `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; fuente japonesa autorizada 8801–8839 aún ausente.
+- [x] Registrar autorización expresa del usuario para squash merge.
+- [ ] Ejecutar squash merge únicamente después de que el nuevo HEAD creado por esta actualización documental obtenga CI PASS (3/3).
+
+El Volumen 2 continúa `PARTIAL / IN_PROGRESS`; no declarar `COMPLETED`.

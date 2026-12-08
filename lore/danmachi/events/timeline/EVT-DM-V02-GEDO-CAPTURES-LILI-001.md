@@ -8,8 +8,10 @@ time_anchor: relative_sequence
 source_verification: user_supplied_private_translation_not_crosschecked
 source_refs:
   - DMR-060-SRC-001
+  - DMR-063-SRC-001
 source_locators:
   - PDF pp. 221–224
+  - Markdown lines 7925–8123
 spoiler_level: major
 ---
 
@@ -44,3 +46,12 @@ Lili llega al séptimo piso después de huir del piso 10. Gedo, un aventurero al
 - Gedo es el nombre que aparece en este pasaje; no se le asignan afiliación, nivel ni historia adicional no descrita.
 - La captura no es todavía la traición de Kanu y los miembros de Soma; ese hecho tiene un evento separado.
 - No asignar fecha de calendario ni añadir un piso, coste o participante que el pasaje no identifique.
+
+
+## CONT-MAIN-LN · DMR-063 · huida, ballesta y emboscada de Gedo
+
+Tras abandonar a Bell, Lili atraviesa los pisos 9 y 8 rumbo al séptimo, utilizando rutas que había memorizado. En el piso 8 encuentra un Goblin que bloquea su salida; utiliza una pequeña ballesta de mano para alcanzarlo en el ojo derecho y continuar huyendo, porque considera antieconómico gastar una espada mágica o prolongar un combate.
+
+En una habitación del séptimo piso, Gedo prepara una emboscada con colaboradores que vigilan rutas clave. Gedo es el aventurero humano que había sido víctima de los robos de Lili y que ya había contactado a Bell. Lo hace tropezar, la golpea repetidamente, la acusa de robarle y le quita su equipo y objetos, incluida la espada mágica. La escena termina con la llegada de un grupo de Soma Familia que había intentado apropiarse de la riqueza de Lili. El texto no atribuye a Gedo afiliación familiar, nivel, apellido ni historia adicional.
+
+**Límite de procedencia:** DMR-063-SRC-001 acredita únicamente lo expresado en el Markdown y en la traducción española privada consultada; no se ha cotejado con el japonés. DMR-060 permanece como procedencia independiente y no se usa para completar vacíos de esta extracción.

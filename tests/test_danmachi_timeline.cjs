@@ -14,8 +14,8 @@ assert.equal(report.valid,true,report.errors.join("\n"));
 assert.equal(report.temporalModelVersion,1);
 assert.equal(report.legacyTemporalModel,false);
 assert.equal(report.eraCount,10);
-assert.equal(report.eventCount,59);
-assert.equal(report.temporalEventCount,59);
+assert.equal(report.eventCount,65);
+assert.equal(report.temporalEventCount,65);
 assert.equal(data.anchor.id,"T0-BELL-ARRIVAL");
 assert.equal(data.anchor.eventId,"EVT-DM-BELL-ARRIVAL-001");
 
@@ -41,6 +41,7 @@ const expectedKinds={
  "EVT-DM-V02-BELL-WITNESSES-LILI-HARASSMENT-001":"relative_order",
  "EVT-DM-V02-LILI-OBSERVES-BELL-FIREBOLT-001":"relative_offset",
  "EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001":"relative_order",
+ "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001":"relative_order",
  "EVT-DM-V02-LILI-ABANDONS-BELL-001":"relative_order",
  "EVT-DM-V02-LILI-PARENTS-DIE-IN-DUNGEON-001":"relative_order",
  "EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001":"relative_order",
@@ -78,7 +79,13 @@ const expectedKinds={
  "EVT-DM-V02-BELL-LILI-TRIAL-AND-FIRST-EXPEDITION-001":"relative_order",
  "EVT-DM-V02-RYUU-RETURNS-HESTIA-DAGGER-001":"relative_order",
  "EVT-DM-V02-BELL-CONFIRMS-LILI-TEAM-AND-SHARES-REWARDS-001":"relative_offset",
- "EVT-DM-V02-BELL-HESTIA-EVENING-OUTING-INTERRUPTED-001":"relative_order"
+ "EVT-DM-V02-BELL-HESTIA-EVENING-OUTING-INTERRUPTED-001":"relative_order",
+
+ "EVT-DM-V02-FREYA-OBSERVES-BELL-AND-LEAVES-BOOK-001":"relative_order",
+ "EVT-DM-V02-LILI-SAVES-BELL-WITH-MAGIC-SWORD-001":"relative_order",
+ "EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001":"relative_order",
+ "EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001":"relative_order",
+ "EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001":"relative_order",
 };
 const expectedLabels={
  "EVT-DM-V01-BELL-RECEIVES-FALNA-001":"Después del primer encuentro Bell–Hestia; intervalo exacto no cuantificado.",
@@ -139,10 +146,16 @@ const expectedLabels={
  "EVT-DM-V02-BELL-LILI-TRIAL-AND-FIRST-EXPEDITION-001":"Capítulo 02 · primera jornada de prueba en el séptimo piso; fecha absoluta desconocida.",
  "EVT-DM-V02-RYUU-RETURNS-HESTIA-DAGGER-001":"Durante el regreso de la primera jornada de prueba y antes de la jornada siguiente; fecha absoluta desconocida.",
  "EVT-DM-V02-BELL-CONFIRMS-LILI-TEAM-AND-SHARES-REWARDS-001":"El día siguiente a la primera jornada de prueba; fecha absoluta desconocida.",
- "EVT-DM-V02-BELL-HESTIA-EVENING-OUTING-INTERRUPTED-001":"Después de la segunda expedición de Bell y Lili; la comida acordada se fija para las 18:00, sin fecha de calendario."
+ "EVT-DM-V02-BELL-HESTIA-EVENING-OUTING-INTERRUPTED-001":"Después de la segunda expedición de Bell y Lili; la comida acordada se fija para las 18:00, sin fecha de calendario.",
+ "EVT-DM-V02-FREYA-OBSERVES-BELL-AND-LEAVES-BOOK-001":"Volumen 2 · Capítulo 03 · fecha absoluta desconocida.",
+ "EVT-DM-V02-LILI-SAVES-BELL-WITH-MAGIC-SWORD-001":"Volumen 2 · Capítulo 03 · fecha absoluta desconocida.",
+ "EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001":"Volumen 2 · Capítulo 03 · quinto piso; retorno desde piso 37 de alrededor de tres días.",
+ "EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001":"Volumen 2 · Capítulo 04 · investigación de Eina en Orario; fecha absoluta desconocida.",
+ "EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001":"Volumen 2 · Capítulo 04 · actualización del Estado en la sede de Loki Familia; fecha absoluta desconocida.",
+ "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001":"Volumen 2 · Capítulo 05 · mañana de la incursión al piso 10; fecha absoluta desconocida."
 };
 const events=new Map(data.events.map(e=>[e.id,e]));
-assert.deepEqual([...events.keys()].sort(),Object.keys(expectedKinds).sort(),"All 59 timeline event IDs must be retained exactly.");
+assert.deepEqual([...events.keys()].sort(),Object.keys(expectedKinds).sort(),"All 65 timeline event IDs must be retained exactly.");
 for(const [id,kind] of Object.entries(expectedKinds)){
  const event=events.get(id);
  assert.equal(event.temporal.kind,kind,id+" temporal variant");
@@ -190,6 +203,15 @@ assert.equal(weeklyRumor.temporal.amount,1);
 assert.equal(weeklyRumor.temporal.unit,"week");
 assert.equal(weeklyRumor.temporal.precision,"exact");
 assert.match(weeklyRumor.summary,/rumor/i,"The one-week follow-up must remain a rumor, not a confirmed Level 6.");
+const confirmedAis=events.get("EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001");
+assert.ok(confirmedAis,"Later Level 6 confirmation has its own event.");
+assert.notEqual(confirmedAis.id,weeklyRumor.id,"Confirmation must not overwrite the earlier rumor.");
+assert.match(confirmedAis.summary,/nivel 6/i);
+assert.equal(confirmedAis.temporal.referenceIds[0],"EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001");
+const einaSomaEvent=events.get("EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001");
+assert.equal(einaSomaEvent.temporal.referenceIds[0],"EVT-DM-V02-BELL-WITNESSES-LILI-HARASSMENT-001");
+assert.ok(einaSomaEvent.participants.some(p=>p.id==="CHAR-RIVERIA-LJOS-ALF"));
+
 const potionExhaustion=events.get("EVT-DM-V02-BELL-EXHAUSTS-RECOVERY-POTIONS-001");
 assert.equal(potionExhaustion.temporal.anchorId,"EVT-DM-V02-BELL-BUYS-MIND-POTION-NAZA-001");
 assert.equal(potionExhaustion.temporal.amount,3);
@@ -331,10 +353,10 @@ assert.equal(legacyReport.valid,true,"legacy v1 data must remain loadable throug
 assert.equal(legacyReport.legacyTemporalModel,true);
 assert.equal(timeline.temporalKindLabel(null),"Tiempo sin normalizar");
 assert.equal(report.locationCount,3);
-assert.equal(report.locationRefCount,52);
+assert.equal(report.locationRefCount,59);
 assert.equal(report.unknownEventCount,9,"Six existing unknown-location candidates plus three Hestia status updates without a catalogued home location remain spatially unknown.");
 assert.equal(report.provisionalEventCount,10);
-assert.equal(data.events.length,59,"All 59 indexed event IDs must remain.");
+assert.equal(data.events.length,65,"All 65 indexed event IDs must remain.");
 const banquet=events.get("EVT-DM-V01-GANESHA-GOD-BANQUET-001");
 const festivalPrep=events.get("EVT-DM-V01-BELL-OBSERVES-MONSTER-FESTIVAL-PREPARATIONS-001");
 assert.equal(festivalPrep.temporal.kind,"relative_offset");
@@ -421,3 +443,32 @@ assert.equal(timeline.validateLocationCatalog(data,{records:validCatalog.records
 assert.equal(timeline.validateLocationCatalog(data,validCatalog,new Set(["places/dungeon.md"])).valid,false,"A missing fiche route must be rejected.");
 process.stdout.write("PASS DanMachi timeline: temporal model, location reference validation, unknown/provisional states and catalog type/path/duplicate guards.\n");
 
+
+
+// DMR-063 Part 6 regression contract: Chapter 05, "Reinicio".
+const dmr063P6EventId = "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001";
+const dmr063P6Event = data.events.find(event => event.id === dmr063P6EventId);
+assert.ok(dmr063P6Event, "Chapter 05 must index Eina's request for Ais to protect Bell as a distinct event.");
+assert.equal(dmr063P6Event.temporal.kind, "relative_order");
+assert.equal(dmr063P6Event.temporal.relation, "before");
+assert.ok(dmr063P6Event.sources.some(source => source.label.includes("DMR-063") && source.url.includes("#L7171")), "The new event must cite the DMR-063 Markdown source at the exact Chapter 05 locator.");
+const dmr063P6Catalog = JSON.parse(fs.readFileSync(path.join(root, "lore", "danmachi", "catalog.json"), "utf8"));
+assert.equal(dmr063P6Catalog.records.filter(record => record.id === dmr063P6EventId).length, 1, "The Eina/Ais event must have exactly one catalog record.");
+for (const id of ["CHAR-GEDO", "CHAR-KANU"]) {
+  assert.equal(dmr063P6Catalog.records.filter(record => record.id === id).length, 1, id + " must have one stable character record.");
+}
+assert.equal(data.events.length, 65, "Chapter 05 adds one distinct timeline event without duplicating the nine existing records.");
+
+
+ 
+// DMR-063 Part 7 regression contract: Volume 2 epilogue.
+const dmr063P7EventId = "EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001";
+const dmr063P7Event = data.events.find(event => event.id === dmr063P7EventId);
+assert.ok(dmr063P7Event, "The epilogue must reuse the existing Jade Protector event.");
+assert.ok(dmr063P7Event.sources.some(source => source.label.includes("DMR-063") && source.url.includes("#L8801-L8839")), "The existing Jade Protector event must cite the exact DMR-063 epilogue locator.");
+assert.ok(dmr063P7Event.sources.some(source => source.label.includes("DMR-060")), "The independent historical DMR-060 source must be preserved.");
+assert.equal(dmr063P7Event.temporal.relation, "after");
+assert.equal(dmr063P7Event.temporal.referenceIds[0], "EVT-DM-V02-BELL-AND-LILI-REHIRE-001");
+assert.ok(dmr063P7Event.locationRefs.some(location => location.locationId === "LOC-DUNGEON" && location.spatialPrecision === "floor_context"));
+assert.equal(dmr063P6Catalog.records.filter(record => record.id === dmr063P7EventId).length, 1, "The Jade Protector event must have exactly one catalog record.");
+assert.equal(data.events.length, 65, "The epilogue enriches an existing event and must not increase the timeline event count.");

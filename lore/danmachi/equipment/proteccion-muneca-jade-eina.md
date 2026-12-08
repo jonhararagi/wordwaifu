@@ -8,7 +8,9 @@ continuity_scope: CONT-MAIN-LN
 source_refs:
   - DMR-063-SRC-001
 source_locators:
-  - Markdown lines 977–1045
+  - DMR-063-SRC-001 — Markdown lines 977–1045
+  - DMR-063-SRC-001 — Markdown lines 2864–2869
+  - DMR-063-SRC-001 — Markdown lines 8801–8839 (referencia contextual; identidad no confirmada)
 user_or_owner_ids:
   - DM-CHAR-BELL
 ---
@@ -25,6 +27,17 @@ Pieza de protección de color jade que Eina entrega a Bell después de que compr
 - **Cobertura descrita:** desde la muñeca hasta el codo; Bell la equipa en la muñeca izquierda.
 - **Color:** jade, según la descripción del Markdown.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 977–1045.
+
+## Epílogo · referencia contextual no concluyente · DMR-063
+
+En el epílogo, Ais encuentra entre la hierba una protección defensiva color jade, desgastada por los ataques de los monstruos, y la toma como pista para seguir buscando a Bell (Markdown lines 8819–8835; la secuencia ocupa lines 8801–8839).
+
+- El pasaje no da un nombre propio al objeto hallado.
+- Tampoco afirma expresamente que sea la protección que Eina entregó a Bell en lines 977–1045 ni identifica de forma explícita el objeto como propiedad de Bell.
+- Por eso este localizador se conserva como **referencia contextual no concluyente**, no como prueba autónoma de identidad entre ambos objetos.
+- El acontecimiento `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001` mantiene sus fuentes independientes DMR-060 y DMR-063. La identificación histórica del Protector de Jade no se atribuye exclusivamente a estas líneas del epílogo.
+- No se crea otro objeto, no se amplían sus capacidades y no se infieren propiedades nuevas a partir del desgaste descrito.
+
 
 ## Límites
 
