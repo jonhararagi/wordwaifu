@@ -2337,3 +2337,18 @@ Los checkpoints por rango que siguen son una bitácora histórica y deben leerse
 - [ ] Merge de PR #236: pendiente de autorización expresa; no ejecutar merge, cierre ni eliminación de rama.
 - **CI del HEAD de entrada:** PASS (3/3). La actualización documental de Parte 13 crea un HEAD nuevo y requiere validar sus propios checks antes del dictamen final de ese HEAD.
 - **Estado global del Volumen 2:** PARTIAL / IN_PROGRESS.
+
+## DMR-063 · Parte 13 · Actualización final de auditoría y puerta de squash — 2026-12-08
+
+- [x] Reconsultar PR #236: OPEN, rama y base correctas, `mergeable=true`, `mergeable_state=clean`, Draft=false, 85 ahead / 0 behind.
+- [x] Verificar CI PASS (3/3) sobre HEAD `4f8793aef5ba244a14adce84e2aa903c43345f71`:
+- Validate WordWaifu (push) #4265: https://github.com/jonhararagi/wordwaifu/actions/runs/48018093618 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- Validate WordWaifu (pull_request) #4266: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102791 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- DanMachi Lore and Retrieval Integrity #2494: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102608 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71; incluye el paso "Test DMR-063 embedded JPEG and source integrity" en success.
+- [x] Confirmar fuente Markdown intacta: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, 8.862 líneas, mismo blob en main y rama, ausente del diff.
+- [x] Recalcular integridad: 258 registros (87 personajes, 14 deidades, 82 fichas de eventos), 28 IDs reservados, 263 relaciones, 109 documentos, 65 eventos únicos, 3 ubicaciones y 59 referencias; cero duplicados o referencias inválidas.
+- [x] Mantener `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`; fuente japonesa autorizada 8801–8839 aún ausente.
+- [x] Registrar autorización expresa del usuario para squash merge.
+- [ ] Ejecutar squash merge únicamente después de que el nuevo HEAD creado por esta actualización documental obtenga CI PASS (3/3).
+
+El Volumen 2 continúa `PARTIAL / IN_PROGRESS`; no declarar `COMPLETED`.

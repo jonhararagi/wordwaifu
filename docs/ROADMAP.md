@@ -416,3 +416,23 @@ Al cerrar cada tarea, sobrescribir `docs/DONE.md` con el punto de continuidad vi
 **Integridad:** fuente narrativa original intacta (blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas); tres JPEG del epílogo válidos; catálogo, cronología, relaciones, rutas y referencias sin regresiones nuevas detectadas. Conteos: 258 registros, 65 eventos cronológicos, 28 reservas, 263 relaciones, 109 documentos, 3 ubicaciones y 59 referencias.
 
 **Puerta pendiente:** LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE. Se necesita el pasaje japonés autorizado de 8801–8839, con edición y localizador. Mantener Volumen 2 en **PARTIAL / IN_PROGRESS**; no marcar COMPLETED. La PR queda **READY FOR MERGE / AUTHORIZATION REQUIRED**. Este hito no autoriza ni ejecuta el merge. Los checks del nuevo commit documental de Parte 13 deben verificarse sobre su propio SHA.
+
+## DMR-063 · Parte 13 · Estado remoto final previo a squash — 2026-12-08
+
+### DMR-063 · Parte 13 · Actualización final de auditoría — 2026-12-08
+
+**HEAD remoto auditado:** 4f8793aef5ba244a14adce84e2aa903c43345f71. Rama `work/dmr-063-volume2-markdown-part4-2026-11-22`; base `main` en `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`; PR #236 OPEN, `draft=false`, `mergeable=true`, `mergeable_state=clean`, 85 commits ahead / 0 behind. El diff acumulado es de 47 archivos (2.831 adiciones y 85 eliminaciones).
+
+**CI del HEAD exacto:** PASS (3/3).
+- Validate WordWaifu (push) #4265: https://github.com/jonhararagi/wordwaifu/actions/runs/48018093618 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- Validate WordWaifu (pull_request) #4266: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102791 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- DanMachi Lore and Retrieval Integrity #2494: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102608 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71; incluye el paso "Test DMR-063 embedded JPEG and source integrity" en success.
+
+**Preservación de fuente:** Markdown original: blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas; el blob es idéntico en main y en la rama, y el archivo no aparece entre los 47 archivos del diff.
+
+
+**Integridad recalculada:** Catálogo: 258 registros (87 personajes, 14 deidades, 82 fichas de eventos); 28 IDs reservados; 263 relaciones; 109 documentos. Cronología: 65 eventos con 65 IDs únicos; 3 ubicaciones y 59 referencias. No se encontraron IDs duplicados, colisiones con IDs reservados, eventos ausentes del catálogo, extremos de relaciones inválidos, referencias de ubicación inválidas ni rutas documentales rotas. El evento EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001 aparece una vez en catálogo y una vez en cronología; se conservan las procedencias DMR-060 y DMR-063.
+
+**Límite lingüístico:** `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. Sigue faltando el texto narrativo japonés autorizado y verificable de las líneas españolas 8801–8839, con edición y localizador. No se valida la traducción ni se modifica el Markdown original. DMR-063 / Volumen 2 permanece `PARTIAL / IN_PROGRESS`, no `COMPLETED`.
+
+**Autorización:** el usuario concedió autorización expresa para ejecutar el **squash merge** de la PR #236. Este addendum genera un nuevo HEAD documental; sus workflows deben pasar sobre ese SHA exacto antes de ejecutar la integración. En el momento de escribir esta nota, el merge aún no se ha ejecutado.

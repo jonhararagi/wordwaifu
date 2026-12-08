@@ -1747,3 +1747,20 @@ Los workflows Validate WordWaifu (push) #4263 [47613784961](https://github.com/j
 El Markdown original conserva el blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas, idéntico en rama y main y ausente del diff. Los tres JPEG del epílogo se validaron y los conteos estructurales se mantuvieron: catálogo 258 (87 personajes, 14 deidades, 82 fichas de eventos), cronología 65, reservas 28, relaciones 263, documentos 109, ubicaciones 3 y referencias 59. No se detectaron IDs duplicados, destinos de relaciones inválidos ni rutas rotas en las estructuras auditadas. El evento del Protector de Jade aparece una vez en cada estructura y conserva DMR-060/DMR-063.
 
 LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE. Falta la fuente narrativa japonesa autorizada para 8801–8839, con edición y localizador. El Volumen 2 sigue **PARTIAL / IN_PROGRESS**. La integración es técnicamente READY FOR MERGE en el HEAD auditado, pero requiere autorización expresa. No se realizó merge ni cierre. El commit documental de esta Parte 13 tendrá un HEAD propio y debe pasar CI por separado.
+
+## DMR-063 · Parte 13 · Actualización final de estado — 2026-12-08
+
+PR #236: OPEN, rama `work/dmr-063-volume2-markdown-part4-2026-11-22`, base `main`, HEAD auditado `4f8793aef5ba244a14adce84e2aa903c43345f71`; mergeable=true, mergeable_state=clean, draft=false, 85 ahead / 0 behind respecto de main `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
+
+CI del HEAD auditado: **PASS (3/3)**.
+- Validate WordWaifu (push) #4265: https://github.com/jonhararagi/wordwaifu/actions/runs/48018093618 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- Validate WordWaifu (pull_request) #4266: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102791 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71.
+- DanMachi Lore and Retrieval Integrity #2494: https://github.com/jonhararagi/wordwaifu/actions/runs/48018102608 — completed/success, SHA 4f8793aef5ba244a14adce84e2aa903c43345f71; incluye el paso "Test DMR-063 embedded JPEG and source integrity" en success.
+
+Markdown original: blob 9b884520a3b5aa30d25b8b2dfc8721d54b52464e, 8.862 líneas; el blob es idéntico en main y en la rama, y el archivo no aparece entre los 47 archivos del diff.
+
+Catálogo: 258 registros (87 personajes, 14 deidades, 82 fichas de eventos); 28 IDs reservados; 263 relaciones; 109 documentos. Cronología: 65 eventos con 65 IDs únicos; 3 ubicaciones y 59 referencias. No se encontraron IDs duplicados, colisiones con IDs reservados, eventos ausentes del catálogo, extremos de relaciones inválidos, referencias de ubicación inválidas ni rutas documentales rotas. El evento EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001 aparece una vez en catálogo y una vez en cronología; se conservan las procedencias DMR-060 y DMR-063.
+
+`LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. Falta el texto japonés autorizado/verificable de 8801–8839, con edición y localizador. Volumen 2 sigue **PARTIAL / IN_PROGRESS**.
+
+**Autorización de integración:** recibida expresamente para squash merge. La actualización documental produce un nuevo HEAD que debe superar sus propios tres workflows antes de integrar. Merge todavía no ejecutado en este snapshot.
