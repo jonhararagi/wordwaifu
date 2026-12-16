@@ -1764,3 +1764,82 @@ Catálogo: 258 registros (87 personajes, 14 deidades, 82 fichas de eventos); 28 
 `LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`. Falta el texto japonés autorizado/verificable de 8801–8839, con edición y localizador. Volumen 2 sigue **PARTIAL / IN_PROGRESS**.
 
 **Autorización de integración:** recibida expresamente para squash merge. La actualización documental produce un nuevo HEAD que debe superar sus propios tres workflows antes de integrar. Merge todavía no ejecutado en este snapshot.
+
+---
+
+## DMR-063 · Parte 14 · Verificación posterior al squash — 2026-12-11
+
+### Estado remoto definitivo
+
+- PR [#236](https://github.com/jonhararagi/wordwaifu/pull/236): `CLOSED` y `MERGED`; `merged_at=2026-12-08T08:58:55Z`.
+- SHA del squash: `f9c650c0d66451a231bcd1aa6684516d5b9c6ce9`. El campo `merge_commit_sha` de la PR coincide con ese SHA. El commit tiene un único padre, `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`, y la rama `main` apunta exactamente al commit de squash; no se encontraron commits posteriores en `main` en esta auditoría.
+- La PR registraba 86 commits y 47 archivos. El commit integrado los concentra en un único commit de un padre, consistente con el método squash.
+- La rama original `work/dmr-063-volume2-markdown-part4-2026-11-22` sigue existiendo y conserva el HEAD `82c6e47db107a602dec3c27d3d2927a570550e99`, el mismo SHA que GitHub registraba como HEAD de la PR al fusionarla. No se eliminó ni se movió.
+- La comparación posterior `main` contra esa rama muestra 86 commits ahead / 1 behind y estado diverged. Es la divergencia esperable al conservar una rama de trabajo integrada mediante squash; no indica una segunda modificación del contenido integrado ni justifica reescribir la rama. Se conserva sin force-push.
+
+### CI posterior al merge
+
+Ambos runs fueron iniciados por evento `push` en `main`, sobre el SHA exacto del squash, intento 1:
+
+| Workflow | Run | SHA evaluado | Estado / conclusión | Finalización registrada (UTC) |
+|---|---:|---|---|---|
+| Validate WordWaifu | [#4269 · 48024741055](https://github.com/jonhararagi/wordwaifu/actions/runs/48024741055) | `f9c650c0d66451a231bcd1aa6684516d5b9c6ce9` | `completed / success` | 2026-12-08 09:00:08 |
+| DanMachi Lore and Retrieval Integrity | [#2496 · 48024741111](https://github.com/jonhararagi/wordwaifu/actions/runs/48024741111) | `f9c650c0d66451a231bcd1aa6684516d5b9c6ce9` | `completed / success` | 2026-12-08 09:00:34 |
+
+- Validate WordWaifu: job `validate`, 28 pasos; todos `completed / success`.
+- DanMachi Lore: job `Catalog, retrieval and browser smoke`, 29 pasos; todos `completed / success`. Incluye `Test DMR-063 embedded JPEG and source integrity` y `Validate catalog and links` en success.
+
+**POST_MERGE_CI: PASS 2/2.** No se repitieron workflows ya exitosos.
+
+### Integridad de la fuente original
+
+- `lore/danmachi/volumes/main/Volumen [02] • DanMachi.md`: blob `9b884520a3b5aa30d25b8b2dfc8721d54b52464e`, 8.862 líneas.
+- El blob de `main` coincide exactamente con el SHA original. La ruta no aparece entre los 47 archivos integrados por la PR #236. No se reconstruyó, copió ni editó el Markdown narrativo.
+- Los tres recursos JPEG/Base64 del epílogo permanecen cubiertos por el test dedicado de integridad, ejecutado con éxito en el run de DanMachi Lore.
+
+### Catálogo, cronología y referencias recalculados en main
+
+| Elemento | Resultado |
+|---|---:|
+| Registros del catálogo | 258 |
+| Personajes (`character`) | 87 |
+| Deidades (`deity_character`) | 14 |
+| Fichas de eventos (`event`) | 82 |
+| Eventos únicos en cronología | 65 |
+| IDs reservados | 28 |
+| Relaciones | 263 |
+| Documentos registrados | 109 |
+| Ubicaciones | 3 |
+| Referencias de ubicación | 59 |
+
+Comprobaciones estructurales sobre los JSON actuales y el árbol Git de `main`:
+
+- IDs duplicados en registros, IDs reservados, relaciones y eventos cronológicos: 0.
+- Colisiones entre IDs de registros e IDs reservados: 0.
+- Extremos `from` / `to` de relaciones sin registro destino: 0.
+- Eventos cronológicos sin registro de catálogo: 0.
+- Rutas ausentes de registros, documentos y fichas de evento: 0.
+- Referencias de ubicación que apuntan a una ubicación inexistente: 0.
+- `EVT-DM-V02-AIS-RECOVERS-JADE-PROTECTOR-001`: una entrada en catálogo y una en cronología. Mantiene las procedencias independientes DMR-060 y DMR-063; la referencia del epílogo sigue siendo contextual y no concluyente.
+
+### Límite lingüístico y estado global
+
+`LINGUISTIC_AUDIT: BLOCKED_SOURCE_UNAVAILABLE`
+
+Sigue faltando el texto narrativo japonés autorizado y verificable correspondiente a las líneas españolas 8801–8839, acompañado de edición identificable y localizador exacto. El registro de fuentes versionado mantiene DMR-063 como transcripción de una traducción española privada sin cotejo con japonés; el árbol Git no contiene el pasaje japonés. La cubierta japonesa incluida como imagen en la línea 8845 no sustituye el texto narrativo.
+
+No reconstruir japonés desde el español, no usar traducción inversa, wikis o transcripciones no autorizadas, ni declarar fidelidad lingüística sin evidencia primaria. El desbloqueo requiere obtener el pasaje japonés autorizado, documentar edición/volumen y páginas o localizador verificable, y recién entonces realizar cotejo línea por línea.
+
+### Dictamen Parte 14
+
+- Extracción documental DMR-063 Partes 1–8: **integrada en main**; fase de integración documental cerrada.
+- CI posterior al squash: **PASS 2/2** sobre el SHA de squash.
+- Integridad del Markdown original: **PASS**.
+- Catálogo y cronología: **PASS** con los conteos y controles anteriores.
+- Continuidad documental: este addendum actualiza y supersede los snapshots anteriores que describían la PR #236 como abierta o pendiente; esos textos quedan preservados como historial de sus fechas.
+- Auditoría lingüística: **BLOCKED_SOURCE_UNAVAILABLE**.
+- Volumen 2: **PARTIAL / IN_PROGRESS**, no `COMPLETED`.
+
+No reabrir ni repetir las Partes 1–8. La siguiente prioridad es desbloquear el cotejo lingüístico con la fuente japonesa autorizada. Cualquier modificación de esta actualización documental se valida en su propio HEAD; este addendum no cambia `main` ni altera el Markdown narrativo original.
+
+
