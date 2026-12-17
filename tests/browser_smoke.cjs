@@ -2419,6 +2419,8 @@ async function run() {
 
     await page.reload({ waitUntil: "networkidle" });
     await page.locator("#project-name").getByText("Mi nuevo universo").waitFor();
+    // A returning session opens the start center; resume the Atlas before checking its selected detail.
+    await page.locator('.nav-item[data-view="atlas"]').click();
     await page.locator("#details-panel h2").getByText("Ciudad Renombrada").waitFor();
     const markerAfterReload = await page.evaluate((id) => JSON.parse(localStorage.getItem("wordwaifu.project.v1")).locations.find((item) => item.id === id).marker, targetLocationId);
     assert.deepEqual(markerAfterReload, markerAfterDrag, "Moved marker coordinates should survive a reload.");
