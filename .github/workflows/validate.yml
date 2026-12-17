@@ -31,6 +31,8 @@ jobs:
           node --check src/app.js
           node --check src/demo-project.js
           node --check src/project-workspace.js
+          node --check src/narrative-index.js
+          node --check src/continuity-guard.js
           node --check src/start-center.js
           node --check src/volume-library.js
           node --check src/mythic-catalog.js
@@ -106,6 +108,10 @@ jobs:
         run: node tests/test_project_workspace.cjs
       - name: Test direct Markdown volume library
         run: node tests/test_volume_library.cjs
+      - name: Test five-volume narrative index and source locators
+        run: node tests/test_narrative_index.cjs
+      - name: Test source-backed Continuity Guard
+        run: node tests/test_continuity_guard.cjs
       - name: Test private Markdown preview allowlist
         run: python tests/test_volume_preview_allowlist.py
       - name: Check project structure

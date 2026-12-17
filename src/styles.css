@@ -748,3 +748,36 @@ select{background:#332d26;color:#e9dfd2}
 @media(max-width:1000px){.start-center-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.volume-library-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.start-center-hero{grid-template-columns:1fr}.volume-library-layout{grid-template-columns:1fr}.volume-library-results{order:2;max-height:220px}.volume-reader{order:1}}
 @media(max-width:560px){.start-center-workflow>header,.start-center-library,.volume-library-heading{align-items:flex-start;flex-direction:column}.start-center-steps{grid-template-columns:1fr 1fr}.start-center-step{min-height:125px;padding:9px}.volume-library-controls{grid-template-columns:1fr}.volume-reader-content{font-size:10px;min-height:300px}}
+
+
+/* Source-backed narrative index: readable on desktop and narrow/mobile screens. */
+.narrative-index-panel {
+  margin-top: 1.25rem; padding: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.28); border-radius: 14px;
+  background: rgba(15, 23, 42, 0.24);
+}
+.narrative-index-panel h3 { margin: 0.2rem 0 0.45rem; }
+.narrative-index-panel p { max-width: 78ch; }
+.narrative-index-form {
+  display: flex; align-items: end; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.9rem;
+}
+.narrative-index-form label { display: grid; gap: 0.35rem; flex: 1 1 16rem; }
+.narrative-index-form input {
+  width: 100%; min-height: 2.75rem; border: 1px solid rgba(148, 163, 184, 0.38);
+  border-radius: 9px; padding: 0.65rem 0.8rem; background: rgba(15, 23, 42, 0.48); color: inherit;
+}
+.narrative-index-status { margin: 0.8rem 0; font-size: 0.9rem; }
+.narrative-index-results { display: grid; gap: 0.5rem; }
+.narrative-index-result {
+  width: 100%; min-height: 2.75rem; padding: 0.65rem 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.28); border-radius: 9px;
+  background: transparent; color: inherit; text-align: left; cursor: pointer; overflow-wrap: anywhere;
+}
+.narrative-index-result:hover, .narrative-index-result:focus-visible {
+  border-color: rgba(148, 163, 184, 0.8); outline-offset: 2px;
+}
+@media (max-width: 720px) {
+  .narrative-index-panel { padding: 0.8rem; }
+  .narrative-index-form { display: grid; grid-template-columns: 1fr; }
+  .narrative-index-form button { width: 100%; min-height: 2.75rem; }
+}

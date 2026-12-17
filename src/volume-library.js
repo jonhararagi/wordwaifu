@@ -40,7 +40,8 @@ function mount(options){
  }
  function search(){if(!doc)return;const report=findMatches(doc,query.value,80);count.textContent=String(report.total);results.replaceChildren();if(!report.total){results.textContent="Sin coincidencias.";return;}report.matches.forEach(m=>{const b=document.createElement("button");b.type="button";b.className="volume-search-result";b.dataset.line=String(m.line);b.textContent="Línea "+m.line+" · "+m.text;results.appendChild(b);});}
  select.addEventListener("change",()=>load(select.value));heading.addEventListener("change",()=>{const h=doc&&doc.headings[Number(heading.value)];if(h)jump(h.line);});$('[data-role="search"]').addEventListener("click",search);query.addEventListener("keydown",e=>{if(e.key==="Enter")search();});prev.addEventListener("click",()=>{if(page>0){page--;draw();}});next.addEventListener("click",()=>{if(doc&&page<Math.ceil(doc.lineCount/PAGE)-1){page++;draw();}});root.addEventListener("click",e=>{const b=e.target.closest("button[data-line]");if(b&&root.contains(b))jump(Number(b.dataset.line));});
- mounted={activate:()=>load(select.value)};return mounted;
+ root.addEventListener("wordwaifu:open-source",async event=>{const detail=event.detail||{};if(!V.some(item=>item.id===detail.volumeId)||!Number.isInteger(detail.line)||detail.line<1)return;select.value=detail.volumeId;await load(detail.volumeId);if(doc&&volume&&volume.id===detail.volumeId&&detail.line<=doc.lineCount)jump(detail.line);});
+ mounted={activate:()=>load(select.value)};if(global.WordWaifuNarrativeIndex)global.WordWaifuNarrativeIndex.mount(root);return mounted;
 }
 function activate(){return mounted?mounted.activate():Promise.resolve();}
 const api={volumes:V,getVolumes,getRequestUrl,parseDocument,normalize,findMatches,getPage,mount,activate};global.WordWaifuVolumeLibrary=api;if(typeof module!=="undefined"&&module.exports)module.exports=api;
