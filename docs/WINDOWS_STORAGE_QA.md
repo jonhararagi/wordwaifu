@@ -32,3 +32,17 @@ Estado inicial: **NOT_RUN**. Esta guía no es evidencia de que las pruebas se ha
 ## Acta de ejecución
 
 Registrar fecha, navegador/versión, perfil desechable, caso, PASS/FAIL/BLOCKED, evidencia, SHA de la aplicación y observaciones. Hasta ejecutar los casos, todos permanecen **NOT_RUN**.
+
+
+## Preparación desde la aplicación
+
+Antes de ejecutar los casos manuales, abrí **Proyectos → Diagnóstico del navegador → Consultar uso y cuota**. El panel muestra uso, cuota estimada, espacio estimado restante y el estado de persistencia del origen. La cuota es una estimación del navegador y no prueba que se pueda escribir hasta agotarla.
+
+El botón **Solicitar almacenamiento persistente** ejecuta la petición del navegador solo después de una acción explícita. La concesión puede ser denegada y no sustituye las copias exportadas.
+
+### Evidencia automatizada que sí existe
+
+- Browser smoke crea y enumera snapshots y restaura un snapshot con rollback.
+- Prueba el aislamiento de proyectos y el movimiento/recuperación desde la papelera.
+- El fallo `QuotaExceededError` inyectado comprueba que la escritura fallida no se presenta como un guardado de IndexedDB y que queda una copia local legible.
+- La ejecución Chromium no sustituye el caso WIN-ST-06 real en Windows 11. Mantenerlo **NOT_RUN** hasta capturar una excepción real de cuota en un perfil desechable.

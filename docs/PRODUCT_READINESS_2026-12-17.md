@@ -79,3 +79,30 @@ No declarar WordWaifu terminado hasta cerrar almacenamiento manual, navegación 
 - `docs/DEPLOYMENT_READINESS.md`: separación operativa entre preview privado y futura producción.
 - Los PASS anteriores de PR #239 no se heredan: la CI debe ejecutarse sobre el nuevo HEAD y sus workflows deben terminar en success.
 - Los cinco Markdown originales no se modifican en esta etapa. El Volumen 2 mantiene su estado `PARTIAL / IN_PROGRESS`.
+
+
+## Addendum de integración de producto · etapa de cierre
+
+### Funcionalidades conectadas en la aplicación
+
+- **Cerebro documental compartido:** el panel `evidence-dock` aparece en el shell y se puede usar desde las vistas del proyecto; la selección actual puede preparar una búsqueda de contexto. Los resultados abren la biblioteca en el volumen y la línea exactos.
+- **Biblioteca primaria:** búsqueda literal en los cinco Markdown, con ruta y SHA del blob esperado, capítulo/sección y línea. Las coincidencias no se convierten automáticamente en datos de canon ni reemplazan por sí solas los expedientes históricos.
+- **Continuity Guard con interfaz:** nueva vista de navegación; formularios para orden de acontecimientos, conocimiento, presencia y relaciones. Las afirmaciones se guardan en `continuityAssertions` dentro del proyecto, se validan al importar y pueden eliminarse o volver a auditarse.
+- **Atlas modularizado parcialmente:** reglas temporales y resolución de ubicación extraídas a `src/atlas-model.js`; el renderizador visual sigue en `app.js`.
+- **Diagnóstico de almacenamiento:** el gestor local permite leer `navigator.storage.estimate()`, mostrar uso/cuota aproximados y estado de persistencia. Una acción independiente solicita persistencia al navegador.
+- **Tolerancia a cuota:** el smoke inyecta un `QuotaExceededError` en la escritura de IndexedDB y verifica que la app informa del respaldo local, sin decir que IndexedDB guardó el cambio. Es una prueba de resiliencia simulada, no agotamiento físico.
+
+### Estado de los seis objetivos
+
+| Objetivo | Estado | Alcance real |
+| --- | --- | --- |
+| Cerebro documental | PARTIAL | La búsqueda con citas está compartida por las vistas. La extracción semántica revisada de todas las fichas/eventos desde Markdown aún no está completada. |
+| Modularización | PARTIAL | Repository, workspace, Atlas temporal, personajes, historias y guard tienen módulos. Navegación, renderizadores y buena parte de la orquestación aún están en `app.js`. |
+| Continuity Guard | PARTIAL / USABLE | Pantalla conectada al proyecto, cuatro tipos de afirmación y auditoría determinista. Requiere cargar afirmaciones verificadas y no infiere conocimiento automáticamente desde el texto. |
+| Almacenamiento | AUTOMATED PARTIAL / WINDOWS NOT_RUN | Chromium cubre recuperación, snapshots, aislamiento de proyectos, papelera y restauración; también hay fault injection de cuota y visor de cuota estimada. Falta la cuota real y validación física en Windows 11. |
+| Experiencia de producto | AUTOMATED PARTIAL / MANUAL PENDING | Browser smoke comprueba vistas, flujo documental y ausencia de scroll horizontal en 360, 390 y 768 px. Teclado, lector de pantalla, contraste y pantallas físicas requieren revisión manual. |
+| Distribución | NOT_VERIFIED | Preview Codespaces privado y allowlist. No hay URL ni pipeline de producción aprobado. Publicar los cinco Markdown requiere revisión de derechos. |
+
+### CI del HEAD vigente
+
+Los PASS anteriores pertenecen a commits anteriores y no se heredan. La CI debe concluir en el SHA final de la rama. La prueba de cuota inyectada nunca debe etiquetarse como cuota real. El Volumen 2 conserva `PARTIAL / IN_PROGRESS` y no se edita.

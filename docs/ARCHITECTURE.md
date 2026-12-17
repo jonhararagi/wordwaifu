@@ -74,3 +74,20 @@ No intentar inferir todos los errores literarios en la primera versión.
 ### Límites del modelo documental
 
 Una coincidencia textual es evidencia localizable, no una afirmación de canon por sí sola. El índice no genera fichas ni modifica los proyectos o los Markdown. El Continuity Guard evalúa afirmaciones declaradas explícitamente por el proyecto o por quien lo llama; sin afirmaciones registradas informa `NOT_READY`, nunca `PASS`. No sintetiza escenas ausentes ni mezcla continuidades.
+
+
+## Módulos y fronteras añadidas · 2026-12-17
+
+- `src/project-repository.js`: adaptador IndexedDB para varios proyectos, respaldo local, snapshots, papelera y recuperación.
+- `src/project-workspace.js`: migración del grafo de relaciones heredado y valor por defecto para el registro de afirmaciones de continuidad.
+- `src/atlas-model.js`: modelo puro de tiempo narrativo, ubicación vigente de cada personaje, consulta de personajes por lugar y recuentos por región. La vista y los handlers del mapa todavía están orquestados por `app.js`.
+- `src/narrative-index.js`: búsqueda literal y secuencial limitada a los cinco Markdown principales; cada coincidencia lleva volumen, ruta, SHA esperado, capítulo, sección y línea.
+- `src/evidence-dock.js`: acceso compartido a evidencia documental desde las vistas del producto.
+- `src/continuity-guard.js` y `src/continuity-workbench.js`: motor determinista y pantalla para registrar afirmaciones con fuentes, guardarlas en el proyecto y auditar contradicciones.
+- `src/storage-health.js`: lectura de uso/cuota estimada y estado de almacenamiento persistente del origen; la solicitud de persistencia requiere acción explícita.
+
+Los módulos de personajes y narrativa continúan en `character-dossiers.js`, `character-archive.js`, `story-outline.js` y `story-forge.js`. La extracción es gradual: el shell, la navegación, renderizadores de Atlas y varios handlers todavía permanecen en `app.js`.
+
+## Contrato de procedencia
+
+El índice nuevo solo consulta los cinco archivos `lore/danmachi/volumes/main/Volumen [01-05] • DanMachi.md`. El match literal no es una afirmación canónica. Una afirmación `confirmed` exige al menos una referencia con path, blob SHA y líneas; hipótesis/planes se conservan separados. Los Markdown se mantienen de solo lectura.

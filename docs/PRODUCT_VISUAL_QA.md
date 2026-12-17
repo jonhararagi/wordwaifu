@@ -23,3 +23,10 @@ Estado inicial: **PENDIENTE**. El browser smoke automatizado no sustituye esta i
 - Revisar que los paneles no bloqueen contenido y que no haya scroll horizontal a 360–390 px.
 
 Registrar capturas con viewport y navegador visibles. Cada hallazgo debe indicar vista, tamaño, pasos, esperado, real y severidad. No declarar PASS sin evidencia.
+
+
+## Cobertura automatizada añadida
+
+El browser smoke recorre el panel documental y el Continuity Guard y mide desbordamiento horizontal del dock y de la vista de continuidad en 360 × 800, 390 × 844 y 768 × 1024. También verifica el lector en viewport móvil. Esas comprobaciones son regresiones automatizadas de layout, no aprobación visual manual.
+
+El estado manual continúa **PENDIENTE** hasta revisar 1280 × 720, 1366 × 768, tablet y móvil en un navegador real, incluidos teclado, zoom al 200 %, contraste, lector de pantalla y orden del foco.
