@@ -97,13 +97,35 @@ async function run() {
       localStorage.setItem("wordwaifu.project.v1", JSON.stringify(fixture));
     }, legacyRecoveryFixture);
     const legacyRecoveryPage = await legacyRecoveryContext.newPage();
+    legacyRecoveryPage.on("pageerror", (error) => pageErrors.push("legacy recovery pageerror: " + error.message));
+    legacyRecoveryPage.on("console", (message) => {
+      if (message.type() === "error") consoleErrors.push("legacy recovery console: " + message.text());
+    });
+    legacyRecoveryPage.on("requestfailed", (request) => pageErrors.push("legacy recovery request failed: " + request.url() + " · " + request.failure()?.errorText));
     await legacyRecoveryPage.goto("http://127.0.0.1:" + address.port + "/", { waitUntil: "networkidle" });
-    await legacyRecoveryPage.waitForFunction(() => {
-      const name = document.querySelector("#project-name")?.textContent || "";
-      const status = document.querySelector("#save-status")?.textContent || "";
-      return name === "Respaldo con relaciones heredadas" &&
-        (status.includes("Proyecto recuperado") || status.includes("Modo de recuperación"));
-    }, null, { timeout: 10000 });
+    try {
+      await legacyRecoveryPage.waitForFunction(() => {
+        const name = document.querySelector("#project-name")?.textContent || "";
+        const status = document.querySelector("#save-status")?.textContent || "";
+        return name === "Respaldo con relaciones heredadas" &&
+          (status.includes("Proyecto recuperado") || status.includes("Modo de recuperación"));
+      }, null, { timeout: 10000 });
+    } catch (error) {
+      const diagnostic = await legacyRecoveryPage.evaluate(() => ({
+        projectName: document.querySelector("#project-name")?.textContent || "",
+        saveStatus: document.querySelector("#save-status")?.textContent || "",
+        bodyText: document.body.innerText.slice(0, 1200),
+        backupPresent: Boolean(localStorage.getItem("wordwaifu.project.v1")),
+        hasWorkspace: Boolean(window.WordWaifuProjectWorkspace),
+        hasRepository: Boolean(window.WordWaifuProjectRepository),
+        hasSchema: Boolean(window.WordWaifuProjectSchema),
+        hasEvidenceDock: Boolean(window.WordWaifuEvidenceDock),
+        hasContinuityWorkbench: Boolean(window.WordWaifuContinuityWorkbench)
+      }));
+      throw new Error("Legacy recovery startup timed out. Diagnostic=" + JSON.stringify(diagnostic) +
+        " pageErrors=" + pageErrors.join(" | ") + " consoleErrors=" + consoleErrors.join(" | ") +
+        " original=" + error.message);
+    }
     const legacyRecoveryReport = await legacyRecoveryPage.evaluate(() => {
       const project = JSON.parse(localStorage.getItem("wordwaifu.project.v1"));
       return {
