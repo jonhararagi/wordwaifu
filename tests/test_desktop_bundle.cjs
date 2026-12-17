@@ -71,7 +71,7 @@ const guardedFetch = runtime.createGuardedFetch(input => {
   assert.equal(runtime.isExternalUrl("./lore/local.md", location, URL), false);
 
   const timeline = fs.readFileSync(path.join(root, "src/danmachi-timeline.js"), "utf8");
-  assert.ok(timeline.includes("!root.WORDWAIFU_DESKTOP_OFFLINE"));
+  assert.ok(timeline.includes("globalThis.WORDWAIFU_DESKTOP_OFFLINE"));
   const app = fs.readFileSync(path.join(root, "src/app.js"), "utf8");
   assert.ok(app.includes("openPrimarySourceSearch"));
   console.log("PASS desktop offline policy: Tauri-only activation, preview preserved, local resources allowed, external fetch rejected.");
