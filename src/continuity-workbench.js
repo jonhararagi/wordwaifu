@@ -120,7 +120,7 @@
       return control ? control.value.trim() : "";
     }
     function fillSelect(field, records, labelOf) {
-      $("[data-field=\"" + field + "\"]").forEach((control) => {
+      $$("[data-field=\"" + field + "\"]").forEach((control) => {
         const previous = control.value;
         control.replaceChildren();
         const placeholder = host.ownerDocument.createElement("option");
