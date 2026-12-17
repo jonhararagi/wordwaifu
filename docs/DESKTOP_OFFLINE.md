@@ -17,7 +17,7 @@ El servidor Python de preview queda reservado a desarrollo; no forma parte del a
 
 ## Persistencia
 
-Esta primera conversión conserva `ProjectRepository` con IndexedDB/localStorage en el perfil local persistente de WebView2. Proyectos, snapshots, papelera y preferencias quedan en la PC. **Todavía no se ha migrado a SQLite nativo**. No hay sincronización ni nube. Se recomienda exportar copias JSON antes de actualizar o reinstalar.
+Esta primera conversión conserva `ProjectRepository` con IndexedDB/localStorage en el perfil local persistente de WebView2. Proyectos, snapshots, papelera y preferencias quedan en la PC. **Todavía no se ha migrado a SQLite nativo**. El perfil de almacenamiento de Tauri es distinto del perfil del navegador/preview anterior: los proyectos existentes no aparecen automáticamente al instalar la versión de escritorio. Antes del primer inicio, exportá cada proyecto como JSON desde la versión anterior e importalo en WordWaifu Desktop. No hay sincronización ni nube. Exportá copias JSON antes de actualizar o reinstalar.
 
 ## Compilación en Windows 11 x64
 

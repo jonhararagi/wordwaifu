@@ -13,6 +13,7 @@ PORT = int(os.environ.get("PORT", "8000"))
 ALLOWED_FILES = {
     "/index.html": "index.html",
     "/src/styles.css": "src/styles.css",
+    "/src/offline-runtime.js": "src/offline-runtime.js",
     "/src/app.js": "src/app.js",
     "/src/project-workspace.js": "src/project-workspace.js",
     "/src/narrative-index.js": "src/narrative-index.js",
