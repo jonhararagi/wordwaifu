@@ -218,6 +218,16 @@ async function run() {
     assert.equal(await page.locator("#project-name").innerText(), "Las Crónicas de Asteria");
     assert.equal(await page.locator("#home-view").isVisible(), true);
     assert.match(await page.locator("#home-view").innerText(), /De la idea a la novela/);
+
+    // The app now opens on the start center after every reload; existing legacy smoke
+    // scenarios explicitly resume the Atlas before using Atlas-only controls or details.
+    const reopenAtlasAfterReload = async () => {
+      await page.waitForFunction(() => {
+        const shell = document.querySelector(".app-shell");
+        return Boolean(shell && !shell.inert);
+      }, null, { timeout: 10000 });
+      await page.locator('.nav-item[data-view="atlas"]').click();
+    };
     await page.locator('.nav-item[data-view="volumes"]').click();
     await page.waitForFunction(() => document.querySelector("#volume-library-status")?.dataset.state === "ready", { timeout: 20000 });
     await page.locator('[data-role="volume"]').selectOption("v02");
@@ -2418,6 +2428,7 @@ async function run() {
     process.stdout.write("PASS move: dragging a marker stores bounded SVG coordinates.\n");
 
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.locator("#project-name").getByText("Mi nuevo universo").waitFor();
     // A returning session opens the start center; resume the Atlas before checking its selected detail.
     await page.locator('.nav-item[data-view="atlas"]').click();
@@ -2607,6 +2618,7 @@ async function run() {
     process.stdout.write("PASS character edit: canonical fields update without changing the ID.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const residentAfterReload = await page.evaluate(() => JSON.parse(localStorage.getItem("wordwaifu.project.v1")).characters.find((item) => item.id === "wf-test-resident"));
     assert.equal(residentAfterReload.name, "Habitante Renombrado");
     assert.equal(residentAfterReload.id, residentIdBefore);
@@ -2673,6 +2685,7 @@ async function run() {
     process.stdout.write("PASS character delete: relations, location links and event references are cleaned selectively.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const deletedRoundTripDownloadPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const deletedRoundTripDownload = await deletedRoundTripDownloadPromise;
@@ -2742,6 +2755,7 @@ async function run() {
     process.stdout.write("PASS event edit/select: ID stays stable and location/participant references update selectively.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="timeline"]').click();
     await page.locator('[data-event="' + eventIdBeforeEdit + '"]').click();
     await page.locator("#selected-event-details h2").getByText("Acontecimiento Renombrado").waitFor();
@@ -2767,6 +2781,7 @@ async function run() {
     process.stdout.write("PASS event delete: confirmation removes only the event and its incoming location references.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const eventExportPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const eventExport = await eventExportPromise;
@@ -2844,6 +2859,7 @@ async function run() {
     process.stdout.write("PASS organization edit: stable ID and existing entity references update correctly.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="organizations"]').click();
     await page.locator('[data-organization="' + organizationIdBeforeEdit + '"]').click();
     await page.locator("#selected-organization-details h2").getByText("Orden del Archivo Vivo Renovada").waitFor();
@@ -2868,6 +2884,7 @@ async function run() {
     process.stdout.write("PASS organization delete: only the organization is deleted; linked records survive.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const orgExportPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const orgExport = await orgExportPromise;
@@ -2950,6 +2967,7 @@ async function run() {
     process.stdout.write("PASS relationship edit: stable ID and canonical fields update.\\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="relationships"]').click();
     await page.locator('[data-relationship="' + relationshipIdBeforeEdit + '"]').click();
     await page.locator("#selected-relationship-details h2").getByText("Alianza reconstruida").waitFor();
@@ -2973,6 +2991,7 @@ async function run() {
     process.stdout.write("PASS relationship delete: one edge removed; both character records survive.\\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const relationshipExportPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const relationshipExport = await relationshipExportPromise;
@@ -2994,6 +3013,7 @@ async function run() {
     const persistedBeforeBackupRemoval = await page.evaluate(() => JSON.parse(localStorage.getItem("wordwaifu.project.v1")));
     await page.evaluate(() => localStorage.removeItem("wordwaifu.project.v1"));
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => {
       const shell = document.querySelector(".app-shell");
       return Boolean(shell && !shell.inert);
@@ -3356,6 +3376,7 @@ async function run() {
     await page.waitForFunction(() => (document.querySelector("#mythic-generator-status")?.textContent || "").includes("Propuesta guardada"), null, { timeout: 10000 });
     await page.waitForFunction(() => (document.querySelector("#mythic-saved-proposals")?.innerText || "").includes("Propuesta de prueba guardable"), null, { timeout: 5000 });
     await page.reload();
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => Boolean(document.querySelector("#project-name")?.textContent), null, { timeout: 10000 });
     await page.locator('.nav-item[data-view="mythic-catalog"]').click();
     await page.waitForFunction(() => (document.querySelector("#mythic-saved-proposals")?.innerText || "").includes("Propuesta de prueba guardable"), null, { timeout: 10000 });
@@ -3379,6 +3400,7 @@ async function run() {
     await page.locator("[data-save-relation]").click();
     await page.waitForFunction(() => (document.querySelector("#mythic-catalog-content")?.innerText || "").includes("Macuahuitl"), null, { timeout: 10000 });
     await page.reload();
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => Boolean(document.querySelector("#project-name")?.textContent), null, { timeout: 10000 });
     await page.locator('.nav-item[data-view="mythic-catalog"]').click();
     // Navigation preserves catalog filters; reset them explicitly before asserting the full count.
@@ -3503,6 +3525,7 @@ async function run() {
     assert.ok(immediateEditEvidence.status?.includes("biblioteca local del navegador"),
       "The edit must report the primary IndexedDB backend, not silently fall back.");
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="art"]').click();
     await page.waitForFunction(() => document.querySelector("#art-assignment-count")?.textContent === "2", null, { timeout: 5000 });
     const persistedEditEvidence = await page.evaluate(async () => {
@@ -3554,6 +3577,7 @@ async function run() {
     }), "Deletion must persist a tombstone before relying on fallback cleanup.");
 
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="art"]').click();
     await page.waitForFunction(() => document.querySelector("#art-assignment-count")?.textContent === "1", null, { timeout: 5000 });
     assert.equal(await page.evaluate(async () => window.WordWaifuArtStudio.getAsset("background", "bg-orario-night")), null,
@@ -3628,6 +3652,7 @@ async function run() {
     await page.locator('#power-record-form button[type="submit"]').click();
     await page.waitForFunction(() => document.querySelector("#power-record-list")?.textContent.includes("Smoke power persistence"), null, { timeout: 10000 });
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => (document.querySelector("#save-status")?.textContent || "").length > 0, null, { timeout: 10000 });
     await page.locator('[data-view="powers"]').click();
     await page.waitForFunction(() => document.querySelector("#power-record-list")?.textContent.includes("Smoke power persistence"), null, { timeout: 10000 });
@@ -3662,6 +3687,7 @@ async function run() {
       return { expectedLocations: validation.project.locations.length };
     });
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.waitForFunction((expected) => document.querySelector("#stat-locations")?.textContent === String(expected),
       markerPerformanceFixture.expectedLocations, { timeout: 10000 });
     await page.evaluate(() => {
