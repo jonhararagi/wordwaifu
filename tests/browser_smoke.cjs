@@ -2572,6 +2572,7 @@ async function run() {
     process.stdout.write("PASS delete: confirmation, child reparenting and reference cleanup work.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator("#details-panel h2").getByText("Distrito de Prueba").waitFor();
     const finalDownloadPromise=page.waitForEvent("download");
     await page.locator("#export-button").click();
