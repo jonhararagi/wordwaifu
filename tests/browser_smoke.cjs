@@ -3813,7 +3813,7 @@ async function run() {
     await page.locator("#storage-health-check").click();
     await page.waitForFunction(() => {
       const status = document.querySelector("[data-storage-health-status]");
-      return status && status.dataset.state !== "idle";
+      return status && (status.dataset.state === "ready" || status.dataset.state === "unavailable");
     }, null, { timeout: 10000 });
     const storageDiagnostic = await page.locator("[data-storage-health-status]").innerText();
     assert.match(storageDiagnostic, /Uso:|API Storage Manager no está disponible|No se pudo consultar/);

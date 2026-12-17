@@ -67,7 +67,7 @@
     const persist = host.querySelector("[data-storage-persist-request]");
     let lastReport = null;
     async function refresh() {
-      check.disabled = true; status.textContent = "Consultando estimación del navegador…";
+      check.disabled = true; status.dataset.state = "loading"; status.textContent = "Consultando estimación del navegador…";
       try {
         lastReport = await inspectStorage();
         status.textContent = formatReport(lastReport);
@@ -77,7 +77,7 @@
     }
     check.addEventListener("click", () => { void refresh(); });
     persist.addEventListener("click", async () => {
-      persist.disabled = true; status.textContent = "Solicitando persistencia al navegador…";
+      persist.disabled = true; status.dataset.state = "loading"; status.textContent = "Solicitando persistencia al navegador…";
       const result = await requestPersistence();
       status.textContent = result.message;
       status.dataset.state = result.granted ? "ready" : "unavailable";
