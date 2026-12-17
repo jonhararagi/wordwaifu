@@ -856,3 +856,15 @@ select{background:#332d26;color:#e9dfd2}
   .continuity-source-search { display: grid; grid-template-columns: 1fr; }
   .continuity-editor-card,.continuity-review-card { padding: 11px; }
 }
+
+
+/* Browser-origin storage diagnostics. Estimates are informational, never a fill-disk test. */
+.storage-health-widget { margin: 12px 0; }
+.storage-health-card { display: grid; gap: 10px; padding: 13px; border: 1px solid var(--line); border-radius: 11px; background: var(--panel); }
+.storage-health-card strong { display: block; margin: 3px 0; font-size: 13px; }
+.storage-health-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.storage-health-status { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .storage-health-actions { display: grid; grid-template-columns: 1fr; }
+  .storage-health-actions button { width: 100%; min-height: 40px; }
+}

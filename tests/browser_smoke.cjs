@@ -3781,6 +3781,17 @@ async function run() {
     process.stdout.write("PASS map performance: " + markerPerformanceFixture.expectedLocations +
       " locations rendered with one existing-marker query per atlas render.\n");
 
+    // Read-only browser quota diagnostics are available inside the project manager.
+    await page.locator("#manage-projects-button").click();
+    await page.locator("#storage-health-check").click();
+    await page.waitForFunction(() => {
+      const status = document.querySelector("[data-storage-health-status]");
+      return status && status.dataset.state !== "idle";
+    }, null, { timeout: 10000 });
+    const storageDiagnostic = await page.locator("[data-storage-health-status]").innerText();
+    assert.match(storageDiagnostic, /Uso:|API Storage Manager no está disponible|No se pudo consultar/);
+    await page.locator("#project-close-button").click();
+
     // Fault-injection regression for storage exhaustion: the browser write path must
     // report the failed IndexedDB write and retain the verified local compatibility backup.
     await page.evaluate(() => {

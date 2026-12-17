@@ -648,6 +648,7 @@
     }
     $("#project-dialog").showModal();
     $("#project-list-status").textContent = "Leyendo el catálogo local…";
+    if (window.WordWaifuStorageHealthWidget) void window.WordWaifuStorageHealthWidget.refresh();
     try {
       await refreshProjectList();
       await refreshTrashList();
@@ -4297,6 +4298,7 @@
   if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.mount({ root: $("#home-view"), getProject: () => state, navigate, openProjects: openProjectManager, createProject: () => $("#new-project-button").click() });
   if (window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.mount({ root: $("#volume-library-view") });
   if (window.WordWaifuEvidenceDock) window.WordWaifuEvidenceDock.mount($("#evidence-dock"));
+  if (window.WordWaifuStorageHealth) window.WordWaifuStorageHealthWidget = window.WordWaifuStorageHealth.mount({ root: $("#storage-health-widget") });
   if (window.WordWaifuContinuityWorkbench) window.WordWaifuContinuityWorkbench.mount({
     root: $("#continuity-view"),
     getProject: () => state,
