@@ -460,6 +460,6 @@ function mount(){
   continuity.value="ALL";draw();
  }).catch(error=>{status.textContent="No se pudo cargar el mapa histórico: "+error.message+". La enciclopedia de personajes sigue disponible.";});
 }
-if(typeof document!=="undefined" && !root.WORDWAIFU_DESKTOP_OFFLINE){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();}
+if(typeof document!=="undefined" && !(typeof globalThis!=="undefined" && globalThis.WORDWAIFU_DESKTOP_OFFLINE)){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();}
 return{validateDataset:validateDataset,validateLocationCatalog:validateLocationCatalog,mount:mount,temporalKindLabel:temporalKindLabel,temporalDescription:temporalDescription};
 });
