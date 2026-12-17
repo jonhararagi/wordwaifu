@@ -106,3 +106,41 @@ No declarar WordWaifu terminado hasta cerrar almacenamiento manual, navegación 
 ### CI del HEAD vigente
 
 Los PASS anteriores pertenecen a commits anteriores y no se heredan. La CI debe concluir en el SHA final de la rama. La prueba de cuota inyectada nunca debe etiquetarse como cuota real. El Volumen 2 conserva `PARTIAL / IN_PROGRESS` y no se edita.
+
+
+## Dictamen de verificación integrada · HEAD `e254adfbd51ba9282fdcd072e7bc120bf7f65791`
+
+**CI automatizada: PASS 2/2** sobre el mismo SHA:
+- Validate WordWaifu #4431: https://github.com/jonhararagi/wordwaifu/actions/runs/50144928064
+- DanMachi Lore and Retrieval Integrity #2539: https://github.com/jonhararagi/wordwaifu/actions/runs/50144928011
+
+El browser smoke de Validate terminó en success e incluye:
+- recuperación del proyecto desde respaldo local;
+- búsqueda compartida de Bell Cranel en los cinco volúmenes y apertura de la cita en el lector;
+- creación y auditoría de una afirmación temporal con referencia documental;
+- comprobación de desbordamiento horizontal del dock y la vista de continuidad en 360×800, 390×844 y 768×1024;
+- consulta de Storage Manager;
+- fault injection de `QuotaExceededError`, que comprueba el fallback local sin declarar un guardado correcto en IndexedDB.
+
+Las pruebas independientes de índice documental, Git blob SHA, Continuity Guard, Continuity Workbench, Atlas temporal, migración de relaciones, esquema de importación, biblioteca y allowlist también terminaron en success.
+
+### Integridad de las fuentes
+
+El índice calcula el Git blob SHA del texto UTF-8 descargado usando el encabezado Git `blob <bytes>\0` y lo compara con el manifiesto antes de analizar o emitir citas. Si el SHA no coincide, produce `SOURCE_BLOB_SHA_MISMATCH`, no crea coincidencias ni citas de ese archivo. La prueba incluye archivos alterados y búsquedas parciales.
+
+Los cinco blobs del árbol Git siguen idénticos a los SHA originales. Ninguno de los cinco Markdown aparece en el diff de la PR. El Volumen 2 permanece `PARTIAL / IN_PROGRESS`; no se modifica su texto ni su dictamen lingüístico.
+
+### Estado final honesto de los seis objetivos
+
+| Objetivo | Estado | Cierre |
+| --- | --- | --- |
+| Cerebro documental | PARTIAL · núcleo integrado | Panel compartido en el shell, búsqueda literal de cinco fuentes, verificación SHA antes de citar y salto a línea. La conversión semántica/revisada de cada pasaje a fichas y acontecimientos de todos los módulos sigue pendiente; una coincidencia no se transforma automáticamente en canon. |
+| Modularización | PARTIAL | Persistencia, esquema, workspace, Atlas temporal, índice, evidencia, Continuity Guard/Workbench, personajes e historias tienen fronteras de módulo. Renderizadores, navegación y gran parte de la orquestación de `app.js` siguen allí; no se realizó una reescritura masiva que pudiera romper compatibilidad. |
+| Continuity Guard | USABLE · motor base | UI conectada, cuatro tipos de afirmaciones, referencias verificadas, persistencia en el proyecto y auditoría determinista. Solo detecta conflictos representados en afirmaciones explícitas; no extrae conocimiento automáticamente. |
+| Almacenamiento | AUTOMATED PASS · WINDOWS NOT_RUN | CI cubre IndexedDB, snapshots, restauración, papelera, recuperación, borrado y fallo de escritura inyectado. El inspector lee cuota estimada y persistencia. No se forzó cuota real ni se ejecutó en el Windows 11 físico del usuario. |
+| Experiencia de producto | AUTOMATED PASS · MANUAL PENDING | Browser smoke y medidas de scroll en móvil/tablet; la revisión visual manual, teclado, zoom, contraste y lector de pantalla en equipos reales permanece pendiente. |
+| Distribución | NOT_VERIFIED | Preview privado con allowlist. No se configuró producción pública: falta elegir hosting/dominio, aprobar contenido/derechos y definir rollback. No se habilitó publicación automática ni se fusionó la PR. |
+
+**Integración Git:** PR #239 continúa abierta, sin merge, base `main`, 37 commits por delante y 0 por detrás en el checkpoint verificado. `main` permanece en `441f09e18cb1458a503d3f3a668bc89d694cdfe5`.
+
+Las pruebas manuales y el despliegue no se consideran completos por tener CI verde. Ejecutar el protocolo `docs/WINDOWS_STORAGE_QA.md` y la inspección `docs/PRODUCT_VISUAL_QA.md` en los equipos objetivo antes de declarar el producto terminado.

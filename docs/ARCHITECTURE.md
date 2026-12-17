@@ -91,3 +91,18 @@ Los módulos de personajes y narrativa continúan en `character-dossiers.js`, `c
 ## Contrato de procedencia
 
 El índice nuevo solo consulta los cinco archivos `lore/danmachi/volumes/main/Volumen [01-05] • DanMachi.md`. El match literal no es una afirmación canónica. Una afirmación `confirmed` exige al menos una referencia con path, blob SHA y líneas; hipótesis/planes se conservan separados. Los Markdown se mantienen de solo lectura.
+
+
+## Integridad verificable del cerebro documental
+
+`src/narrative-index.js` no confía solo en el SHA esperado que acompaña al resultado: vuelve a calcular el SHA-1 Git blob del contenido recibido, incluyendo el encabezado `blob <bytes>\0`, y lo compara con el manifiesto de los cinco Markdown antes de indexar líneas. La discrepancia bloquea la cita (`SOURCE_BLOB_SHA_MISMATCH`). Así, el localizador volumen/capítulo/sección/línea está ligado a un contenido concreto, no solo a una ruta.
+
+La interfaz común `src/evidence-dock.js` conecta la consulta con el lector. El `ContinuityWorkbench` conserva los localizadores verificados junto con las afirmaciones del proyecto. El límite se mantiene explícito: el índice descubre coincidencias literales; la persona que edita el canon decide si el pasaje respalda una afirmación.
+
+## Último gate automático · 2026-12-17
+
+- Validate WordWaifu #4431: PASS.
+- DanMachi Lore and Retrieval Integrity #2539: PASS.
+- Ambos corresponden al mismo HEAD de la rama de PR #239, `e254adfbd51ba9282fdcd072e7bc120bf7f65791`.
+- El diff de la PR no contiene ninguno de los cinco Markdown de fuente y los cinco Git blob SHA se mantienen idénticos.
+- Cuota física, revisión visual/accesibilidad manual y despliegue público no forman parte de esos PASS y continúan como gates separados.
