@@ -51,6 +51,9 @@
     if (input.powers !== undefined && !Array.isArray(input.powers)) {
       errors.push("powers debe ser una lista.");
     }
+    if (input.continuityAssertions !== undefined && !Array.isArray(input.continuityAssertions)) {
+      errors.push("continuityAssertions debe ser una lista.");
+    }
     if (errors.length) return { valid: false, errors, project: null };
 
     const hasExplicitRelationships = Array.isArray(input.relationships);
@@ -66,6 +69,7 @@
       mythicProposals: Array.isArray(input.mythicProposals) ? input.mythicProposals.map((item) => isRecord(item) ? { ...item } : item) : [],
       mythicRelations: Array.isArray(input.mythicRelations) ? input.mythicRelations.map((item) => isRecord(item) ? { ...item } : item) : [],
       powers: Array.isArray(input.powers) ? input.powers.map((item) => isRecord(item) ? { ...item } : item) : [],
+      continuityAssertions: Array.isArray(input.continuityAssertions) ? input.continuityAssertions.map((item) => isRecord(item) ? { ...item } : item) : [],
       settings: isRecord(input.settings) ? { ...input.settings } : { time: "now" }
     };
 
@@ -111,7 +115,8 @@
       ["stories", project.stories],
       ["mythicProposals", project.mythicProposals],
       ["mythicRelations", project.mythicRelations],
-      ["powers", project.powers]
+      ["powers", project.powers],
+      ["continuityAssertions", project.continuityAssertions]
     ];
     const ids = new Set();
     const byGroup = {};
@@ -130,7 +135,7 @@
           ids.add(item.id);
           byGroup[groupName].add(item.id);
         }
-        if (!isNonEmptyString(item.name) && groupName !== "events" && groupName !== "mythicProposals" && groupName !== "mythicRelations") {
+        if (!isNonEmptyString(item.name) && groupName !== "events" && groupName !== "mythicProposals" && groupName !== "mythicRelations" && groupName !== "continuityAssertions") {
           errors.push(itemPath + ".name debe ser un texto no vacío.");
         }
       });
@@ -367,6 +372,49 @@
       if (power.storyId === undefined || power.storyId === null || power.storyId === "") power.storyId = null;
       else if (!isNonEmptyString(power.storyId)) errors.push(path + ".storyId debe ser un ID o null.");
       else if (!byGroup.stories.has(power.storyId)) errors.push(path + ".storyId referencia una historia inexistente: " + power.storyId + ".");
+    });
+    const continuityKinds = new Set(["event-order", "knowledge", "presence", "relationship"]);
+    const continuityStatuses = new Set(["confirmed", "hypothesis", "planned", "unknown"]);
+    project.continuityAssertions.forEach((assertion, index) => {
+      const path = "continuityAssertions[" + index + "]";
+      if (!isRecord(assertion)) {
+        errors.push(path + " debe ser un objeto.");
+        return;
+      }
+      if (!isNonEmptyString(assertion.id)) errors.push(path + ".id debe ser un texto no vacío.");
+      if (!continuityKinds.has(assertion.kind)) errors.push(path + ".kind no es un tipo de afirmación admitido.");
+      if (!continuityStatuses.has(assertion.status)) errors.push(path + ".status no es un estado admitido.");
+      if (assertion.sourceRefs === undefined || assertion.sourceRefs === null) assertion.sourceRefs = [];
+      if (!Array.isArray(assertion.sourceRefs)) {
+        errors.push(path + ".sourceRefs debe ser una lista.");
+        assertion.sourceRefs = [];
+      }
+      assertion.sourceRefs.forEach((reference, refIndex) => {
+        const refPath = path + ".sourceRefs[" + refIndex + "]";
+        if (!isRecord(reference)) {
+          errors.push(refPath + " debe ser un objeto.");
+          return;
+        }
+        if (!isNonEmptyString(reference.volumeId) || !isNonEmptyString(reference.path)) {
+          errors.push(refPath + " necesita volumeId y path.");
+        }
+        if (typeof reference.expectedBlobSha !== "string" || !/^[a-f0-9]{40}$/i.test(reference.expectedBlobSha)) {
+          errors.push(refPath + ".expectedBlobSha debe ser un SHA Git de 40 caracteres.");
+        }
+        if (!Number.isInteger(reference.lineStart) || reference.lineStart < 1 ||
+            !Number.isInteger(reference.lineEnd) || reference.lineEnd < reference.lineStart) {
+          errors.push(refPath + " necesita un rango de líneas válido.");
+        }
+        if (reference.chapter !== null && typeof reference.chapter !== "string") {
+          errors.push(refPath + ".chapter debe ser texto o null.");
+        }
+        if (!Array.isArray(reference.sectionPath) || reference.sectionPath.some((part) => typeof part !== "string")) {
+          errors.push(refPath + ".sectionPath debe ser una lista de textos.");
+        }
+      });
+      if (assertion.status === "confirmed" && assertion.sourceRefs.length === 0) {
+        errors.push(path + " es confirmed y necesita al menos una referencia Markdown.");
+      }
     });
     if (errors.length) return { valid: false, errors, project: null };
     return { valid: true, errors: [], project };

@@ -48,6 +48,7 @@ function testValidProjectNormalizesOptionalFields() {
   assert.deepEqual(result.project.organizations, []);
   assert.deepEqual(result.project.relationships, []);
   assert.deepEqual(result.project.settings, { time: "now" });
+  assert.deepEqual(result.project.continuityAssertions, []);
   assert.deepEqual(result.project.locations[0].marker, [200, 150]);
 }
 
@@ -404,3 +405,76 @@ for (const test of tests) {
   process.stdout.write("PASS " + test.name + "\n");
 }
 process.stdout.write("PASS_STATIC: " + tests.length + " project-schema tests passed.\n");
+
+function testSourceBackedContinuityAssertionsRoundTrip() {
+  const input = validProject();
+  input.continuityAssertions = [{
+    id: "assertion-arrival-order",
+    kind: "event-order",
+    status: "confirmed",
+    beforeEventId: "event-a",
+    afterEventId: "event-b",
+    sourceRefs: [{
+      volumeId: "v01",
+      path: "lore/danmachi/volumes/main/Volumen [01] • DanMachi.md",
+      expectedBlobSha: "d2b3306b1661584d9a42d651f57dca8a6814b20b",
+      lineStart: 20,
+      lineEnd: 22,
+      chapter: "Capítulo 1",
+      sectionPath: ["Capítulo 1", "Inicio"]
+    }]
+  }];
+  input.events.push({
+    id: "event-b", title: "Segundo acontecimiento", position: "chapter5",
+    description: "", locationIds: [], characterIds: []
+  });
+  const result = validateAndNormalizeProject(input);
+  assert.equal(result.valid, true, result.errors.join("\\n"));
+  assert.equal(result.project.continuityAssertions.length, 1);
+  assert.equal(result.project.continuityAssertions[0].sourceRefs[0].lineStart, 20);
+  assert.notEqual(result.project.continuityAssertions, input.continuityAssertions);
+}
+
+function testRejectsMalformedContinuitySourcesAndConfirmedWithoutEvidence() {
+  const malformed = validProject();
+  malformed.continuityAssertions = [{
+    id: "assertion-invalid",
+    kind: "presence",
+    status: "confirmed",
+    sourceRefs: [{ volumeId: "v01", path: "source.md", expectedBlobSha: "bad", lineStart: 0, lineEnd: 1, sectionPath: "not-an-array" }]
+  }];
+  const result = validateAndNormalizeProject(malformed);
+  assert.equal(result.valid, false);
+  assert.match(result.errors.join("\\n"), /expectedBlobSha debe ser un SHA Git/);
+  assert.match(result.errors.join("\\n"), /rango de líneas válido/);
+  assert.match(result.errors.join("\\n"), /sectionPath debe ser una lista/);
+
+  const missing = validProject();
+  missing.continuityAssertions = [{
+    id: "assertion-no-source",
+    kind: "event-order",
+    status: "confirmed",
+    beforeEventId: "event-a",
+    afterEventId: "event-b",
+    sourceRefs: []
+  }];
+  const missingResult = validateAndNormalizeProject(missing);
+  assert.equal(missingResult.valid, false);
+  assert.match(missingResult.errors.join("\\n"), /confirmed y necesita al menos una referencia Markdown/);
+}
+
+function testContinuityAssertionIdsAreGloballyUnique() {
+  const input = validProject();
+  input.continuityAssertions = [{
+    id: "char-a", kind: "event-order", status: "hypothesis",
+    beforeEventId: "event-a", afterEventId: "event-a", sourceRefs: []
+  }];
+  const result = validateAndNormalizeProject(input);
+  assert.equal(result.valid, false);
+  assert.match(result.errors.join("\\n"), /ID duplicado/);
+}
+
+testSourceBackedContinuityAssertionsRoundTrip();
+testRejectsMalformedContinuitySourcesAndConfirmedWithoutEvidence();
+testContinuityAssertionIdsAreGloballyUnique();
+console.log("PASS project schema: source-backed continuity assertion persistence and validation.");
