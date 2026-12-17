@@ -3781,6 +3781,40 @@ async function run() {
     process.stdout.write("PASS map performance: " + markerPerformanceFixture.expectedLocations +
       " locations rendered with one existing-marker query per atlas render.\n");
 
+    // Fault-injection regression for storage exhaustion: the browser write path must
+    // report the failed IndexedDB write and retain the verified local compatibility backup.
+    await page.evaluate(() => {
+      const prototype = window.WordWaifuProjectRepository.ProjectRepository.prototype;
+      window.__wordWaifuNativeProjectWrite = prototype.write;
+      prototype.write = async function () {
+        throw new DOMException("Injected project-store quota exhaustion", "QuotaExceededError");
+      };
+    });
+    page.once("dialog", (dialog) => dialog.accept());
+    await page.locator("#new-project-button").click();
+    await page.waitForFunction(() =>
+      (document.querySelector("#save-status")?.textContent || "").includes("Respaldo local disponible"),
+      null, { timeout: 10000 });
+    const simulatedQuotaReport = await page.evaluate(() => {
+      const repository = new window.WordWaifuProjectRepository.ProjectRepository();
+      const backup = repository.readBackup();
+      return {
+        status: document.querySelector("#save-status")?.textContent || "",
+        projectName: backup.project?.project?.name || "",
+        projectId: backup.project?.project?.id || "",
+        continuityAssertions: backup.project?.continuityAssertions
+      };
+    });
+    assert.match(simulatedQuotaReport.status, /Respaldo local disponible/);
+    assert.equal(simulatedQuotaReport.projectName, "Mi nuevo universo");
+    assert.ok(simulatedQuotaReport.projectId);
+    await page.evaluate(() => {
+      window.WordWaifuProjectRepository.ProjectRepository.prototype.write =
+        window.__wordWaifuNativeProjectWrite;
+      delete window.__wordWaifuNativeProjectWrite;
+    });
+    process.stdout.write("PASS simulated QuotaExceededError: save is not reported as IndexedDB success and local backup remains readable.\\n");
+
     assert.deepEqual(pageErrors, [], "Unexpected browser page errors: " + pageErrors.join("; "));
     process.stdout.write("PASS_REAL: Chromium browser smoke test completed without page errors.\n");
   } finally {
