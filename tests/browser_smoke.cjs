@@ -237,6 +237,52 @@ async function run() {
     await page.locator('[data-role="query"]').fill("Prólogo");
     await page.locator('[data-role="search"]').click();
     assert.ok(Number(await page.locator('[data-role="count"]').innerText()) > 0);
+
+    // Shared evidence dock is available while navigating modules and opens a real Markdown locator.
+    await page.locator("#evidence-dock [data-evidence-query]").fill("Bell Cranel");
+    await page.locator("#evidence-dock form button[type=submit]").click();
+    await page.waitForFunction(() =>
+      document.querySelector("#evidence-dock [data-evidence-status]")?.textContent.includes("5/5 volúmenes examinados"),
+      null, { timeout: 60000 });
+    assert.ok(await page.locator("#evidence-dock .evidence-dock-result").count() > 0);
+    await page.locator("#evidence-dock .evidence-dock-result").first().click();
+    await page.waitForFunction(() =>
+      document.querySelector("#volume-library-status")?.dataset.state === "ready" &&
+      /Bell Cranel/i.test(document.querySelector('[data-role="content"]')?.textContent || ""),
+      null, { timeout: 30000 });
+
+    // Create a confirmed, source-backed event-order assertion in the active project.
+    await page.locator('.nav-item[data-view="continuity"]').click();
+    await page.locator('#continuity-view [data-field="kind"]').selectOption("event-order");
+    const eventIds = await page.locator('#continuity-view [data-field="beforeEventId"] option').evaluateAll(items =>
+      items.map(item => item.value).filter(Boolean));
+    assert.ok(eventIds.length >= 2, "Continuity Guard needs at least two project events for the temporal test.");
+    await page.locator('#continuity-view [data-field="beforeEventId"]').selectOption(eventIds[0]);
+    await page.locator('#continuity-view [data-field="afterEventId"]').selectOption(eventIds[1]);
+    await page.locator('#continuity-view [data-source-volume]').selectOption("v01");
+    await page.locator('#continuity-view [data-source-query]').fill("Bell Cranel");
+    await page.locator('#continuity-view [data-source-search]').click();
+    await page.waitForFunction(() =>
+      document.querySelectorAll("#continuity-view .continuity-source-result").length > 0,
+      null, { timeout: 30000 });
+    await page.locator("#continuity-view .continuity-source-result").first().click();
+    assert.notEqual(await page.locator("#continuity-view [data-source-selected]").innerText(), "Sin referencias adjuntas.");
+    await page.locator("#continuity-view [data-continuity-form] button[type=submit]").click();
+    await page.waitForFunction(() =>
+      document.querySelectorAll("#continuity-view .continuity-assertion-card").length === 1,
+      null, { timeout: 10000 });
+    await page.locator("#continuity-view [data-continuity-run]").click();
+    assert.equal(await page.locator("#continuity-view [data-continuity-status]").innerText(), "PASS");
+    assert.match(await page.locator("#continuity-view [data-continuity-report]").innerText(), /No se detectaron contradicciones/);
+
+    // Responsive regression at compact phone, common phone and tablet widths.
+    for (const viewport of [{width:360,height:800},{width:390,height:844},{width:768,height:1024}]) {
+      await page.setViewportSize(viewport);
+      assert.equal(await page.locator("#continuity-view").evaluate(e => e.scrollWidth <= e.clientWidth + 2), true,
+        "Continuity view should not overflow horizontally at " + viewport.width + " px.");
+      assert.equal(await page.locator("#evidence-dock").evaluate(e => e.scrollWidth <= e.clientWidth + 2), true,
+        "Shared evidence dock should not overflow horizontally at " + viewport.width + " px.");
+    }
     await page.locator('.nav-item[data-view="home"]').click();
     await page.setViewportSize({width:390,height:844});
     assert.equal(await page.locator("#home-view").evaluate(e=>e.scrollWidth<=e.clientWidth+2),true);
