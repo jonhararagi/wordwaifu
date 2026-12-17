@@ -3,7 +3,7 @@
 const api=factory();
 if(typeof module==="object"&&module.exports)module.exports=api;
 if(root)root.WordWaifuOfflineRuntime=api;
-if(root&&root.document)api.install(root);
+if(root&&root.document&&root.WORDWAIFU_DESKTOP_BUILD)api.install(root);
 })(typeof globalThis!=="undefined"?globalThis:this,function(){
 "use strict";
 function resolveUrl(value,location,URLType){const candidate=value&&typeof value==="object"&&"url"in value?value.url:value;return new URLType(String(candidate),location.href);}
