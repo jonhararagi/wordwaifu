@@ -30,6 +30,7 @@ jobs:
         run: |
           node --check src/app.js
           node --check src/demo-project.js
+          node --check src/project-workspace.js
           node --check src/start-center.js
           node --check src/volume-library.js
           node --check src/mythic-catalog.js
@@ -101,6 +102,8 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run browser smoke test
         run: node tests/browser_smoke.cjs
+      - name: Test project workspace relationship migration
+        run: node tests/test_project_workspace.cjs
       - name: Test direct Markdown volume library
         run: node tests/test_volume_library.cjs
       - name: Test private Markdown preview allowlist

@@ -21,6 +21,7 @@ dossier_path = ROOT / "src" / "character-dossiers.js"
 start_path = ROOT / "src" / "start-center.js"
 volume_path = ROOT / "src" / "volume-library.js"
 demo_path = ROOT / "src" / "demo-project.js"
+workspace_path = ROOT / "src" / "project-workspace.js"
 
 require(html_path.is_file(), "Falta index.html")
 require(js_path.is_file(), "Falta src/app.js")
@@ -34,6 +35,8 @@ require(dossier_path.is_file(), "Falta src/character-dossiers.js")
 require(start_path.is_file(), "Falta src/start-center.js")
 require(volume_path.is_file(), "Falta src/volume-library.js")
 require(demo_path.is_file(), "Falta src/demo-project.js")
+require(workspace_path.is_file(), "Falta src/project-workspace.js")
+require((ROOT / "tests" / "test_project_workspace.cjs").is_file(), "Falta el test del espacio de proyecto")
 require((ROOT / "tests" / "test_volume_library.cjs").is_file(), "Falta el test de biblioteca Markdown")
 
 if html_path.is_file():
@@ -58,7 +61,7 @@ if html_path.is_file():
     volume_script_position = html.find('./src/volume-library.js')
     app_script_position = html.find('./src/app.js')
     require(schema_script_position >= 0 and repository_script_position >= 0 and app_script_position >= 0 and
-            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < start_script_position < volume_script_position < app_script_position,
+            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < html.find("./src/project-workspace.js") < start_script_position < volume_script_position < app_script_position,
             "project-schema.js y project-repository.js deben cargarse antes de app.js")
     ids = re.findall(r'\bid="([^"]+)"', html)
     duplicates = sorted({item for item in ids if ids.count(item) > 1})
@@ -68,7 +71,7 @@ if html_path.is_file():
 
 if js_path.is_file():
     js = js_path.read_text(encoding="utf-8")
-    for required in ("STORAGE_KEY", "ProjectRepository", "initializeApplication", "enqueueRepositoryOperation", "charactersAt", "renderDetails", "exportProject", "importProject", "executeCommand", "validateAndNormalizeProject", "WordWaifuProjectSchema", '$(".map-marker").forEach'):
+    for required in ("STORAGE_KEY", "ProjectRepository", "initializeApplication", "enqueueRepositoryOperation", "charactersAt", "renderDetails", "exportProject", "importProject", "executeCommand", "validateAndNormalizeProject", "WordWaifuProjectSchema", "WordWaifuProjectWorkspace.ensureRelationshipStore", '$(".map-marker").forEach'):
         require(required in js, "Falta componente esperado en src/app.js: " + required)
     require("localStorage." not in js, "src/app.js no debe acceder directamente a localStorage; usar ProjectRepository")
     require("projectRepository.write(snapshot)" in js, "El guardado normal debe persistir mediante ProjectRepository")
