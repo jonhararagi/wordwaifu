@@ -43,7 +43,9 @@
   const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
   const titleCase = (value) => value.charAt(0).toUpperCase() + value.slice(1);
 
-  const ensureRelationshipStore = window.WordWaifuProjectWorkspace.ensureRelationshipStore;
+  function ensureRelationshipStore(project) {
+    return window.WordWaifuProjectWorkspace.ensureRelationshipStore(project);
+  }
 
   function loadProject() {
     const backup = projectRepository ? projectRepository.readBackup() : null;
