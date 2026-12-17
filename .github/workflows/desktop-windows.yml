@@ -24,8 +24,13 @@ jobs:
         uses: dtolnay/rust-toolchain@stable
       - name: Verify offline bundle and primary Markdown
         run: node tests/test_desktop_bundle.cjs
-      - name: Install Tauri CLI
-        run: cargo install tauri-cli --version "^2.0.0" --locked
-      - name: Compile Windows desktop executable (no release)
+      - name: Compile and package Windows MSI
         working-directory: src-tauri
-        run: cargo tauri build --no-bundle
+        run: npx --yes @tauri-apps/cli@2 build
+      - name: Upload Windows MSI installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wordwaifu-desktop-windows-msi
+          path: src-tauri/target/release/bundle/msi/*.msi
+          if-no-files-found: error
+          retention-days: 14
