@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "identifier": "com.wordwaifu.desktop",
   "build": {
-    "beforeBuildCommand": "node ../scripts/build-desktop.mjs",
+    "beforeBuildCommand": "node scripts/build-desktop.mjs",
     "frontendDist": "../desktop-dist"
   },
   "app": {

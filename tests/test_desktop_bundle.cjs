@@ -49,6 +49,8 @@ const config = JSON.parse(fs.readFileSync(path.join(root, "src-tauri/tauri.conf.
 assert.ok(config.app.security.csp.includes("connect-src 'self'"));
 assert.ok(!/connect-src[^;]*(https?:|wss?:)/i.test(config.app.security.csp));
 assert.equal(config.build.frontendDist, "../desktop-dist");
+assert.equal(config.build.beforeBuildCommand, "node scripts/build-desktop.mjs");
+assert.ok(fs.existsSync(path.join(root, "scripts/build-desktop.mjs")));
 
 const runtime = require("../src/offline-runtime.js");
 const calls = [];
