@@ -267,11 +267,38 @@ async function run() {
       document.querySelector("#evidence-dock [data-evidence-status]")?.textContent.includes("5/5 volúmenes examinados"),
       null, { timeout: 60000 });
     assert.ok(await page.locator("#evidence-dock .evidence-dock-result").count() > 0);
+    await page.evaluate(() => {
+      window.__wordWaifuSourceOpenRequest = null;
+      window.__wordWaifuSourceOpen = null;
+      document.addEventListener("wordwaifu:open-source-request", (event) => {
+        window.__wordWaifuSourceOpenRequest = event.detail || null;
+      });
+      document.querySelector("#volume-library-view")?.addEventListener("wordwaifu:open-source", (event) => {
+        window.__wordWaifuSourceOpen = event.detail || null;
+      });
+    });
     await page.locator("#evidence-dock .evidence-dock-result").first().click();
-    await page.waitForFunction(() =>
-      document.querySelector("#volume-library-status")?.dataset.state === "ready" &&
-      /Bell Cranel/i.test(document.querySelector('[data-role="content"]')?.textContent || ""),
-      null, { timeout: 30000 });
+    try {
+      await page.waitForFunction(() =>
+        document.querySelector("#volume-library-status")?.dataset.state === "ready" &&
+        /Bell Cranel/i.test(document.querySelector('[data-role="content"]')?.textContent || ""),
+        null, { timeout: 30000 });
+    } catch (error) {
+      const diagnostic = await page.evaluate(() => ({
+        request: window.__wordWaifuSourceOpenRequest,
+        openEvent: window.__wordWaifuSourceOpen,
+        selectedVolume: document.querySelector('[data-role="volume"]')?.value || "",
+        title: document.querySelector('[data-role="title"]')?.textContent || "",
+        status: document.querySelector("#volume-library-status")?.textContent || "",
+        statusState: document.querySelector("#volume-library-status")?.dataset.state || "",
+        statusVolumeId: document.querySelector("#volume-library-status")?.dataset.volumeId || "",
+        page: document.querySelector('[data-role="page"]')?.textContent || "",
+        contentStart: (document.querySelector('[data-role="content"]')?.textContent || "").slice(0, 300),
+        contentHasBell: /Bell Cranel/i.test(document.querySelector('[data-role="content"]')?.textContent || "")
+      }));
+      throw new Error("Markdown source navigation timed out. Diagnostic=" + JSON.stringify(diagnostic) +
+        " pageErrors=" + pageErrors.join(" | ") + " original=" + error.message);
+    }
 
     // Create a confirmed, source-backed event-order assertion in the active project.
     await page.locator('.nav-item[data-view="continuity"]').click();
