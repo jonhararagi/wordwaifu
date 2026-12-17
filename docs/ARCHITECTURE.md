@@ -62,3 +62,47 @@ No intentar inferir todos los errores literarios en la primera versión.
 - Confirmar eliminaciones y permitir exportación antes de operaciones destructivas.
 - No guardar tokens ni claves de API en el proyecto.
 - No enviar telemetría por defecto.
+
+## Módulos incorporados · 2026-12-17
+
+- `src/project-repository.js`: persistencia local IndexedDB, snapshots, papelera y respaldo local.
+- `src/project-workspace.js`: migración/normalización del grafo de relaciones heredado, extraída de `app.js` conservando su comportamiento.
+- `src/narrative-index.js`: búsqueda literal y secuencial de los cinco Markdown principales; cada coincidencia incluye volumen, ruta, SHA del blob, capítulo/sección y línea.
+- `src/continuity-guard.js`: motor determinista para afirmaciones explícitas con fuente. Comprueba referencias, ciclos temporales, conocimiento posterior al uso, presencia incompatible y valores relacionales contradictorios.
+- Personajes e historias siguen apoyándose en módulos existentes (`character-dossiers.js`, `character-archive.js`, `story-outline.js`, `story-forge.js`). La orquestación principal todavía permanece en `app.js`; la extracción de Atlas y los controladores centrales continúa pendiente.
+
+### Límites del modelo documental
+
+Una coincidencia textual es evidencia localizable, no una afirmación de canon por sí sola. El índice no genera fichas ni modifica los proyectos o los Markdown. El Continuity Guard evalúa afirmaciones declaradas explícitamente por el proyecto o por quien lo llama; sin afirmaciones registradas informa `NOT_READY`, nunca `PASS`. No sintetiza escenas ausentes ni mezcla continuidades.
+
+
+## Módulos y fronteras añadidas · 2026-12-17
+
+- `src/project-repository.js`: adaptador IndexedDB para varios proyectos, respaldo local, snapshots, papelera y recuperación.
+- `src/project-workspace.js`: migración del grafo de relaciones heredado y valor por defecto para el registro de afirmaciones de continuidad.
+- `src/atlas-model.js`: modelo puro de tiempo narrativo, ubicación vigente de cada personaje, consulta de personajes por lugar y recuentos por región. La vista y los handlers del mapa todavía están orquestados por `app.js`.
+- `src/narrative-index.js`: búsqueda literal y secuencial limitada a los cinco Markdown principales; cada coincidencia lleva volumen, ruta, SHA esperado, capítulo, sección y línea.
+- `src/evidence-dock.js`: acceso compartido a evidencia documental desde las vistas del producto.
+- `src/continuity-guard.js` y `src/continuity-workbench.js`: motor determinista y pantalla para registrar afirmaciones con fuentes, guardarlas en el proyecto y auditar contradicciones.
+- `src/storage-health.js`: lectura de uso/cuota estimada y estado de almacenamiento persistente del origen; la solicitud de persistencia requiere acción explícita.
+
+Los módulos de personajes y narrativa continúan en `character-dossiers.js`, `character-archive.js`, `story-outline.js` y `story-forge.js`. La extracción es gradual: el shell, la navegación, renderizadores de Atlas y varios handlers todavía permanecen en `app.js`.
+
+## Contrato de procedencia
+
+El índice nuevo solo consulta los cinco archivos `lore/danmachi/volumes/main/Volumen [01-05] • DanMachi.md`. El match literal no es una afirmación canónica. Una afirmación `confirmed` exige al menos una referencia con path, blob SHA y líneas; hipótesis/planes se conservan separados. Los Markdown se mantienen de solo lectura.
+
+
+## Integridad verificable del cerebro documental
+
+`src/narrative-index.js` no confía solo en el SHA esperado que acompaña al resultado: vuelve a calcular el SHA-1 Git blob del contenido recibido, incluyendo el encabezado `blob <bytes>\0`, y lo compara con el manifiesto de los cinco Markdown antes de indexar líneas. La discrepancia bloquea la cita (`SOURCE_BLOB_SHA_MISMATCH`). Así, el localizador volumen/capítulo/sección/línea está ligado a un contenido concreto, no solo a una ruta.
+
+La interfaz común `src/evidence-dock.js` conecta la consulta con el lector. El `ContinuityWorkbench` conserva los localizadores verificados junto con las afirmaciones del proyecto. El límite se mantiene explícito: el índice descubre coincidencias literales; la persona que edita el canon decide si el pasaje respalda una afirmación.
+
+## Último gate automático · 2026-12-17
+
+- Validate WordWaifu #4431: PASS.
+- DanMachi Lore and Retrieval Integrity #2539: PASS.
+- Ambos corresponden al mismo HEAD de la rama de PR #239, `e254adfbd51ba9282fdcd072e7bc120bf7f65791`.
+- El diff de la PR no contiene ninguno de los cinco Markdown de fuente y los cinco Git blob SHA se mantienen idénticos.
+- Cuota física, revisión visual/accesibilidad manual y despliegue público no forman parte de esos PASS y continúan como gates separados.

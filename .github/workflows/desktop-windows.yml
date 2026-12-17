@@ -1,0 +1,36 @@
+name: Desktop Windows Build
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-desktop:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: "22"
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Verify offline bundle and primary Markdown
+        run: node tests/test_desktop_bundle.cjs
+      - name: Compile and package Windows MSI
+        working-directory: src-tauri
+        run: npx --yes @tauri-apps/cli@2 build
+      - name: Upload Windows MSI installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wordwaifu-desktop-windows-msi
+          path: src-tauri/target/release/bundle/msi/*.msi
+          if-no-files-found: error
+          retention-days: 14

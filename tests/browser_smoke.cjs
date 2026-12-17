@@ -13,6 +13,7 @@ const mimeTypes = {
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8",
   ".svg": "image/svg+xml; charset=utf-8"
 };
 
@@ -96,13 +97,35 @@ async function run() {
       localStorage.setItem("wordwaifu.project.v1", JSON.stringify(fixture));
     }, legacyRecoveryFixture);
     const legacyRecoveryPage = await legacyRecoveryContext.newPage();
+    legacyRecoveryPage.on("pageerror", (error) => pageErrors.push("legacy recovery pageerror: " + error.message));
+    legacyRecoveryPage.on("console", (message) => {
+      if (message.type() === "error") consoleErrors.push("legacy recovery console: " + message.text());
+    });
+    legacyRecoveryPage.on("requestfailed", (request) => pageErrors.push("legacy recovery request failed: " + request.url() + " · " + request.failure()?.errorText));
     await legacyRecoveryPage.goto("http://127.0.0.1:" + address.port + "/", { waitUntil: "networkidle" });
-    await legacyRecoveryPage.waitForFunction(() => {
-      const name = document.querySelector("#project-name")?.textContent || "";
-      const status = document.querySelector("#save-status")?.textContent || "";
-      return name === "Respaldo con relaciones heredadas" &&
-        (status.includes("Proyecto recuperado") || status.includes("Modo de recuperación"));
-    }, null, { timeout: 10000 });
+    try {
+      await legacyRecoveryPage.waitForFunction(() => {
+        const name = document.querySelector("#project-name")?.textContent || "";
+        const status = document.querySelector("#save-status")?.textContent || "";
+        return name === "Respaldo con relaciones heredadas" &&
+          (status.includes("Proyecto recuperado") || status.includes("Modo de recuperación"));
+      }, null, { timeout: 10000 });
+    } catch (error) {
+      const diagnostic = await legacyRecoveryPage.evaluate(() => ({
+        projectName: document.querySelector("#project-name")?.textContent || "",
+        saveStatus: document.querySelector("#save-status")?.textContent || "",
+        bodyText: document.body.innerText.slice(0, 1200),
+        backupPresent: Boolean(localStorage.getItem("wordwaifu.project.v1")),
+        hasWorkspace: Boolean(window.WordWaifuProjectWorkspace),
+        hasRepository: Boolean(window.WordWaifuProjectRepository),
+        hasSchema: Boolean(window.WordWaifuProjectSchema),
+        hasEvidenceDock: Boolean(window.WordWaifuEvidenceDock),
+        hasContinuityWorkbench: Boolean(window.WordWaifuContinuityWorkbench)
+      }));
+      throw new Error("Legacy recovery startup timed out. Diagnostic=" + JSON.stringify(diagnostic) +
+        " pageErrors=" + pageErrors.join(" | ") + " consoleErrors=" + consoleErrors.join(" | ") +
+        " original=" + error.message);
+    }
     const legacyRecoveryReport = await legacyRecoveryPage.evaluate(() => {
       const project = JSON.parse(localStorage.getItem("wordwaifu.project.v1"));
       return {
@@ -215,6 +238,105 @@ async function run() {
 
     assert.match(await page.title(), /WordWaifu/);
     assert.equal(await page.locator("#project-name").innerText(), "Las Crónicas de Asteria");
+    assert.equal(await page.locator("#home-view").isVisible(), true);
+    assert.match(await page.locator("#home-view").innerText(), /De la idea a la novela/);
+
+    // The app now opens on the start center after every reload; existing legacy smoke
+    // scenarios explicitly resume the Atlas before using Atlas-only controls or details.
+    const reopenAtlasAfterReload = async () => {
+      await page.waitForFunction(() => {
+        const shell = document.querySelector(".app-shell");
+        return Boolean(shell && !shell.inert);
+      }, null, { timeout: 10000 });
+      await page.locator('.nav-item[data-view="atlas"]').click();
+    };
+    await page.locator('.nav-item[data-view="volumes"]').click();
+    await page.waitForFunction(() => document.querySelector("#volume-library-status")?.dataset.state === "ready", { timeout: 20000 });
+    await page.locator('[data-role="volume"]').selectOption("v02");
+    await page.waitForFunction(() => document.querySelector("#volume-library-status")?.dataset.volumeId === "v02", { timeout: 20000 });
+    assert.match(await page.locator('[data-role="content"]').innerText(), /Pr[oó]logo/i);
+    assert.equal((await page.locator('[data-role="content"]').innerText()).includes("iVBORw"), false);
+    await page.locator('[data-role="query"]').fill("Prólogo");
+    await page.locator('[data-role="search"]').click();
+    assert.ok(Number(await page.locator('[data-role="count"]').innerText()) > 0);
+
+    // Shared evidence dock is available while navigating modules and opens a real Markdown locator.
+    await page.locator("#evidence-dock [data-evidence-query]").fill("Bell Cranel");
+    await page.locator("#evidence-dock form button[type=submit]").click();
+    await page.waitForFunction(() =>
+      document.querySelector("#evidence-dock [data-evidence-status]")?.textContent.includes("5/5 volúmenes examinados"),
+      null, { timeout: 60000 });
+    assert.ok(await page.locator("#evidence-dock .evidence-dock-result").count() > 0);
+    await page.evaluate(() => {
+      window.__wordWaifuSourceOpenRequest = null;
+      window.__wordWaifuSourceOpen = null;
+      document.addEventListener("wordwaifu:open-source-request", (event) => {
+        window.__wordWaifuSourceOpenRequest = event.detail || null;
+      });
+      document.querySelector("#volume-library-view")?.addEventListener("wordwaifu:open-source", (event) => {
+        window.__wordWaifuSourceOpen = event.detail || null;
+      });
+    });
+    await page.locator("#evidence-dock .evidence-dock-result").first().click();
+    try {
+      await page.waitForFunction(() =>
+        document.querySelector("#volume-library-status")?.dataset.state === "ready" &&
+        /Bell Cranel/i.test(document.querySelector('[data-role="content"]')?.textContent || ""),
+        null, { timeout: 30000 });
+    } catch (error) {
+      const diagnostic = await page.evaluate(() => ({
+        request: window.__wordWaifuSourceOpenRequest,
+        openEvent: window.__wordWaifuSourceOpen,
+        selectedVolume: document.querySelector('[data-role="volume"]')?.value || "",
+        title: document.querySelector('[data-role="title"]')?.textContent || "",
+        status: document.querySelector("#volume-library-status")?.textContent || "",
+        statusState: document.querySelector("#volume-library-status")?.dataset.state || "",
+        statusVolumeId: document.querySelector("#volume-library-status")?.dataset.volumeId || "",
+        page: document.querySelector('[data-role="page"]')?.textContent || "",
+        contentStart: (document.querySelector('[data-role="content"]')?.textContent || "").slice(0, 300),
+        contentHasBell: /Bell Cranel/i.test(document.querySelector('[data-role="content"]')?.textContent || "")
+      }));
+      throw new Error("Markdown source navigation timed out. Diagnostic=" + JSON.stringify(diagnostic) +
+        " pageErrors=" + pageErrors.join(" | ") + " original=" + error.message);
+    }
+
+    // Create a confirmed, source-backed event-order assertion in the active project.
+    await page.locator('.nav-item[data-view="continuity"]').click();
+    await page.locator('#continuity-view [data-field="kind"]').selectOption("event-order");
+    const eventIds = await page.locator('#continuity-view [data-field="beforeEventId"] option').evaluateAll(items =>
+      items.map(item => item.value).filter(Boolean));
+    assert.ok(eventIds.length >= 2, "Continuity Guard needs at least two project events for the temporal test.");
+    await page.locator('#continuity-view [data-field="beforeEventId"]').selectOption(eventIds[0]);
+    await page.locator('#continuity-view [data-field="afterEventId"]').selectOption(eventIds[1]);
+    await page.locator('#continuity-view [data-source-volume]').selectOption("v01");
+    await page.locator('#continuity-view [data-source-query]').fill("Bell Cranel");
+    await page.locator('#continuity-view [data-source-search]').click();
+    await page.waitForFunction(() =>
+      document.querySelectorAll("#continuity-view .continuity-source-result").length > 0,
+      null, { timeout: 30000 });
+    await page.locator("#continuity-view .continuity-source-result").first().click();
+    assert.notEqual(await page.locator("#continuity-view [data-source-selected]").innerText(), "Sin referencias adjuntas.");
+    await page.locator("#continuity-view [data-continuity-form] button[type=submit]").click();
+    await page.waitForFunction(() =>
+      document.querySelectorAll("#continuity-view .continuity-assertion-card").length === 1,
+      null, { timeout: 10000 });
+    await page.locator("#continuity-view [data-continuity-run]").click();
+    assert.equal(await page.locator("#continuity-view [data-continuity-status]").innerText(), "PASS");
+    assert.match(await page.locator("#continuity-view [data-continuity-report]").innerText(), /No se detectaron contradicciones/);
+
+    // Responsive regression at compact phone, common phone and tablet widths.
+    for (const viewport of [{width:360,height:800},{width:390,height:844},{width:768,height:1024}]) {
+      await page.setViewportSize(viewport);
+      assert.equal(await page.locator("#continuity-view").evaluate(e => e.scrollWidth <= e.clientWidth + 2), true,
+        "Continuity view should not overflow horizontally at " + viewport.width + " px.");
+      assert.equal(await page.locator("#evidence-dock").evaluate(e => e.scrollWidth <= e.clientWidth + 2), true,
+        "Shared evidence dock should not overflow horizontally at " + viewport.width + " px.");
+    }
+    await page.locator('.nav-item[data-view="home"]').click();
+    await page.setViewportSize({width:390,height:844});
+    assert.equal(await page.locator("#home-view").evaluate(e=>e.scrollWidth<=e.clientWidth+2),true);
+    await page.setViewportSize({width:1280,height:900});
+    await page.locator('.nav-item[data-view="atlas"]').click();
     const assistantStorageBefore = await page.evaluate(() => ({
       localStorage: Object.entries(localStorage).sort(([a], [b]) => a.localeCompare(b)),
       sessionStorage: Object.entries(sessionStorage).sort(([a], [b]) => a.localeCompare(b))
@@ -2401,7 +2523,10 @@ async function run() {
     process.stdout.write("PASS move: dragging a marker stores bounded SVG coordinates.\n");
 
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.locator("#project-name").getByText("Mi nuevo universo").waitFor();
+    // A returning session opens the start center; resume the Atlas before checking its selected detail.
+    await page.locator('.nav-item[data-view="atlas"]').click();
     await page.locator("#details-panel h2").getByText("Ciudad Renombrada").waitFor();
     const markerAfterReload = await page.evaluate((id) => JSON.parse(localStorage.getItem("wordwaifu.project.v1")).locations.find((item) => item.id === id).marker, targetLocationId);
     assert.deepEqual(markerAfterReload, markerAfterDrag, "Moved marker coordinates should survive a reload.");
@@ -2542,6 +2667,7 @@ async function run() {
     process.stdout.write("PASS delete: confirmation, child reparenting and reference cleanup work.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator("#details-panel h2").getByText("Distrito de Prueba").waitFor();
     const finalDownloadPromise=page.waitForEvent("download");
     await page.locator("#export-button").click();
@@ -2588,6 +2714,7 @@ async function run() {
     process.stdout.write("PASS character edit: canonical fields update without changing the ID.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const residentAfterReload = await page.evaluate(() => JSON.parse(localStorage.getItem("wordwaifu.project.v1")).characters.find((item) => item.id === "wf-test-resident"));
     assert.equal(residentAfterReload.name, "Habitante Renombrado");
     assert.equal(residentAfterReload.id, residentIdBefore);
@@ -2654,6 +2781,7 @@ async function run() {
     process.stdout.write("PASS character delete: relations, location links and event references are cleaned selectively.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const deletedRoundTripDownloadPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const deletedRoundTripDownload = await deletedRoundTripDownloadPromise;
@@ -2723,6 +2851,7 @@ async function run() {
     process.stdout.write("PASS event edit/select: ID stays stable and location/participant references update selectively.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="timeline"]').click();
     await page.locator('[data-event="' + eventIdBeforeEdit + '"]').click();
     await page.locator("#selected-event-details h2").getByText("Acontecimiento Renombrado").waitFor();
@@ -2748,6 +2877,7 @@ async function run() {
     process.stdout.write("PASS event delete: confirmation removes only the event and its incoming location references.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const eventExportPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const eventExport = await eventExportPromise;
@@ -2825,6 +2955,7 @@ async function run() {
     process.stdout.write("PASS organization edit: stable ID and existing entity references update correctly.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="organizations"]').click();
     await page.locator('[data-organization="' + organizationIdBeforeEdit + '"]').click();
     await page.locator("#selected-organization-details h2").getByText("Orden del Archivo Vivo Renovada").waitFor();
@@ -2849,6 +2980,7 @@ async function run() {
     process.stdout.write("PASS organization delete: only the organization is deleted; linked records survive.\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const orgExportPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const orgExport = await orgExportPromise;
@@ -2931,6 +3063,7 @@ async function run() {
     process.stdout.write("PASS relationship edit: stable ID and canonical fields update.\\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="relationships"]').click();
     await page.locator('[data-relationship="' + relationshipIdBeforeEdit + '"]').click();
     await page.locator("#selected-relationship-details h2").getByText("Alianza reconstruida").waitFor();
@@ -2954,6 +3087,7 @@ async function run() {
     process.stdout.write("PASS relationship delete: one edge removed; both character records survive.\\n");
 
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     const relationshipExportPromise = page.waitForEvent("download");
     await page.locator("#export-button").click();
     const relationshipExport = await relationshipExportPromise;
@@ -2975,6 +3109,7 @@ async function run() {
     const persistedBeforeBackupRemoval = await page.evaluate(() => JSON.parse(localStorage.getItem("wordwaifu.project.v1")));
     await page.evaluate(() => localStorage.removeItem("wordwaifu.project.v1"));
     await page.reload({waitUntil:"networkidle"});
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => {
       const shell = document.querySelector(".app-shell");
       return Boolean(shell && !shell.inert);
@@ -3337,6 +3472,7 @@ async function run() {
     await page.waitForFunction(() => (document.querySelector("#mythic-generator-status")?.textContent || "").includes("Propuesta guardada"), null, { timeout: 10000 });
     await page.waitForFunction(() => (document.querySelector("#mythic-saved-proposals")?.innerText || "").includes("Propuesta de prueba guardable"), null, { timeout: 5000 });
     await page.reload();
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => Boolean(document.querySelector("#project-name")?.textContent), null, { timeout: 10000 });
     await page.locator('.nav-item[data-view="mythic-catalog"]').click();
     await page.waitForFunction(() => (document.querySelector("#mythic-saved-proposals")?.innerText || "").includes("Propuesta de prueba guardable"), null, { timeout: 10000 });
@@ -3360,6 +3496,7 @@ async function run() {
     await page.locator("[data-save-relation]").click();
     await page.waitForFunction(() => (document.querySelector("#mythic-catalog-content")?.innerText || "").includes("Macuahuitl"), null, { timeout: 10000 });
     await page.reload();
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => Boolean(document.querySelector("#project-name")?.textContent), null, { timeout: 10000 });
     await page.locator('.nav-item[data-view="mythic-catalog"]').click();
     // Navigation preserves catalog filters; reset them explicitly before asserting the full count.
@@ -3484,6 +3621,7 @@ async function run() {
     assert.ok(immediateEditEvidence.status?.includes("biblioteca local del navegador"),
       "The edit must report the primary IndexedDB backend, not silently fall back.");
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="art"]').click();
     await page.waitForFunction(() => document.querySelector("#art-assignment-count")?.textContent === "2", null, { timeout: 5000 });
     const persistedEditEvidence = await page.evaluate(async () => {
@@ -3535,6 +3673,7 @@ async function run() {
     }), "Deletion must persist a tombstone before relying on fallback cleanup.");
 
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.locator('.nav-item[data-view="art"]').click();
     await page.waitForFunction(() => document.querySelector("#art-assignment-count")?.textContent === "1", null, { timeout: 5000 });
     assert.equal(await page.evaluate(async () => window.WordWaifuArtStudio.getAsset("background", "bg-orario-night")), null,
@@ -3609,6 +3748,7 @@ async function run() {
     await page.locator('#power-record-form button[type="submit"]').click();
     await page.waitForFunction(() => document.querySelector("#power-record-list")?.textContent.includes("Smoke power persistence"), null, { timeout: 10000 });
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.waitForFunction(() => (document.querySelector("#save-status")?.textContent || "").length > 0, null, { timeout: 10000 });
     await page.locator('[data-view="powers"]').click();
     await page.waitForFunction(() => document.querySelector("#power-record-list")?.textContent.includes("Smoke power persistence"), null, { timeout: 10000 });
@@ -3643,6 +3783,7 @@ async function run() {
       return { expectedLocations: validation.project.locations.length };
     });
     await page.reload({ waitUntil: "networkidle" });
+    await reopenAtlasAfterReload();
     await page.waitForFunction((expected) => document.querySelector("#stat-locations")?.textContent === String(expected),
       markerPerformanceFixture.expectedLocations, { timeout: 10000 });
     await page.evaluate(() => {
@@ -3666,6 +3807,51 @@ async function run() {
       "Atlas rendering should query pre-existing non-event markers once, independent of the number of locations.");
     process.stdout.write("PASS map performance: " + markerPerformanceFixture.expectedLocations +
       " locations rendered with one existing-marker query per atlas render.\n");
+
+    // Read-only browser quota diagnostics are available inside the project manager.
+    await page.locator("#manage-projects-button").click();
+    await page.locator("#storage-health-check").click();
+    await page.waitForFunction(() => {
+      const status = document.querySelector("[data-storage-health-status]");
+      return status && (status.dataset.state === "ready" || status.dataset.state === "unavailable");
+    }, null, { timeout: 10000 });
+    const storageDiagnostic = await page.locator("[data-storage-health-status]").innerText();
+    assert.match(storageDiagnostic, /Uso:|API Storage Manager no está disponible|No se pudo consultar/);
+    await page.locator("#project-close-button").click();
+
+    // Fault-injection regression for storage exhaustion: the browser write path must
+    // report the failed IndexedDB write and retain the verified local compatibility backup.
+    await page.evaluate(() => {
+      const prototype = window.WordWaifuProjectRepository.ProjectRepository.prototype;
+      window.__wordWaifuNativeProjectWrite = prototype.write;
+      prototype.write = async function () {
+        throw new DOMException("Injected project-store quota exhaustion", "QuotaExceededError");
+      };
+    });
+    page.once("dialog", (dialog) => dialog.accept());
+    await page.locator("#new-project-button").click();
+    await page.waitForFunction(() =>
+      (document.querySelector("#save-status")?.textContent || "").includes("Respaldo local disponible"),
+      null, { timeout: 10000 });
+    const simulatedQuotaReport = await page.evaluate(() => {
+      const repository = new window.WordWaifuProjectRepository.ProjectRepository();
+      const backup = repository.readBackup();
+      return {
+        status: document.querySelector("#save-status")?.textContent || "",
+        projectName: backup.project?.project?.name || "",
+        projectId: backup.project?.project?.id || "",
+        continuityAssertions: backup.project?.continuityAssertions
+      };
+    });
+    assert.match(simulatedQuotaReport.status, /Respaldo local disponible/);
+    assert.equal(simulatedQuotaReport.projectName, "Mi nuevo universo");
+    assert.ok(simulatedQuotaReport.projectId);
+    await page.evaluate(() => {
+      window.WordWaifuProjectRepository.ProjectRepository.prototype.write =
+        window.__wordWaifuNativeProjectWrite;
+      delete window.__wordWaifuNativeProjectWrite;
+    });
+    process.stdout.write("PASS simulated QuotaExceededError: save is not reported as IndexedDB success and local backup remains readable.\\n");
 
     assert.deepEqual(pageErrors, [], "Unexpected browser page errors: " + pageErrors.join("; "));
     process.stdout.write("PASS_REAL: Chromium browser smoke test completed without page errors.\n");

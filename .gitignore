@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# WordWaifu Desktop generated frontend and Rust artifacts
+desktop-dist/
+src-tauri/target/

@@ -28,7 +28,20 @@ jobs:
           node-version: "22"
       - name: Check JavaScript syntax
         run: |
+          node --check src/offline-runtime.js
+          node --check scripts/build-desktop.mjs
+          node --check tests/test_desktop_bundle.cjs
           node --check src/app.js
+          node --check src/atlas-model.js
+          node --check src/storage-health.js
+          node --check src/demo-project.js
+          node --check src/project-workspace.js
+          node --check src/narrative-index.js
+          node --check src/continuity-guard.js
+          node --check src/evidence-dock.js
+          node --check src/continuity-workbench.js
+          node --check src/start-center.js
+          node --check src/volume-library.js
           node --check src/mythic-catalog.js
           node --check src/power-catalog.js
           node --check src/power-workbench.js
@@ -98,5 +111,23 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run browser smoke test
         run: node tests/browser_smoke.cjs
+      - name: Test storage health estimate and persistence outcome
+        run: node tests/test_storage_health.cjs
+      - name: Test Atlas temporal model
+        run: node tests/test_atlas_model.cjs
+      - name: Test project workspace relationship migration
+        run: node tests/test_project_workspace.cjs
+      - name: Test direct Markdown volume library
+        run: node tests/test_volume_library.cjs
+      - name: Test five-volume narrative index and source locators
+        run: node tests/test_narrative_index.cjs
+      - name: Test source-backed Continuity Guard
+        run: node tests/test_continuity_guard.cjs
+      - name: Test Continuity Workbench assertion creation
+        run: node tests/test_continuity_workbench.cjs
+      - name: Test private Markdown preview allowlist
+        run: python tests/test_volume_preview_allowlist.py
+      - name: Verify offline desktop bundle and source integrity
+        run: node tests/test_desktop_bundle.cjs
       - name: Check project structure
         run: python scripts/validate_project.py

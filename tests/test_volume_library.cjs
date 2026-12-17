@@ -1,0 +1,7 @@
+const assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),api=require("../src/volume-library.js"),root=path.resolve(__dirname,"..");
+const v=api.getVolumes();assert.equal(v.length,5);assert.deepEqual(v.map(x=>x.id),["v01","v02","v03","v04","v05"]);
+for(const x of v){assert.ok(x.path.endsWith(".md"));assert.ok(fs.existsSync(path.join(root,x.path)));assert.match(x.sha,/^[a-f0-9]{40}$/);assert.ok(!/\.pdf$|\.json$|wiki|research|characters\//i.test(x.path));}
+assert.throws(()=>api.getRequestUrl("lore/danmachi/catalog.json"));assert.throws(()=>api.getRequestUrl("lore/danmachi/research/otro.md"));assert.throws(()=>api.getRequestUrl("lore/danmachi/volumes/main/../../characters/x.md"));
+assert.match(api.getRequestUrl(v[0].path),/Volumen%20%5B01%5D%20%E2%80%A2%20DanMachi\.md$/);
+const d=api.parseDocument(["# Inicio","Texto","![](data:image/png;base64,AAAA==)","## Capítulo","Bell Cranel","Ciudad"].join("\n"));assert.equal(d.images,1);assert.match(d.lines[2],/archivo original intacto/);assert.deepEqual(d.headings.map(x=>x.title),["Inicio","Capítulo"]);assert.equal(api.findMatches(d,"bell cranel").matches[0].line,5);assert.equal(api.findMatches(d,"CIUDAD").total,1);assert.equal(api.getPage(d,1,3).start,4);assert.equal(api.getPage(d,1,3).end,6);assert.equal(api.getPage(d,90,3).index,1);
+console.log("PASS Markdown volume reader: allowlisted source files, safe image preview, headings, pagination and search.");

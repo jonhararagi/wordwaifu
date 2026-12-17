@@ -9,6 +9,8 @@
   let persistenceQueue = Promise.resolve();
   let persistenceSequence = 0;
   const titles = {
+    home: ["Inicio", "El punto de partida para crear, conectar y explorar tu universo."],
+    volumes: ["Volúmenes Markdown", "Lectura directa de los cinco archivos originales de la historia principal."],
     atlas: ["Atlas del mundo", "Explorá lugares, encontrá personajes y recorré la historia de tu mundo."],
     characters: ["Personajes", "Fichas conectadas con lugares, relaciones y acontecimientos."],
     relationships: ["Relaciones", "Vínculos del canon entre personajes, con tipo, descripción y estado."],
@@ -21,48 +23,15 @@
     art: ["Panel de arte", "Administrá imágenes, prompts y asignaciones visuales por entidad."],
     "mythic-catalog": ["Catálogo mítico", "Explorá entidades, armas, reliquias y pactos conectados por relaciones."],
     universes: ["Explorador de universos", "Seguí personajes, familias, poderes y acontecimientos a través de sus relaciones y continuidades."],
-    powers: ["Poderes y habilidades", "Guardá cada poder como una ficha conectada a personajes e historias."]
+    powers: ["Poderes y habilidades", "Guardá cada poder como una ficha conectada a personajes e historias."],
+    continuity: ["Continuity Guard", "Auditá afirmaciones con referencias Markdown y detectá contradicciones cronológicas, de conocimiento, presencia y relaciones."]
   };
-  const demo = {
-    schemaVersion: 1,
-    project: { id: "project-asteria", name: "Las Crónicas de Asteria", description: "Universo de demostración original." },
-    locations: [
-      { id: "loc-asteria", name: "Asteria", type: "Ciudad capital", parentId: null, description: "Una capital levantada alrededor de un observatorio antiguo. Sus gremios comercian con mapas celestes y cristales de memoria.", tags: ["Capital", "Comercio", "Política"], population: "120.000 aprox.", government: "Consejo de Gremios", climate: "Templado", marker: [298, 158], characters: ["char-mira", "char-kael"], events: ["event-arrival", "event-alarm"] },
-      { id: "loc-velado", name: "Bosque Velado", type: "Región natural", parentId: null, description: "Un bosque de árboles pálidos donde los senderos cambian después del anochecer. Los exploradores dejan cintas en las ramas para marcar rutas seguras.", tags: ["Bosque", "Ruinas", "Misterio"], population: "Asentamientos dispersos", government: "Sin gobierno único", climate: "Húmedo", marker: [170, 224], characters: ["char-sakura"], events: ["event-rupture"] },
-      { id: "loc-azur", name: "Fortaleza Azur", type: "Fortaleza fronteriza", parentId: null, description: "Una fortaleza que vigila el paso montañoso. Sus campanas sirven como sistema de alarma para las aldeas de ambos lados de la cordillera.", tags: ["Militar", "Frontera", "Montaña"], population: "2.400 aprox.", government: "Guardia de la Cordillera", climate: "Frío", marker: [477, 143], characters: ["char-kael"], events: ["event-alarm"] },
-      { id: "loc-umbria", name: "Puerto Umbría", type: "Ciudad portuaria", parentId: null, description: "Puerto comercial construido sobre terrazas de piedra negra. Sus capitanes conocen rutas marítimas que no aparecen en los mapas oficiales.", tags: ["Puerto", "Comercio", "Rumores"], population: "38.000 aprox.", government: "Liga Mercante", climate: "Costero", marker: [651, 351], characters: ["char-noa"], events: ["event-arrival"] },
-      { id: "loc-lunaria", name: "Santuario Lunaria", type: "Santuario", parentId: null, description: "Un santuario aislado dedicado a conservar testimonios de acontecimientos que los reinos prefieren olvidar.", tags: ["Santuario", "Historia", "Archivo"], population: "Guardianes residentes", government: "Custodios de Lunaria", climate: "Montañoso", marker: [340, 424], characters: ["char-sakura"], events: ["event-rupture"] }
-    ],
-    characters: [
-      { id: "char-mira", name: "Mira Solenne", age: 24, species: "Humana", role: "Cartógrafa", personality: ["Curiosa", "Observadora", "Terco optimismo"], description: "Cartógrafa que cree que todo territorio puede comprenderse si se escuchan las historias de quienes lo habitan.", motivation: "Completar un atlas que no oculte los caminos olvidados.", flaw: "Confía demasiado en sus propios mapas.", locationHistory: [{ locationId: "loc-asteria", from: "chapter1", to: "chapter5" }, { locationId: "loc-umbria", from: "chapter12", to: "now" }], relationships: ["char-kael"], status: "canon" },
-      { id: "char-kael", name: "Kael Veyran", age: 31, species: "Humano", role: "Capitán de guardia", personality: ["Reservado", "Leal", "Pragmático"], description: "Capitán que carga con la responsabilidad de una frontera que nadie recuerda haber trazado.", motivation: "Evitar que una vieja guerra vuelva a empezar.", flaw: "Confunde la prudencia con el silencio.", locationHistory: [{ locationId: "loc-azur", from: "chapter1", to: "chapter5" }, { locationId: "loc-asteria", from: "chapter5", to: "now" }], relationships: ["char-mira"], status: "canon" },
-      { id: "char-sakura", name: "Sakura Hinomoto", age: 22, species: "Elfa", role: "Exploradora de la Orden del Viento", personality: ["Orgullosa", "Disciplinada", "Autocrítica"], description: "Discípula de una orden legendaria. Sigue rastros que otros consideran simples supersticiones.", motivation: "Descubrir por qué su orden borró una ruta de sus propios archivos.", flaw: "Le cuesta admitir que necesita ayuda.", locationHistory: [{ locationId: "loc-velado", from: "chapter1", to: "chapter5" }, { locationId: "loc-lunaria", from: "chapter12", to: "now" }], relationships: [], status: "proposal" },
-      { id: "char-noa", name: "Noa Brisamar", age: 27, species: "Humana", role: "Capitana mercante", personality: ["Ingeniosa", "Sociable", "Calculadora"], description: "Capitana mercante que recuerda cada deuda y cada favor, aunque finja no hacerlo.", motivation: "Comprar la libertad de su tripulación mediante un último gran contrato.", flaw: "Guarda información incluso cuando compartirla ayudaría.", locationHistory: [{ locationId: "loc-umbria", from: "chapter1", to: "now" }], relationships: [], status: "canon" }
-    ],
-    events: [
-      { id: "event-arrival", title: "Llegada de los cartógrafos", position: "chapter1", description: "Mira llega a Asteria con un mapa que contradice las rutas oficiales.", locationIds: ["loc-asteria", "loc-umbria"], characterIds: ["char-mira", "char-noa"] },
-      { id: "event-alarm", title: "Las campanas de Azur", position: "chapter5", description: "La fortaleza envía una señal que no figura en ningún protocolo vigente.", locationIds: ["loc-azur", "loc-asteria"], characterIds: ["char-kael", "char-mira"] },
-      { id: "event-rupture", title: "La ruta borrada", position: "chapter12", description: "Sakura encuentra en Lunaria una copia de la ruta que su orden negó conocer.", locationIds: ["loc-lunaria", "loc-velado"], characterIds: ["char-sakura"] }
-    ],
-    organizations: [{
-      id: "org-cartographers",
-      name: "Archivo de Cartógrafos",
-      organizationType: "Gremio de exploración",
-      description: "Conserva mapas y testimonios de rutas olvidadas.",
-      ideology: "Ningún mapa debe ocultar la historia de quienes lo recorren.",
-      goals: ["Preservar rutas olvidadas", "Compartir atlas verificados"],
-      leaderCharacterIds: ["char-mira"],
-      memberCharacterIds: ["char-mira", "char-noa"],
-      baseLocationId: "loc-asteria",
-      history: "Nació para preservar rutas que los reinos dejaron de reconocer.",
-      status: "canon"
-    }],
-    stories: [],
-    settings: { time: "now" }
-  };
+  const demo = window.WordWaifuDemoProject;
+  let evidenceDockInstance = null;
+  let continuityWorkbenchInstance = null;
 
   let state = ensureRelationshipStore(structuredClone(demo));
-  let activeView = "atlas";
+  let activeView = "home";
   let mapMode = "world";
   let selectedLocationId = "loc-asteria";
   let selectedCharacterId = null;
@@ -78,59 +47,7 @@
   const titleCase = (value) => value.charAt(0).toUpperCase() + value.slice(1);
 
   function ensureRelationshipStore(project) {
-    if (!project || !Array.isArray(project.characters)) return project;
-    const charactersById = new Map(project.characters
-      .filter((character) => character && typeof character.id === "string" && character.id.trim())
-      .map((character) => [character.id, character]));
-    if (!Array.isArray(project.relationships)) project.relationships = [];
-
-    // The app also runs this migration when recovering localStorage and snapshots.
-    // An empty relationships array may come from a partially migrated legacy backup,
-    // so merge character-local links into the central graph instead of trusting array presence.
-    const relationshipPairKey = (left, right) => [left, right].sort().join("\u0000");
-    const representedPairs = new Set();
-    for (const relationship of project.relationships) {
-      if (!relationship || typeof relationship !== "object") continue;
-      const sourceCharacterId = relationship.sourceCharacterId;
-      const targetCharacterId = relationship.targetCharacterId;
-      if (typeof sourceCharacterId !== "string" || !sourceCharacterId.trim() ||
-          typeof targetCharacterId !== "string" || !targetCharacterId.trim() ||
-          sourceCharacterId === targetCharacterId ||
-          !charactersById.has(sourceCharacterId) || !charactersById.has(targetCharacterId)) continue;
-      representedPairs.add(relationshipPairKey(sourceCharacterId, targetCharacterId));
-    }
-
-    for (const character of project.characters) {
-      if (!character || typeof character.id !== "string" || !Array.isArray(character.relationships)) continue;
-      for (const relatedId of character.relationships) {
-        if (typeof relatedId !== "string" || !relatedId.trim() ||
-            relatedId === character.id || !charactersById.has(character.id) ||
-            !charactersById.has(relatedId)) continue;
-        const [sourceCharacterId, targetCharacterId] = [character.id, relatedId].sort();
-        const key = relationshipPairKey(sourceCharacterId, targetCharacterId);
-        if (representedPairs.has(key)) continue;
-        project.relationships.push({
-          id: "rel-legacy-" + encodeURIComponent(sourceCharacterId) + "-" + encodeURIComponent(targetCharacterId),
-          name: "Relación heredada", sourceCharacterId, targetCharacterId,
-          relationshipType: "other",
-          description: "Relación migrada desde la ficha del proyecto anterior.",
-          status: "unknown"
-        });
-        representedPairs.add(key);
-      }
-    }
-
-    project.characters.forEach((character) => { if (character && typeof character === "object") character.relationships = []; });
-    project.relationships.forEach((relationship) => {
-      if (!relationship || typeof relationship.sourceCharacterId !== "string" || typeof relationship.targetCharacterId !== "string") return;
-      const source = charactersById.get(relationship.sourceCharacterId);
-      const target = charactersById.get(relationship.targetCharacterId);
-      if (!source || !target || source.id === target.id) return;
-      if (!source.relationships.includes(target.id)) source.relationships.push(target.id);
-      if (!target.relationships.includes(source.id)) target.relationships.push(source.id);
-    });
-    if (!Array.isArray(project.powers)) project.powers = [];
-    return project;
+    return window.WordWaifuProjectWorkspace.ensureRelationshipStore(project);
   }
 
   function loadProject() {
@@ -733,6 +650,7 @@
     }
     $("#project-dialog").showModal();
     $("#project-list-status").textContent = "Leyendo el catálogo local…";
+    if (window.WordWaifuStorageHealthWidget) void window.WordWaifuStorageHealthWidget.refresh();
     try {
       await refreshProjectList();
       await refreshTrashList();
@@ -939,33 +857,16 @@
   function locationById(id) { return state.locations.find((location) => location.id === id); }
   function characterById(id) { return state.characters.find((character) => character.id === id); }
   function currentTime() { return $("#time-select").value; }
-  function timeOrder(value) { return ({ chapter1: 1, chapter5: 5, chapter12: 12, now: 9999 })[value] ?? 9999; }
-
+  function timeOrder(value) { return window.WordWaifuAtlasModel.timeOrder(value); }
   function characterLocationAt(character, time, locationsById = null) {
-    const moment = timeOrder(time);
-    // If adjacent history entries overlap on a chapter boundary, the entry
-    // with the latest start takes precedence (e.g. the new location at chapter 5).
-    const match = (character.locationHistory || []).reduce((best, entry) => {
-      const from = timeOrder(entry.from);
-      const to = entry.to === "now" ? 9999 : timeOrder(entry.to);
-      if (moment < from || moment > to) return best;
-      return !best || from >= timeOrder(best.from) ? entry : best;
-    }, null);
-    if (!match) return null;
-    return locationsById ? (locationsById.get(match.locationId) || null) : locationById(match.locationId);
+    return window.WordWaifuAtlasModel.characterLocationAt(character, time, locationsById, state.locations);
   }
-
   function charactersAt(locationId, time = currentTime()) {
-    return state.characters.filter((character) => characterLocationAt(character, time)?.id === locationId);
+    return window.WordWaifuAtlasModel.charactersAt(state.characters, locationId, time,
+      new Map(state.locations.map((location) => [location.id, location])), state.locations);
   }
-
   function characterCountsByLocation(time = currentTime(), locationsById = new Map(state.locations.map((location) => [location.id, location]))) {
-    const counts = new Map();
-    state.characters.forEach((character) => {
-      const location = characterLocationAt(character, time, locationsById);
-      if (location) counts.set(location.id, (counts.get(location.id) || 0) + 1);
-    });
-    return counts;
+    return window.WordWaifuAtlasModel.characterCountsByLocation(state.characters, time, locationsById, state.locations);
   }
 
   function selectedLocation() { return locationById(selectedLocationId) || state.locations[0]; }
@@ -982,8 +883,10 @@
     $("#global-search").placeholder = activeView === "lore"
       ? "Buscar en la enciclopedia de personajes…"
       : "Buscar personajes, lugares o DanMachi…";
-    $("#global-search").closest(".search-box").classList.toggle("hidden", ["mythic-catalog", "universes"].includes(activeView));
+    $("#global-search").closest(".search-box").classList.toggle("hidden", ["home", "volumes", "mythic-catalog", "universes"].includes(activeView));
     $$(".nav-item").forEach((button) => button.classList.toggle("active", button.dataset.view === activeView));
+    $("#home-view").classList.toggle("hidden", activeView !== "home");
+    $("#volume-library-view").classList.toggle("hidden", activeView !== "volumes");
     $("#atlas-layout").classList.toggle("hidden", activeView !== "atlas");
     $("#directory-view").classList.toggle("hidden", !["characters", "relationships", "places", "timeline", "organizations", "stories"].includes(activeView));
     $("#command-view").classList.toggle("hidden", activeView !== "commands");
@@ -992,13 +895,30 @@
     $("#mythic-catalog-view").classList.toggle("hidden", activeView !== "mythic-catalog");
     $("#powers-view").classList.toggle("hidden", activeView !== "powers");
     $("#universe-explorer-view").classList.toggle("hidden", activeView !== "universes");
+    $("#continuity-view").classList.toggle("hidden", activeView !== "continuity");
     $(".toolbar").classList.toggle("hidden", activeView !== "atlas");
     $("#layers-panel").classList.add("hidden");
-    $("#add-button").classList.toggle("hidden", ["commands", "stories", "lore", "art", "mythic-catalog", "powers", "universes"].includes(activeView));
+    $("#add-button").classList.toggle("hidden", ["home", "volumes", "commands", "stories", "lore", "art", "mythic-catalog", "powers", "universes", "continuity"].includes(activeView));
     renderMap();
     renderDetails();
     renderDirectory();
+    if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.refresh(state);
+    if (activeView === "volumes" && window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.activate();
     if (window.WordWaifuPowerWorkbench) window.WordWaifuPowerWorkbench.refresh(state);
+    if (continuityWorkbenchInstance) continuityWorkbenchInstance.refresh();
+    if (evidenceDockInstance) {
+      let evidenceRecord = null;
+      if (selectedCharacterId) evidenceRecord = characterById(selectedCharacterId);
+      if (!evidenceRecord && (activeView === "atlas" || activeView === "places")) evidenceRecord = locationById(selectedLocationId);
+      if (!evidenceRecord && selectedEventId) evidenceRecord = state.events.find((item) => item.id === selectedEventId);
+      if (!evidenceRecord && selectedOrganizationId) evidenceRecord = state.organizations.find((item) => item.id === selectedOrganizationId);
+      if (!evidenceRecord && selectedRelationshipId) evidenceRecord = state.relationships.find((item) => item.id === selectedRelationshipId);
+      if (!evidenceRecord && selectedStoryId) evidenceRecord = state.stories.find((item) => item.id === selectedStoryId);
+      const evidenceName = evidenceRecord && (evidenceRecord.name || evidenceRecord.title ||
+        [characterById(evidenceRecord.sourceCharacterId)?.name, characterById(evidenceRecord.targetCharacterId)?.name].filter(Boolean).join(" ↔ "));
+      if (evidenceName) evidenceDockInstance.setContext(evidenceName, "la ficha seleccionada");
+      else evidenceDockInstance.clearContext();
+    }
   }
 
   function mapPointFromPointer(event) {
@@ -2076,6 +1996,7 @@
   }
 
   function navigate(view) {
+    if (window.WORDWAIFU_DESKTOP_OFFLINE && view === "lore") view = "volumes";
     if (!titles[view]) return;
     activeView = view;
     render();
@@ -3389,6 +3310,10 @@
   });
   async function prepareLoreView() {
     const status = $("#lore-search-status");
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) {
+      status.textContent = "El archivo auxiliar está desactivado. Usá el Cerebro documental, limitado a los cinco Markdown principales.";
+      return null;
+    }
     status.textContent = "Leyendo las afirmaciones curadas desde el repositorio…";
     if (!window.WordWaifuLoreCorpus) throw new Error("El módulo de búsqueda no está cargado.");
     if (!loreIndexPromise) loreIndexPromise = window.WordWaifuLoreCorpus.load("./lore/danmachi/");
@@ -3800,6 +3725,7 @@
   initializeDanmachiDossierNavigation();
 
   function renderOnlineSourceDirectory() {
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) return;
     const root = $("#lore-source-directory");
     if (!root || !window.WordWaifuLoreCorpus) return;
     root.replaceChildren();
@@ -3826,6 +3752,11 @@
   }
   async function runOnlineLoreSearch() {
     const button=$("#lore-web-search-button"), status=$("#lore-online-status"), root=$("#lore-online-results");
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) {
+      if (root) root.replaceChildren();
+      if (status) status.textContent = "La búsqueda web está desactivada. Consultá los cinco Markdown locales.";
+      return;
+    }
     root.replaceChildren(); button.disabled=true;
     try {
       const index=await prepareLoreView();
@@ -3878,6 +3809,26 @@
   async function runLoreSearch(event) {
     event.preventDefault();
     const status = $("#lore-search-status"), resultsNode = $("#lore-results"), button = $("#lore-search-form button[type='submit']");
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) {
+      resultsNode.replaceChildren(); button.disabled = true;
+      try {
+        const index = window.WordWaifuNarrativeIndex;
+        if (!index) throw new Error("Índice local de los cinco Markdown no disponible.");
+        const report = await index.findEvidence($("#lore-query").value, { limit: 30 });
+        status.textContent = report.totalMatches + " coincidencias · " + report.volumesScanned + "/" + report.volumesRequested + " volúmenes revisados. " + report.warning;
+        report.errors.forEach(failure => { const note=document.createElement("p"); note.className="field-help"; note.textContent=failure.volumeId+": "+failure.message; resultsNode.appendChild(note); });
+        report.results.forEach(item => {
+          const card=document.createElement("article"); card.className="lore-result";
+          const title=document.createElement("h3"); title.textContent=item.citation;
+          const excerpt=document.createElement("p"); excerpt.textContent=item.excerpt;
+          const open=document.createElement("button"); open.type="button"; open.className="outline-button"; open.textContent="Abrir pasaje";
+          open.addEventListener("click",()=>document.dispatchEvent(new CustomEvent("wordwaifu:open-source-request",{detail:item.locator})));
+          card.append(title,excerpt,open); resultsNode.appendChild(card);
+        });
+      } catch(error) { status.textContent="No se pudo consultar el cerebro documental local: "+error.message; }
+      finally { button.disabled=false; }
+      return;
+    }
     resultsNode.replaceChildren(); button.disabled = true;
     try {
       const index = await prepareLoreView();
@@ -3947,11 +3898,21 @@
       response = state.locations.map((location) => escapeHTML("• " + location.name + " · " + location.type)).join("<br>") || "No hay lugares.";
     } else if (lower.includes("validar continuidad")) {
       const issues = [];
+      const guard = window.WordWaifuContinuityGuard;
+      const narrativeReport = guard ? guard.inspect(state) : { status: "UNAVAILABLE", issues: [] };
       const knownLocationIds = new Set(state.locations.map((location) => location.id));
       for (const character of state.characters) {
         for (const entry of character.locationHistory || []) if (!knownLocationIds.has(entry.locationId)) issues.push(character.name + ": referencia a un lugar inexistente (" + entry.locationId + ").");
       }
-      response = issues.length ? "Hallazgos:<br>" + issues.map(escapeHTML).join("<br>") : "No se encontraron referencias rotas en las ubicaciones registradas. Esto es una validación estructural básica, no una auditoría literaria completa.";
+      const structuralSummary = issues.length
+        ? "Referencias estructurales rotas:<br>" + issues.map(escapeHTML).join("<br>")
+        : "Referencias estructurales de ubicaciones: sin errores.";
+      const narrativeSummary = narrativeReport.status === "NOT_READY"
+        ? "Continuity Guard: NOT_READY. Todavía no hay afirmaciones con procedencia documental."
+        : "Continuity Guard: " + escapeHTML(narrativeReport.status) +
+          (narrativeReport.issues.length ? "<br>" + narrativeReport.issues.map((item) =>
+            escapeHTML(item.code + ": " + item.message)).join("<br>") : "");
+      response = structuralSummary + "<br>" + narrativeSummary;
     } else if (lower.startsWith("buscar personaje ") || lower.startsWith("mostrar personaje ")) {
       const query = command.slice(command.indexOf(" ") + 1).replace(/^(personaje)\s+/i, "").trim().toLowerCase();
       const character = state.characters.find((item) => item.name.toLowerCase().includes(query));
@@ -3975,6 +3936,14 @@
     navigate(button.dataset.view);
     if (button.dataset.view === "lore") void prepareLoreView().catch(() => {});
   }));
+  document.addEventListener("wordwaifu:open-source-request", (event) => {
+    const locator = event.detail;
+    if (!window.WordWaifuNarrativeIndex || !window.WordWaifuNarrativeIndex.isValidLocator(locator)) return;
+    navigate("volumes");
+    $("#volume-library-view").dispatchEvent(new CustomEvent("wordwaifu:open-source", {
+      detail: { volumeId: locator.volumeId, line: locator.lineStart }
+    }));
+  });
   $$(".map-marker").forEach((marker) => {
     const activate = () => showLocation(marker.dataset.location);
     marker.addEventListener("click", activate);
@@ -4013,7 +3982,16 @@
     return relevantNames.some((value) => normalize(value).includes(needle));
   }
 
+  function openPrimarySourceSearch(rawQuery) {
+    const query=String(rawQuery||"").trim(); if(query.length<2)return;
+    navigate("volumes");
+    const field=$("#evidence-dock [data-evidence-query]"), form=field&&field.closest("form");
+    if(!field||!form)return;
+    field.value=query; field.dispatchEvent(new Event("input",{bubbles:true}));
+    if(typeof form.requestSubmit==="function")form.requestSubmit();else form.dispatchEvent(new Event("submit",{bubbles:true,cancelable:true}));
+  }
   function resetArchiveForGlobalSearch(rawQuery) {
+    if(window.WORDWAIFU_DESKTOP_OFFLINE){openPrimarySourceSearch(rawQuery);return;}
     const queryField = $("#character-archive-query");
     if (!queryField) return;
     queryField.value = rawQuery;
@@ -4036,6 +4014,7 @@
   async function searchArchiveFromGlobalSearch(rawQuery, forceOpen = false) {
     const query = String(rawQuery || "").trim();
     if (query.length < 2) return;
+    if(window.WORDWAIFU_DESKTOP_OFFLINE){openPrimarySourceSearch(query);return;}
     if (activeView === "lore") {
       resetArchiveForGlobalSearch(query);
       return;
@@ -4359,5 +4338,17 @@
     window.WordWaifuUniverseExplorer.mount({ root: $("#universe-explorer-view"), graph: window.WordWaifuUniverseGraph });
   }
 
+  if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.mount({ root: $("#home-view"), getProject: () => state, navigate, openProjects: openProjectManager, createProject: () => $("#new-project-button").click() });
+  if (window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.mount({ root: $("#volume-library-view") });
+  if (window.WordWaifuEvidenceDock) evidenceDockInstance = window.WordWaifuEvidenceDock.mount($("#evidence-dock"));
+  if (window.WordWaifuStorageHealth) window.WordWaifuStorageHealthWidget = window.WordWaifuStorageHealth.mount({ root: $("#storage-health-widget") });
+  if (window.WordWaifuContinuityWorkbench) continuityWorkbenchInstance = window.WordWaifuContinuityWorkbench.mount({
+    root: $("#continuity-view"),
+    getProject: () => state,
+    onChange: async (assertions) => {
+      state.continuityAssertions = assertions;
+      return saveProject();
+    }
+  });
   initializeApplication();
 })(); 
