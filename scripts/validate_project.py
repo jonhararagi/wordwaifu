@@ -24,6 +24,8 @@ demo_path = ROOT / "src" / "demo-project.js"
 workspace_path = ROOT / "src" / "project-workspace.js"
 narrative_path = ROOT / "src" / "narrative-index.js"
 guard_path = ROOT / "src" / "continuity-guard.js"
+workbench_path = ROOT / "src" / "continuity-workbench.js"
+evidence_dock_path = ROOT / "src" / "evidence-dock.js"
 
 require(html_path.is_file(), "Falta index.html")
 require(js_path.is_file(), "Falta src/app.js")
@@ -41,6 +43,9 @@ require(workspace_path.is_file(), "Falta src/project-workspace.js")
 require((ROOT / "tests" / "test_project_workspace.cjs").is_file(), "Falta el test del espacio de proyecto")
 require(narrative_path.is_file(), "Falta src/narrative-index.js")
 require(guard_path.is_file(), "Falta src/continuity-guard.js")
+require(workbench_path.is_file(), "Falta src/continuity-workbench.js")
+require(evidence_dock_path.is_file(), "Falta src/evidence-dock.js")
+require((ROOT / "tests" / "test_continuity_workbench.cjs").is_file(), "Falta el test del Continuity Workbench")
 require((ROOT / "tests" / "test_narrative_index.cjs").is_file(), "Falta el test del índice narrativo")
 require((ROOT / "tests" / "test_continuity_guard.cjs").is_file(), "Falta el test del Continuity Guard")
 require((ROOT / "tests" / "test_volume_library.cjs").is_file(), "Falta el test de biblioteca Markdown")
@@ -53,8 +58,8 @@ if html_path.is_file():
     require('./src/app.js' in html, "index.html no enlaza src/app.js")
     require('./src/art-studio.js' in html, "index.html no enlaza src/art-studio.js")
     require('./src/character-dossiers.js' in html, "index.html no enlaza src/character-dossiers.js")
-    require('./src/demo-project.js' in html and './src/project-workspace.js' in html and './src/start-center.js' in html and './src/narrative-index.js' in html and './src/continuity-guard.js' in html and './src/volume-library.js' in html, "Faltan módulos de inicio y volúmenes")
-    require('id="home-view"' in html and 'id="volume-library-view"' in html, "Faltan vistas de inicio y Markdown")
+    require('./src/demo-project.js' in html and './src/project-workspace.js' in html and './src/start-center.js' in html and './src/narrative-index.js' in html and './src/continuity-guard.js' in html and './src/evidence-dock.js' in html and './src/continuity-workbench.js' in html and './src/volume-library.js' in html, "Faltan módulos de inicio y volúmenes")
+    require('id="home-view"' in html and 'id="volume-library-view"' in html and 'id="continuity-view"' in html and 'id="evidence-dock"' in html, "Faltan vistas de inicio, Markdown, continuidad o panel documental")
     require('id="art-view"' in html and 'id="art-save"' in html, "Falta el panel funcional de arte")
     require('data-view="art"' in html, "El panel de arte debe estar disponible desde la navegación")
     require('lang="es"' in html, "La interfaz debe declarar idioma español")
@@ -66,10 +71,12 @@ if html_path.is_file():
     start_script_position = html.find('./src/start-center.js')
     narrative_script_position = html.find('./src/narrative-index.js')
     guard_script_position = html.find('./src/continuity-guard.js')
+    evidence_dock_script_position = html.find('./src/evidence-dock.js')
+    workbench_script_position = html.find('./src/continuity-workbench.js')
     volume_script_position = html.find('./src/volume-library.js')
     app_script_position = html.find('./src/app.js')
     require(schema_script_position >= 0 and repository_script_position >= 0 and app_script_position >= 0 and
-            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < html.find("./src/project-workspace.js") < start_script_position < narrative_script_position < guard_script_position < volume_script_position < app_script_position,
+            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < html.find("./src/project-workspace.js") < start_script_position < narrative_script_position < guard_script_position < evidence_dock_script_position < workbench_script_position < volume_script_position < app_script_position,
             "project-schema.js y project-repository.js deben cargarse antes de app.js")
     ids = re.findall(r'\bid="([^"]+)"', html)
     duplicates = sorted({item for item in ids if ids.count(item) > 1})
@@ -125,11 +132,22 @@ if guard_path.is_file():
     for required in ("NO_SOURCE_BACKED_ASSERTIONS", "TEMPORAL_ORDER_CYCLE", "KNOWLEDGE_AFTER_USE", "CONFLICTING_PRESENCE", "CONFLICTING_RELATIONSHIP"):
         require(required in guard_source, "Falta regla del Continuity Guard: " + required)
 
+if workbench_path.is_file():
+    workbench_source = workbench_path.read_text(encoding="utf-8")
+    require("createAssertion" in workbench_source and "Guardar afirmación" in workbench_source and "Ejecutar auditoría" in workbench_source,
+            "El Continuity Workbench debe permitir registrar y auditar afirmaciones")
+
+if evidence_dock_path.is_file():
+    dock_source = evidence_dock_path.read_text(encoding="utf-8")
+    require("findEvidence" in dock_source and "wordwaifu:open-source-request" in dock_source,
+            "El panel documental debe consultar Markdown y abrir referencias")
+
 if css_path.is_file():
     css = css_path.read_text(encoding="utf-8")
     require(".atlas-layout" in css, "Falta estilo del atlas")
     require("@media" in css, "Faltan reglas de adaptación a pantallas pequeñas")
     require(".narrative-index-panel" in css, "Falta estilo del índice documental")
+    require(".evidence-dock" in css and ".continuity-workbench-shell" in css, "Faltan estilos de evidencia o Continuity Guard")
 
 if errors:
     print("FAIL_STATIC")

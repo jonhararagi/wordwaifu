@@ -17,6 +17,8 @@ ALLOWED_FILES = {
     "/src/project-workspace.js": "src/project-workspace.js",
     "/src/narrative-index.js": "src/narrative-index.js",
     "/src/continuity-guard.js": "src/continuity-guard.js",
+    "/src/evidence-dock.js": "src/evidence-dock.js",
+    "/src/continuity-workbench.js": "src/continuity-workbench.js",
     "/src/official-character-roster.js": "src/official-character-roster.js",
     "/src/character-dossiers.js": "src/character-dossiers.js",
     "/src/code-geass-lore.js": "src/code-geass-lore.js",
