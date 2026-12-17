@@ -103,5 +103,7 @@ jobs:
         run: node tests/browser_smoke.cjs
       - name: Test direct Markdown volume library
         run: node tests/test_volume_library.cjs
+      - name: Test private Markdown preview allowlist
+        run: python tests/test_volume_preview_allowlist.py
       - name: Check project structure
         run: python scripts/validate_project.py
