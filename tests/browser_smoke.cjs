@@ -13,6 +13,7 @@ const mimeTypes = {
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".json": "application/json; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8",
   ".svg": "image/svg+xml; charset=utf-8"
 };
 
@@ -215,6 +216,22 @@ async function run() {
 
     assert.match(await page.title(), /WordWaifu/);
     assert.equal(await page.locator("#project-name").innerText(), "Las Crónicas de Asteria");
+    assert.equal(await page.locator("#home-view").isVisible(), true);
+    assert.match(await page.locator("#home-view").innerText(), /De la idea a la novela/);
+    await page.locator('.nav-item[data-view="volumes"]').click();
+    await page.waitForFunction(() => document.querySelector("#volume-library-status")?.dataset.state === "ready", { timeout: 20000 });
+    await page.locator('[data-role="volume"]').selectOption("v02");
+    await page.waitForFunction(() => document.querySelector("#volume-library-status")?.dataset.volumeId === "v02", { timeout: 20000 });
+    assert.match(await page.locator('[data-role="content"]').innerText(), /Pr[oó]logo/i);
+    assert.equal((await page.locator('[data-role="content"]').innerText()).includes("iVBORw"), false);
+    await page.locator('[data-role="query"]').fill("Prólogo");
+    await page.locator('[data-role="search"]').click();
+    assert.ok(Number(await page.locator('[data-role="count"]').innerText()) > 0);
+    await page.locator('.nav-item[data-view="home"]').click();
+    await page.setViewportSize({width:390,height:844});
+    assert.equal(await page.locator("#home-view").evaluate(e=>e.scrollWidth<=e.clientWidth+2),true);
+    await page.setViewportSize({width:1280,height:900});
+    await page.locator('.nav-item[data-view="atlas"]').click();
     const assistantStorageBefore = await page.evaluate(() => ({
       localStorage: Object.entries(localStorage).sort(([a], [b]) => a.localeCompare(b)),
       sessionStorage: Object.entries(sessionStorage).sort(([a], [b]) => a.localeCompare(b))

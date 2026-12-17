@@ -4,6 +4,14 @@
 
 WordWaifu reúne en un único objetivo herramientas que normalmente quedan separadas: biblia narrativa, fichas de personajes, atlas de lugares, cronología, relaciones, generadores por reglas y planificación de novelas.
 
+## Inicio rápido
+
+En local, ejecutá `python3 scripts/preview_server.py` (Windows: `py -3 scripts/preview_server.py`) desde la raíz del repositorio y abrí `http://127.0.0.1:8000`. En Codespaces, el puerto 8000 se reenvía con visibilidad privada. El servidor publica solo recursos incluidos en su lista permitida.
+
+El centro de inicio permite crear un universo, continuar el proyecto activo o abrir el gestor para recuperar otro proyecto. **Volúmenes Markdown** permite leer y buscar directamente los cinco archivos originales de la historia principal, sin modificarlos.
+
+El estado y las verificaciones aún pendientes están en [docs/PRODUCT_READINESS_2026-12-17.md](docs/PRODUCT_READINESS_2026-12-17.md).
+
 
 
 ## Visión maestra y continuidad

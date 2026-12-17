@@ -21,7 +21,9 @@
         <span class="project-status"><i></i> Guardado local</span>
       </div>
       <nav class="main-nav" aria-label="Navegación principal">
-        <button class="nav-item active" data-view="atlas"><span>⌘</span> Atlas del mundo</button>
+        <button class="nav-item active" data-view="home"><span>⌂</span> Inicio</button>
+        <button class="nav-item" data-view="atlas"><span>⌘</span> Atlas del mundo</button>
+        <button class="nav-item" data-view="volumes"><span>▤</span> Volúmenes Markdown</button>
         <button class="nav-item" data-view="characters"><span>♙</span> Personajes <b id="character-count">4</b></button>
         <button class="nav-item" data-view="relationships"><span>↔</span> Relaciones</button>
         <button class="nav-item" data-view="places"><span>⌖</span> Lugares</button>
@@ -54,6 +56,8 @@
         <div class="heading-actions"><label class="search-box"><span>⌕</span><input id="global-search" type="search" placeholder="Buscar personajes, lugares..." autocomplete="off"><kbd>⌕</kbd></label><button id="add-button" class="primary-button">＋ Crear entidad</button></div>
       </section>
 
+      <section id="home-view" class="start-center-view hidden" aria-label="Inicio"></section>
+      <section id="volume-library-view" class="volume-library-view hidden" aria-label="Biblioteca Markdown"></section>
       <section class="toolbar" aria-label="Filtros del atlas">
         <div class="view-tabs"><button class="view-tab active" data-map-mode="world">Mapa</button><button class="view-tab" data-map-mode="people">Personajes</button><button class="view-tab" data-map-mode="factions">Facciones</button></div>
         <div class="toolbar-right"><label class="time-filter"><span>VER CANON EN</span><select id="time-select"><option value="now">Estado actual</option><option value="chapter1">Capítulo 1 · Llegada</option><option value="chapter5">Capítulo 5 · La alarma</option><option value="chapter12">Capítulo 12 · La ruptura</option></select></label><button id="layers-button" class="icon-button" aria-expanded="false" title="Capas del mapa">☷ <span>Capas</span></button></div>
@@ -388,6 +392,9 @@
   <script src="./src/fanfic-review.js" defer></script>
   <script src="./src/narrative-assistant.js" defer></script>
   <script src="./src/danmachi-timeline.js" defer></script>
+  <script src="./src/demo-project.js" defer></script>
+  <script src="./src/start-center.js" defer></script>
+  <script src="./src/volume-library.js" defer></script>
   <script src="./src/app.js" defer></script>
 </body>
 </html>

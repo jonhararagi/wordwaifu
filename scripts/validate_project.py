@@ -18,6 +18,9 @@ browser_test_path = ROOT / "tests" / "browser_smoke.cjs"
 repository_path = ROOT / "src" / "project-repository.js"
 art_studio_path = ROOT / "src" / "art-studio.js"
 dossier_path = ROOT / "src" / "character-dossiers.js"
+start_path = ROOT / "src" / "start-center.js"
+volume_path = ROOT / "src" / "volume-library.js"
+demo_path = ROOT / "src" / "demo-project.js"
 
 require(html_path.is_file(), "Falta index.html")
 require(js_path.is_file(), "Falta src/app.js")
@@ -28,6 +31,10 @@ require(browser_test_path.is_file(), "Falta tests/browser_smoke.cjs")
 require(repository_path.is_file(), "Falta src/project-repository.js")
 require(art_studio_path.is_file(), "Falta src/art-studio.js")
 require(dossier_path.is_file(), "Falta src/character-dossiers.js")
+require(start_path.is_file(), "Falta src/start-center.js")
+require(volume_path.is_file(), "Falta src/volume-library.js")
+require(demo_path.is_file(), "Falta src/demo-project.js")
+require((ROOT / "tests" / "test_volume_library.cjs").is_file(), "Falta el test de biblioteca Markdown")
 
 if html_path.is_file():
     html = html_path.read_text(encoding="utf-8")
@@ -37,6 +44,8 @@ if html_path.is_file():
     require('./src/app.js' in html, "index.html no enlaza src/app.js")
     require('./src/art-studio.js' in html, "index.html no enlaza src/art-studio.js")
     require('./src/character-dossiers.js' in html, "index.html no enlaza src/character-dossiers.js")
+    require('./src/demo-project.js' in html and './src/start-center.js' in html and './src/volume-library.js' in html, "Faltan módulos de inicio y volúmenes")
+    require('id="home-view"' in html and 'id="volume-library-view"' in html, "Faltan vistas de inicio y Markdown")
     require('id="art-view"' in html and 'id="art-save"' in html, "Falta el panel funcional de arte")
     require('data-view="art"' in html, "El panel de arte debe estar disponible desde la navegación")
     require('lang="es"' in html, "La interfaz debe declarar idioma español")
@@ -44,9 +53,12 @@ if html_path.is_file():
     repository_script_position = html.find('./src/project-repository.js')
     dossier_script_position = html.find('./src/character-dossiers.js')
     art_script_position = html.find('./src/art-studio.js')
+    demo_script_position = html.find('./src/demo-project.js')
+    start_script_position = html.find('./src/start-center.js')
+    volume_script_position = html.find('./src/volume-library.js')
     app_script_position = html.find('./src/app.js')
     require(schema_script_position >= 0 and repository_script_position >= 0 and app_script_position >= 0 and
-            schema_script_position < repository_script_position < dossier_script_position < art_script_position < app_script_position,
+            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < start_script_position < volume_script_position < app_script_position,
             "project-schema.js y project-repository.js deben cargarse antes de app.js")
     ids = re.findall(r'\bid="([^"]+)"', html)
     duplicates = sorted({item for item in ids if ids.count(item) > 1})
@@ -85,6 +97,11 @@ if browser_test_path.is_file():
     require("PASS app persistence boot" in browser_test, "Falta prueba de integración del arranque con IndexedDB")
     require("PASS app persistence recovery" in browser_test, "Falta prueba de recuperación desde IndexedDB sin respaldo local")
     require("PASS project catalog/create" in browser_test and "PASS project isolation" in browser_test, "Falta cobertura de catálogo, creación y aislamiento de proyectos")
+
+if volume_path.is_file():
+    volume_source = volume_path.read_text(encoding="utf-8")
+    require("Volumen [01] • DanMachi.md" in volume_source and "Volumen [05] • DanMachi.md" in volume_source, "Faltan volúmenes Markdown")
+    require("catalog.json" not in volume_source and ".pdf" not in volume_source.lower(), "La biblioteca no debe usar JSON ni PDF como fuente narrativa")
 
 if css_path.is_file():
     css = css_path.read_text(encoding="utf-8")
