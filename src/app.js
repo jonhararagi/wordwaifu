@@ -854,33 +854,16 @@
   function locationById(id) { return state.locations.find((location) => location.id === id); }
   function characterById(id) { return state.characters.find((character) => character.id === id); }
   function currentTime() { return $("#time-select").value; }
-  function timeOrder(value) { return ({ chapter1: 1, chapter5: 5, chapter12: 12, now: 9999 })[value] ?? 9999; }
-
+  function timeOrder(value) { return window.WordWaifuAtlasModel.timeOrder(value); }
   function characterLocationAt(character, time, locationsById = null) {
-    const moment = timeOrder(time);
-    // If adjacent history entries overlap on a chapter boundary, the entry
-    // with the latest start takes precedence (e.g. the new location at chapter 5).
-    const match = (character.locationHistory || []).reduce((best, entry) => {
-      const from = timeOrder(entry.from);
-      const to = entry.to === "now" ? 9999 : timeOrder(entry.to);
-      if (moment < from || moment > to) return best;
-      return !best || from >= timeOrder(best.from) ? entry : best;
-    }, null);
-    if (!match) return null;
-    return locationsById ? (locationsById.get(match.locationId) || null) : locationById(match.locationId);
+    return window.WordWaifuAtlasModel.characterLocationAt(character, time, locationsById, state.locations);
   }
-
   function charactersAt(locationId, time = currentTime()) {
-    return state.characters.filter((character) => characterLocationAt(character, time)?.id === locationId);
+    return window.WordWaifuAtlasModel.charactersAt(state.characters, locationId, time,
+      new Map(state.locations.map((location) => [location.id, location])), state.locations);
   }
-
   function characterCountsByLocation(time = currentTime(), locationsById = new Map(state.locations.map((location) => [location.id, location]))) {
-    const counts = new Map();
-    state.characters.forEach((character) => {
-      const location = characterLocationAt(character, time, locationsById);
-      if (location) counts.set(location.id, (counts.get(location.id) || 0) + 1);
-    });
-    return counts;
+    return window.WordWaifuAtlasModel.characterCountsByLocation(state.characters, time, locationsById, state.locations);
   }
 
   function selectedLocation() { return locationById(selectedLocationId) || state.locations[0]; }

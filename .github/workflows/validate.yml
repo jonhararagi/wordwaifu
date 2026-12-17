@@ -29,6 +29,7 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           node --check src/app.js
+          node --check src/atlas-model.js
           node --check src/demo-project.js
           node --check src/project-workspace.js
           node --check src/narrative-index.js
@@ -106,6 +107,8 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run browser smoke test
         run: node tests/browser_smoke.cjs
+      - name: Test Atlas temporal model
+        run: node tests/test_atlas_model.cjs
       - name: Test project workspace relationship migration
         run: node tests/test_project_workspace.cjs
       - name: Test direct Markdown volume library

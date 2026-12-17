@@ -25,6 +25,7 @@ workspace_path = ROOT / "src" / "project-workspace.js"
 narrative_path = ROOT / "src" / "narrative-index.js"
 guard_path = ROOT / "src" / "continuity-guard.js"
 workbench_path = ROOT / "src" / "continuity-workbench.js"
+atlas_path = ROOT / "src" / "atlas-model.js"
 evidence_dock_path = ROOT / "src" / "evidence-dock.js"
 
 require(html_path.is_file(), "Falta index.html")
@@ -44,6 +45,8 @@ require((ROOT / "tests" / "test_project_workspace.cjs").is_file(), "Falta el tes
 require(narrative_path.is_file(), "Falta src/narrative-index.js")
 require(guard_path.is_file(), "Falta src/continuity-guard.js")
 require(workbench_path.is_file(), "Falta src/continuity-workbench.js")
+require(atlas_path.is_file(), "Falta src/atlas-model.js")
+require((ROOT / "tests" / "test_atlas_model.cjs").is_file(), "Falta el test del modelo temporal del Atlas")
 require(evidence_dock_path.is_file(), "Falta src/evidence-dock.js")
 require((ROOT / "tests" / "test_continuity_workbench.cjs").is_file(), "Falta el test del Continuity Workbench")
 require((ROOT / "tests" / "test_narrative_index.cjs").is_file(), "Falta el test del índice narrativo")
@@ -86,7 +89,7 @@ if html_path.is_file():
 
 if js_path.is_file():
     js = js_path.read_text(encoding="utf-8")
-    for required in ("STORAGE_KEY", "ProjectRepository", "initializeApplication", "enqueueRepositoryOperation", "charactersAt", "renderDetails", "exportProject", "importProject", "executeCommand", "validateAndNormalizeProject", "WordWaifuProjectSchema", "WordWaifuProjectWorkspace.ensureRelationshipStore", '$(".map-marker").forEach'):
+    for required in ("STORAGE_KEY", "ProjectRepository", "WordWaifuAtlasModel.characterLocationAt", "initializeApplication", "enqueueRepositoryOperation", "charactersAt", "renderDetails", "exportProject", "importProject", "executeCommand", "validateAndNormalizeProject", "WordWaifuProjectSchema", "WordWaifuProjectWorkspace.ensureRelationshipStore", '$(".map-marker").forEach'):
         require(required in js, "Falta componente esperado en src/app.js: " + required)
     require("localStorage." not in js, "src/app.js no debe acceder directamente a localStorage; usar ProjectRepository")
     require("projectRepository.write(snapshot)" in js, "El guardado normal debe persistir mediante ProjectRepository")
@@ -126,6 +129,11 @@ if narrative_path.is_file():
     for forbidden in ("catalog.json", ".pdf", "wiki", "research/inbox", "/characters/"):
         require(forbidden not in narrative_source.lower(), "El índice narrativo contiene una fuente no autorizada: " + forbidden)
     require("lineStart" in narrative_source and "expectedBlobSha" in narrative_source and "literal-line-match" in narrative_source, "El índice debe conservar localizadores y coincidencias literales")
+
+if atlas_path.is_file():
+    atlas_source = atlas_path.read_text(encoding="utf-8")
+    for required in ("timeOrder", "characterLocationAt", "charactersAt", "characterCountsByLocation"):
+        require(required in atlas_source, "Falta función del modelo Atlas: " + required)
 
 if guard_path.is_file():
     guard_source = guard_path.read_text(encoding="utf-8")
