@@ -1,6 +1,7 @@
 const assert = require("node:assert/strict");
 const volumes = require("../src/volume-library.js").getVolumes();
 const index = require("../src/narrative-index.js");
+globalThis.WordWaifuNarrativeIndex = index;
 const guard = require("../src/continuity-guard.js");
 const source = volumes[0];
 const locator = {
