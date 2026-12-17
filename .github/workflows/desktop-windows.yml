@@ -1,0 +1,31 @@
+name: Desktop Windows Build
+
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-desktop:
+    runs-on: windows-2022
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: "22"
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Verify offline bundle and primary Markdown
+        run: node tests/test_desktop_bundle.cjs
+      - name: Install Tauri CLI
+        run: cargo install tauri-cli --version "^2.0.0" --locked
+      - name: Compile Windows desktop executable (no release)
+        working-directory: src-tauri
+        run: cargo tauri build --no-bundle

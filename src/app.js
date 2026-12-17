@@ -1996,6 +1996,7 @@
   }
 
   function navigate(view) {
+    if (window.WORDWAIFU_DESKTOP_OFFLINE && view === "lore") view = "volumes";
     if (!titles[view]) return;
     activeView = view;
     render();
@@ -3309,6 +3310,10 @@
   });
   async function prepareLoreView() {
     const status = $("#lore-search-status");
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) {
+      status.textContent = "El archivo auxiliar está desactivado. Usá el Cerebro documental, limitado a los cinco Markdown principales.";
+      return null;
+    }
     status.textContent = "Leyendo las afirmaciones curadas desde el repositorio…";
     if (!window.WordWaifuLoreCorpus) throw new Error("El módulo de búsqueda no está cargado.");
     if (!loreIndexPromise) loreIndexPromise = window.WordWaifuLoreCorpus.load("./lore/danmachi/");
@@ -3720,6 +3725,7 @@
   initializeDanmachiDossierNavigation();
 
   function renderOnlineSourceDirectory() {
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) return;
     const root = $("#lore-source-directory");
     if (!root || !window.WordWaifuLoreCorpus) return;
     root.replaceChildren();
@@ -3746,6 +3752,11 @@
   }
   async function runOnlineLoreSearch() {
     const button=$("#lore-web-search-button"), status=$("#lore-online-status"), root=$("#lore-online-results");
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) {
+      if (root) root.replaceChildren();
+      if (status) status.textContent = "La búsqueda web está desactivada. Consultá los cinco Markdown locales.";
+      return;
+    }
     root.replaceChildren(); button.disabled=true;
     try {
       const index=await prepareLoreView();
@@ -3798,6 +3809,26 @@
   async function runLoreSearch(event) {
     event.preventDefault();
     const status = $("#lore-search-status"), resultsNode = $("#lore-results"), button = $("#lore-search-form button[type='submit']");
+    if (window.WORDWAIFU_DESKTOP_OFFLINE) {
+      resultsNode.replaceChildren(); button.disabled = true;
+      try {
+        const index = window.WordWaifuNarrativeIndex;
+        if (!index) throw new Error("Índice local de los cinco Markdown no disponible.");
+        const report = await index.findEvidence($("#lore-query").value, { limit: 30 });
+        status.textContent = report.totalMatches + " coincidencias · " + report.volumesScanned + "/" + report.volumesRequested + " volúmenes revisados. " + report.warning;
+        report.errors.forEach(failure => { const note=document.createElement("p"); note.className="field-help"; note.textContent=failure.volumeId+": "+failure.message; resultsNode.appendChild(note); });
+        report.results.forEach(item => {
+          const card=document.createElement("article"); card.className="lore-result";
+          const title=document.createElement("h3"); title.textContent=item.citation;
+          const excerpt=document.createElement("p"); excerpt.textContent=item.excerpt;
+          const open=document.createElement("button"); open.type="button"; open.className="outline-button"; open.textContent="Abrir pasaje";
+          open.addEventListener("click",()=>document.dispatchEvent(new CustomEvent("wordwaifu:open-source-request",{detail:item.locator})));
+          card.append(title,excerpt,open); resultsNode.appendChild(card);
+        });
+      } catch(error) { status.textContent="No se pudo consultar el cerebro documental local: "+error.message; }
+      finally { button.disabled=false; }
+      return;
+    }
     resultsNode.replaceChildren(); button.disabled = true;
     try {
       const index = await prepareLoreView();
@@ -3951,7 +3982,16 @@
     return relevantNames.some((value) => normalize(value).includes(needle));
   }
 
+  function openPrimarySourceSearch(rawQuery) {
+    const query=String(rawQuery||"").trim(); if(query.length<2)return;
+    navigate("volumes");
+    const field=$("#evidence-dock [data-evidence-query]"), form=field&&field.closest("form");
+    if(!field||!form)return;
+    field.value=query; field.dispatchEvent(new Event("input",{bubbles:true}));
+    if(typeof form.requestSubmit==="function")form.requestSubmit();else form.dispatchEvent(new Event("submit",{bubbles:true,cancelable:true}));
+  }
   function resetArchiveForGlobalSearch(rawQuery) {
+    if(window.WORDWAIFU_DESKTOP_OFFLINE){openPrimarySourceSearch(rawQuery);return;}
     const queryField = $("#character-archive-query");
     if (!queryField) return;
     queryField.value = rawQuery;
@@ -3974,6 +4014,7 @@
   async function searchArchiveFromGlobalSearch(rawQuery, forceOpen = false) {
     const query = String(rawQuery || "").trim();
     if (query.length < 2) return;
+    if(window.WORDWAIFU_DESKTOP_OFFLINE){openPrimarySourceSearch(query);return;}
     if (activeView === "lore") {
       resetArchiveForGlobalSearch(query);
       return;

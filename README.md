@@ -4,15 +4,35 @@
 
 WordWaifu reúne en un único objetivo herramientas que normalmente quedan separadas: biblia narrativa, fichas de personajes, atlas de lugares, cronología, relaciones, generadores por reglas y planificación de novelas.
 
-## Inicio rápido
+## Aplicación de escritorio · Windows
 
-En local, ejecutá `python3 scripts/preview_server.py` (Windows: `py -3 scripts/preview_server.py`) desde la raíz del repositorio y abrí `http://127.0.0.1:8000`. En Codespaces, el puerto 8000 se reenvía con visibilidad privada. El servidor publica solo recursos incluidos en su lista permitida.
+WordWaifu se ejecuta como aplicación de escritorio para Windows mediante **Tauri 2 + WebView2**. No abre Chrome, no publica una web y no inicia un servidor HTTP. La interfaz se empaqueta con el programa y funciona sin conexión después de instalarse.
 
-El centro de inicio permite crear un universo, continuar el proyecto activo o abrir el gestor para recuperar otro proyecto. **Volúmenes Markdown** permite leer y buscar directamente los cinco archivos originales de la historia principal, sin modificarlos.
+### Requisitos para compilar
+- Windows 11 x64.
+- Node.js 22 o superior.
+- Rust estable y herramientas de compilación C++ de Visual Studio (MSVC).
+- WebView2 Runtime.
 
-El estado y las verificaciones aún pendientes están en [docs/PRODUCT_READINESS_2026-12-17.md](docs/PRODUCT_READINESS_2026-12-17.md).
+La primera compilación necesita descargar dependencias de Rust/Tauri. Una vez instaladas y compiladas, el programa instalado no requiere Internet.
 
+### Compilar desde PowerShell
+Desde la carpeta raíz del repositorio:
 
+```powershell
+cargo install tauri-cli --version "^2.0.0" --locked
+Set-Location .\src-tauri
+cargo tauri build
+```
+
+El instalador MSI se genera en `src-tauri\target\release\bundle\msi\`. Para compilar solo el ejecutable sin MSI, usá `cargo tauri build --no-bundle`.
+
+El empaquetado valida los cinco Git blob SHA, incorpora los Markdown originales de solo lectura y rechaza cualquier Markdown de lore adicional. Los proyectos, snapshots y la papelera permanecen en el almacenamiento local del perfil de Windows.
+
+### Vista previa de desarrollo (no es el producto final)
+Para probar cambios sin compilar Tauri se puede iniciar el servidor de preview con `py -3 scripts/preview_server.py` y abrir `http://127.0.0.1:8000`. Es una herramienta exclusiva de desarrollo; la aplicación instalada no la utiliza ni depende de ella.
+
+Estado y verificaciones: [docs/DESKTOP_OFFLINE.md](docs/DESKTOP_OFFLINE.md) y [docs/PRODUCT_READINESS_2026-12-17.md](docs/PRODUCT_READINESS_2026-12-17.md).
 
 ## Visión maestra y continuidad
 
@@ -56,14 +76,14 @@ Se puede utilizar una obra conocida como referencia de diseño en datos privados
 
 La rama de investigación **feature/danmachi-lore-poc** contiene un prototipo documental de DanMachi para probar continuidad, búsqueda y fichas con referencias. Su contenido está marcado como provisional y distingue fuentes oficiales de wikis comunitarias; las ilustraciones locales son originales y no oficiales. Esta demostración no implica afiliación ni licencia comercial sobre la franquicia, y no autoriza copiar o vender material de terceros. Antes de cualquier distribución pública/comercial hay que revisar licencias, permisos y el procedimiento de reclamaciones descrito en [docs/CONTENT_RIGHTS_AND_TAKEDOWN.md](docs/CONTENT_RIGHTS_AND_TAKEDOWN.md).
 
-## Tecnología inicial propuesta
+## Tecnología de escritorio
 
-- Aplicación web local, utilizable desde el navegador sin servidor remoto.
-- HTML, CSS y JavaScript modular para el primer prototipo.
-- IndexedDB para datos del navegador y exportación/importación JSON; evaluar SQLite para una futura versión de escritorio.
-- SVG y/o Canvas para mapas esquemáticos interactivos; formatos de mapa intercambiables.
-- Markdown para documentos narrativos y JSON para registros estructurados.
-- Cero dependencias de IA obligatorias. Sin analítica ni transmisión de proyectos por defecto.
+- Tauri 2 como contenedor de escritorio y WebView2 como motor de interfaz integrado.
+- HTML, CSS y JavaScript incluidos dentro del paquete; sin servidor HTTP en tiempo de ejecución.
+- Política CSP y guardas de red que limitan las conexiones a recursos locales de la aplicación.
+- IndexedDB y localStorage del perfil local de WebView2 para proyectos, snapshots, papelera y recursos. La migración a SQLite nativo queda para una fase posterior y no se declara realizada.
+- Cinco Markdown primarios incluidos sin modificación; integridad Git blob SHA verificada durante el empaquetado y antes de emitir citas.
+- SVG/Canvas para mapas y JSON local para catálogos no narrativos. Sin APIs de IA, telemetría ni sincronización en la nube.
 
 ## Estado
 

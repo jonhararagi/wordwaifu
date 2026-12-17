@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "WordWaifu",
+  "version": "0.1.0",
+  "identifier": "com.wordwaifu.desktop",
+  "build": {
+    "beforeBuildCommand": "node ../scripts/build-desktop.mjs",
+    "frontendDist": "../desktop-dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "title": "WordWaifu · Escritorio offline",
+        "width": 1440,
+        "height": 940,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "msi"
+    ],
+    "category": "Productivity",
+    "shortDescription": "Taller offline de universos y novelas",
+    "longDescription": "Aplicación local para crear universos, personajes, mapas, cronologías e historias sin servicios online.",
+    "icon": [
+      "icons/icon.ico"
+    ]
+  },
+  "security": {
+    "csp": "default-src 'self'; connect-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'"
+  }
+}
