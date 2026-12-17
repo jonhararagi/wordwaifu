@@ -26,6 +26,7 @@ narrative_path = ROOT / "src" / "narrative-index.js"
 guard_path = ROOT / "src" / "continuity-guard.js"
 workbench_path = ROOT / "src" / "continuity-workbench.js"
 atlas_path = ROOT / "src" / "atlas-model.js"
+storage_health_path = ROOT / "src" / "storage-health.js"
 evidence_dock_path = ROOT / "src" / "evidence-dock.js"
 
 require(html_path.is_file(), "Falta index.html")
@@ -46,6 +47,8 @@ require(narrative_path.is_file(), "Falta src/narrative-index.js")
 require(guard_path.is_file(), "Falta src/continuity-guard.js")
 require(workbench_path.is_file(), "Falta src/continuity-workbench.js")
 require(atlas_path.is_file(), "Falta src/atlas-model.js")
+require(storage_health_path.is_file(), "Falta src/storage-health.js")
+require((ROOT / "tests" / "test_storage_health.cjs").is_file(), "Falta el test de diagnóstico de almacenamiento")
 require((ROOT / "tests" / "test_atlas_model.cjs").is_file(), "Falta el test del modelo temporal del Atlas")
 require(evidence_dock_path.is_file(), "Falta src/evidence-dock.js")
 require((ROOT / "tests" / "test_continuity_workbench.cjs").is_file(), "Falta el test del Continuity Workbench")
@@ -62,7 +65,7 @@ if html_path.is_file():
     require('./src/art-studio.js' in html, "index.html no enlaza src/art-studio.js")
     require('./src/character-dossiers.js' in html, "index.html no enlaza src/character-dossiers.js")
     require('./src/demo-project.js' in html and './src/project-workspace.js' in html and './src/start-center.js' in html and './src/narrative-index.js' in html and './src/continuity-guard.js' in html and './src/evidence-dock.js' in html and './src/continuity-workbench.js' in html and './src/volume-library.js' in html, "Faltan módulos de inicio y volúmenes")
-    require('id="home-view"' in html and 'id="volume-library-view"' in html and 'id="continuity-view"' in html and 'id="evidence-dock"' in html, "Faltan vistas de inicio, Markdown, continuidad o panel documental")
+    require('id="home-view"' in html and 'id="volume-library-view"' in html and 'id="continuity-view"' in html and 'id="evidence-dock"' in html and 'id="storage-health-widget"' in html, "Faltan vistas de inicio, Markdown, continuidad o panel documental")
     require('id="art-view"' in html and 'id="art-save"' in html, "Falta el panel funcional de arte")
     require('data-view="art"' in html, "El panel de arte debe estar disponible desde la navegación")
     require('lang="es"' in html, "La interfaz debe declarar idioma español")
@@ -76,10 +79,12 @@ if html_path.is_file():
     guard_script_position = html.find('./src/continuity-guard.js')
     evidence_dock_script_position = html.find('./src/evidence-dock.js')
     workbench_script_position = html.find('./src/continuity-workbench.js')
+    atlas_script_position = html.find('./src/atlas-model.js')
+    storage_health_script_position = html.find('./src/storage-health.js')
     volume_script_position = html.find('./src/volume-library.js')
     app_script_position = html.find('./src/app.js')
     require(schema_script_position >= 0 and repository_script_position >= 0 and app_script_position >= 0 and
-            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < html.find("./src/project-workspace.js") < start_script_position < narrative_script_position < guard_script_position < evidence_dock_script_position < workbench_script_position < volume_script_position < app_script_position,
+            schema_script_position < repository_script_position < dossier_script_position < art_script_position < demo_script_position < html.find("./src/project-workspace.js") < start_script_position < narrative_script_position < guard_script_position < evidence_dock_script_position < workbench_script_position < atlas_script_position < storage_health_script_position < volume_script_position < app_script_position,
             "project-schema.js y project-repository.js deben cargarse antes de app.js")
     ids = re.findall(r'\bid="([^"]+)"', html)
     duplicates = sorted({item for item in ids if ids.count(item) > 1})
@@ -129,6 +134,11 @@ if narrative_path.is_file():
     for forbidden in ("catalog.json", ".pdf", "wiki", "research/inbox", "/characters/"):
         require(forbidden not in narrative_source.lower(), "El índice narrativo contiene una fuente no autorizada: " + forbidden)
     require("lineStart" in narrative_source and "expectedBlobSha" in narrative_source and "literal-line-match" in narrative_source, "El índice debe conservar localizadores y coincidencias literales")
+
+if storage_health_path.is_file():
+    storage_source = storage_health_path.read_text(encoding="utf-8")
+    require("navigator.storage" in storage_source and "estimate" in storage_source and "persist" in storage_source,
+            "El inspector de almacenamiento debe consultar estimación y persistencia del origen")
 
 if atlas_path.is_file():
     atlas_source = atlas_path.read_text(encoding="utf-8")

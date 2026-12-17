@@ -30,6 +30,7 @@ jobs:
         run: |
           node --check src/app.js
           node --check src/atlas-model.js
+          node --check src/storage-health.js
           node --check src/demo-project.js
           node --check src/project-workspace.js
           node --check src/narrative-index.js
@@ -107,6 +108,8 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run browser smoke test
         run: node tests/browser_smoke.cjs
+      - name: Test storage health estimate and persistence outcome
+        run: node tests/test_storage_health.cjs
       - name: Test Atlas temporal model
         run: node tests/test_atlas_model.cjs
       - name: Test project workspace relationship migration

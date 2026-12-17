@@ -20,6 +20,7 @@ ALLOWED_FILES = {
     "/src/evidence-dock.js": "src/evidence-dock.js",
     "/src/continuity-workbench.js": "src/continuity-workbench.js",
     "/src/atlas-model.js": "src/atlas-model.js",
+    "/src/storage-health.js": "src/storage-health.js",
     "/src/official-character-roster.js": "src/official-character-roster.js",
     "/src/character-dossiers.js": "src/character-dossiers.js",
     "/src/code-geass-lore.js": "src/code-geass-lore.js",
