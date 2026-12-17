@@ -91,7 +91,7 @@
       '<div data-kind-fields="presence" class="continuity-field-grid hidden"><label>Personaje<select data-field="characterId"></select></label><label>Acontecimiento<select data-field="eventId"></select></label><label>Lugar<select data-field="locationId"></select></label><label>Momento / escena<input data-field="momentId" maxlength="120" placeholder="v01-cap01-escena02"></label><label>Continuidad<input data-field="continuityScope" maxlength="80" value="CONT-MAIN-LN"></label></div>' +
       '<div data-kind-fields="relationship" class="continuity-field-grid hidden"><label>Personaje de origen<select data-field="sourceCharacterId"></select></label><label>Personaje de destino<select data-field="targetCharacterId"></select></label><label>Predicado del vínculo<input data-field="predicate" maxlength="100" placeholder="confianza, parentesco, alianza…"></label><label>Valor o estado<input data-field="value" maxlength="160" placeholder="confía, desconoce, aliado…"></label><label>Momento / escena<input data-field="momentId" maxlength="120" placeholder="v01-cap01-escena02"></label><label>Continuidad<input data-field="continuityScope" maxlength="80" value="CONT-MAIN-LN"></label></div>' +
       '<section class="continuity-source-picker"><strong>Referencias documentales</strong><p>Buscá una frase o nombre en los cinco Markdown y adjuntá la línea exacta a esta afirmación.</p>' +
-      '<div class="continuity-source-search"><input data-source-query type="search" minlength="2" placeholder="Buscar en los cinco volúmenes"><button type="button" class="outline-button" data-source-search>Buscar</button></div>' +
+      '<div class="continuity-source-search"><select data-source-volume aria-label="Volumen de origen"><option value="">Los cinco volúmenes</option></select><input data-source-query type="search" minlength="2" placeholder="Buscar en los cinco volúmenes"><button type="button" class="outline-button" data-source-search>Buscar</button></div>' +
       '<p class="field-help" data-source-status role="status" aria-live="polite">Ninguna referencia adjunta todavía.</p><div data-source-results class="continuity-source-results"></div><div data-source-selected class="continuity-source-selected"></div></section>' +
       '<div class="continuity-form-actions"><button type="submit" class="primary-button">Guardar afirmación</button><button type="button" class="outline-button" data-continuity-reset>Limpiar formulario</button></div>' +
       '<p class="field-help" data-continuity-feedback role="status" aria-live="polite"></p></form></section>' +
@@ -104,6 +104,7 @@
     const feedback = $("[data-continuity-feedback]");
     const kindSelect = $('[data-field="kind"]');
     const sourceQuery = $("[data-source-query]");
+    const sourceVolume = $("[data-source-volume]");
     const sourceStatus = $("[data-source-status]");
     const sourceResults = $("[data-source-results]");
     const sourceSelected = $("[data-source-selected]");
@@ -243,10 +244,12 @@
       if (query.length < 2) { sourceStatus.textContent = "Escribí al menos dos caracteres."; return; }
       const button = $("[data-source-search]");
       button.disabled = true;
-      sourceStatus.textContent = "Buscando en los cinco Markdown…";
+      sourceStatus.textContent = sourceVolume.value ? "Buscando en el volumen seleccionado…" : "Buscando en los cinco Markdown…";
       sourceResults.replaceChildren();
       try {
-        const report = await root.WordWaifuNarrativeIndex.findEvidence(query, { limit: 30 });
+        const searchOptions = { limit: 30 };
+        if (sourceVolume.value) searchOptions.volumeIds = [sourceVolume.value];
+        const report = await root.WordWaifuNarrativeIndex.findEvidence(query, searchOptions);
         searchResults = report.results;
         sourceStatus.textContent = report.totalMatches + " coincidencias · " +
           report.volumesScanned + "/" + report.volumesRequested + " archivos. " + report.warning;
@@ -324,6 +327,19 @@
     });
     function refresh() {
       const project = options.getProject();
+      const previousVolume = sourceVolume.value;
+      sourceVolume.replaceChildren();
+      const allVolumesOption = host.ownerDocument.createElement("option");
+      allVolumesOption.value = "";
+      allVolumesOption.textContent = "Los cinco volúmenes";
+      sourceVolume.appendChild(allVolumesOption);
+      root.WordWaifuNarrativeIndex.getSources().forEach((source) => {
+        const option = host.ownerDocument.createElement("option");
+        option.value = source.volumeId;
+        option.textContent = source.label;
+        sourceVolume.appendChild(option);
+      });
+      if ([...sourceVolume.options].some((item) => item.value === previousVolume)) sourceVolume.value = previousVolume;
       projectSnapshot = project;
       fillSelect("beforeEventId", project.events || [], (item) => item.title || item.name || item.id);
       fillSelect("afterEventId", project.events || [], (item) => item.title || item.name || item.id);
