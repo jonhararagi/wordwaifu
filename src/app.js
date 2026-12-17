@@ -27,6 +27,8 @@
     continuity: ["Continuity Guard", "Auditá afirmaciones con referencias Markdown y detectá contradicciones cronológicas, de conocimiento, presencia y relaciones."]
   };
   const demo = window.WordWaifuDemoProject;
+  let evidenceDockInstance = null;
+  let continuityWorkbenchInstance = null;
 
   let state = ensureRelationshipStore(structuredClone(demo));
   let activeView = "home";
@@ -903,8 +905,8 @@
     if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.refresh(state);
     if (activeView === "volumes" && window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.activate();
     if (window.WordWaifuPowerWorkbench) window.WordWaifuPowerWorkbench.refresh(state);
-    if (window.WordWaifuContinuityWorkbench) window.WordWaifuContinuityWorkbench.refresh(state);
-    if (window.WordWaifuEvidenceDock) {
+    if (continuityWorkbenchInstance) continuityWorkbenchInstance.refresh();
+    if (evidenceDockInstance) {
       let evidenceRecord = null;
       if (selectedCharacterId) evidenceRecord = characterById(selectedCharacterId);
       if (!evidenceRecord && (activeView === "atlas" || activeView === "places")) evidenceRecord = locationById(selectedLocationId);
@@ -914,8 +916,8 @@
       if (!evidenceRecord && selectedStoryId) evidenceRecord = state.stories.find((item) => item.id === selectedStoryId);
       const evidenceName = evidenceRecord && (evidenceRecord.name || evidenceRecord.title ||
         [characterById(evidenceRecord.sourceCharacterId)?.name, characterById(evidenceRecord.targetCharacterId)?.name].filter(Boolean).join(" ↔ "));
-      if (evidenceName) window.WordWaifuEvidenceDock.setContext(evidenceName, "la ficha seleccionada");
-      else window.WordWaifuEvidenceDock.clearContext();
+      if (evidenceName) evidenceDockInstance.setContext(evidenceName, "la ficha seleccionada");
+      else evidenceDockInstance.clearContext();
     }
   }
 
@@ -4297,9 +4299,9 @@
 
   if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.mount({ root: $("#home-view"), getProject: () => state, navigate, openProjects: openProjectManager, createProject: () => $("#new-project-button").click() });
   if (window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.mount({ root: $("#volume-library-view") });
-  if (window.WordWaifuEvidenceDock) window.WordWaifuEvidenceDock.mount($("#evidence-dock"));
+  if (window.WordWaifuEvidenceDock) evidenceDockInstance = window.WordWaifuEvidenceDock.mount($("#evidence-dock"));
   if (window.WordWaifuStorageHealth) window.WordWaifuStorageHealthWidget = window.WordWaifuStorageHealth.mount({ root: $("#storage-health-widget") });
-  if (window.WordWaifuContinuityWorkbench) window.WordWaifuContinuityWorkbench.mount({
+  if (window.WordWaifuContinuityWorkbench) continuityWorkbenchInstance = window.WordWaifuContinuityWorkbench.mount({
     root: $("#continuity-view"),
     getProject: () => state,
     onChange: async (assertions) => {
