@@ -62,3 +62,15 @@ No intentar inferir todos los errores literarios en la primera versión.
 - Confirmar eliminaciones y permitir exportación antes de operaciones destructivas.
 - No guardar tokens ni claves de API en el proyecto.
 - No enviar telemetría por defecto.
+
+## Módulos incorporados · 2026-12-17
+
+- `src/project-repository.js`: persistencia local IndexedDB, snapshots, papelera y respaldo local.
+- `src/project-workspace.js`: migración/normalización del grafo de relaciones heredado, extraída de `app.js` conservando su comportamiento.
+- `src/narrative-index.js`: búsqueda literal y secuencial de los cinco Markdown principales; cada coincidencia incluye volumen, ruta, SHA del blob, capítulo/sección y línea.
+- `src/continuity-guard.js`: motor determinista para afirmaciones explícitas con fuente. Comprueba referencias, ciclos temporales, conocimiento posterior al uso, presencia incompatible y valores relacionales contradictorios.
+- Personajes e historias siguen apoyándose en módulos existentes (`character-dossiers.js`, `character-archive.js`, `story-outline.js`, `story-forge.js`). La orquestación principal todavía permanece en `app.js`; la extracción de Atlas y los controladores centrales continúa pendiente.
+
+### Límites del modelo documental
+
+Una coincidencia textual es evidencia localizable, no una afirmación de canon por sí sola. El índice no genera fichas ni modifica los proyectos o los Markdown. El Continuity Guard evalúa afirmaciones declaradas explícitamente por el proyecto o por quien lo llama; sin afirmaciones registradas informa `NOT_READY`, nunca `PASS`. No sintetiza escenas ausentes ni mezcla continuidades.

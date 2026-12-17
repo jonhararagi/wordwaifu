@@ -60,3 +60,22 @@ Las ejecuciones PASS anteriores corresponden al commit de código `2f3402ec43acf
 5. Crear un índice de Markdown con localizadores antes de generar estructuras narrativas.
 
 No declarar WordWaifu terminado hasta cerrar almacenamiento manual, navegación integral y pruebas visuales.
+
+## Addendum de desarrollo · 2026-12-17 · integración en PR #239
+
+### Estado por objetivo
+
+- **Cerebro documental · PARTIAL:** búsqueda literal secuencial en los cinco Markdown principales, con localizadores a volumen, SHA de blob, capítulo/sección y línea. Las coincidencias no se transforman automáticamente en canon y no hay todavía extracción semántica controlada de entidades/eventos.
+- **Modularización · PARTIAL:** la migración del grafo de relaciones heredado se extrajo de `app.js` hacia `src/project-workspace.js`. Persistencia, fichas de personajes y herramientas de historia ya contaban con módulos separados. Atlas, navegación y otros controladores centrales aún deben extraerse por etapas.
+- **Continuity Guard · PARTIAL:** motor determinista para afirmaciones explícitas: ciclos de orden temporal, conocimiento adquirido después de su uso, presencia incompatible y valores relacionales contradictorios. Requiere procedencia Markdown válida; aún no está integrado en todos los módulos ni realiza extracción semántica automática.
+- **Almacenamiento · NOT_RUN para cuota real:** se mantienen pruebas automatizadas de IndexedDB y recuperación existentes. La cuota real del navegador y el protocolo de snapshots/papelera en Windows 11 requieren ejecución manual.
+- **Experiencia de producto · PARTIAL:** el índice incorpora estados accesibles, resultados navegables y adaptación móvil. No sustituye la inspección visual manual, lectores de pantalla ni validación en dispositivos físicos.
+- **Distribución · NOT_VERIFIED:** Codespaces continúa como preview privado. No se habilita publicación pública en esta etapa.
+
+### Gates manuales y de distribución
+
+- `docs/WINDOWS_STORAGE_QA.md`: protocolo seguro de cuota real, snapshots, recuperación y papelera en Windows 11.
+- `docs/PRODUCT_VISUAL_QA.md`: matriz de tamaños, navegación, accesibilidad y evidencias visuales.
+- `docs/DEPLOYMENT_READINESS.md`: separación operativa entre preview privado y futura producción.
+- Los PASS anteriores de PR #239 no se heredan: la CI debe ejecutarse sobre el nuevo HEAD y sus workflows deben terminar en success.
+- Los cinco Markdown originales no se modifican en esta etapa. El Volumen 2 mantiene su estado `PARTIAL / IN_PROGRESS`.
