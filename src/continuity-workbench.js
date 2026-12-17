@@ -113,25 +113,27 @@
     let latestReport = null;
 
     function selected(field) {
-      const control = $('[data-field="' + field + '"]');
+      const activeGroup = host.querySelector('[data-kind-fields="' + kindSelect.value + '"]');
+      const control = (activeGroup && activeGroup.querySelector('[data-field="' + field + '"]')) ||
+        $('[data-field="' + field + '"]');
       return control ? control.value.trim() : "";
     }
     function fillSelect(field, records, labelOf) {
-      const control = $('[data-field="' + field + '"]');
-      if (!control) return;
-      const previous = control.value;
-      control.replaceChildren();
-      const placeholder = host.ownerDocument.createElement("option");
-      placeholder.value = "";
-      placeholder.textContent = records.length ? "Seleccionar…" : "No hay registros en este proyecto";
-      control.appendChild(placeholder);
-      records.forEach((record) => {
-        const option = host.ownerDocument.createElement("option");
-        option.value = record.id;
-        option.textContent = labelOf(record);
-        control.appendChild(option);
+      $('[data-field="' + field + '"]').forEach((control) => {
+        const previous = control.value;
+        control.replaceChildren();
+        const placeholder = host.ownerDocument.createElement("option");
+        placeholder.value = "";
+        placeholder.textContent = records.length ? "Seleccionar…" : "No hay registros en este proyecto";
+        control.appendChild(placeholder);
+        records.forEach((record) => {
+          const option = host.ownerDocument.createElement("option");
+          option.value = record.id;
+          option.textContent = labelOf(record);
+          control.appendChild(option);
+        });
+        if (records.some((record) => record.id === previous)) control.value = previous;
       });
-      if (records.some((record) => record.id === previous)) control.value = previous;
     }
     function syncKindFields() {
       const kind = kindSelect.value;
