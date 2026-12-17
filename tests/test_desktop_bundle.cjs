@@ -46,8 +46,8 @@ assert.equal(bundledManifest.runtime, "offline-only");
 assert.equal(bundledManifest.primaryNarrativeSources.length, 5);
 
 const config = JSON.parse(fs.readFileSync(path.join(root, "src-tauri/tauri.conf.json"), "utf8"));
-assert.ok(config.security.csp.includes("connect-src 'self'"));
-assert.ok(!/connect-src[^;]*(https?:|wss?:)/i.test(config.security.csp));
+assert.ok(config.app.security.csp.includes("connect-src 'self'"));
+assert.ok(!/connect-src[^;]*(https?:|wss?:)/i.test(config.app.security.csp));
 assert.equal(config.build.frontendDist, "../desktop-dist");
 
 const runtime = require("../src/offline-runtime.js");
