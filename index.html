@@ -28,6 +28,7 @@
         <button class="nav-item" data-view="relationships"><span>↔</span> Relaciones</button>
         <button class="nav-item" data-view="places"><span>⌖</span> Lugares</button>
         <button class="nav-item" data-view="timeline"><span>◷</span> Cronología</button>
+        <button class="nav-item" data-view="continuity"><span>✓</span> Continuity Guard</button>
         <button class="nav-item" data-view="organizations"><span>⚑</span> Organizaciones</button>
         <button class="nav-item" data-view="stories"><span>▤</span> Historias y novelas</button>
         <button class="nav-item" data-view="commands"><span>⌘</span> Asistente local</button>
@@ -56,6 +57,7 @@
         <div class="heading-actions"><label class="search-box"><span>⌕</span><input id="global-search" type="search" placeholder="Buscar personajes, lugares..." autocomplete="off"><kbd>⌕</kbd></label><button id="add-button" class="primary-button">＋ Crear entidad</button></div>
       </section>
 
+      <section id="evidence-dock" aria-label="Cerebro documental y referencias Markdown"></section>
       <section id="home-view" class="start-center-view hidden" aria-label="Inicio"></section>
       <section id="volume-library-view" class="volume-library-view hidden" aria-label="Biblioteca Markdown"></section>
       <section class="toolbar" aria-label="Filtros del atlas">
@@ -107,6 +109,7 @@
       </section>
 
       <section id="directory-view" class="directory-view hidden"></section>
+      <section id="continuity-view" class="continuity-view hidden" aria-label="Auditoría de continuidad"></section>
       <section id="command-view" class="command-view hidden">
         <div class="command-intro"><span class="command-orb">⌘</span><h2>Asistente local</h2><p>Consultá y organizá tu universo con comandos conocidos. No utiliza IA ni envía datos a Internet.</p></div>
         <div id="command-log" class="command-log"><div class="system-message">Probá: «buscar personaje», «listar lugares», «validar continuidad» o «ayuda».</div></div>
@@ -397,6 +400,8 @@
   <script src="./src/start-center.js" defer></script>
   <script src="./src/narrative-index.js" defer></script>
   <script src="./src/continuity-guard.js" defer></script>
+  <script src="./src/evidence-dock.js" defer></script>
+  <script src="./src/continuity-workbench.js" defer></script>
   <script src="./src/volume-library.js" defer></script>
   <script src="./src/app.js" defer></script>
 </body>

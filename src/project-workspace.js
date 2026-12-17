@@ -58,6 +58,7 @@
       if (!target.relationships.includes(source.id)) target.relationships.push(source.id);
     });
     if (!Array.isArray(project.powers)) project.powers = [];
+    if (!Array.isArray(project.continuityAssertions)) project.continuityAssertions = [];
     return project;
   }
   return Object.freeze({ ensureRelationshipStore });

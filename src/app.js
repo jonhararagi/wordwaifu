@@ -23,7 +23,8 @@
     art: ["Panel de arte", "Administrá imágenes, prompts y asignaciones visuales por entidad."],
     "mythic-catalog": ["Catálogo mítico", "Explorá entidades, armas, reliquias y pactos conectados por relaciones."],
     universes: ["Explorador de universos", "Seguí personajes, familias, poderes y acontecimientos a través de sus relaciones y continuidades."],
-    powers: ["Poderes y habilidades", "Guardá cada poder como una ficha conectada a personajes e historias."]
+    powers: ["Poderes y habilidades", "Guardá cada poder como una ficha conectada a personajes e historias."],
+    continuity: ["Continuity Guard", "Auditá afirmaciones con referencias Markdown y detectá contradicciones cronológicas, de conocimiento, presencia y relaciones."]
   };
   const demo = window.WordWaifuDemoProject;
 
@@ -908,15 +909,30 @@
     $("#mythic-catalog-view").classList.toggle("hidden", activeView !== "mythic-catalog");
     $("#powers-view").classList.toggle("hidden", activeView !== "powers");
     $("#universe-explorer-view").classList.toggle("hidden", activeView !== "universes");
+    $("#continuity-view").classList.toggle("hidden", activeView !== "continuity");
     $(".toolbar").classList.toggle("hidden", activeView !== "atlas");
     $("#layers-panel").classList.add("hidden");
-    $("#add-button").classList.toggle("hidden", ["home", "volumes", "commands", "stories", "lore", "art", "mythic-catalog", "powers", "universes"].includes(activeView));
+    $("#add-button").classList.toggle("hidden", ["home", "volumes", "commands", "stories", "lore", "art", "mythic-catalog", "powers", "universes", "continuity"].includes(activeView));
     renderMap();
     renderDetails();
     renderDirectory();
     if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.refresh(state);
     if (activeView === "volumes" && window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.activate();
     if (window.WordWaifuPowerWorkbench) window.WordWaifuPowerWorkbench.refresh(state);
+    if (window.WordWaifuContinuityWorkbench) window.WordWaifuContinuityWorkbench.refresh(state);
+    if (window.WordWaifuEvidenceDock) {
+      let evidenceRecord = null;
+      if (selectedCharacterId) evidenceRecord = characterById(selectedCharacterId);
+      if (!evidenceRecord && (activeView === "atlas" || activeView === "places")) evidenceRecord = locationById(selectedLocationId);
+      if (!evidenceRecord && selectedEventId) evidenceRecord = state.events.find((item) => item.id === selectedEventId);
+      if (!evidenceRecord && selectedOrganizationId) evidenceRecord = state.organizations.find((item) => item.id === selectedOrganizationId);
+      if (!evidenceRecord && selectedRelationshipId) evidenceRecord = state.relationships.find((item) => item.id === selectedRelationshipId);
+      if (!evidenceRecord && selectedStoryId) evidenceRecord = state.stories.find((item) => item.id === selectedStoryId);
+      const evidenceName = evidenceRecord && (evidenceRecord.name || evidenceRecord.title ||
+        [characterById(evidenceRecord.sourceCharacterId)?.name, characterById(evidenceRecord.targetCharacterId)?.name].filter(Boolean).join(" ↔ "));
+      if (evidenceName) window.WordWaifuEvidenceDock.setContext(evidenceName, "la ficha seleccionada");
+      else window.WordWaifuEvidenceDock.clearContext();
+    }
   }
 
   function mapPointFromPointer(event) {
@@ -3865,11 +3881,21 @@
       response = state.locations.map((location) => escapeHTML("• " + location.name + " · " + location.type)).join("<br>") || "No hay lugares.";
     } else if (lower.includes("validar continuidad")) {
       const issues = [];
+      const guard = window.WordWaifuContinuityGuard;
+      const narrativeReport = guard ? guard.inspect(state) : { status: "UNAVAILABLE", issues: [] };
       const knownLocationIds = new Set(state.locations.map((location) => location.id));
       for (const character of state.characters) {
         for (const entry of character.locationHistory || []) if (!knownLocationIds.has(entry.locationId)) issues.push(character.name + ": referencia a un lugar inexistente (" + entry.locationId + ").");
       }
-      response = issues.length ? "Hallazgos:<br>" + issues.map(escapeHTML).join("<br>") : "No se encontraron referencias rotas en las ubicaciones registradas. Esto es una validación estructural básica, no una auditoría literaria completa.";
+      const structuralSummary = issues.length
+        ? "Referencias estructurales rotas:<br>" + issues.map(escapeHTML).join("<br>")
+        : "Referencias estructurales de ubicaciones: sin errores.";
+      const narrativeSummary = narrativeReport.status === "NOT_READY"
+        ? "Continuity Guard: NOT_READY. Todavía no hay afirmaciones con procedencia documental."
+        : "Continuity Guard: " + escapeHTML(narrativeReport.status) +
+          (narrativeReport.issues.length ? "<br>" + narrativeReport.issues.map((item) =>
+            escapeHTML(item.code + ": " + item.message)).join("<br>") : "");
+      response = structuralSummary + "<br>" + narrativeSummary;
     } else if (lower.startsWith("buscar personaje ") || lower.startsWith("mostrar personaje ")) {
       const query = command.slice(command.indexOf(" ") + 1).replace(/^(personaje)\s+/i, "").trim().toLowerCase();
       const character = state.characters.find((item) => item.name.toLowerCase().includes(query));
@@ -3889,10 +3915,18 @@
     log.scrollTop = log.scrollHeight;
   }
 
-  $$(".nav-item").forEach((button) => button.addEventListener("click", () => {
+  $(".nav-item").forEach((button) => button.addEventListener("click", () => {
     navigate(button.dataset.view);
     if (button.dataset.view === "lore") void prepareLoreView().catch(() => {});
   }));
+  document.addEventListener("wordwaifu:open-source-request", (event) => {
+    const locator = event.detail;
+    if (!window.WordWaifuNarrativeIndex || !window.WordWaifuNarrativeIndex.isValidLocator(locator)) return;
+    navigate("volumes");
+    $("#volume-library-view").dispatchEvent(new CustomEvent("wordwaifu:open-source", {
+      detail: { volumeId: locator.volumeId, line: locator.lineStart }
+    }));
+  });
   $$(".map-marker").forEach((marker) => {
     const activate = () => showLocation(marker.dataset.location);
     marker.addEventListener("click", activate);
@@ -4279,5 +4313,14 @@
 
   if (window.WordWaifuStartCenter) window.WordWaifuStartCenter.mount({ root: $("#home-view"), getProject: () => state, navigate, openProjects: openProjectManager, createProject: () => $("#new-project-button").click() });
   if (window.WordWaifuVolumeLibrary) window.WordWaifuVolumeLibrary.mount({ root: $("#volume-library-view") });
+  if (window.WordWaifuEvidenceDock) window.WordWaifuEvidenceDock.mount($("#evidence-dock"));
+  if (window.WordWaifuContinuityWorkbench) window.WordWaifuContinuityWorkbench.mount({
+    root: $("#continuity-view"),
+    getProject: () => state,
+    onChange: async (assertions) => {
+      state.continuityAssertions = assertions;
+      return saveProject();
+    }
+  });
   initializeApplication();
 })(); 
