@@ -30,11 +30,17 @@ El Volumen 2 conserva el estado PARTIAL / IN_PROGRESS: DMR-063 se integró, pero
 
 | Gate | Estado | Límite |
 | --- | --- | --- |
-| Test de la biblioteca | Pendiente de CI | Manifiesto, rutas exactas, parseo, paginación y búsqueda. |
-| Browser smoke | Pendiente de CI | Inicio, lectura de Volumen 02, búsqueda y viewport móvil. |
-| Cuota real agotada | NOT_RUN | Una excepción simulada no prueba agotamiento de cuota del navegador. |
-| Windows 11 manual | NOT_RUN | Crear proyectos, snapshots, papelera, restauración, borrado y recarga requieren ejecución manual. |
-| Producción pública | NOT_VERIFIED | El preview Codespaces sigue siendo privado. |
+| Test de la biblioteca | PASS · Validate WordWaifu #50122149885 | Manifiesto limitado a cinco .md, rutas válidas, bloqueo de rutas ajenas, parseo, paginación y búsqueda local. |
+| Browser smoke Chromium | PASS · #50122149885 y #50122149839 | Inicio, Volumen 02, búsqueda, viewport de 390 px y regresiones de proyectos, almacenamiento y Atlas. |
+| Preview privado / allowlist | PASS · Validate WordWaifu #50122149885 y Lore #50122149839 | Los scripts del shell y cinco rutas Markdown responden; una ruta de volumen no permitida sigue bloqueada. |
+| Validación estructural | PASS · Validate WordWaifu #50122149885 | Orden de módulos, presencia de archivos y política de fuente Markdown comprobados. |
+| Cuota real agotada | NOT_RUN | Una excepción simulada no prueba agotamiento de cuota del navegador. Requiere un perfil desechable y ejecución manual. |
+| Windows 11 manual | NOT_RUN | Crear proyectos, snapshots, papelera, restauración, borrado y recarga requieren ejecución manual en un navegador Windows real. |
+| Producción pública | NOT_VERIFIED | El preview Codespaces sigue siendo privado; no existe una URL pública de producción verificada. |
+
+Las ejecuciones PASS anteriores corresponden al commit de código `2f3402ec43acf0e406d42056e719bce9b7de637b`:
+- [Validate WordWaifu · #50122149885](https://github.com/jonhararagi/wordwaifu/actions/runs/50122149885)
+- [DanMachi Lore and Retrieval Integrity · #50122149839](https://github.com/jonhararagi/wordwaifu/actions/runs/50122149839)
 
 ## Visión futura, todavía no terminada
 
