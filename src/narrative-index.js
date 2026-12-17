@@ -17,6 +17,19 @@
     return String(value ?? "").normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es").trim();
   }
+  async function gitBlobSha(raw) {
+    if (typeof raw !== "string") throw new TypeError("El contenido del Markdown debe ser texto UTF-8.");
+    const cryptoProvider = root.crypto && root.crypto.subtle ? root.crypto : null;
+    if (!cryptoProvider) throw new Error("WebCrypto no está disponible; no se puede verificar el SHA del Markdown.");
+    const encoder = new TextEncoder();
+    const body = encoder.encode(raw);
+    const header = encoder.encode("blob " + body.length + String.fromCharCode(0));
+    const bytes = new Uint8Array(header.length + body.length);
+    bytes.set(header, 0);
+    bytes.set(body, header.length);
+    const digest = await cryptoProvider.subtle.digest("SHA-1", bytes);
+    return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
+  }
   function getSources() {
     return getLibrary().getVolumes().map((volume) => ({
       volumeId: volume.id, label: volume.label, path: volume.path,
@@ -63,7 +76,15 @@
       try {
         const response = await fetcher(library.getRequestUrl(source.path), { cache: "no-store" });
         if (!response || !response.ok) throw new Error("HTTP " + (response ? response.status : "sin respuesta"));
-        const document = library.parseDocument(await response.text());
+        const raw = await response.text();
+        const actualBlobSha = await gitBlobSha(raw);
+        if (actualBlobSha !== source.expectedBlobSha) {
+          const integrityError = new Error("El contenido no coincide con el blob SHA del manifiesto (" +
+            source.expectedBlobSha + " ≠ " + actualBlobSha + "). No se emitirán citas para este archivo.");
+          integrityError.code = "SOURCE_BLOB_SHA_MISMATCH";
+          throw integrityError;
+        }
+        const document = library.parseDocument(raw);
         volumesScanned += 1;
         const headingStack = [];
         let headingCursor = 0;
@@ -89,7 +110,7 @@
           results.push({ matchType: "literal-line-match", locator, citation: formatCitation(locator), excerpt: line.trim().slice(0, 320) });
         }
       } catch (error) {
-        errors.push({ volumeId: source.volumeId, message: String(error && error.message || error) });
+        errors.push({ volumeId: source.volumeId, code: error && error.code || "SOURCE_READ_FAILED", message: String(error && error.message || error) });
       }
     }
     const complete = errors.length === 0 && volumesScanned === sources.length;
@@ -163,5 +184,5 @@
     });
     return { panel };
   }
-  return Object.freeze({ normalize, getSources, isValidLocator, formatCitation, findEvidence, mount });
+  return Object.freeze({ normalize, gitBlobSha, getSources, isValidLocator, formatCitation, findEvidence, mount });
 });
