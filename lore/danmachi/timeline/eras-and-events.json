@@ -5586,16 +5586,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 237–577",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L237-L577",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -5612,7 +5612,7 @@
       "locationAssessment": {
         "status": "verified",
         "spatialPrecision": "city_level",
-        "reason": "Orario; el pasaje no fija un edificio concreto. No se inventan coordenadas ni una dirección."
+        "reason": "Hestia y Lili conversan en Orario; no se identifica un edificio concreto."
       },
       "locationRefs": [
         {
@@ -5620,7 +5620,7 @@
           "relationship": "event_place",
           "verificationStatus": "verified",
           "spatialPrecision": "city_level",
-          "context": "Orario; el pasaje no fija un edificio concreto.",
+          "context": "Orario.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L237-L577"
           ]
@@ -5663,16 +5663,40 @@
       "detailPath": "events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 771–1114",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L771-L1114",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 1115–1506",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1115-L1506",
+          "kind": "repository_markdown",
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
+        },
+        {
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 2363–2832",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L2363-L2832",
+          "kind": "repository_markdown",
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
+        },
+        {
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 2913–3146",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L2913-L3146",
+          "kind": "repository_markdown",
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
+        },
+        {
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 4193–4288",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4193-L4288",
+          "kind": "repository_markdown",
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
+        },
+        {
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -5693,7 +5717,7 @@
       "locationAssessment": {
         "status": "verified",
         "spatialPrecision": "city_level",
-        "reason": "Murallas y calles de Orario; sin coordenadas ni punto preciso. No se inventan coordenadas ni una dirección."
+        "reason": "El entrenamiento y los encuentros tienen lugar en Orario; no se proporcionan coordenadas."
       },
       "locationRefs": [
         {
@@ -5701,7 +5725,7 @@
           "relationship": "event_place",
           "verificationStatus": "verified",
           "spatialPrecision": "city_level",
-          "context": "Murallas y calles de Orario; sin coordenadas ni punto preciso.",
+          "context": "Murallas y calles de Orario.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L771-L1114",
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1115-L1506",
@@ -5748,16 +5772,22 @@
       "detailPath": "events/timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 15–236",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L15-L236",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 1507–1728",
+          "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1507-L1728",
+          "kind": "repository_markdown",
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
+        },
+        {
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -5774,16 +5804,16 @@
       },
       "locationAssessment": {
         "status": "verified",
-        "spatialPrecision": "floor_level",
-        "reason": "Dungeon, piso 17; el prólogo contiene además la conversación de Freya y Ottar. No se inventan coordenadas ni una dirección."
+        "spatialPrecision": "floor_context",
+        "reason": "La escena intercalada ubica a Ottar entrenando al Minotauro en el piso 17; el prólogo aporta la conversación de Freya y Ottar."
       },
       "locationRefs": [
         {
           "locationId": "LOC-DUNGEON",
           "relationship": "event_place",
           "verificationStatus": "verified",
-          "spatialPrecision": "floor_level",
-          "context": "Dungeon, piso 17; el prólogo contiene además la conversación de Freya y Ottar.",
+          "spatialPrecision": "floor_context",
+          "context": "Dungeon, piso 17 para la acción de entrenamiento.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L15-L236",
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1507-L1728"
@@ -5821,16 +5851,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 1729–2362",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1729-L2362",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -5846,16 +5876,16 @@
       },
       "locationAssessment": {
         "status": "verified",
-        "spatialPrecision": "floor_level",
-        "reason": "Dungeon, incursión en el piso 10. No se inventan coordenadas ni una dirección."
+        "spatialPrecision": "floor_context",
+        "reason": "La exploración narrada ocurre en el piso 10 del Dungeon."
       },
       "locationRefs": [
         {
           "locationId": "LOC-DUNGEON",
           "relationship": "event_place",
           "verificationStatus": "verified",
-          "spatialPrecision": "floor_level",
-          "context": "Dungeon, incursión en el piso 10.",
+          "spatialPrecision": "floor_context",
+          "context": "Dungeon, piso 10.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1729-L2362"
           ]
@@ -5898,16 +5928,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-ORARIO-MASKED-AMBUSH-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 2913–3598",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L2913-L3598",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-ORARIO-MASKED-AMBUSH-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -5924,7 +5954,7 @@
       "locationAssessment": {
         "status": "verified",
         "spatialPrecision": "city_level",
-        "reason": "Callejón de Orario; no se identifica su nombre. No se inventan coordenadas ni una dirección."
+        "reason": "La emboscada ocurre en un callejón de Orario; el callejón no recibe nombre ni coordenadas."
       },
       "locationRefs": [
         {
@@ -5932,7 +5962,7 @@
           "relationship": "event_place",
           "verificationStatus": "verified",
           "spatialPrecision": "city_level",
-          "context": "Callejón de Orario; no se identifica su nombre.",
+          "context": "Callejón de Orario.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L2913-L3598"
           ]
@@ -5987,16 +6017,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 3815–4288",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L3815-L4288",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -6013,7 +6043,7 @@
       "locationAssessment": {
         "status": "verified",
         "spatialPrecision": "city_level",
-        "reason": "Guild y Señora de la Abundancia, en Orario. No se inventan coordenadas ni una dirección."
+        "reason": "Las escenas relacionadas ocurren en el Gremio y la Señora de la Abundancia, ambos en Orario."
       },
       "locationRefs": [
         {
@@ -6021,7 +6051,7 @@
           "relationship": "event_place",
           "verificationStatus": "verified",
           "spatialPrecision": "city_level",
-          "context": "Guild y Señora de la Abundancia, en Orario.",
+          "context": "Gremio y Señora de la Abundancia.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L3815-L4288"
           ]
@@ -6052,16 +6082,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 4289–4464",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4289-L4464",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -6078,7 +6108,7 @@
       "locationAssessment": {
         "status": "verified",
         "spatialPrecision": "city_level",
-        "reason": "Orario; oficina/espacio concreto no fijado. No se inventan coordenadas ni una dirección."
+        "reason": "Eina prepara el informe en Orario; el texto no fija dirección exacta."
       },
       "locationRefs": [
         {
@@ -6086,7 +6116,7 @@
           "relationship": "event_place",
           "verificationStatus": "verified",
           "spatialPrecision": "city_level",
-          "context": "Orario; oficina/espacio concreto no fijado.",
+          "context": "Orario; espacio concreto no fijado.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4289-L4464"
           ]
@@ -6123,16 +6153,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 4465–4702",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4465-L4702",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -6147,17 +6177,17 @@
         "kind": "published_reference"
       },
       "locationAssessment": {
-        "status": "partial",
-        "spatialPrecision": "unknown",
-        "reason": "Dungeon; la escena no establece planta o coordenadas exactas. No se inventan coordenadas ni una dirección."
+        "status": "verified",
+        "spatialPrecision": "dungeon_general",
+        "reason": "La intercepción y apertura de la carga ocurren en el Dungeon; no se fija el piso."
       },
       "locationRefs": [
         {
           "locationId": "LOC-DUNGEON",
           "relationship": "event_place",
-          "verificationStatus": "partial",
-          "spatialPrecision": "unknown",
-          "context": "Dungeon; la escena no establece planta o coordenadas exactas.",
+          "verificationStatus": "verified",
+          "spatialPrecision": "dungeon_general",
+          "context": "Dungeon; piso no especificado.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4465-L4702"
           ]
@@ -6194,16 +6224,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 4871–5214",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4871-L5214",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -6219,15 +6249,15 @@
       },
       "locationAssessment": {
         "status": "verified",
-        "spatialPrecision": "floor_level",
-        "reason": "Dungeon, piso 9. No se inventan coordenadas ni una dirección."
+        "spatialPrecision": "floor_context",
+        "reason": "El encuentro con el Minotauro sucede en el piso 9 del Dungeon."
       },
       "locationRefs": [
         {
           "locationId": "LOC-DUNGEON",
           "relationship": "event_place",
           "verificationStatus": "verified",
-          "spatialPrecision": "floor_level",
+          "spatialPrecision": "floor_context",
           "context": "Dungeon, piso 9.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L4871-L5214"
@@ -6307,16 +6337,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 5215–7144",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L5215-L7144",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -6332,15 +6362,15 @@
       },
       "locationAssessment": {
         "status": "verified",
-        "spatialPrecision": "floor_level",
-        "reason": "Dungeon, piso 9. No se inventan coordenadas ni una dirección."
+        "spatialPrecision": "floor_context",
+        "reason": "El duelo se desarrolla en el piso 9 del Dungeon."
       },
       "locationRefs": [
         {
           "locationId": "LOC-DUNGEON",
           "relationship": "event_place",
           "verificationStatus": "verified",
-          "spatialPrecision": "floor_level",
+          "spatialPrecision": "floor_context",
           "context": "Dungeon, piso 9.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L5215-L7144"
@@ -6390,16 +6420,16 @@
       "detailPath": "events/timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md",
       "sources": [
         {
-          "label": "DMR-065 · Volumen 3, Markdown del repositorio",
+          "label": "DMR-065-SRC-001 · Markdown Volumen 3 · líneas 7145–7250",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L7145-L7250",
           "kind": "repository_markdown",
-          "note": "DMR-065-SRC-001 · traducción española privada, no cotejada con el japonés; los localizadores corresponden a líneas del Markdown."
+          "note": "Traducción española privada sin cotejo con el japonés. Localizador exacto del Markdown."
         },
         {
-          "label": "Ficha narrativa individual",
+          "label": "Ficha individual del acontecimiento",
           "url": "https://github.com/jonhararagi/wordwaifu/blob/work/dmr-066-volume3-reconstruction-2026-12-18/lore/danmachi/events/timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md",
           "kind": "internal",
-          "note": "Paráfrasis y límites de evidencia del acontecimiento."
+          "note": "Paráfrasis, participantes y límites de evidencia."
         }
       ],
       "temporal": {
@@ -6415,16 +6445,16 @@
       },
       "locationAssessment": {
         "status": "verified",
-        "spatialPrecision": "building_level",
-        "reason": "Centro de tratamiento de Babel, Orario. No se inventan coordenadas ni una dirección."
+        "spatialPrecision": "city_level",
+        "reason": "La escena ocurre en el centro de tratamiento de Babel, dentro de Orario; la precisión se mantiene a escala de ciudad."
       },
       "locationRefs": [
         {
           "locationId": "LOC-BABEL",
           "relationship": "event_place",
           "verificationStatus": "verified",
-          "spatialPrecision": "building_level",
-          "context": "Centro de tratamiento de Babel, Orario.",
+          "spatialPrecision": "city_level",
+          "context": "Babel, Orario.",
           "sourceUrls": [
             "https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L7145-L7250"
           ]
