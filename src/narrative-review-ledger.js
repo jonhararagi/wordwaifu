@@ -32,24 +32,25 @@
     title: CHAPTER_TITLE,
     lineStart: 237,
     lineEnd: 1114,
-    status: "PRELIMINARY_RECONSTRUCTION",
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
     sourceRef: sourceRef(237, 1114, "Capítulo completo"),
-    summary: "Bell intenta reparar su vínculo con Lili después de la traición y la crisis con la Familia Soma. Hestia la confronta y finalmente le permite seguir cerca de Bell, aunque marca límites. Lili rechaza incorporarse a la Familia Hestia porque todavía pertenece a Soma y no quiere trasladarles más problemas. Después, Aiz devuelve a Bell un objeto perdido en el Calabozo, se disculpa por el incidente del Minotauro y le ofrece entrenamiento. La perspectiva final de Aiz explica su curiosidad por el crecimiento de Bell.",
+    summary: "El capítulo reconstruye el acercamiento entre Bell y Lili después de la crisis con la Familia Soma, sin borrar la culpa que Lili conserva por sus engaños y el dinero que ocultó. Lili sigue perteneciendo a Soma aunque cree que allí la tratarán como muerta; Cinder Ella cambia su apariencia para que no la relacionen con Liliruca Arde. Hestia le marca límites, le pide que proteja a Bell y le permite seguir en el equipo, pero esto no equivale a ingresar en la Familia Hestia. Lili rechaza esa incorporación por su pertenencia vigente a Soma, planea hablar con Soma cuando sea posible y, mientras tanto, alojarse con un gnomo y trabajar sin usar su transformación. Después, Aiz devuelve a Bell un brazal de color jade, se disculpa por el incidente del Minotauro y le ofrece enseñarle métodos de lucha. Su propia perspectiva revela que también quiere investigar el crecimiento inusual de Bell y que siente culpa porque él interpreta la oferta como pura buena voluntad. Bell acepta el entrenamiento.",
     segments: [
       {
         id: "dmr-065-v03-ch01-s01",
         label: "Bell, Lili y la evaluación de Hestia",
         lineStart: 237,
         lineEnd: 618,
-        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
-        reviewStatus: "PRELIMINARY_SUMMARY",
-        summary: "En el día posterior a la reconciliación del equipo, Lili explica que la Familia Soma ya la trata como desaparecida o muerta y utiliza una transformación que impide relacionar su apariencia actual con Liliruca Arde. Bell no acepta que se considere muerta ni reduce el vínculo a sus engaños pasados. Hestia la interroga, expresa desconfianza y celos, le exige que no vuelva a poner a Bell en peligro y finalmente le pide que cuide de él.",
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Al día siguiente de recomponer el equipo, Lili explica que probablemente la Familia Soma la considera muerta y que Cinder Ella la hace parecer una chica Beastman, con orejas de gato y ojos dorados, para que no la relacionen con Liliruca Arde. Bell rechaza que ella se considere muerta y decide empezar de nuevo, pero Lili sigue atormentada por sus engaños, la traición y el dinero que escondió; la reconciliación todavía no resuelve su culpa. Hestia examina si Lili ha cambiado, advierte que no tolerará que vuelva a poner a Bell en peligro, expresa su rechazo y celos, y finalmente le pide que lo proteja y demuestre el cambio con acciones. Le permite continuar en el equipo bajo límites, sin borrar la tensión entre ambas.",
         evidenceRefs: [
           sourceRef(247, 281, "Bloque 1 · situación e identidad de Lili"),
           sourceRef(291, 339, "Bloque 1 · culpa de Lili y respuesta de Bell"),
           sourceRef(407, 459, "Bloque 1 · evaluación y promesa ante Hestia"),
           sourceRef(477, 559, "Bloque 1 · límites y aceptación condicional"),
-          sourceRef(575, 597, "Bloque 1 · cierre del encuentro")
+          sourceRef(559, 617, "Bloque 1 · permiso para seguir en el equipo y rivalidad celosa")
         ]
       },
       {
@@ -58,11 +59,13 @@
         lineStart: 619,
         lineEnd: 770,
         mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
-        reviewStatus: "PRELIMINARY_SUMMARY",
-        summary: "Bell propone que Lili se incorpore a la Familia Hestia y viva en su sede. Lili lo rechaza: todavía pertenece a la Familia Soma y considera que su salida podría causar problemas a ambas familias; también explica que no quiere seguir aprovechándose de la generosidad de Bell y Hestia. Decide alojarse temporalmente en la tienda de un gnomo y trabajar.",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell ofrece a Lili alojamiento en la sede e ingresar en la Familia Hestia. Ella agradece la propuesta, pero la rechaza porque sigue siendo miembro de la Familia Soma y teme que el hecho de entrar en la sede de Hestia cause problemas a ambas familias. La conversación aclara que abandonar una Familia depende del dios principal, puede implicar dinero y exposición de información, y que Lili necesita la ayuda de Soma para cambiar su Gracia y permitir una Actualización. Lili planea hablar con Soma cuando el momento sea propicio; mientras tanto, se alojará temporalmente en la tienda de un gnomo, trabajará y dejará de usar Cinder Ella para que sus esfuerzos sean reconocidos.",
         evidenceRefs: [
           sourceRef(635, 665, "Bloque 2 · oferta y negativa"),
-          sourceRef(669, 701, "Bloque 2 · restricciones de salida de una Familia"),
+          sourceRef(675, 701, "Bloque 2 · permiso de salida y consecuencias"),
+          sourceRef(717, 739, "Bloque 2 · dependencia de Soma y plan temporal de Lili"),
           sourceRef(735, 739, "Bloque 2 · plan de Lili")
         ]
       },
@@ -72,12 +75,13 @@
         lineStart: 771,
         lineEnd: 1056,
         mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
-        reviewStatus: "PRELIMINARY_SUMMARY",
-        summary: "Bell se dirige al Gremio para informar a Eina y encuentra allí a Aiz Wallenstein. Aiz había recuperado en el Calabozo un objeto que Bell perdió y se lo devuelve personalmente. También se disculpa por el incidente del Minotauro. Bell queda abrumado por el encuentro y por la admiración que siente; Aiz le propone enseñarle.",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell va al Gremio para informar a Eina sobre la situación con la Familia Soma y encuentra a Aiz. Su sorpresa lo lleva a salir corriendo, pero Aiz lo alcanza y lo detiene sin que resulte herido. Eina explica que Aiz recuperó en el Calabozo un brazal de color jade que Bell perdió en el décimo piso mientras intentaba llegar hasta Lili; Aiz se lo devuelve en persona. Después se disculpa por el Minotauro que derrotó y por las lesiones que Bell sufrió. Bell niega que ella tenga la culpa, la reconoce como su salvadora y le agradece las ayudas recibidas. Al hablar de su progreso y de su deseo de ser más fuerte, Aiz le ofrece enseñarle métodos de lucha.",
         evidenceRefs: [
           sourceRef(777, 819, "Bloque 3 · llegada al Gremio y aparición de Aiz"),
-          sourceRef(897, 925, "Bloque 3 · devolución del objeto"),
-          sourceRef(937, 973, "Bloque 3 · disculpa de Aiz"),
+          sourceRef(895, 907, "Bloque 3 · brazal de jade y recuerdo del décimo piso"),
+          sourceRef(931, 955, "Bloque 3 · devolución, disculpa y agradecimiento"),
           sourceRef(1013, 1055, "Bloque 3 · propuesta y reacción de Bell")
         ]
       },
@@ -87,16 +91,17 @@
         lineStart: 1057,
         lineEnd: 1114,
         mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
-        reviewStatus: "PRELIMINARY_SUMMARY",
-        summary: "La perspectiva cambia a Aiz. Ella recuerda el crecimiento de Bell desde el encuentro con el Silverback y el Minotauro, considera que su progreso no corresponde al corto tiempo transcurrido y quiere conocer la causa. El ofrecimiento de entrenamiento nace de esa curiosidad y de cierta resonancia con las palabras de Bell.",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La perspectiva cambia a Aiz. Su oferta no nace únicamente de la buena voluntad: siente afinidad con el deseo de Bell de volverse más fuerte, pero también quiere investigar el secreto de su Crecimiento, cuyos resultados considera incompatibles con el breve tiempo transcurrido desde el Silverback, su llegada al décimo piso y el encuentro con el Minotauro. Aiz reconoce que hay cálculos personales y siente culpa al pensar que Bell interpreta la propuesta como un gesto puramente generoso. Cuando Bell acepta, ella decide responder a sus expectativas y compensar esa contradicción.",
         evidenceRefs: [
           sourceRef(1061, 1077, "Bloque 4 · observación del crecimiento de Bell"),
-          sourceRef(1083, 1109, "Bloque 4 · decisión de Aiz")
+          sourceRef(1083, 1111, "Bloque 4 · culpa de Aiz, aceptación de Bell y respuesta de Aiz")
         ]
       }
     ],
     entityCandidates: [
-      { id: "v03-ch01-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: sourceRef(245, 263, "Bloque 1 · Bell y Lili") },
+      { id: "v03-ch01-entity-bell", name: "Bell", category: "character-candidate-name-incomplete", sourceRef: sourceRef(245, 263, "Bloque 1 · Bell y Lili; el capítulo no aporta apellido") },
       { id: "v03-ch01-entity-lili", name: "Lili / Liliruca Arde", category: "character-candidate", sourceRef: sourceRef(255, 281, "Bloque 1 · identidad de Lili") },
       { id: "v03-ch01-entity-hestia", name: "Hestia", category: "character-candidate", sourceRef: sourceRef(341, 359, "Bloque 1 · llegada de Hestia") },
       { id: "v03-ch01-entity-aiz", name: "Aiz Wallenstein", category: "character-candidate", sourceRef: sourceRef(813, 819, "Bloque 3 · identificación de Aiz") },
@@ -110,59 +115,68 @@
     narrativeFindings: [
       {
         id: "v03-ch01-f01", category: "identity-and-protection",
-        statement: "Lili utiliza una transformación para que su apariencia no permita relacionarla con Liliruca Arde.",
+        statement: "Lili utiliza la transformación mágica Cinder Ella: su apariencia cambia para parecer una chica Beastman y evitar que la relacionen con Liliruca Arde.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(275, 281, "Bloque 1 · transformación de Lili")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(275, 281, "Bloque 1 · Cinder Ella y apariencia transformada")]
       },
       {
         id: "v03-ch01-f02", category: "relationship-and-reconciliation",
-        statement: "Bell decide no tratar a Lili como alguien que dejó de existir y procura que pueda empezar de nuevo pese a sus engaños anteriores.",
+        statement: "Bell rechaza que Lili se considere muerta y decide empezar de nuevo con ella; la oportunidad no elimina la culpa que Lili conserva por mentir, traicionarlo y esconder dinero.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(255, 267, "Bloque 1 · respuesta de Bell"), sourceRef(315, 339, "Bloque 1 · culpa de Lili")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(263, 267, "Bloque 1 · respuesta de Bell"), sourceRef(301, 339, "Bloque 1 · decisión de recomenzar y culpa no resuelta")]
       },
       {
         id: "v03-ch01-f03", category: "family-boundary",
-        statement: "Hestia permite que Lili permanezca cerca de Bell, pero deja explícitos sus límites y la responsabilidad de no volver a ponerlo en peligro.",
+        statement: "Hestia advierte a Lili, expresa rechazo y celos, le pide proteger a Bell y demostrar el cambio con acciones; le permite continuar en el equipo bajo límites, sin incorporarla a la Familia Hestia.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(433, 459, "Bloque 1 · advertencia"), sourceRef(477, 543, "Bloque 1 · condiciones"), sourceRef(549, 559, "Bloque 1 · oportunidad")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(433, 459, "Bloque 1 · advertencia y promesa de Lili"), sourceRef(477, 543, "Bloque 1 · rechazo, celos, protección y límites"), sourceRef(549, 559, "Bloque 1 · oportunidad concedida"), sourceRef(559, 617, "Bloque 1 · continuación en el equipo y rivalidad")]
       },
       {
         id: "v03-ch01-f04", category: "organization-membership",
-        statement: "Lili rechaza la propuesta de Bell de incorporarse a la Familia Hestia porque todavía pertenece a la Familia Soma y considera que su salida trasladaría problemas a otros.",
+        statement: "Lili rechaza ingresar en la Familia Hestia porque sigue perteneciendo a la Familia Soma y considera que entrar en la sede de Hestia podría causar problemas; salir depende de la autorización de Soma y de resolver su situación de Gracia.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(635, 665, "Bloque 2 · propuesta y negativa"), sourceRef(669, 701, "Bloque 2 · consecuencias de abandonar una Familia")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(635, 665, "Bloque 2 · propuesta y negativa"), sourceRef(675, 701, "Bloque 2 · permiso y consecuencias de abandonar una Familia"), sourceRef(717, 729, "Bloque 2 · dependencia de Soma para cambiar la Gracia")]
       },
       {
         id: "v03-ch01-f05", category: "character-plan",
-        statement: "Lili planea alojarse temporalmente en la tienda de un gnomo y trabajar.",
+        statement: "Lili planea hablar con Soma cuando el momento sea propicio; entretanto, quiere alojarse temporalmente en la tienda de un gnomo, trabajar y no usar su transformación para que sus esfuerzos sean reconocidos.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(735, 739, "Bloque 2 · plan de Lili")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(723, 739, "Bloque 2 · plan futuro y alojamiento temporal")]
       },
       {
         id: "v03-ch01-f06", category: "item-and-event",
-        statement: "Aiz devuelve a Bell un objeto que había recuperado en el Calabozo y se disculpa por el incidente relacionado con el Minotauro.",
+        statement: "Aiz devuelve a Bell un brazal de color jade que recuperó en el Calabozo y se disculpa por el Minotauro que derrotó; Bell niega que ella tenga la culpa, la reconoce como su salvadora y le agradece sus ayudas.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(897, 905, "Bloque 3 · devolución"), sourceRef(937, 943, "Bloque 3 · disculpa")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(895, 907, "Bloque 3 · brazal recuperado y recuerdo del décimo piso"), sourceRef(931, 955, "Bloque 3 · entrega, disculpa y agradecimiento")]
       },
       {
         id: "v03-ch01-f07", category: "training-and-motivation",
-        statement: "Aiz ofrece enseñar a Bell; su perspectiva posterior vincula su interés con el crecimiento inusual que observó después de los encuentros con el Silverback y el Minotauro.",
+        statement: "Aiz ofrece enseñar métodos de lucha a Bell porque reconoce su deseo de ser más fuerte; en su perspectiva admite que también quiere investigar su crecimiento inusual y que siente culpa porque Bell interpreta la oferta como pura buena voluntad.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(1013, 1025, "Bloque 3 · ofrecimiento"), sourceRef(1063, 1077, "Bloque 4 · motivo de Aiz")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1021, 1035, "Bloque 3 · propuesta y motivo expresado a Bell"), sourceRef(1063, 1095, "Bloque 4 · investigación del Crecimiento y conflicto interno de Aiz")]
       },
       {
         id: "v03-ch01-f08", category: "character-decision",
-        statement: "Bell acepta la posibilidad de recibir entrenamiento de Aiz.",
+        statement: "Bell acepta recibir entrenamiento de Aiz; ella responde que será un placer y piensa que debe compensarlo y responder a las expectativas de Bell.",
         status: "PENDING_HUMAN_VALIDATION",
-        sourceRefs: [sourceRef(1083, 1109, "Bloque 4 · respuesta")]
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1097, 1111, "Bloque 4 · aceptación y respuesta de Aiz")]
       }
     ],
     openQuestions: [
-      "Completar la lectura y verificación integral de los cuatro segmentos, no solo de sus hitos.",
-      "Verificar si la identidad completa de Eina aparece en otra unidad del mismo volumen antes de normalizar su ficha.",
-      "Identificar con evidencia independiente el objeto que Aiz devuelve, sin inferir su nombre a partir de resúmenes externos.",
-      "Distinguir la admiración interna de Bell de cualquier afirmación de relación romántica; este capítulo no basta para establecerla.",
-      "No trasladar todavía los hallazgos a Atlas, cronología ni Continuity Guard."
+      "Obtener aprobación humana de los ocho hallazgos antes de crear afirmaciones de canon o fichas definitivas.",
+      "Verificar el nombre completo de Eina y el apellido de Bell únicamente en los cinco Markdown autorizados; este capítulo solo los nombra como Eina-san y Bell.",
+      "Mantener el objeto devuelto como brazal de color jade mientras ningún Markdown aporte una denominación o función adicional.",
+      "Separar los pensamientos y motivos internos de Aiz de los hechos observables sobre el crecimiento de Bell.",
+      "Distinguir la admiración y añoranza internas de Bell de cualquier afirmación de relación romántica establecida.",
+      "No trasladar hallazgos a Atlas, cronología ni Continuity Guard hasta completar la aprobación humana."
     ],
     integration: {
       characterRecordsCreated: 0,
@@ -219,6 +233,7 @@
     (chapter.entityCandidates || []).forEach((entity) => refs.push(entity.sourceRef));
     (chapter.narrativeFindings || []).forEach((finding) => {
       if (finding.status === "CONFIRMED") issues.push("UNREVIEWED_FINDING_MARKED_CONFIRMED");
+      if (finding.sourceReviewStatus !== "SOURCE_BACKED") issues.push("FINDING_NOT_SOURCE_BACKED");
       if (!Array.isArray(finding.sourceRefs) || !finding.sourceRefs.length) issues.push("FINDING_WITHOUT_EVIDENCE");
       refs.push(...(finding.sourceRefs || []));
     });
@@ -239,13 +254,24 @@
       chapterNumber: chapter.chapterNumber,
       segmentCount: segments.length,
       mappedSegments: segments.filter((segment) => segment.mappingStatus === "VERIFIED_MARKDOWN_SEPARATOR").length,
-      fullyReviewedSegments: segments.filter((segment) => segment.reviewStatus === "FULL_SCENE_REVIEW_COMPLETE").length,
+      sourceReviewedSegments: segments.filter((segment) => segment.reviewStatus === "SOURCE_REVIEW_COMPLETE").length,
+      humanReviewedSegments: segments.filter((segment) => segment.humanReviewStatus === "APPROVED").length,
+      fullyReviewedSegments: segments.filter((segment) => segment.humanReviewStatus === "APPROVED").length,
+      sourceBackedFindings: (chapter.narrativeFindings || []).filter((finding) => finding.sourceReviewStatus === "SOURCE_BACKED").length,
       pendingNarrativeFindings: (chapter.narrativeFindings || []).filter((finding) => finding.status !== "CONFIRMED").length,
       entityCandidates: (chapter.entityCandidates || []).length,
       integratedAssertions: (chapter.canonAssertions || []).length,
-      narrativeReviewComplete: segments.length > 0 && segments.every((segment) => segment.reviewStatus === "FULL_SCENE_REVIEW_COMPLETE"),
+      sourceReviewComplete: segments.length > 0 &&
+        segments.every((segment) => segment.reviewStatus === "SOURCE_REVIEW_COMPLETE") &&
+        (chapter.narrativeFindings || []).every((finding) => finding.sourceReviewStatus === "SOURCE_BACKED"),
+      narrativeReviewComplete: segments.length > 0 &&
+        segments.every((segment) => segment.humanReviewStatus === "APPROVED") &&
+        (chapter.narrativeFindings || []).every((finding) => finding.status === "CONFIRMED"),
       integrationComplete: (chapter.canonAssertions || []).length > 0 && issues.length === 0,
-      state: issues.length ? "INVALID" : "SCENE_MAP_VERIFIED_REVIEW_PENDING"
+      state: issues.length ? "INVALID" :
+        (segments.length > 0 && segments.every((segment) => segment.reviewStatus === "SOURCE_REVIEW_COMPLETE") &&
+         (chapter.narrativeFindings || []).every((finding) => finding.sourceReviewStatus === "SOURCE_BACKED")
+          ? "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION" : "SCENE_MAP_VERIFIED_REVIEW_PENDING")
     };
   }
 
