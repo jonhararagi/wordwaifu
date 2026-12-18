@@ -27,17 +27,20 @@ La detección de nombres es heurística: puede omitir nombres, producir falsos p
 
 - `NOT_SCANNED`: fuente aún no procesada.
 - `INVENTORY_GENERATED`: estructura y candidatos generados, pendientes de revisión.
-- `REVIEWED`: una persona comparó la unidad completa con el Markdown.
-- `SOURCE_BACKED`: los datos aceptados tienen evidencia precisa.
+- `SOURCE_REVIEWED`: la unidad fue leída íntegramente y contrastada con el Markdown; no equivale a aprobación humana.
+- `REVIEWED`: una persona aprobó la revisión de la unidad y sus hallazgos.
+- `SOURCE_BACKED`: cada dato aceptado tiene evidencia precisa y verificable en el Markdown.
+- `PENDING_HUMAN_VALIDATION`: el soporte textual está registrado, pero todavía no se incorpora como canon.
 - `INTEGRATED`: las entidades y afirmaciones aceptadas fueron vinculadas a personajes, Atlas, cronología y Continuity Guard.
 
 La primera entrega solo puede alcanzar `INVENTORY_GENERATED`. No debe declararse cobertura narrativa completa ni asignarse un porcentaje de canon extraído.
 
 ## Próximas etapas
 
-1. Revisar cada unidad completa, sin saltar escenas ni contenido secundario.
-2. Clasificar manualmente los candidatos como personaje, lugar, organización, objeto, habilidad u otro.
-3. Crear fichas y acontecimientos únicamente con evidencia revisada.
+1. Completar la lectura fuente de cada unidad, sin saltar escenas ni contenido secundario.
+2. Obtener aprobación humana de los datos marcados como `SOURCE_BACKED` antes de declararlos `REVIEWED`.
+3. Clasificar los candidatos como personaje, lugar, organización, objeto, habilidad u otro sin completar nombres por inferencia.
+4. Crear fichas y acontecimientos únicamente con evidencia revisada y aprobada.
 4. Vincular relaciones, conocimiento y presencia a momentos narrativos documentados.
 5. Integrar los registros aceptados en Atlas y Continuity Guard.
 6. Ejecutar auditoría de cobertura por unidad y por categoría.
