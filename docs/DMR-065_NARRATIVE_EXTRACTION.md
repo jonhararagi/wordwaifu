@@ -41,9 +41,9 @@ La primera entrega solo puede alcanzar `INVENTORY_GENERATED`. No debe declararse
 2. Obtener aprobación humana de los datos marcados como `SOURCE_BACKED` antes de declararlos `REVIEWED`.
 3. Clasificar los candidatos como personaje, lugar, organización, objeto, habilidad u otro sin completar nombres por inferencia.
 4. Crear fichas y acontecimientos únicamente con evidencia revisada y aprobada.
-4. Vincular relaciones, conocimiento y presencia a momentos narrativos documentados.
-5. Integrar los registros aceptados en Atlas y Continuity Guard.
-6. Ejecutar auditoría de cobertura por unidad y por categoría.
+5. Vincular relaciones, conocimiento y presencia a momentos narrativos documentados.
+6. Integrar los registros aceptados en Atlas y Continuity Guard.
+7. Ejecutar auditoría de cobertura por unidad y por categoría.
 
 ## Verificación
 
