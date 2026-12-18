@@ -79,7 +79,7 @@
         }
         if (!active) startUnit("Contenido inicial", "front-matter", 1, 1);
         if (/^\\s*!\\[[^\\]]*\\]\\(\\s*data:image\\//i.test(line)) active.imageCount += 1;
-        if (line.trim() && !/^\\s*#/ .test(line) && !/^\\s*!\\[/.test(line)) active.paragraphCount += 1;
+        if (line.trim() && !/^\\s*#/ .test(line) && !/^\\s*!\\[/.test(line) && (i === 0 || !document.lines[i - 1].trim())) active.paragraphCount += 1;
       }
       for (const unit of units) {
         const slice = document.lines.slice(unit.lineStart - 1, unit.lineEnd);
