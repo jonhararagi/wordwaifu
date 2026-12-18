@@ -253,7 +253,7 @@
       volumeId: chapter.volumeId,
       chapterNumber: chapter.chapterNumber,
       segmentCount: segments.length,
-      mappedSegments: segments.filter((segment) => segment.mappingStatus === "VERIFIED_MARKDOWN_SEPARATOR").length,
+      mappedSegments: segments.filter((segment) => ["VERIFIED_UNIT_START", "VERIFIED_MARKDOWN_SEPARATOR"].includes(segment.mappingStatus)).length,
       sourceReviewedSegments: segments.filter((segment) => segment.reviewStatus === "SOURCE_REVIEW_COMPLETE").length,
       humanReviewedSegments: segments.filter((segment) => segment.humanReviewStatus === "APPROVED").length,
       fullyReviewedSegments: segments.filter((segment) => segment.humanReviewStatus === "APPROVED").length,
