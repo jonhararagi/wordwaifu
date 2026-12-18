@@ -14,8 +14,8 @@ assert.equal(report.valid,true,report.errors.join("\n"));
 assert.equal(report.temporalModelVersion,1);
 assert.equal(report.legacyTemporalModel,false);
 assert.equal(report.eraCount,10);
-assert.equal(report.eventCount,65);
-assert.equal(report.temporalEventCount,65);
+assert.equal(report.eventCount,76);
+assert.equal(report.temporalEventCount,76);
 assert.equal(data.anchor.id,"T0-BELL-ARRIVAL");
 assert.equal(data.anchor.eventId,"EVT-DM-BELL-ARRIVAL-001");
 
@@ -86,6 +86,17 @@ const expectedKinds={
  "EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001":"relative_order",
  "EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001":"relative_order",
  "EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001":"relative_order",
+ "EVT-DM-V03-HESTIA-ACCEPTS-LILI-001":"unknown",
+ "EVT-DM-V03-AIS-TRAINS-BELL-001":"unknown",
+ "EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001":"unknown",
+ "EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001":"unknown",
+ "EVT-DM-V03-ORARIO-MASKED-AMBUSH-001":"unknown",
+ "EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001":"unknown",
+ "EVT-DM-V03-EINA-REPORTS-SOMA-001":"unknown",
+ "EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001":"unknown",
+ "EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001":"unknown",
+ "EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001":"unknown",
+ "EVT-DM-V03-HESTIA-COMFORTS-BELL-001":"unknown",
 };
 const expectedLabels={
  "EVT-DM-V01-BELL-RECEIVES-FALNA-001":"Después del primer encuentro Bell–Hestia; intervalo exacto no cuantificado.",
@@ -152,10 +163,21 @@ const expectedLabels={
  "EVT-DM-V02-AIS-RIVERIA-FIND-BELL-AFTER-MIND-EXHAUSTION-001":"Volumen 2 · Capítulo 03 · quinto piso; retorno desde piso 37 de alrededor de tres días.",
  "EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001":"Volumen 2 · Capítulo 04 · investigación de Eina en Orario; fecha absoluta desconocida.",
  "EVT-DM-V02-AIS-CONFIRMS-LV6-STATUS-UPDATE-001":"Volumen 2 · Capítulo 04 · actualización del Estado en la sede de Loki Familia; fecha absoluta desconocida.",
- "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001":"Volumen 2 · Capítulo 05 · mañana de la incursión al piso 10; fecha absoluta desconocida."
+ "EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001":"Volumen 2 · Capítulo 05 · mañana de la incursión al piso 10; fecha absoluta desconocida.",
+ "EVT-DM-V03-HESTIA-ACCEPTS-LILI-001":"Volumen 3 · Capítulo 01; fecha absoluta desconocida.",
+ "EVT-DM-V03-AIS-TRAINS-BELL-001":"Volumen 3 · Capítulos 01–04; varias sesiones; fecha absoluta desconocida.",
+ "EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001":"Volumen 3 · Prólogo y escena intercalada del Capítulo 02; fecha absoluta desconocida.",
+ "EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001":"Volumen 3 · Capítulo 02; fecha absoluta desconocida.",
+ "EVT-DM-V03-ORARIO-MASKED-AMBUSH-001":"Volumen 3 · Capítulo 03; noche, fecha absoluta desconocida.",
+ "EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001":"Volumen 3 · Capítulo 04; fecha absoluta desconocida.",
+ "EVT-DM-V03-EINA-REPORTS-SOMA-001":"Volumen 3 · Capítulo 04; fecha absoluta desconocida.",
+ "EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001":"Volumen 3 · Capítulo 04; fecha absoluta desconocida.",
+ "EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001":"Volumen 3 · Capítulo 04; incursión del piso 9; fecha absoluta desconocida.",
+ "EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001":"Volumen 3 · Capítulo 05; Dungeon piso 9; fecha absoluta desconocida.",
+ "EVT-DM-V03-HESTIA-COMFORTS-BELL-001":"Volumen 3 · Epílogo y escena final; fecha absoluta desconocida.",
 };
 const events=new Map(data.events.map(e=>[e.id,e]));
-assert.deepEqual([...events.keys()].sort(),Object.keys(expectedKinds).sort(),"All 65 timeline event IDs must be retained exactly.");
+assert.deepEqual([...events.keys()].sort(),Object.keys(expectedKinds).sort(),"All expected timeline event IDs must be retained exactly.");
 for(const [id,kind] of Object.entries(expectedKinds)){
  const event=events.get(id);
  assert.equal(event.temporal.kind,kind,id+" temporal variant");
