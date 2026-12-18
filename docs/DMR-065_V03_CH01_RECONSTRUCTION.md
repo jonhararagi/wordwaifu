@@ -25,7 +25,7 @@
 | Enlaces del Atlas | 0 integrados |
 | Afirmaciones del Continuity Guard | 0 integradas |
 
-**No se declara el capítulo terminado.** Los resúmenes y hallazgos de esta ficha son una reconstrucción preliminar con localizadores exactos. Requieren una segunda pasada completa antes de convertirse en datos canónicos.
+**La revisión de fuente del capítulo está completa, pero no su aprobación humana ni su integración.** Los cuatro segmentos se leyeron íntegramente y los ocho hallazgos se contrastaron con el Markdown. Ninguno se incorpora como canon hasta recibir aprobación humana.
 
 ## Mapa narrativo
 
