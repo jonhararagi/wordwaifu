@@ -1,0 +1,29 @@
+const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
+const library = require("../src/volume-library.js");
+const index = require("../src/narrative-index.js");
+const extraction = require("../src/narrative-extraction.js");
+function blob(raw) {
+  const bytes = Buffer.from(raw, "utf8");
+  return createHash("sha1").update(Buffer.concat([Buffer.from("blob " + bytes.length + "\0"), bytes])).digest("hex");
+}
+async function main() {
+  const raw = [
+    "# Volumen 03", "## Prólogo", "Bell Cranel llega a Orario.", "## Capítulo 1 · La prueba",
+    "Ais Wallenstein observa a Bell Cranel.", "La Familia Loki organiza el entrenamiento.",
+    "## Capítulo 2 · El encuentro", "Welf Crozzo conversa con Bell Cranel.", "## Epílogo", "La historia continúa."
+  ].join("\n");
+  const source = { volumeId: "v03", path: "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+    expectedBlobSha: blob(raw) };
+  const report = await extraction.analyzeDocument(raw, source, { library, index });
+  assert.equal(report.verified, true);
+  assert.equal(report.unitCount, 4);
+  assert.deepEqual(report.units.map(x => x.kind), ["front-matter", "prologue", "chapter", "chapter", "epilogue"].slice(0,4));
+  assert.ok(report.units.some(x => x.candidates.some(c => c.label === "Bell Cranel")));
+  assert.ok(report.units.every(x => x.reviewStatus === "inventory-generated-not-canon"));
+  assert.ok(report.units.every(x => x.sourceRef.lineStart > 0 && x.sourceRef.lineEnd >= x.sourceRef.lineStart));
+  await assert.rejects(() => extraction.analyzeDocument(raw + "\nTampered", source, { library, index }),
+    error => error.code === "SOURCE_BLOB_SHA_MISMATCH");
+  console.log("PASS DMR-065 extraction inventory: SHA gate, chapter segmentation, evidence locators and non-canonical candidate labeling.");
+}
+main().catch(error => { console.error(error); process.exitCode = 1; });
