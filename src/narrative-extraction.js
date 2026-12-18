@@ -17,9 +17,37 @@
     return null;
   }
   function cleanLine(line) {
-    return String(line || "").replace(/!\[[^\]]*\]\(\s*data:image\/[^;]+;base64,[\s\S]*?\)/gi, " ")
-      .replace(/\[[^\]]*\]\([^)]*\)/g, "$1")
+    return String(line || "")
+      .replace(/!\[[^\]]*\]\(\s*data:image\/[^;]+;base64,[\s\S]*?\)/gi, " ")
+      .replace(/\[Imagen Base64 omitida en la vista; archivo original intacto\]/gi, " ")
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
       .replace(/[*_~`>#|]/g, " ").replace(/\s+/g, " ").trim();
+  }
+  function isSceneSeparator(title) {
+    return /^(?:×\s*){3,}$/.test(String(title || "").trim());
+  }
+  function buildSegments(document, unit, source) {
+    const separators = document.headings
+      .filter((heading) => heading.line > unit.lineStart && heading.line <= unit.lineEnd &&
+        isSceneSeparator(heading.title))
+      .map((heading) => heading.line)
+      .filter((line, index, all) => all.indexOf(line) === index)
+      .sort((a, b) => a - b);
+    const starts = [unit.lineStart, ...separators];
+    return starts.map((lineStart, index) => {
+      const lineEnd = index + 1 < starts.length ? starts[index + 1] - 1 : unit.lineEnd;
+      return {
+        id: unit.id + "-segment-" + (index + 1),
+        index: index + 1,
+        lineStart,
+        lineEnd,
+        boundary: index === 0 ? "unit-start" : "markdown-separator-heading",
+        sourceRef: {
+          volumeId: source.volumeId, path: source.path, expectedBlobSha: source.expectedBlobSha,
+          lineStart, lineEnd, chapter: unit.title, sectionPath: [unit.title]
+        }
+      };
+    });
   }
   function candidateMentions(lines, source, unit) {
     const found = new Map();
@@ -57,6 +85,7 @@
         throw error;
       }
       const document = library.parseDocument(raw);
+      const rawLines = raw.split(/\r?\n/);
       const headings = document.headings;
       const units = [];
       let active = null;
@@ -78,12 +107,18 @@
           if (active) active.headingCount += 1;
         }
         if (!active) startUnit("Contenido inicial", "front-matter", 1, 1);
-        if (/^\s*!\[[^\]]*\]\(\s*data:image\//i.test(line)) active.imageCount += 1;
-        if (line.trim() && !/^\s*#/ .test(line) && !/^\s*!\[/.test(line) && (i === 0 || !document.lines[i - 1].trim())) active.paragraphCount += 1;
+        if (line.trim() && !/^\s*#/ .test(line) && !/^\s*!\[/.test(line) &&
+            !/^\[Imagen Base64 omitida en la vista; archivo original intacto\]$/i.test(line.trim()) &&
+            (i === 0 || !document.lines[i - 1].trim())) active.paragraphCount += 1;
       }
       for (const unit of units) {
         const slice = document.lines.slice(unit.lineStart - 1, unit.lineEnd);
+        const rawSlice = rawLines.slice(unit.lineStart - 1, unit.lineEnd);
         unit.wordCount = slice.reduce((sum, line) => sum + cleanLine(line).split(/\s+/).filter(Boolean).length, 0);
+        unit.imageCount = rawSlice.reduce((count, line) =>
+          count + (/(?:!\[[^\]]*\]\(\s*data:image\/)/i.test(line) ? 1 : 0), 0);
+        unit.segments = buildSegments(document, unit, source);
+        unit.segmentCount = unit.segments.length;
         unit.candidates = candidateMentions(document.lines, source, unit);
         unit.candidateCount = unit.candidates.length;
         unit.reviewStatus = "inventory-generated-not-canon";
@@ -123,5 +158,5 @@
         { units: 0, words: 0, lines: 0, candidates: 0, images: 0 }),
       warning: "Inventario heurístico. Ninguna mención, relación, habilidad o acontecimiento se confirma automáticamente como canon." };
   }
-  return Object.freeze({ classifyUnit, analyzeDocument, analyzeAll });
+  return Object.freeze({ classifyUnit, isSceneSeparator, buildSegments, analyzeDocument, analyzeAll });
 });

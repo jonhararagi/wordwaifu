@@ -38,6 +38,8 @@ jobs:
           node --check src/project-workspace.js
           node --check src/narrative-index.js
           node --check src/narrative-extraction.js
+          node --check src/narrative-review-ledger.js
+          node --check tests/test_narrative_review_ledger.cjs
           node --check tests/test_narrative_extraction.cjs
           node --check src/continuity-guard.js
           node --check src/evidence-dock.js
@@ -125,6 +127,8 @@ jobs:
         run: node tests/test_narrative_index.cjs
       - name: Test DMR-065 source-verified narrative extraction inventory
         run: node tests/test_narrative_extraction.cjs
+      - name: Test DMR-065 chapter-level review ledger and evidence gate
+        run: node tests/test_narrative_review_ledger.cjs
       - name: Test source-backed Continuity Guard
         run: node tests/test_continuity_guard.cjs
       - name: Test Continuity Workbench assertion creation

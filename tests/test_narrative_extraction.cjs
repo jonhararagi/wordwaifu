@@ -10,8 +10,9 @@ function blob(raw) {
 async function main() {
   const raw = [
     "# Volumen 03", "## Prólogo", "Bell Cranel llega a Orario.", "## Capítulo 1 · La prueba",
-    "Ais Wallenstein observa a Bell Cranel.", "La Familia Loki organiza el entrenamiento.",
-    "## Capítulo 2 · El encuentro", "Welf Crozzo conversa con Bell Cranel.", "## Epílogo", "La historia continúa."
+    "Ais Wallenstein observa a Bell Cranel.", "# × × ×", "La Familia Loki organiza el entrenamiento.",
+    "## Capítulo 2 · El encuentro", "Welf Crozzo conversa con Bell Cranel.", "## Epílogo",
+    "La historia continúa.", "![](data:image/png;base64,AAAA==)"
   ].join("\n");
   const source = { volumeId: "v03", path: "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
     expectedBlobSha: blob(raw) };
@@ -20,6 +21,14 @@ async function main() {
   assert.equal(report.unitCount, 5);
   assert.deepEqual(report.units.map(x => x.kind), ["front-matter", "prologue", "chapter", "chapter", "epilogue"]);
   assert.ok(report.units.some(x => x.candidates.some(c => c.label === "Bell Cranel")));
+  const chapterOne = report.units.find(x => x.kind === "chapter" && x.title.includes("Capítulo 1"));
+  assert.equal(chapterOne.segmentCount, 2);
+  assert.deepEqual(chapterOne.segments.map(x => [x.lineStart, x.lineEnd]), [
+    [chapterOne.lineStart, chapterOne.segments[1].lineStart - 1],
+    [chapterOne.segments[1].lineStart, chapterOne.lineEnd]
+  ]);
+  const epilogue = report.units.find(x => x.kind === "epilogue");
+  assert.equal(epilogue.imageCount, 1);
   assert.ok(report.units.every(x => x.reviewStatus === "inventory-generated-not-canon"));
   assert.ok(report.units.every(x => x.sourceRef.lineStart > 0 && x.sourceRef.lineEnd >= x.sourceRef.lineStart));
   await assert.rejects(() => extraction.analyzeDocument(raw + "\nTampered", source, { library, index }),
