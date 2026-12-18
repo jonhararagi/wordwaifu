@@ -17,8 +17,8 @@ async function main() {
     expectedBlobSha: blob(raw) };
   const report = await extraction.analyzeDocument(raw, source, { library, index });
   assert.equal(report.verified, true);
-  assert.equal(report.unitCount, 4);
-  assert.deepEqual(report.units.map(x => x.kind), ["front-matter", "prologue", "chapter", "chapter", "epilogue"].slice(0,4));
+  assert.equal(report.unitCount, 5);
+  assert.deepEqual(report.units.map(x => x.kind), ["front-matter", "prologue", "chapter", "chapter", "epilogue"]);
   assert.ok(report.units.some(x => x.candidates.some(c => c.label === "Bell Cranel")));
   assert.ok(report.units.every(x => x.reviewStatus === "inventory-generated-not-canon"));
   assert.ok(report.units.every(x => x.sourceRef.lineStart > 0 && x.sourceRef.lineEnd >= x.sourceRef.lineStart));
