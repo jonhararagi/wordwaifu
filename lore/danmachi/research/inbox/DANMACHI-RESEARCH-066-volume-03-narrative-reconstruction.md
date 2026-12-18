@@ -111,17 +111,17 @@ El epílogo recupera la memoria de Bell con su abuelo y la raíz de su admiraci�
 
 ## Acontecimientos normalizados en esta entrega
 
-- [Hestia acepta que Lili continúe como Ayudante de Bell](../events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md) · líneas 237–577.
-- [Ais ofrece entrenar a Bell y comienza el entrenamiento](../events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md) · líneas 771–1506 y sesiones posteriores.
-- [Ottar prepara al Minotauro para la prueba de Bell](../events/timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md) · prólogo y líneas 1507–1727.
-- [Bell y Lili exploran juntos y coordinan el combate](../events/timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md) · líneas 1729–2362.
-- [Bell, Ais y Hestia sufren una emboscada en Orario](../events/timeline/EVT-DM-V03-ORARIO-MASKED-AMBUSH-001.md) · líneas 2913–3598.
-- [Bell recibe consejo sobre la aventura y concluye su entrenamiento](../events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md) · líneas 3815–4288.
-- [Eina prepara una intervención del Gremio sobre Soma Familia](../events/timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md) · líneas 4289–4464.
-- [Kanu libera al Minotauro de la carga interceptada](../events/timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md) · líneas 4465–4702.
-- [Bell y Lili se enfrentan al Minotauro en el piso 9](../events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md) · líneas 4871–5214.
-- [Bell derrota al Minotauro ante la expedición de Loki Familia](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md) · líneas 5215–7144.
-- [Hestia acompaña la recuperación de Bell en Babel](../events/timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md) · líneas 7145–7250.
+- [Hestia acepta que Lili continúe como Ayudante de Bell](../../events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md) · líneas 237–577.
+- [Ais ofrece entrenar a Bell y comienza el entrenamiento](../../events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md) · líneas 771–1506 y sesiones posteriores.
+- [Ottar prepara al Minotauro para la prueba de Bell](../../events/timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md) · prólogo y líneas 1507–1727.
+- [Bell y Lili exploran juntos y coordinan el combate](../../events/timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md) · líneas 1729–2362.
+- [Bell, Ais y Hestia sufren una emboscada en Orario](../../events/timeline/EVT-DM-V03-ORARIO-MASKED-AMBUSH-001.md) · líneas 2913–3598.
+- [Bell recibe consejo sobre la aventura y concluye su entrenamiento](../../events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md) · líneas 3815–4288.
+- [Eina prepara una intervención del Gremio sobre Soma Familia](../../events/timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md) · líneas 4289–4464.
+- [Kanu libera al Minotauro de la carga interceptada](../../events/timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md) · líneas 4465–4702.
+- [Bell y Lili se enfrentan al Minotauro en el piso 9](../../events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md) · líneas 4871–5214.
+- [Bell derrota al Minotauro ante la expedición de Loki Familia](../../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md) · líneas 5215–7144.
+- [Hestia acompaña la recuperación de Bell en Babel](../../events/timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md) · líneas 7145–7250.
 
 ## Registro de personajes y relaciones detectadas
 
@@ -173,3 +173,119 @@ No se crea una relación romántica confirmada entre Bell y Ais, ni se infiere q
 - [ ] Ejecutar CI completo sobre el HEAD final y auditar los artefactos generados.
 
 **Criterio de cierre:** DMR-066 permanece PARTIAL / IN_PROGRESS. El inventario estructural y los primeros eventos están incorporados, pero no se declara terminado el Volumen 3 hasta completar la revisión semántica de todas las escenas, las comprobaciones cruzadas y la auditoría de recursos.
+
+## Afirmaciones documentales estructuradas para relaciones
+
+Las relaciones navegables del catálogo enlazan estas afirmaciones por `claimRef`. Estado deliberadamente conservador: `pending_verification`, porque los localizadores son del Markdown de una traducción privada y falta cotejo con una edición japonesa/autorizada.
+
+### DMR-066-CLM-001 · Ais entrena a Bell y le enseña técnicas de defensa y adaptación
+- `claim_id`: DMR-066-CLM-001
+- `claim`: En el Volumen 3, Ais devuelve a Bell el Protector de Jade y ofrece entrenarlo. Las sesiones posteriores muestran enseñanza práctica de defensa, lectura del movimiento, anticipación y adaptación. La relación de entrenamiento está narrada en el Markdown, aunque la fidelidad de esta traducción privada no ha sido cotejada con el japonés.
+- `character_ids`: [DM-CHAR-AIS, DM-CHAR-BELL]
+- `aspect`: entrenamiento y aprendizaje
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L771-L1506
+- `source_locator`: Volumen 3, líneas 771–1114, 1115–1506, 2363–2832, 2913–3146 y 4193–4288
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.
+
+### DMR-066-CLM-002 · Hestia acepta que Lili continúe como Ayudante bajo condiciones
+- `claim_id`: DMR-066-CLM-002
+- `claim`: Hestia confronta a Lili por sus engaños previos y finalmente permite que continúe acompañando a Bell como Ayudante, después de advertirle que no vuelva a ponerlo en peligro. La aceptación es condicionada y no borra la responsabilidad previa.
+- `character_ids`: [DM-CHAR-HESTIA, CHAR-LILIRUCA-ARDE, DM-CHAR-BELL]
+- `aspect`: confianza condicionada y cooperación
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L237-L577
+- `source_locator`: Volumen 3, líneas 237–577
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.
+
+### DMR-066-CLM-003 · Freya dirige a Ottar para preparar una prueba para Bell mediante un Minotauro
+- `claim_id`: DMR-066-CLM-003
+- `claim`: El prólogo presenta a Freya y Ottar conversando sobre el obstáculo que el Minotauro representa para Bell. En una escena intercalada, Ottar entrena a un Minotauro y le proporciona una Gran Espada. La preparación es una acción narrada; las interpretaciones sobre el trauma y el propósito de la prueba se conservan atribuidas a los personajes.
+- `character_ids`: [CHAR-FREYA, CHAR-OTTAR, DM-CHAR-BELL]
+- `aspect`: dirección, preparación y prueba
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L15-L236
+- `source_locator`: Volumen 3, líneas 15–236 y 1507–1728
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.
+
+### DMR-066-CLM-004 · Bell y Lili coordinan como compañeros de aventura durante el Volumen 3
+- `claim_id`: DMR-066-CLM-004
+- `claim`: Bell y Lili realizan una incursión juntos en el piso 10, distribuyen tareas de combate y apoyo, y posteriormente Lili protege a Bell del primer ataque del Minotauro y guía a la expedición de Loki Familia hasta él. La cooperación está respaldada por escenas del volumen, sin afirmar que todas sus motivaciones sean idénticas.
+- `character_ids`: [DM-CHAR-BELL, CHAR-LILIRUCA-ARDE]
+- `aspect`: cooperación y compañerismo
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L1729-L2362
+- `source_locator`: Volumen 3, líneas 1729–2362, 4871–5214 y 6057–6151
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.
+
+### DMR-066-CLM-005 · Lili guía a la expedición de Loki Familia hasta Bell
+- `claim_id`: DMR-066-CLM-005
+- `claim`: Después de quedar herida en el encuentro con el Minotauro, Lili consigue localizar a la expedición de Loki Familia y la guía hasta la sala donde Bell continúa combatiendo. La acción se documenta como iniciativa de Lili, sin atribuirle un conocimiento de la estrategia completa de la expedición.
+- `character_ids`: [CHAR-LILIRUCA-ARDE, DM-CHAR-BELL]
+- `aspect`: petición de ayuda y guía
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L6057-L6151
+- `source_locator`: Volumen 3, líneas 6057–6151
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.
+
+### DMR-066-CLM-006 · Riveria cura a Lili antes de presenciar el combate de Bell
+- `claim_id`: DMR-066-CLM-006
+- `claim`: La escena muestra a Riveria atendiendo y curando a Lili después de que esta conduce a los aventureros hasta Bell. La acción médica no demuestra por sí sola una relación de tutela, afiliación o amistad duradera entre ambas.
+- `character_ids`: [CHAR-RIVERIA-LJOS-ALF, CHAR-LILIRUCA-ARDE]
+- `aspect`: atención médica y ayuda
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L6127-L6137
+- `source_locator`: Volumen 3, líneas 6127–6137
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.
+
+### DMR-066-CLM-007 · Hestia acompaña a Bell durante su recuperación en Babel
+- `claim_id`: DMR-066-CLM-007
+- `claim`: En la escena final posterior al epílogo, Bell duerme en el centro de tratamiento de Babel mientras Hestia permanece junto a él, le limpia las lágrimas, lo felicita y le besa la frente. Bell está dormido, por lo que el gesto no constituye evidencia de una respuesta consciente o de reciprocidad romántica.
+- `character_ids`: [DM-CHAR-HESTIA, DM-CHAR-BELL]
+- `aspect`: cuidado durante la recuperación
+- `era_or_interval`: Volumen 3, orden narrativo del Markdown; fecha calendárica desconocida.
+- `continuity_scope`: CONT-MAIN-LN
+- `source_id`: DMR-065-SRC-001
+- `source_type`: REPOSITORY_MARKDOWN_PRIVATE_TRANSLATION
+- `source_url`: https://github.com/jonhararagi/wordwaifu/blob/aca1632df706110cdf664735d94058e14d1559ee/lore/danmachi/volumes/main/Volumen%20%5B03%5D%20%E2%80%A2%20DanMachi.md#L7227-L7250
+- `source_locator`: Volumen 3, líneas 7227–7250
+- `evidence_type`: repository_markdown_private_translation
+- `verification_status`: pending_verification
+- `spoiler_level`: major
+- `confidence_note`: El localizador acredita el contenido de la traducción española privada guardada en el Markdown del repositorio, no su fidelidad frente al japonés. Mantener como pendiente de cotejo; no convertir interpretaciones internas en hechos omniscientes.

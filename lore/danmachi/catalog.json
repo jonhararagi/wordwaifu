@@ -8475,9 +8475,10 @@
       "interval": "Volumen 3; varias sesiones entre los capítulos 1–4",
       "note": "DMR-065-SRC-001, líneas 771–1506, 2363–2832, 2913–3146 y 4193–4288.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-001"
     },
     {
       "id": "REL-DM-V03-HESTIA-ACCEPTS-LILI",
@@ -8488,9 +8489,10 @@
       "interval": "Volumen 3, Capítulo 1, líneas 237–577",
       "note": "La aceptación no borra engaños anteriores ni representa confianza irrestricta.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-002"
     },
     {
       "id": "REL-DM-V03-FREYA-OTTAR-MINOTAUR-TEST",
@@ -8501,9 +8503,10 @@
       "interval": "Volumen 3, prólogo y Capítulo 2",
       "note": "DMR-065-SRC-001, líneas 15–236 y 1507–1728; el análisis del trauma es la interpretación de los personajes.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-003"
     },
     {
       "id": "REL-DM-V03-BELL-LILI-TEAM",
@@ -8514,9 +8517,10 @@
       "interval": "Volumen 3, capítulos 1–5",
       "note": "La relación se modela como cooperación narrativa en este intervalo; no afirma que todas sus decisiones sean altruistas.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-004"
     },
     {
       "id": "REL-DM-V03-LILI-GUIDES-LOKI",
@@ -8527,9 +8531,10 @@
       "interval": "Volumen 3, Capítulo 5",
       "note": "DMR-065-SRC-001, líneas 6057–6151.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-005"
     },
     {
       "id": "REL-DM-V03-RIVERIA-HEALS-LILI",
@@ -8540,9 +8545,10 @@
       "interval": "Volumen 3, Capítulo 5",
       "note": "DMR-065-SRC-001, líneas 6127–6137; no implica tutela o afiliación.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-006"
     },
     {
       "id": "REL-DM-V03-HESTIA-CARES-BELL",
@@ -8553,9 +8559,10 @@
       "interval": "Volumen 3, escena final, líneas 7227–7250",
       "note": "Bell está dormido; el gesto de Hestia no acredita reciprocidad romántica.",
       "continuity": "CONT-MAIN-LN",
-      "evidenceStatus": "source_checked_translation_unverified",
+      "evidenceStatus": "pending_verification",
       "evidenceType": "repository_markdown_private_translation",
-      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md"
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-007"
     }
   ]
 }

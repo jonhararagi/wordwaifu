@@ -4853,7 +4853,7 @@ verification_status: stub
 - size_bytes: 7024658
 - locator_type: markdown_line
 - locator: Líneas narrativas 15–7250; prólogo, cinco capítulos, epílogo y escena final. Anexos: imágenes Base64 en 7251, 7253 y 7255; notas al pie 7259–7267.
-- claims_supported: []
+- claims_supported: [DMR-066-CLM-001, DMR-066-CLM-002, DMR-066-CLM-003, DMR-066-CLM-004, DMR-066-CLM-005, DMR-066-CLM-006, DMR-066-CLM-007]
 - events_supported: [EVT-DM-V03-HESTIA-ACCEPTS-LILI-001, EVT-DM-V03-AIS-TRAINS-BELL-001, EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001, EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001, EVT-DM-V03-ORARIO-MASKED-AMBUSH-001, EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001, EVT-DM-V03-EINA-REPORTS-SOMA-001, EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001, EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001, EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001, EVT-DM-V03-HESTIA-COMFORTS-BELL-001]
 - continuity_scope: CONT-MAIN-LN
 - reliability_note: La obra original es la novela ligera oficial. El Markdown consultado es una traducción española privada no editorial y no cotejada con el japonés. Los localizadores acreditan el contenido del Markdown; no confirman por sí mismos la fidelidad de la traducción ni la paginación impresa. La reconstrucción DMR-066 permanece PARTIAL hasta terminar la auditoría semántica de todas las escenas y recursos.
