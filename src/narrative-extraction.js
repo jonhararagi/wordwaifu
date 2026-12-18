@@ -5,11 +5,11 @@
   else root.WordWaifuNarrativeExtraction = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function (root) {
   "use strict";
-  const UNIT_RE = /^#{1,4}\\s+(.+?)\\s*#*\\s*$/;
+  const UNIT_RE = /^#{1,4}\s+(.+?)\s*#*\s*$/;
   const UNIT_KIND = [
-    ["prologue", /\\bpr[oó]logo\\b/i],
-    ["epilogue", /\\bep[ií]logo\\b/i],
-    ["chapter", /\\bcap[ií]tulo\\b|\\bchapter\\b/i]
+    ["prologue", /\bpr[oó]logo\b/i],
+    ["epilogue", /\bep[ií]logo\b/i],
+    ["chapter", /\bcap[ií]tulo\b|\bchapter\b/i]
   ];
   const COMMON_STARTS = new Set(["El","La","Los","Las","Un","Una","En","De","Del","Al","A","Y","Pero","Cuando","Mientras","Después","Antes","Durante","Sin","Con","Por","Para","The","A","An"]);
   function classifyUnit(title) {
@@ -17,21 +17,21 @@
     return null;
   }
   function cleanLine(line) {
-    return String(line || "").replace(/!\\[[^\\]]*\\]\\(\\s*data:image\\/[^;]+;base64,[\\s\\S]*?\\)/gi, " ")
-      .replace(/\\[[^\\]]*\\]\\([^)]*\\)/g, "$1")
-      .replace(/[*_~`>#|]/g, " ").replace(/\\s+/g, " ").trim();
+    return String(line || "").replace(/!\[[^\]]*\]\(\s*data:image\/[^;]+;base64,[\s\S]*?\)/gi, " ")
+      .replace(/\[[^\]]*\]\([^)]*\)/g, "$1")
+      .replace(/[*_~`>#|]/g, " ").replace(/\s+/g, " ").trim();
   }
   function candidateMentions(lines, source, unit) {
     const found = new Map();
-    const pattern = /\\b[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]+(?:\\s+(?:(?:de|del|la|las|los|y|el)\\s+)?[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]+){1,3}\\b/g;
+    const pattern = /\b[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]+(?:\s+(?:(?:de|del|la|las|los|y|el)\s+)?[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]+){1,3}\b/g;
     for (let i = unit.lineStart - 1; i < unit.lineEnd; i += 1) {
       const raw = lines[i] || "";
-      if (/^\\s*(!?\\[.*base64,)/i.test(raw)) continue;
+      if (/^\s*(!?\[.*base64,)/i.test(raw)) continue;
       const text = cleanLine(raw);
       for (const match of text.matchAll(pattern)) {
-        const label = match[0].replace(/\\s+/g, " ").trim();
+        const label = match[0].replace(/\s+/g, " ").trim();
         if (COMMON_STARTS.has(label.split(" ")[0]) || label.length < 4) continue;
-        const key = label.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLocaleLowerCase("es");
+        const key = label.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("es");
         const line = i + 1;
         if (!found.has(key)) found.set(key, {
           id: "candidate-" + source.volumeId + "-" + line + "-" + found.size,
@@ -78,12 +78,12 @@
           if (active) active.headingCount += 1;
         }
         if (!active) startUnit("Contenido inicial", "front-matter", 1, 1);
-        if (/^\\s*!\\[[^\\]]*\\]\\(\\s*data:image\\//i.test(line)) active.imageCount += 1;
-        if (line.trim() && !/^\\s*#/ .test(line) && !/^\\s*!\\[/.test(line) && (i === 0 || !document.lines[i - 1].trim())) active.paragraphCount += 1;
+        if (/^\s*!\[[^\]]*\]\(\s*data:image\//i.test(line)) active.imageCount += 1;
+        if (line.trim() && !/^\s*#/ .test(line) && !/^\s*!\[/.test(line) && (i === 0 || !document.lines[i - 1].trim())) active.paragraphCount += 1;
       }
       for (const unit of units) {
         const slice = document.lines.slice(unit.lineStart - 1, unit.lineEnd);
-        unit.wordCount = slice.reduce((sum, line) => sum + cleanLine(line).split(/\\s+/).filter(Boolean).length, 0);
+        unit.wordCount = slice.reduce((sum, line) => sum + cleanLine(line).split(/\s+/).filter(Boolean).length, 0);
         unit.candidates = candidateMentions(document.lines, source, unit);
         unit.candidateCount = unit.candidates.length;
         unit.reviewStatus = "inventory-generated-not-canon";
