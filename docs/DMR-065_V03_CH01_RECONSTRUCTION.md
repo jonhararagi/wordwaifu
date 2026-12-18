@@ -16,9 +16,10 @@
 | Identidad del Markdown y SHA | PASS |
 | Límites del capítulo | PASS |
 | Segmentación estructural | PASS · 4/4 |
-| Resumen narrativo preliminar | Registrado |
-| Lectura integral de cada segmento | PENDIENTE |
-| Validación individual de hallazgos | PENDIENTE |
+| Resumen narrativo | SOURCE_REVIEW_COMPLETE · 4/4 segmentos |
+| Lectura integral de cada segmento | SOURCE_REVIEW_COMPLETE · 4/4 |
+| Contraste individual de hallazgos | SOURCE_BACKED · 8/8; aprobación humana pendiente |
+| Aprobación humana para canon | PENDIENTE |
 | Fichas definitivas de personajes | PENDIENTE |
 | Eventos de cronología | 0 integrados |
 | Enlaces del Atlas | 0 integrados |
@@ -30,34 +31,34 @@
 
 | Segmento | Líneas | Reconstrucción preliminar |
 |---|---:|---|
-| 1. Bell, Lili y la evaluación de Hestia | 237–618 | Lili explica que la Familia Soma ya la trata como desaparecida o muerta y utiliza una transformación para evitar que su apariencia actual sea relacionada con Liliruca Arde. Bell intenta reparar el vínculo y no la reduce a sus errores. Hestia la confronta, marca límites y finalmente le pide que cuide de Bell. |
-| 2. La propuesta de la Familia Hestia | 619–770 | Bell ofrece a Lili unirse a su Familia. Lili rechaza la propuesta por su pertenencia todavía vigente a Soma y por las consecuencias que podría causar a ambas familias. Decide alojarse temporalmente en la tienda de un gnomo y trabajar. |
-| 3. El encuentro con Aiz en el Gremio | 771–1056 | Bell visita el Gremio y encuentra a Aiz Wallenstein. Ella devuelve un objeto que recuperó en el Calabozo, se disculpa por el incidente del Minotauro y le ofrece enseñarle. |
-| 4. La motivación de Aiz | 1057–1114 | La perspectiva pasa a Aiz. Recuerda el crecimiento de Bell desde los encuentros con el Silverback y el Minotauro y quiere comprender cómo ha progresado tanto en tan poco tiempo. |
+| 1. Bell, Lili y la evaluación de Hestia | 237–618 | Lili explica que la Familia Soma probablemente la considera muerta y utiliza Cinder Ella para adoptar la apariencia de una chica Beastman y evitar que la relacionen con Liliruca Arde. Bell decide empezar de nuevo, aunque la culpa de Lili permanece. Hestia impone límites, le pide proteger a Bell y le permite seguir en el equipo, pero expresa rechazo y celos. |
+| 2. La propuesta de la Familia Hestia | 619–770 | Bell ofrece alojamiento e ingreso a la Familia Hestia. Lili lo rechaza porque sigue perteneciendo a Soma y entrar en la sede de Hestia podría causar problemas. Necesita resolver su situación con Soma; entretanto planea alojarse con un gnomo, trabajar y no usar su transformación. |
+| 3. El encuentro con Aiz en el Gremio | 771–1056 | Aiz devuelve un brazal de color jade que recuperó en el Calabozo y se disculpa por el incidente del Minotauro. Bell la reconoce como su salvadora y le agradece. Después, Aiz ofrece enseñarle métodos de lucha. |
+| 4. La motivación de Aiz | 1057–1114 | La perspectiva cambia a Aiz. Su oferta combina empatía con el deseo de investigar el crecimiento inusual de Bell; también siente culpa porque él interpreta la propuesta como pura buena voluntad. Bell acepta el entrenamiento. |
 
 ### Referencias de apoyo por segmento
 
 **Segmento 1**
-- Líneas 247–281: situación de Lili y transformación de apariencia.
-- Líneas 291–339: culpa de Lili y respuesta de Bell.
-- Líneas 407–459: evaluación de Hestia y promesa de Lili.
-- Líneas 477–559: desconfianza, límites y oportunidad.
-- Líneas 575–597: cierre del encuentro.
+- Líneas 247–281: situación de Lili y Cinder Ella.
+- Líneas 291–339: reconciliación, culpa y dinero que Lili escondió.
+- Líneas 407–459: evaluación de Hestia, advertencia y promesa de Lili.
+- Líneas 477–543: rechazo, celos, petición de protección y límites de Hestia.
+- Líneas 549–617: oportunidad, continuidad en el equipo y rivalidad entre ambas.
 
 **Segmento 2**
-- Líneas 635–665: oferta de Bell y negativa de Lili.
-- Líneas 669–701: dificultades de abandonar una Familia.
-- Líneas 735–739: plan temporal de Lili.
+- Líneas 635–665: oferta, negativa y pertenencia todavía vigente a Soma.
+- Líneas 675–701: permiso del dios principal y consecuencias de abandonar una Familia.
+- Líneas 717–739: necesidad de resolver la Gracia con Soma y plan temporal de Lili.
 
 **Segmento 3**
 - Líneas 777–819: llegada al Gremio e identificación de Aiz.
-- Líneas 897–925: devolución del objeto.
-- Líneas 937–973: disculpa de Aiz.
-- Líneas 1013–1055: propuesta de enseñanza y reacción de Bell.
+- Líneas 895–907: brazal de jade recuperado y recuerdo del décimo piso.
+- Líneas 931–955: entrega, disculpa por el Minotauro y agradecimiento de Bell.
+- Líneas 1021–1055: propuesta de enseñar métodos de lucha y reacción de Bell.
 
 **Segmento 4**
-- Líneas 1061–1077: observación del crecimiento de Bell.
-- Líneas 1083–1109: decisión de Aiz y respuesta de Bell.
+- Líneas 1061–1081: observación del crecimiento e interés investigador de Aiz.
+- Líneas 1083–1111: culpa de Aiz, aceptación de Bell y respuesta de Aiz.
 
 ## Candidatos de entidades
 
@@ -65,7 +66,7 @@ Estos nombres se conservan como candidatos asociados al capítulo. No se crean t
 
 | Candidato | Tipo provisional | Evidencia |
 |---|---|---|
-| Bell Cranel | Personaje | 245–263 |
+| Bell | Personaje, nombre incompleto en esta unidad | 245–263 |
 | Lili / Liliruca Arde | Personaje | 255–281 |
 | Hestia | Personaje | 341–359 |
 | Aiz Wallenstein | Personaje | 813–819 |
@@ -76,28 +77,28 @@ Estos nombres se conservan como candidatos asociados al capítulo. No se crean t
 | Minotauro | Criatura | 897–941 |
 | Silverback | Criatura | 1067–1073 |
 
-## Hallazgos narrativos pendientes de validación
+## Hallazgos contrastados con la fuente y pendientes de aprobación humana
 
-1. Lili utiliza una transformación para evitar que su apariencia sea relacionada con Liliruca Arde. Evidencia: 275–281.
-2. Bell decide no tratar a Lili como alguien que dejó de existir y procura que pueda empezar de nuevo. Evidencia: 255–267 y 315–339.
-3. Hestia permite que Lili permanezca cerca de Bell, pero establece límites y exige que no vuelva a ponerlo en peligro. Evidencia: 433–459, 477–543 y 549–559.
-4. Lili rechaza la propuesta de incorporarse a la Familia Hestia porque todavía pertenece a la Familia Soma y considera las consecuencias de abandonar una Familia. Evidencia: 635–701.
-5. Lili planea alojarse temporalmente en la tienda de un gnomo y trabajar. Evidencia: 735–739.
-6. Aiz devuelve a Bell un objeto recuperado en el Calabozo y se disculpa por el incidente del Minotauro. Evidencia: 897–905 y 937–943.
-7. Aiz ofrece enseñar a Bell y su perspectiva posterior relaciona su interés con el crecimiento inusual que observó. Evidencia: 1013–1025 y 1063–1077.
-8. Bell acepta la posibilidad de recibir entrenamiento. Evidencia: 1083–1109.
+1. Lili utiliza Cinder Ella para adoptar la apariencia de una chica Beastman y evitar que la relacionen con Liliruca Arde. Evidencia: 275–281.
+2. Bell rechaza que Lili se considere muerta y decide empezar de nuevo con ella, aunque la culpa de Lili por las mentiras, la traición y el dinero escondido continúa. Evidencia: 263–267 y 301–339.
+3. Hestia advierte a Lili, expresa rechazo y celos, le pide proteger a Bell y demostrar el cambio con acciones; le permite continuar en el equipo bajo límites. Evidencia: 433–459, 477–543 y 549–617.
+4. Lili rechaza ingresar en la Familia Hestia porque aún pertenece a Soma y teme causar problemas al entrar en la sede; salir depende de la autorización de Soma y de resolver su Gracia. Evidencia: 635–665 y 675–729.
+5. Lili planea hablar con Soma cuando el momento sea propicio y, entretanto, alojarse con un gnomo, trabajar y no usar su transformación. Evidencia: 723–739.
+6. Aiz devuelve a Bell un brazal de color jade recuperado en el Calabozo y se disculpa por el Minotauro que derrotó; Bell la reconoce como su salvadora y le agradece. Evidencia: 895–907 y 931–955.
+7. Aiz ofrece enseñar métodos de lucha; además de empatía, busca investigar el crecimiento inusual de Bell y siente culpa porque él interpreta la propuesta como pura buena voluntad. Evidencia: 1021–1035 y 1063–1095.
+8. Bell acepta el entrenamiento y Aiz responde que será un placer, pensando que debe compensarlo y responder a sus expectativas. Evidencia: 1097–1111.
 
-Todos permanecen en estado `PENDING_HUMAN_VALIDATION`. No se transforman en afirmaciones del Continuity Guard.
+Los ocho hallazgos tienen estado `SOURCE_BACKED`, pero conservan `PENDING_HUMAN_VALIDATION`. Ninguno se convierte en canon ni se traslada a fichas, Atlas, cronología o Continuity Guard.
 
 ## Preguntas abiertas
 
-- Completar la lectura integral de los cuatro segmentos y contrastar cada resumen.
-- Determinar la identidad completa de Eina únicamente con evidencia de los Markdown.
-- Identificar el objeto devuelto por Aiz sin inferir su nombre a partir de fuentes externas.
-- No confundir admiración o atracción interna de Bell con una relación romántica establecida.
-- Registrar por separado hechos, pensamientos, planes y relaciones para no convertir una percepción de un personaje en un hecho objetivo.
-- Integrar en Atlas, cronología y Continuity Guard solo después de la validación.
+- Obtener aprobación humana de los ocho hallazgos antes de crear afirmaciones de canon o fichas definitivas.
+- Verificar el nombre completo de Eina y el apellido de Bell únicamente en los cinco Markdown autorizados; en este capítulo aparecen como Eina-san y Bell.
+- Mantener el objeto como “brazal de color jade” mientras ningún Markdown aporte una denominación o función adicional.
+- Separar los pensamientos y motivos internos de Aiz de los hechos observables sobre el crecimiento de Bell.
+- No confundir la admiración y añoranza internas de Bell con una relación romántica establecida.
+- Integrar en Atlas, cronología y Continuity Guard solo después de la aprobación humana.
 
 ## Regla de cierre
 
-El capítulo solo podrá cambiar a `REVIEWED` cuando cada segmento tenga una lectura integral registrada, los hallazgos estén contrastados con el Markdown y las referencias sean válidas. Solo entonces podrán crearse registros estructurados. La presencia de un resumen no equivale a cobertura completa.
+El capítulo ya alcanzó `SOURCE_REVIEW_COMPLETE`: los cuatro segmentos fueron leídos íntegramente y los ocho hallazgos contrastados contra el Markdown. Aún no debe cambiar a `REVIEWED`: ese estado queda reservado a la aprobación humana. Solo después de esa aprobación podrán crearse registros estructurados y evaluar la integración. La presencia de resúmenes, incluso verificados, no equivale a canon ni a integración.
