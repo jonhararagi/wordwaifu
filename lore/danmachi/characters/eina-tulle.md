@@ -151,3 +151,11 @@ Durante una inspección del Gremio en Orario, Eina se encuentra con Ais cerca de
 - **Evento:** [Eina solicita a Ais que ayude a proteger a Bell](../events/timeline/EVT-DM-V02-EINA-REQUESTS-AIS-HELP-BELL-001.md).
 - **Distinción:** este hecho precede a la incursión del piso 10 y no debe confundirse con la conversación posterior entre Eina y Hestia. La petición a Ais es aceptada; la fuente no narra aquí el desenlace de una intervención.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 7171–7301; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Eina recibe información relacionada con Lili y Soma Familia y prepara un informe para que el Gremio intervenga sobre los problemas de gestión y el trato denunciado. La escena muestra que reconoce su implicación personal y la preocupación por Bell y los aventureros; no muestra que el informe sea aprobado ni cuál es la sanción final (4289–4464).
+
+- Evento: [Eina prepara un informe sobre Soma Familia](../events/timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md).
+- Límite: no registrar como hecho una expulsión de Soma Familia ni atribuir a la deidad la orden de las acciones de Kanu.
+- Fuente: DMR-065-SRC-001, líneas 4289–4464; traducción privada sin cotejo japonés.

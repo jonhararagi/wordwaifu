@@ -18,6 +18,12 @@
 - [Volumen 2 — eventos temporales y localizadores](volumes/main/Volumen%20%5B02%5D%20%E2%80%A2%20DanMachi.md) — acontecimientos individuales de `CONT-MAIN-LN`, con páginas físicas del PDF y segmentación de combate, adquisición/prueba de magia, pasado de Lili, captura, traición, rescate y reencuentro. La traducción española aportada es privada y no está cotejada.
 - [DANMACHI-RESEARCH-060](research/inbox/DANMACHI-RESEARCH-060-volume-02-event-extraction.md) — registro de procedencia, localizadores y límites de los acontecimientos de V2, incluida la secuencia de Lili segmentada; no fija fechas absolutas ni convierte rumores en hechos confirmados.
 
+
+## Volumen 3 · reconstrucción narrativa DMR-066
+- [DANMACHI-RESEARCH-066 — reconstrucción narrativa del Volumen 3](research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md) — estructura de prólogo, cinco capítulos, epílogo y escena final; 11 fichas de acontecimiento con localizadores; estado PARTIAL / IN_PROGRESS hasta auditar todas las escenas, recursos y referencias cruzadas.
+- [Índice de acontecimientos del Volumen 3](events/00-indice-candidatos.md) — accesos a eventos de Hestia/Lili, entrenamiento de Ais, prueba de Ottar, emboscada, intervención de Eina, Minotauro y recuperación de Bell.
+- Fuente: DMR-065-SRC-001; Markdown Volumen 3; blob SHA-1 574be0e9d7009a5ec4af26ce55dc31d071f3a620. Traducción privada sin cotejo japonés.
+
 ## Índices de personajes e historias por continuidad
 
 - [Índice maestro de personajes](characters/00-indice-personajes.md) — identidades, alias, estado de ficha y rutas de investigación.

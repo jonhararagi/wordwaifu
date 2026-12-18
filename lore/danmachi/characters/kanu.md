@@ -32,3 +32,10 @@ No atribuir a Kanu cargo de capitán, nivel, apellido, historia personal o una o
 ## Fuente
 
 - DMR-063-SRC-001 — Volumen 2, Markdown lines 8125–8397; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Kanu reaparece en el episodio de la carga interceptada en el Dungeon. Él y un grupo de aventureros se apoderan de una carga relacionada con Ottar; al abrirla, liberan un Minotauro encadenado que rompe sus ataduras y los ataca (4465–4702). La escena no amplía su biografía ni convierte la conducta del grupo en política oficial de Soma Familia.
+
+- Evento: [Kanu intercepta la carga y el Minotauro escapa](../events/timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md).
+- Fuente: DMR-065-SRC-001, líneas 4465–4702; traducción privada sin cotejo japonés.

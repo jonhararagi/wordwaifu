@@ -126,3 +126,10 @@ Mientras vuelve de comprar suministros con Seal, Ryuu reconoce una daga que cree
 - **Evento:** Ryuu devuelve la Daga de Hestia (../events/timeline/EVT-DM-V02-RYUU-RETURNS-HESTIA-DAGGER-001.md).
 - **Límite:** la escena muestra una identificación errónea y una devolución puntual; no demuestra una relación permanente entre Ryuu y Lili ni que Ryuu conociera todos los motivos de la posesión de la daga.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 2233–2459; traducción privada no cotejada con japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+En la Señora de la Abundancia, Ryuu escucha las inquietudes de Bell y explica que un ascenso de nivel requiere una hazaña de rango superior. También señala que un equipo permite compensar las limitaciones individuales y recomienda que Bell no aparte la vista del significado de su propia aventura (4013–4109). La escena documenta a Ryuu como antigua aventurera que comparte experiencia; no establece una relación formal de mentoría continua.
+
+- Evento: [Bell recibe consejo de Ryuu](../events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md).
+- Fuente: DMR-065-SRC-001, líneas 4013–4109; traducción privada sin cotejo japonés.

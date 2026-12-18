@@ -44,3 +44,10 @@ El perfil oficial le atribuye el alias Jormungand y la presenta como aventurera 
 - Matriz: research/inbox/DANMACHI-RESEARCH-038-dark-era-and-hiryute-sisters.md
 - [ ] Cotejar el volumen 6 y registrar capítulo/página para Tione, Seldas, Argana y Bache.
 - [ ] Separar hechos explícitos de interpretación psicológica.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Tione participa en la expedición de Loki Familia y observa el combate de Bell contra el Minotauro. En la discusión previa advierte a Bete por sus provocaciones y acompaña la lectura de la situación del grupo (5215–5471 y 6057–6271). No se añaden aquí rasgos psicológicos generales a partir de esta única intervención.
+
+- Evento: [Bell derrota al Minotauro](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Fuente: DMR-065-SRC-001, líneas 5215–5471 y 6057–6271; traducción privada sin cotejo japonés.

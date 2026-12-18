@@ -114,3 +114,19 @@ Antes de crear otro evento, compara ID, nombres alternativos, participantes, per
 - [La salida de Bell y Hestia se interrumpe por la llegada de otras diosas](timeline/EVT-DM-V02-BELL-HESTIA-EVENING-OUTING-INTERRUPTED-001.md) · DMR-063-SRC-001 · Markdown lines 2873–2981 (trabajo en Babel: 2883–2891), 2983–3013, 3015–3145 (cuidado durante la resaca: 3047–3065) y 3147–3470.
 
 Estos eventos se mantienen separados de EVT-DM-V02-BELL-FIRST-MEETS-LILI-001, que registra la oferta inicial sin contratación confirmada, y de EVT-DM-V02-BELL-AND-LILI-REHIRE-001, que corresponde a la nueva contratación después del rescate en DMR-060. No se añaden relaciones permanentes.
+
+## Volumen 3 · eventos narrativos extraídos de Markdown (DMR-066)
+
+- [Hestia acepta que Lili continúe como Ayudante](timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md) · CONT-MAIN-LN · líneas 237–577.
+- [Ais ofrece entrenar a Bell y comienza a enseñarle técnicas](timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md) · CONT-MAIN-LN · líneas 771–1506, 2363–2832, 2913–3146 y 4193–4288.
+- [Ottar prepara al Minotauro para la prueba de Bell](timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md) · CONT-MAIN-LN · prólogo y líneas 1507–1728.
+- [Bell y Lili exploran juntos y coordinan sus funciones](timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md) · CONT-MAIN-LN · líneas 1729–2362.
+- [Bell, Ais y Hestia sufren una emboscada en Orario](timeline/EVT-DM-V03-ORARIO-MASKED-AMBUSH-001.md) · CONT-MAIN-LN · líneas 2913–3598.
+- [Bell recibe consejo de Ryuu y concluye el entrenamiento con Ais](timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md) · CONT-MAIN-LN · líneas 3815–4288.
+- [Eina prepara una intervención del Gremio sobre Soma Familia](timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md) · CONT-MAIN-LN · líneas 4289–4464.
+- [Kanu intercepta una carga y libera al Minotauro](timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md) · CONT-MAIN-LN · líneas 4465–4702.
+- [Bell y Lili encuentran al Minotauro en el piso 9](timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md) · CONT-MAIN-LN · líneas 4871–5214.
+- [Bell derrota al Minotauro ante la expedición de Loki Familia](timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md) · CONT-MAIN-LN · líneas 5215–7144.
+- [Hestia acompaña la recuperación de Bell en Babel](timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md) · CONT-MAIN-LN · líneas 7145–7250.
+
+Todos los localizadores remiten a DMR-065-SRC-001, Volumen [03] • DanMachi.md, blob 574be0e9d7009a5ec4af26ce55dc31d071f3a620. La traducción española privada no se ha cotejado con el japonés. El inventario de eventos es inicial: no significa que el Volumen 3 esté cerrado.

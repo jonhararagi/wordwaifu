@@ -237,3 +237,11 @@ Después de que Bell interviene para rescatar a Lili, Hestia explica a Eina que 
 - **Evento:** [Eina advierte a Hestia sobre Lili y solicita su ayuda](../events/timeline/EVT-DM-V02-HESTIA-EINA-DISCUSS-LILI-001.md).
 - **Límite:** la primera escena no contiene una aceptación explícita de Hestia. La segunda recoge la explicación que Hestia atribuye a Bell; no convierte las sospechas de Eina en hechos confirmados.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 7871–7923 y 8401–8449; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Hestia confronta a Lili por sus engaños anteriores y acepta que siga trabajando con Bell como Ayudante solo después de exigirle que no vuelva a ponerlo en peligro (237–577). Descubre que Ais está entrenando a Bell y, aunque muestra celos y preocupación, permite que el entrenamiento continúe por un plazo limitado y bajo condiciones (2913–3146). Antes del descenso, actualiza el Estado de Bell y registra los valores de las líneas 4815–4823. Tras el duelo, acompaña su recuperación en Babel: le limpia las lágrimas, lo felicita y le besa la frente mientras duerme (7227–7250).
+
+- Eventos: [aceptación de Lili](../events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md), [acuerdo de entrenamiento](../events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md), [recuperación de Bell](../events/timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md).
+- Límite: el beso en la frente es un gesto narrado mientras Bell duerme; no acredita reciprocidad ni cambia por sí solo el estado formal de una relación.
+- Fuente: DMR-065-SRC-001, líneas 237–7250; traducción privada sin cotejo japonés.
