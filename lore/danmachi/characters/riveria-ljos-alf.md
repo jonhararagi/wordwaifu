@@ -31,3 +31,10 @@ En el Capítulo 04, Riveria se encuentra con Eina en la tienda Lee Tail. La trad
 - Evento: [Eina consulta a Riveria y Loki sobre el vino de Soma Familia](../events/timeline/EVT-DM-V02-EINA-INVESTIGATES-SOMA-WINE-001.md).
 - Alcance: este dato nuevo se documenta exclusivamente para CONT-MAIN-LN. El perfil de Sword Oratoria conserva su procedencia CONT-SO.
 - Fuente: DMR-063-SRC-001, Markdown lines 6285–6395 y 6515–6609; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Riveria acompaña a Finn cuando la expedición recibe la noticia del Minotauro del piso 9. Atiende a Lili después de que esta guía al grupo hasta Bell, cura sus heridas y permanece como observadora durante el duelo (6057–6271). La acción de curar está respaldada por la escena; no se convierte por ello en una relación de tutela o afiliación formal con Lili.
+
+- Evento: [Bell derrota al Minotauro](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Fuente: DMR-065-SRC-001, líneas 6057–6271; traducción privada sin cotejo japonés.

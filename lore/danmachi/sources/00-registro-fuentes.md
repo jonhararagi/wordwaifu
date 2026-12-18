@@ -4836,3 +4836,28 @@ verification_status: stub
 - rights_note: Conservar paráfrasis y localizadores; no reproducir pasajes extensos.
 - verified_by: DANMACHI-RESEARCH-063
 - verification_status: source_checked_translation_unverified
+
+## DMR-065-SRC-001 · Volumen 3, transcripción Markdown del repositorio
+
+- source_id: DMR-065-SRC-001
+- title: Volumen [03] • DanMachi.md — Markdown del proyecto
+- creator_or_publisher: Repositorio WordWaifu; traducción española privada de la novela ligera principal.
+- source_type: REPOSITORY_MARKDOWN_TRANSCRIPTION_OF_PRIVATE_TRANSLATION
+- series: DanMachi, novela ligera principal
+- volume_or_edition: Volumen 3
+- language: Español
+- repository_path: lore/danmachi/volumes/main/Volumen [03] • DanMachi.md
+- repository_branch: work/dmr-065-volume3-5-narrative-extraction-2026-12-18
+- source_blob_sha_at_checkpoint: 574be0e9d7009a5ec4af26ce55dc31d071f3a620
+- repository_head_at_checkpoint: aca1632df706110cdf664735d94058e14d1559ee
+- size_bytes: 7024658
+- locator_type: markdown_line
+- locator: Líneas narrativas 15–7250; prólogo, cinco capítulos, epílogo y escena final. Anexos: imágenes Base64 en 7251, 7253 y 7255; notas al pie 7259–7267.
+- claims_supported: [DMR-066-CLM-001, DMR-066-CLM-002, DMR-066-CLM-003, DMR-066-CLM-004, DMR-066-CLM-005, DMR-066-CLM-006, DMR-066-CLM-007]
+- events_supported: [EVT-DM-V03-HESTIA-ACCEPTS-LILI-001, EVT-DM-V03-AIS-TRAINS-BELL-001, EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001, EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001, EVT-DM-V03-ORARIO-MASKED-AMBUSH-001, EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001, EVT-DM-V03-EINA-REPORTS-SOMA-001, EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001, EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001, EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001, EVT-DM-V03-HESTIA-COMFORTS-BELL-001]
+- continuity_scope: CONT-MAIN-LN
+- reliability_note: La obra original es la novela ligera oficial. El Markdown consultado es una traducción española privada no editorial y no cotejada con el japonés. Los localizadores acreditan el contenido del Markdown; no confirman por sí mismos la fidelidad de la traducción ni la paginación impresa. La reconstrucción DMR-066 permanece PARTIAL hasta terminar la auditoría semántica de todas las escenas y recursos.
+- conflicting_sources: []
+- rights_note: Conservar paráfrasis, referencias y notas breves; no reproducir capítulos ni pasajes extensos.
+- verified_by: DANMACHI-RESEARCH-065 / DANMACHI-RESEARCH-066
+- verification_status: source_checked_translation_unverified

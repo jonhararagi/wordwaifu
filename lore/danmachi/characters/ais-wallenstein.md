@@ -147,3 +147,12 @@ En el epílogo del Volumen 2, Ais busca a Bell en el décimo piso por la solicit
 - La frase final menciona a un «conejo blanco», pero no se registra como identificación nominal explícita de Bell ni como confirmación de un encuentro.
 - La traducción española no se ha cotejado con japonés; las imágenes incrustadas en lines 8841, 8843 y 8845 no se han inspeccionado.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 8801–8839.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Ais devuelve a Bell el Protector de Jade y se disculpa por el episodio anterior con el Minotauro. Después ofrece entrenarlo y trabaja con él defensa, lectura de movimientos, técnica y adaptación (líneas 771–1506). El entrenamiento continúa a lo largo del volumen; Ais también propone practicar el descanso para las expediciones (2363–2832). Hestia descubre el acuerdo y permite que continúe bajo condiciones (2913–3146). Al terminar, Ais agradece el tiempo compartido (4193–4288).
+
+Durante el Capítulo 04 Bell conoce que Ais ha alcanzado el nivel 6 (3815–3877). Ais parte con la expedición de Loki Familia y vuelve a encontrar a Bell en peligro frente al Minotauro. Se interpone inicialmente; Bell le pide no ser rescatado otra vez y decide afrontar el combate. Ais observa la lucha y, después de la victoria, lee los rangos visibles de su Estado (5215–7144). No se afirma reciprocidad romántica: el texto muestra cuidado, entrenamiento y atención, pero no una declaración equivalente.
+
+- Eventos: [entrenamiento de Bell](../events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md), [duelo de Bell](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Fuente: DMR-065-SRC-001, líneas 771–7144; traducción privada sin cotejo japonés.

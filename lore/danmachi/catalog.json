@@ -3784,6 +3784,191 @@
       "status": "source_checked_translation_unverified",
       "priority": "high",
       "name": "Kanu"
+    },
+    {
+      "id": "EVT-DM-V03-HESTIA-ACCEPTS-LILI-001",
+      "path": "events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Hestia",
+        "Bell Cranel",
+        "Liliruca Arde"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Hestia acepta que Lili continúe como Ayudante de Bell"
+    },
+    {
+      "id": "EVT-DM-V03-AIS-TRAINS-BELL-001",
+      "path": "events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Ais Wallenstein",
+        "Bell Cranel",
+        "Hestia"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Ais ofrece entrenar a Bell y comienza a enseñarle técnicas de combate"
+    },
+    {
+      "id": "EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001",
+      "path": "events/timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Freya",
+        "Ottar",
+        "Bell Cranel"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Ottar prepara a un Minotauro para la prueba de Bell"
+    },
+    {
+      "id": "EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001",
+      "path": "events/timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Bell Cranel",
+        "Liliruca Arde"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Bell y Lili exploran el piso 10 y coordinan sus funciones"
+    },
+    {
+      "id": "EVT-DM-V03-ORARIO-MASKED-AMBUSH-001",
+      "path": "events/timeline/EVT-DM-V03-ORARIO-MASKED-AMBUSH-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Bell Cranel",
+        "Ais Wallenstein",
+        "Hestia"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Bell, Ais y Hestia sufren una emboscada de aventureros enmascarados"
+    },
+    {
+      "id": "EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001",
+      "path": "events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Bell Cranel",
+        "Ais Wallenstein",
+        "Ryuu Lion",
+        "Syr Flova"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Bell recibe consejo de Ryuu y concluye el entrenamiento con Ais"
+    },
+    {
+      "id": "EVT-DM-V03-EINA-REPORTS-SOMA-001",
+      "path": "events/timeline/EVT-DM-V03-EINA-REPORTS-SOMA-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Eina Tulle"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Eina prepara un informe para que el Gremio intervenga sobre Soma Familia"
+    },
+    {
+      "id": "EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001",
+      "path": "events/timeline/EVT-DM-V03-KANU-UNLEASHES-MINOTAUR-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Kanu",
+        "Ottar"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Kanu intercepta una carga y libera a un Minotauro encadenado"
+    },
+    {
+      "id": "EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001",
+      "path": "events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Bell Cranel",
+        "Liliruca Arde"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Bell y Lili encuentran al Minotauro en el piso 9"
+    },
+    {
+      "id": "EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001",
+      "path": "events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Bell Cranel",
+        "Ais Wallenstein",
+        "Liliruca Arde",
+        "Finn Deimne"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Bell derrota al Minotauro ante la expedición de Loki Familia"
+    },
+    {
+      "id": "EVT-DM-V03-HESTIA-COMFORTS-BELL-001",
+      "path": "events/timeline/EVT-DM-V03-HESTIA-COMFORTS-BELL-001.md",
+      "type": "event",
+      "tags": [
+        "DanMachi",
+        "Volumen 3",
+        "DMR-066",
+        "CONT-MAIN-LN",
+        "Hestia",
+        "Bell Cranel",
+        "Ais Wallenstein",
+        "Liliruca Arde"
+      ],
+      "status": "source_checked_translation_unverified",
+      "priority": "high",
+      "name": "Hestia acompaña la recuperación de Bell en Babel"
     }
   ],
   "reservedIds": [
@@ -4581,6 +4766,12 @@
       "path": "volumes/familia-chronicle/README.md",
       "type": "volume_series_index",
       "status": "folder_prepared_sources_pending"
+    },
+    {
+      "document_id": "DOC-DMR-066-V03-RECONSTRUCTION",
+      "path": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "type": "research_note",
+      "status": "partial_in_progress"
     }
   ],
   "lastStructuredSync": "2026-10-31",
@@ -8274,6 +8465,104 @@
       "claimPath": "research/inbox/DANMACHI-RESEARCH-061-volume-01-event-extraction.md",
       "note": "Ais sigue con la mirada a Bell cuando pasa por la avenida; no se registra interacción.",
       "claimRef": "DMR-061-CLM-005"
+    },
+    {
+      "id": "REL-DM-V03-AIS-TRAINS-BELL",
+      "from": "DM-CHAR-AIS",
+      "to": "DM-CHAR-BELL",
+      "kind": "trains",
+      "label": "Ais entrena a Bell en técnicas de defensa, lectura del adversario y adaptación",
+      "interval": "Volumen 3; varias sesiones entre los capítulos 1–4",
+      "note": "DMR-065-SRC-001, líneas 771–1506, 2363–2832, 2913–3146 y 4193–4288.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-001"
+    },
+    {
+      "id": "REL-DM-V03-HESTIA-ACCEPTS-LILI",
+      "from": "DM-CHAR-HESTIA",
+      "to": "CHAR-LILIRUCA-ARDE",
+      "kind": "conditionally_accepts_as_supporter",
+      "label": "Hestia permite que Lili continúe como Ayudante bajo condiciones",
+      "interval": "Volumen 3, Capítulo 1, líneas 237–577",
+      "note": "La aceptación no borra engaños anteriores ni representa confianza irrestricta.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-002"
+    },
+    {
+      "id": "REL-DM-V03-FREYA-OTTAR-MINOTAUR-TEST",
+      "from": "CHAR-FREYA",
+      "to": "CHAR-OTTAR",
+      "kind": "directs_preparation",
+      "label": "Freya dirige a Ottar a preparar una prueba para Bell mediante un Minotauro",
+      "interval": "Volumen 3, prólogo y Capítulo 2",
+      "note": "DMR-065-SRC-001, líneas 15–236 y 1507–1728; el análisis del trauma es la interpretación de los personajes.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-003"
+    },
+    {
+      "id": "REL-DM-V03-BELL-LILI-TEAM",
+      "from": "DM-CHAR-BELL",
+      "to": "CHAR-LILIRUCA-ARDE",
+      "kind": "adventure_partners",
+      "label": "Bell y Lili coordinan como equipo durante las incursiones del Volumen 3",
+      "interval": "Volumen 3, capítulos 1–5",
+      "note": "La relación se modela como cooperación narrativa en este intervalo; no afirma que todas sus decisiones sean altruistas.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-004"
+    },
+    {
+      "id": "REL-DM-V03-LILI-GUIDES-LOKI",
+      "from": "CHAR-LILIRUCA-ARDE",
+      "to": "EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001",
+      "kind": "guides_rescuers",
+      "label": "Lili encuentra a la expedición de Loki Familia y la guía hasta Bell",
+      "interval": "Volumen 3, Capítulo 5",
+      "note": "DMR-065-SRC-001, líneas 6057–6151.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-005"
+    },
+    {
+      "id": "REL-DM-V03-RIVERIA-HEALS-LILI",
+      "from": "CHAR-RIVERIA-LJOS-ALF",
+      "to": "CHAR-LILIRUCA-ARDE",
+      "kind": "heals",
+      "label": "Riveria cura las heridas de Lili antes de presenciar el combate",
+      "interval": "Volumen 3, Capítulo 5",
+      "note": "DMR-065-SRC-001, líneas 6127–6137; no implica tutela o afiliación.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-006"
+    },
+    {
+      "id": "REL-DM-V03-HESTIA-CARES-BELL",
+      "from": "DM-CHAR-HESTIA",
+      "to": "DM-CHAR-BELL",
+      "kind": "cares_for_during_recovery",
+      "label": "Hestia cuida a Bell mientras se recupera en Babel",
+      "interval": "Volumen 3, escena final, líneas 7227–7250",
+      "note": "Bell está dormido; el gesto de Hestia no acredita reciprocidad romántica.",
+      "continuity": "CONT-MAIN-LN",
+      "evidenceStatus": "pending_verification",
+      "evidenceType": "repository_markdown_private_translation",
+      "claimPath": "research/inbox/DANMACHI-RESEARCH-066-volume-03-narrative-reconstruction.md",
+      "claimRef": "DMR-066-CLM-007"
     }
   ]
 }

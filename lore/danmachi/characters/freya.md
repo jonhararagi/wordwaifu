@@ -74,3 +74,11 @@ Más tarde, un libro aparece en el asiento reservado para Bell en la Señora de 
 - Evento: EVT-DM-V02-FREYA-OBSERVES-BELL-AND-LEAVES-BOOK-001.
 - Continuidad: esta nota corresponde solo a CONT-MAIN-LN y no modifica los perfiles de adaptación existentes.
 - Fuente: DMR-063-SRC-001, Markdown lines 3897–4103 y 4211–4297; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+En el prólogo, Freya contempla el alma de Bell y conversa con Ottar sobre el obstáculo que el Minotauro representa para el joven (15–236). Las escenas posteriores muestran a Ottar entrenando a un Minotauro para una prueba que Bell deberá afrontar (1507–1728). Freya observa el entrenamiento de Bell con Ais y expresa celos al verlos juntos (2833–2912); más adelante contempla el duelo y la evolución de Bell desde Babel (6355–6400).
+
+- Evento: [preparación de la prueba del Minotauro](../events/timeline/EVT-DM-V03-OTTAR-PREPS-MINOTAUR-001.md); [duelo de Bell](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Límite: distinguir el deseo y las interpretaciones de Freya de hechos que Bell conoce. No atribuirle la identidad ni la afiliación de los atacantes enmascarados de Orario.
+- Fuente: DMR-065-SRC-001, líneas 15–236, 1507–1728, 2833–2912 y 6355–6400; traducción privada sin cotejo japonés.

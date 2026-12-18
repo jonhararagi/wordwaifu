@@ -57,3 +57,11 @@ Un perfil de adaptación no sustituye una biografía por escenas. Se deben cotej
 1. Localizar escenas/capítulos de novela para los hechos importantes.
 2. Separar afiliaciones y relaciones por intervalo y continuidad.
 3. Añadir capacidades y evolución solo con evidencia.
+
+## CONT-MAIN-LN · Volumen 3 · referencia textual pendiente de normalización
+
+En la escena de la Señora de la Abundancia, el Markdown emplea la forma «Seal-san» para la camarera que conversa con Bell y le pide ayuda con tareas (3897–4173). El contexto de la taberna y la función de camarera son compatibles con la ficha existente de Syr Flova, pero esta pasada conserva la variante tal como aparece en la traducción y no la utiliza para resolver otras incógnitas de identidad. La conversación incluye un aviso para que Bell no se fuerce y una promesa de seguir preparándole el almuerzo.
+
+- Evento relacionado: [Bell recibe consejo de Ryuu y concluye el entrenamiento con Ais](../events/timeline/EVT-DM-V03-BELL-RECEIVES-ADVICE-AND-TRAINING-ENDS-001.md).
+- Límite: «Seal-san» no se convierte en alias canónico permanente hasta cotejar la grafía de la edición original. No inferir conocimiento de secretos de Freya a partir de esta escena.
+- Fuente: DMR-065-SRC-001, líneas 3897–4173; traducción privada sin cotejo japonés.

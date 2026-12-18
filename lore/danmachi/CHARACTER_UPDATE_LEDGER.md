@@ -516,3 +516,11 @@ Fuentes consultadas:
 - **Seal Flover:** se añade el regreso de Bell, la disculpa, la devolución del dinero y la cesta de comida (pp.98–100). No se infiere romance ni biografía más amplia.
 - **Mia-mama y empleadas:** se mantienen sin transferencia automática desde CONT-ANIME y sin fichas nuevas para figuras anónimas.
 - **Procedencia:** DMR-061-SRC-001, traducción privada no cotejada con japonés. Esta actualización por bloque no equivale a una auditoría individual exhaustiva de cada personaje.
+
+## DMR-066 · Pasada primaria de personajes del Volumen 3 · 2026-12-18
+
+- Fuente única: DMR-065-SRC-001, Volumen [03] • DanMachi.md; blob 574be0e9d7009a5ec4af26ce55dc31d071f3a620; traducción privada sin cotejo japonés.
+- Fichas actualizadas: Bell Cranel, Ais Wallenstein, Liliruca Arde, Hestia, Freya, Ottar, Eina Tulle, Ryuu Lion, Syr Flova, Finn Deimne, Riveria Ljos Alf, Tiona Hiryute, Tione Hiryute, Bete Loga y Kanu.
+- Alcance: solo estados, decisiones, relaciones y capacidades que aparecen en escenas del Volumen 3. No se reescriben perfiles generales ni se trasladan datos de anime, juego, wiki o Sword Oratoria a CONT-MAIN-LN.
+- Reglas de no repetición: no volver a buscar datos generales en las mismas fuentes secundarias. Reabrir únicamente con un pasaje nuevo, una contradicción material, una edición autorizada o una solicitud explícita.
+- Pendientes explícitos: normalizar «Seal-san» frente a Syr tras cotejo; completar los estados de personajes secundarios de la expedición; cerrar la revisión semántica de todas las escenas antes de marcar las fichas como completas.

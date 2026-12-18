@@ -158,3 +158,11 @@ Bell la rescata. Lili devuelve la Daga de Hestia y confiesa el reparto desigual 
 - **Eventos:** [Lili revela su identidad Hobbit y el pasado detrás de Cinder Ella](../events/timeline/EVT-DM-V02-LILI-REVEALS-HOBBIT-IDENTITY-001.md); [Gedo captura a Lili](../events/timeline/EVT-DM-V02-GEDO-CAPTURES-LILI-001.md); [Kanu y miembros de Soma la abandonan como cebo](../events/timeline/EVT-DM-V02-SOMA-ABANDONS-LILI-AS-BAIT-001.md); [Bell la rescata y ambos se reconcilian](../events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md); [reencuentro y nuevo acuerdo](../events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md).
 - **Límite:** los pensamientos de Lili sobre Soma no demuestran qué sabía la deidad ni que ordenara los abusos. La experiencia de Lili con ciertos miembros no caracteriza automáticamente a cada integrante de Soma Familia.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 6999–7157 y 7587–8793; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Después de que Bell y Lili reanudan su equipo al final del Volumen 2, Hestia evalúa a Lili y finalmente acepta que continúe como Ayudante bajo condiciones (237–577). En el piso 10, Lili mantiene oculta su identidad con Cinder Ella, revela por qué no ha actualizado su Estado durante meses y participa como apoyo táctico de Bell (1729–2362). En el piso 9 empuja a Bell fuera de un ataque del Minotauro y queda herida por los escombros (4871–5214). Más tarde, aunque está herida, consigue encontrar a la expedición de Loki Familia y guiarla hasta Bell; Riveria la cura (6057–6151 y 6127–6137).
+
+- Eventos: [aceptación de Hestia](../events/timeline/EVT-DM-V03-HESTIA-ACCEPTS-LILI-001.md), [equipo Bell–Lili](../events/timeline/EVT-DM-V03-BELL-LILI-DUNGEON-TEAMWORK-001.md), [encuentro con el Minotauro](../events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md), [petición de ayuda y duelo](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Límite: la falta de actualización del Estado no demuestra que Lili carezca de aptitud o valor táctico. La traducción no fija aquí el detalle administrativo completo de sus cuotas.
+- Fuente: DMR-065-SRC-001, líneas 237–7250; traducción privada sin cotejo japonés.

@@ -39,6 +39,7 @@ jobs:
           node --check src/narrative-index.js
           node --check src/narrative-extraction.js
           node --check tests/test_narrative_extraction.cjs
+          node --check tests/test_dmr066_volume3_reconstruction.cjs
           node --check src/continuity-guard.js
           node --check src/evidence-dock.js
           node --check src/continuity-workbench.js
@@ -125,6 +126,8 @@ jobs:
         run: node tests/test_narrative_index.cjs
       - name: Test DMR-065 source-verified narrative extraction inventory
         run: node tests/test_narrative_extraction.cjs
+      - name: Test DMR-066 Volume 3 narrative reconstruction
+        run: node tests/test_dmr066_volume3_reconstruction.cjs
       - name: Test source-backed Continuity Guard
         run: node tests/test_continuity_guard.cjs
       - name: Test Continuity Workbench assertion creation

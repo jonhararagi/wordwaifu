@@ -1,3 +1,16 @@
+## DMR-066 · Reconstrucción narrativa del Volumen 3 · 2026-12-18
+
+**Estado:** PARTIAL / IN_PROGRESS. **Rama:** work/dmr-066-volume3-reconstruction-2026-12-18. **Base:** work/dmr-065-volume3-5-narrative-extraction-2026-12-18, HEAD de base aca1632df706110cdf664735d94058e14d1559ee. **Integración:** no modificar main ni fusionar PR #239/#240.
+
+- Fuente original: Volumen [03] • DanMachi.md, blob 574be0e9d7009a5ec4af26ce55dc31d071f3a620; se conserva intacta.
+- Estructura identificada: prólogo, cinco capítulos, epílogo, escena final posterior al epílogo; 23 separadores dentro de capítulos y un separador del cierre final.
+- Incorporación inicial: dossier DMR-066 y 11 fichas de eventos, con registros previstos en catálogo y cronología. Se preservan pensamientos, rumores, sospechas y datos no confirmados como tales.
+- Fichas de personajes actualizadas con evidencia específica del Volumen 3; no se reemplazan biografías generales ni se importa continuidad de adaptación.
+- Pendiente: releer cada separador de escena; completar revisión semántica de capítulos 4–5; inspeccionar las tres imágenes Base64; comprobar catálogo/cronología/Atlas/Continuity Guard; ejecutar CI y revisar su resultado sobre el HEAD final.
+- Criterio de cierre: el volumen no se declara terminado hasta que cada unidad narrativa tenga cobertura y las afirmaciones estructuradas estén contrastadas con el Markdown. La traducción privada sigue sin cotejo japonés.
+
+---
+
 ## DMR-063 · Parte 10 · Auditoría final de integración — 2026-12-04
 
 **PR #236:** abierta, no fusionada, `draft=false`, `mergeable=true`. Rama `work/dmr-063-volume2-markdown-part4-2026-11-22`. HEAD de implementación auditado antes de este addendum: `79da540764833309b0528936ab1e6f99c8bfc83f`. `main`: `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.

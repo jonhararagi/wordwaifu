@@ -43,3 +43,10 @@ El perfil oficial le atribuye el alias Amazon y la presenta como aventurera de p
 - Matriz: research/inbox/DANMACHI-RESEARCH-038-dark-era-and-hiryute-sisters.md
 - [ ] Cotejar vol. 6 y registrar capítulo/página para el pasado de Tiona.
 - [ ] Separar lo confirmado en el texto de los datos exclusivos de wiki.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Tiona acompaña la expedición de Loki Familia, reconoce el informe sobre el Minotauro y desea ayudar a Bell cuando el grupo lo encuentra. Después presencia el combate y relaciona la escena con el cuento de Argonaut; esa conexión se conserva como interpretación de Tiona, no como identidad literal de Bell (5215–5471 y 6057–6354). Su reacción combina empatía con entusiasmo ante el combate.
+
+- Evento: [Bell derrota al Minotauro](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Fuente: DMR-065-SRC-001, líneas 5215–5471 y 6057–6354; traducción privada sin cotejo japonés.

@@ -211,8 +211,8 @@ Continuar DMR-063 exclusivamente desde la línea Markdown 3687 de `lore/danmachi
 
 
 <!-- DANMACHI-METRICS:BEGIN -->
-- **Corpus DanMachi:** 258 registros activos; 28 IDs reservados; 109 documentos de apoyo.
-- **Grafo de conocimiento:** 263 relaciones explícitas; 263/263 con ambos extremos activos y distintos; IDs de relación únicos.
+- **Corpus DanMachi:** 269 registros activos; 28 IDs reservados; 110 documentos de apoyo.
+- **Grafo de conocimiento:** 270 relaciones explícitas; 270/270 con ambos extremos activos y distintos; IDs de relación únicos.
 - **Roster de adaptación:** 63 identidades; 63/63 tienen registro, ruta Markdown e expediente UI con el mismo ID.
 - **Expedientes de interfaz:** 93 perfiles; 93/93 enlazados a catálogo y Markdown por ID.
 - **Tipos en el catálogo:** 87 personajes; 5 grupos; 14 deidades con registro de personaje.

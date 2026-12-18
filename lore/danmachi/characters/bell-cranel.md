@@ -424,3 +424,15 @@ La reconciliación es emocional y no solo táctica: escucha la confesión de Lil
 - **Eventos:** [Bell y Lili combaten Ogros y afrontan la emboscada del piso 10](../events/timeline/EVT-DM-V02-FLOOR10-OGRE-AMBUSH-001.md); [Lili toma la Daga de Hestia y abandona a Bell](../events/timeline/EVT-DM-V02-LILI-ABANDONS-BELL-001.md); [Bell rescata a Lili y ambos se reconcilian](../events/timeline/EVT-DM-V02-BELL-RESCUES-LILI-AND-RECONCILES-001.md); [Bell y Lili se reencuentran en Babel](../events/timeline/EVT-DM-V02-BELL-AND-LILI-REHIRE-001.md).
 - **Límite:** no se añade nivel, estadística ni experiencia por estos combates. Bell desconoce aquí todos los detalles del pasado de Lili hasta que ella los confiesa.
 - **Fuente:** DMR-063-SRC-001, Markdown lines 6999–7157, 7303–7713 y 8391–8707; traducción privada sin cotejo japonés.
+
+## CONT-MAIN-LN · Volumen 3 (DMR-065-SRC-001)
+
+Bell y Lili ya han reanudado su equipo al terminar el Volumen 2. Hestia conoce el historial de engaños de Lili y acepta que siga como Ayudante bajo condiciones (líneas 237–577). Ais le devuelve el Protector de Jade y ofrece entrenarlo (771–1114). Durante las sesiones aprende defensa, anticipación y adaptación; aplica esas enseñanzas junto a Lili en el piso 10 (1115–1506 y 1729–2362).
+
+El entrenamiento no elimina el miedo de Bell al Minotauro. En el piso 9 vuelve a quedar paralizado; Lili lo aparta del ataque y resulta herida por los escombros. Bell intenta defenderla con Firebolt, pero no derrota al monstruo (4871–5214). En la segunda confrontación decide afrontar el combate sin depender otra vez del rescate de Ais, protege a Lili y derrota al Minotauro después de cambiar de estrategia y usar su Gran Espada, la Daga de Hestia y Firebolt (5215–7144).
+
+**Snapshots de Estado:** antes del descenso, Hestia registra Lv. 1, Fuerza S 982, Resistencia S 900, Destreza S 988, Agilidad SS 1049 y Magia B 751 (4815–4823). Tras el duelo, Ais lee las Habilidades Básicas visibles en rango S; el texto dice que la Magia no puede leerse por la ropa. No hay base aquí para inventar valores posteriores ni afirmar una subida de nivel.
+
+- Eventos: [entrenamiento con Ais](../events/timeline/EVT-DM-V03-AIS-TRAINS-BELL-001.md), [primer encuentro con el Minotauro](../events/timeline/EVT-DM-V03-BELL-LILI-MINOTAUR-ENCOUNTER-001.md), [duelo y victoria](../events/timeline/EVT-DM-V03-BELL-DEFEATS-MINOTAUR-001.md).
+- Límite: la motivación heroica y el trauma se describen desde la narración y la perspectiva de Bell; no convierten su personalidad en una característica sin variaciones.
+- Fuente: DMR-065-SRC-001, líneas 237–7250; traducción privada sin cotejo japonés.
