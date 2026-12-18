@@ -43,7 +43,7 @@
         lineEnd: 618,
         mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
         reviewStatus: "PRELIMINARY_SUMMARY",
-        summary: "En el día posterior a la reconciliación del equipo, Lili explica que su identidad anterior quedó expuesta y utiliza una transformación para evitar que la relacionen con Liliruca Arde. Bell no acepta que se considere muerta ni reduce el vínculo a sus engaños pasados. Hestia la interroga, expresa desconfianza y celos, le exige que no vuelva a poner a Bell en peligro y finalmente le pide que cuide de él.",
+        summary: "En el día posterior a la reconciliación del equipo, Lili explica que la Familia Soma ya la trata como desaparecida o muerta y utiliza una transformación que impide relacionar su apariencia actual con Liliruca Arde. Bell no acepta que se considere muerta ni reduce el vínculo a sus engaños pasados. Hestia la interroga, expresa desconfianza y celos, le exige que no vuelva a poner a Bell en peligro y finalmente le pide que cuide de él.",
         evidenceRefs: [
           sourceRef(247, 281, "Bloque 1 · situación e identidad de Lili"),
           sourceRef(291, 339, "Bloque 1 · culpa de Lili y respuesta de Bell"),

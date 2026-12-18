@@ -1,5 +1,7 @@
 const assert = require("node:assert/strict");
 const { createHash } = require("node:crypto");
+const fs = require("node:fs");
+const path = require("node:path");
 const library = require("../src/volume-library.js");
 const index = require("../src/narrative-index.js");
 const extraction = require("../src/narrative-extraction.js");
@@ -33,6 +35,21 @@ async function main() {
   assert.ok(report.units.every(x => x.sourceRef.lineStart > 0 && x.sourceRef.lineEnd >= x.sourceRef.lineStart));
   await assert.rejects(() => extraction.analyzeDocument(raw + "\nTampered", source, { library, index }),
     error => error.code === "SOURCE_BLOB_SHA_MISMATCH");
-  console.log("PASS DMR-065 extraction inventory: SHA gate, chapter segmentation, evidence locators and non-canonical candidate labeling.");
+  const realSource = index.getSources().find(item => item.volumeId === "v03");
+  const realMarkdown = fs.readFileSync(path.join(__dirname, "..", realSource.path), "utf8");
+  const realReport = await extraction.analyzeDocument(realMarkdown, realSource, { library, index });
+  assert.equal(realReport.verified, true);
+  assert.equal(realReport.lineCount, 7268);
+  assert.equal(realReport.unitCount, 8);
+  assert.equal(realReport.totals.images, 21);
+  const realChapterOne = realReport.units.find(unit => unit.kind === "chapter" && unit.title.includes("Capítulo 01"));
+  assert.ok(realChapterOne);
+  assert.equal(realChapterOne.lineStart, 237);
+  assert.equal(realChapterOne.lineEnd, 1114);
+  assert.equal(realChapterOne.segmentCount, 4);
+  assert.deepEqual(realChapterOne.segments.map(segment => [segment.lineStart, segment.lineEnd]), [
+    [237, 618], [619, 770], [771, 1056], [1057, 1114]
+  ]);
+  console.log("PASS DMR-065 extraction inventory: synthetic SHA gate plus real Volume 03 source, chapter 01 scene segments and Base64 image metrics.");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

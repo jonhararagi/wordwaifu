@@ -30,7 +30,7 @@
 
 | Segmento | Líneas | Reconstrucción preliminar |
 |---|---:|---|
-| 1. Bell, Lili y la evaluación de Hestia | 237–618 | Lili explica su situación después de la crisis con la Familia Soma y utiliza una transformación para ocultar su identidad. Bell intenta reparar el vínculo y no la reduce a sus errores. Hestia la confronta, marca límites y finalmente le pide que cuide de Bell. |
+| 1. Bell, Lili y la evaluación de Hestia | 237–618 | Lili explica que la Familia Soma ya la trata como desaparecida o muerta y utiliza una transformación para evitar que su apariencia actual sea relacionada con Liliruca Arde. Bell intenta reparar el vínculo y no la reduce a sus errores. Hestia la confronta, marca límites y finalmente le pide que cuide de Bell. |
 | 2. La propuesta de la Familia Hestia | 619–770 | Bell ofrece a Lili unirse a su Familia. Lili rechaza la propuesta por su pertenencia todavía vigente a Soma y por las consecuencias que podría causar a ambas familias. Decide alojarse temporalmente en la tienda de un gnomo y trabajar. |
 | 3. El encuentro con Aiz en el Gremio | 771–1056 | Bell visita el Gremio y encuentra a Aiz Wallenstein. Ella devuelve un objeto que recuperó en el Calabozo, se disculpa por el incidente del Minotauro y le ofrece enseñarle. |
 | 4. La motivación de Aiz | 1057–1114 | La perspectiva pasa a Aiz. Recuerda el crecimiento de Bell desde los encuentros con el Silverback y el Minotauro y quiere comprender cómo ha progresado tanto en tan poco tiempo. |
