@@ -52,25 +52,31 @@ Ejecutar `node tests/test_narrative_extraction.cjs`. La prueba cubre segmentaci�
 
 ## Avance documental · Volumen 03
 
-El registro de revisión por capítulo contiene ahora tres unidades con cobertura de fuente independiente:
+El registro por capítulo contiene ahora cuatro unidades con cobertura de fuente independiente:
 
 | Capítulo | Líneas | Segmentos | Hallazgos respaldados | Candidatos de entidades | Aprobación humana |
 |---|---:|---:|---:|---:|---|
-| Capítulo 01 · Los Golpes de la Princesa de la Espada | 237–1114 | 4/4 | 8/8 | Pendientes en el registro | Pendiente |
+| Capítulo 01 · Los Golpes de la Princesa de la Espada | 237–1114 | 4/4 | 8/8 | 10 | Pendiente |
 | Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 5/5 | 10/10 | 25 | Pendiente |
 | Capítulo 03 · Ataque Negro | 2363–3598 | 4/4 | 15/15 | 25 | Pendiente |
+| Capítulo 04 · El Significado de una Aventura | 3599–5214 | 9/9 | 23/23 | 38 | Pendiente |
 
 Documentos de reconstrucción:
 - `docs/DMR-065_V03_CH01_RECONSTRUCTION.md`
 - `docs/DMR-065_V03_CH02_RECONSTRUCTION.md`
 - `docs/DMR-065_V03_CH03_RECONSTRUCTION.md`
+- `docs/DMR-065_V03_CH04_RECONSTRUCTION.md`
 
-El registro técnico `src/narrative-review-ledger.js` expone revisiones y auditorías independientes para los tres capítulos. La biblioteca de volúmenes consume el registro dinámicamente, por lo que presenta los nuevos segmentos sin mantener una lista paralela de capítulos. Cada botón de segmento conserva el salto a la línea original del Markdown.
+El registro técnico `src/narrative-review-ledger.js` expone revisiones y auditorías independientes para los cuatro capítulos. La biblioteca de volúmenes consume el registro dinámicamente y presenta los segmentos sin mantener una lista paralela. Cada acceso de segmento conserva el salto a la línea original del Markdown.
 
-Los 33 hallazgos de los tres capítulos tienen soporte textual, pero siguen pendientes de aprobación humana. Esta suma no representa porcentaje de canon extraído. Ninguno se ha transferido a fichas definitivas, Atlas, cronología o Continuity Guard.
+Los 56 hallazgos de los cuatro capítulos tienen soporte textual y siguen pendientes de aprobación humana. Los 98 registros de candidatos son conteos por capítulo, no un total de entidades únicas, y no representan porcentaje de canon extraído. Ninguno se ha transferido a fichas definitivas, Atlas, cronología o Continuity Guard.
 
-### Capítulo 03 · control de interpretación
+### Capítulo 04 · control de interpretación
 
-La fuente contiene dos imágenes Base64 en las líneas 2609 y 3597. Se conservaron como parte del Markdown; no se usaron para completar nombres ni para crear afirmaciones adicionales. Se mantienen sin resolver la identidad de la persona a la que aluden los atacantes, el propósito de la emboscada y la identidad de la mirada que Bell percibe hacia Babel. La frase incompleta de Aiz y la experiencia interior de Bell tampoco se completan por inferencia.
+La fuente contiene tres imágenes Base64 en las líneas 4091, 4543 y 5213. Se conservaron como parte del Markdown y no se utilizaron para completar identidades ni crear hechos adicionales.
+
+Se mantienen abiertas la identidad de la Diosa que planeó el ataque contra Ottar, la posible vinculación del Minotauro robado con el que aparece después en el noveno piso y la relación de ese monstruo con el preparado por Ottar en el Capítulo 02. La identidad de quienes observan a Bell al entrar al Calabozo tampoco queda resuelta. El consejo de Ryuu sobre el aumento de nivel se registra como explicación pronunciada por ella en la escena, y el informe de Eina como una propuesta con consecuencias posibles, no ejecutadas.
+
+Los hallazgos se detienen en el límite de la fuente. No se infiere el desenlace posterior de la lucha contra el Minotauro ni el estado final de Lili.
 
 Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revisión narrativa escena por escena todavía no está completada.

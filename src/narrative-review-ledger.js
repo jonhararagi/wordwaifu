@@ -625,10 +625,264 @@
     canonAssertions: []
   });
 
+
+  const CHAPTER_04_TITLE = "Capítulo 04 - El Significado de una Aventura";
+  const CHAPTER_04 = Object.freeze({
+    id: "dmr-065-v03-ch04",
+    volumeId: "v03",
+    chapterNumber: 4,
+    title: CHAPTER_04_TITLE,
+    lineStart: 3599,
+    lineEnd: 5214,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: sourceRef(3599, 5214, "Capítulo completo", CHAPTER_04_TITLE),
+    summary: "En la sede de la Familia Loki, Aiz consulta a sus compañeros sobre cómo entrenar a un Aventurero y reconoce que ya lleva varios días pensando en la formación de Bell. Finn comprende que Aiz está ayudando a alguien de otra facción, le permite continuar si mantiene el secreto y advierte que no debe poner en peligro a la Familia Loki. Bell descubre en el tablón del Gremio que Aiz ha alcanzado el nivel 6 después de derrotar por sí sola a un Jefe de Piso; el dato lo desanima al sentir la distancia que aún los separa. En la Señora de la Abundancia, Ryuu le explica que un aumento de nivel requiere una hazaña y experiencia de un rango superior, recomienda la cooperación para vencer a enemigos más fuertes y le pide que no pierda de vista el significado de su aventura. Seal y las palabras de Eina expresan la preocupación de quienes no quieren que Bell se fuerce ni arriesgue su vida. Al amanecer concluye la semana de entrenamiento con Aiz: Bell demuestra la defensa aprendida y ambos se despiden. En paralelo, Eina prepara un informe para mejorar la gestión de la Familia Soma, consciente de que su intervención compromete su neutralidad, mientras recoge el testimonio de los comerciantes afectados por Lili. Otra escena sigue a Kanu y sus compañeros, que roban una carga de Ottar y descubren que contiene un Minotauro armado con una Gran Espada; la criatura escapa, los ataca y persigue a Kanu. Hestia siente un malestar que asocia a una taza rota, actualiza el Estado de Bell y le explica que un entrenamiento serio también puede generar experiencia. Aiz parte a la expedición de la Familia Loki ya como nivel 6. Bell y Lili entran en el noveno piso, donde encuentran una calma inusual y perciben una presencia; aparece un Minotauro de un cuerno, aparentemente vinculado al monstruo de la carga. Lili aparta a Bell del primer ataque y resulta herida. Bell usa Firebolt repetidamente, pero no derrota al monstruo; Aiz interviene y evita que el golpe siguiente alcance a Bell. El capítulo termina sin resolver el combate.",
+    segments: [
+      {
+        id: "dmr-065-v03-ch04-s01",
+        label: "Aiz consulta a la Familia Loki sobre el entrenamiento",
+        lineStart: 3599, lineEnd: 3814,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En la sala de recepción de la sede de la Familia Loki, Aiz permanece pensativa y Tiona le pregunta qué le preocupa. Tione, Bate y otros compañeros comentan que Aiz se ausenta temprano y parece entrenar o salir por su cuenta. Aiz pregunta cómo formarían a un Aventurero: recibe respuestas desde la meditación y la batalla real hasta el combate directo. Finn pregunta por qué necesita esa información. Aiz reconoce interiormente que quiere encontrar un método para entrenar a Bell; han pasado seis días desde que tomó la iniciativa y la perseverancia del muchacho la lleva a pensar cómo responder a su esfuerzo. Finn le ofrece discreción, pero advierte que no debe exponer a la Familia Loki al peligro. Tiona observa que Aiz parece más feliz y concentrada que de costumbre.",
+        evidenceRefs: [
+          sourceRef(3603, 3621, "Aiz en la sala de recepción y Tiona pregunta por su estado", CHAPTER_04_TITLE),
+          sourceRef(3625, 3647, "Comentarios de Bate y Tione sobre las ausencias de Aiz", CHAPTER_04_TITLE),
+          sourceRef(3651, 3679, "Partida de ajedrez de Riviera y Finn", CHAPTER_04_TITLE),
+          sourceRef(3683, 3719, "Aiz pregunta cómo entrenar a un Aventurero", CHAPTER_04_TITLE),
+          sourceRef(3729, 3761, "Motivación interior de Aiz y esfuerzo de Bell", CHAPTER_04_TITLE),
+          sourceRef(3763, 3793, "Secreto de Aiz y condición de Finn", CHAPTER_04_TITLE),
+          sourceRef(3795, 3813, "Tiona observa el cambio de ánimo de Aiz", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s02",
+        label: "Bell descubre el nuevo nivel de Aiz",
+        lineStart: 3815, lineEnd: 3920,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell ve en el tablón del Gremio un aviso público que informa que Aiz Wallenstein ha alcanzado el nivel 6. Eina explica que el ascenso ocurrió tiempo atrás y que Aiz derrotó por sí sola a un Jefe de Piso de los Pisos Inferiores. Bell queda impactado: reconoce que la persona a la que persigue ha ampliado todavía más la distancia entre ambos y recuerda que no pudo intervenir durante la batalla del callejón. Sale del Gremio deprimido, toma un desvío por la Plaza Central y se dirige hacia la Calle Principal del Oeste. Cerca de la Señora de la Abundancia, Seal-san lo alcanza, toma su mano y le dice que quería verlo.",
+        evidenceRefs: [
+          sourceRef(3817, 3835, "Bell lee el anuncio del ascenso de Aiz", CHAPTER_04_TITLE),
+          sourceRef(3837, 3849, "Explicación de Eina sobre el Jefe de Piso", CHAPTER_04_TITLE),
+          sourceRef(3853, 3877, "Impacto emocional y salida del Gremio", CHAPTER_04_TITLE),
+          sourceRef(3887, 3917, "Recorrido por Orario y encuentro con Seal-san", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s03",
+        label: "Ryuu explica la hazaña y el significado de una aventura",
+        lineStart: 3921, lineEnd: 4192,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Seal-san hace que Bell la ayude a lavar platos en la Señora de la Abundancia. Bell acepta el trabajo, en parte porque le permite dejar de pensar por un rato en la distancia que lo separa de Aiz. Ryuu se ofrece a ayudarlo y nota su ánimo bajo. Bell pregunta qué necesita un Aventurero para subir de nivel. Ryuu responde que hace falta una hazaña que personas y Dioses puedan alabar y obtener experiencia de rango superior al derrotar a un enemigo más fuerte; explica también que las Habilidades Básicas deben alcanzar cierto rango para abrir esa posibilidad. Recomienda formar equipo, porque la cooperación compensa las limitaciones individuales y permite a los débiles derrotar a enemigos superiores, aunque la experiencia se reparte. Después le dice que no aparte la vista de su aventura y de su significado. Seal-san, que parece haber oído la conversación, le aconseja que no se fuerce y expresa miedo ante la idea de que Bell deje de regresar o no pueda aceptar su almuerzo. Bell percibe dos consejos opuestos: avanzar como Aventurero y no lanzarse a una aventura a cualquier precio.",
+        evidenceRefs: [
+          sourceRef(3923, 3965, "Seal consigue que Bell lave los platos", CHAPTER_04_TITLE),
+          sourceRef(3967, 4009, "Ryuu ayuda a Bell y escucha su malestar", CHAPTER_04_TITLE),
+          sourceRef(4011, 4053, "Explicación de Ryuu sobre hazañas, experiencia y Habilidades Básicas", CHAPTER_04_TITLE),
+          sourceRef(4055, 4067, "Cooperación y experiencia compartida", CHAPTER_04_TITLE),
+          sourceRef(4077, 4097, "Consejo de Ryuu sobre el significado de la aventura", CHAPTER_04_TITLE),
+          sourceRef(4101, 4113, "Ryuu matiza su consejo y Bell termina el trabajo", CHAPTER_04_TITLE),
+          sourceRef(4115, 4173, "Seal expresa su preocupación", CHAPTER_04_TITLE),
+          sourceRef(4177, 4191, "Bell compara los consejos contrapuestos", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s04",
+        label: "Termina la semana de entrenamiento con Aiz",
+        lineStart: 4193, lineEnd: 4288,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Al amanecer, Bell demuestra la defensa que aprendió de Aiz. En lugar de intentar detener directamente la fuerza de cada golpe, desvía la vaina desde un ángulo y dispersa su fuerza. Consigue contraatacar una vez antes de que Aiz lo esquive. Ella declara terminado el entrenamiento de una semana. Bell agradece las enseñanzas y Aiz responde que también está agradecida y que fue feliz. Se despiden; Bell reconoce que todavía está lejos de alcanzarla, pero jura seguir avanzando para ponerse a su lado.",
+        evidenceRefs: [
+          sourceRef(4195, 4215, "Último ejercicio defensivo y demostración de Bell", CHAPTER_04_TITLE),
+          sourceRef(4219, 4243, "Bell resiste, contraataca y Aiz da por terminado el entrenamiento", CHAPTER_04_TITLE),
+          sourceRef(4245, 4287, "Agradecimiento, despedida y promesa de Bell", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s05",
+        label: "Eina prepara un informe sobre la Familia Soma",
+        lineStart: 4289, lineEnd: 4464,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En la oficina del Gremio, Eina termina un informe para persuadir a los responsables de cambiar la gestión de la Familia Soma. Reconoce que su propuesta se apoya en los testimonios de Bell y Lili y que su preocupación personal por ellos compromete su neutralidad como empleada del Gremio. Considera que la situación merece intervención porque la gestión interna y las acciones de miembros de Soma pueden perjudicar a Aventureros y civiles. Cree que, si Soma ignora la advertencia, la Familia podría recibir sanciones graves, incluso ser expulsada de Orario; todavía se trata de una posibilidad. Eina entrevista a los propietarios de la tienda de flores: cuentan que apareció dinero frente al local después de la expulsión de Lili y quieren disculparse con ella. Eina no transmite la disculpa, porque considera que corresponde a las partes involucradas hacerlo. Cuando Bell vuelve al Gremio, Eina reafirma su deseo de proteger a los Aventureros.",
+        evidenceRefs: [
+          sourceRef(4291, 4325, "Contexto del Gremio e informe sobre la Familia Soma", CHAPTER_04_TITLE),
+          sourceRef(4327, 4355, "Razones, conflicto de neutralidad y motivación de Eina", CHAPTER_04_TITLE),
+          sourceRef(4357, 4385, "Reflexión personal y diálogo con Misha", CHAPTER_04_TITLE),
+          sourceRef(4387, 4395, "Posibles consecuencias si Soma ignora la advertencia", CHAPTER_04_TITLE),
+          sourceRef(4397, 4403, "Testimonio de los propietarios de la tienda de flores", CHAPTER_04_TITLE),
+          sourceRef(4405, 4461, "Reflexión de Eina y regreso de Bell al Gremio", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s06",
+        label: "Kanu roba la carga de Ottar y libera al Minotauro",
+        lineStart: 4465, lineEnd: 4702,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La narración cambia a Kanu, que presencia una batalla entre Ottar y un grupo de aventureros. Kanu y sus compañeros aprovechan la distracción para robar una gran carga que Ottar protegía. Creen haber obtenido un tesoro, pero al abrirla descubren que contiene un Minotauro encadenado. La criatura, que tiene un cuerno roto y utiliza una Gran Espada, se libera y ataca a los ladrones. El grupo queda destruido y Kanu huye por el Calabozo; el Minotauro lo persigue hasta un callejón sin salida. Kanu intenta defenderse con una Espada Mágica, pero el arma se agota y se rompe. La conciencia de Kanu colapsa cuando el Minotauro lo alcanza. La narración señala que el ataque contra Ottar había sido planeado por una Diosa que vio una oportunidad, pero no la identifica por nombre en esta escena.",
+        evidenceRefs: [
+          sourceRef(4467, 4501, "Kanu presencia el combate de Ottar y el ataque planeado", CHAPTER_04_TITLE),
+          sourceRef(4503, 4519, "Robo de la carga y contenido de la caja", CHAPTER_04_TITLE),
+          sourceRef(4521, 4541, "El Minotauro se libera y ataca al grupo", CHAPTER_04_TITLE),
+          sourceRef(4555, 4579, "Kanu presencia el ataque y huye", CHAPTER_04_TITLE),
+          sourceRef(4581, 4637, "El Minotauro persigue a Kanu", CHAPTER_04_TITLE),
+          sourceRef(4639, 4701, "Enfrentamiento final y colapso de Kanu", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s07",
+        label: "Hestia actualiza el Estado de Bell",
+        lineStart: 4703, lineEnd: 4824,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En casa, Hestia rompe accidentalmente el asa de una taza y queda inquieta al ver a Bell prepararse para ir al Calabozo más temprano de lo habitual. No sabe explicar su presentimiento y le pide actualizar el Estado. Pregunta si Bell se lleva bien con su Ayudante y bromea con celos por Aiz. Bell se avergüenza y cambia de tema. Hestia explica que un entrenamiento puede generar experiencia si se realiza con concentración y esfuerzo, mientras que un juego o un trabajo ordinario no se convierten por sí mismos en puntos de experiencia. El Estado muestra a Bell todavía en nivel 1 y valores de Fuerza S 982, Resistencia S 900, Destreza S 988, Agilidad SS 1049 y Magia B 751. Bell se marcha antes de que Hestia termine de comunicarle todos los datos.",
+        evidenceRefs: [
+          sourceRef(4705, 4741, "Taza rota, presentimiento y actualización del Estado", CHAPTER_04_TITLE),
+          sourceRef(4743, 4761, "Preguntas de Hestia y comentario sobre el crecimiento", CHAPTER_04_TITLE),
+          sourceRef(4763, 4779, "Celos de Hestia y reacción de Bell", CHAPTER_04_TITLE),
+          sourceRef(4781, 4793, "Explicación de Hestia sobre experiencia y entrenamiento", CHAPTER_04_TITLE),
+          sourceRef(4795, 4823, "Salida de Bell y valores de su Estado", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s08",
+        label: "Aiz parte a la expedición de la Familia Loki",
+        lineStart: 4825, lineEnd: 4870,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Aiz se prepara en su habitación y revisa el mantenimiento de su estoque y su equipo. El texto indica que han pasado doce días desde que alcanzó el nivel 6. Ese día comienza la expedición de la Familia Loki hacia los pisos inferiores del Calabozo. Tiona y Bate la apuran y bromean con ella antes de partir.",
+        evidenceRefs: [
+          sourceRef(4827, 4849, "Preparación de Aiz y anuncio de la expedición", CHAPTER_04_TITLE),
+          sourceRef(4851, 4869, "Importancia de la expedición y diálogo antes de salir", CHAPTER_04_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch04-s09",
+        label: "El Minotauro aparece en el noveno piso",
+        lineStart: 4871, lineEnd: 5214,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell y Lili llegan temprano al Calabozo y avanzan por el noveno piso. Bell siente que alguien los observa, percibe que hay muy pocos monstruos y recuerda otra ocasión en que el Calabozo estuvo extrañamente tranquilo. Al dirigirse hacia el décimo piso escucha un rugido y aparece un Minotauro con una Gran Espada y un cuerno roto. Bell lo reconoce como el monstruo que temía y queda paralizado por el miedo. Lili intenta que huyan y, cuando el Minotauro ataca, se arroja para apartar a Bell y recibe una herida en la cabeza por los escombros. Bell logra levantarse para protegerla y utiliza Firebolt repetidamente. Las llamas hacen retroceder al Minotauro, pero no le provocan daños decisivos; el monstruo contraataca y Aiz interviene para salvar a Bell. El golpe lanza a Bell contra la pared y destruye su armadura ligera. Bell descubre que el Minotauro sigue prácticamente ileso. La última frase lo presenta reconociendo que no puede ganar; el resultado del combate queda fuera del capítulo.",
+        evidenceRefs: [
+          sourceRef(4873, 4927, "Entrada al noveno piso, sensación de ser observado y escasez de monstruos", CHAPTER_04_TITLE),
+          sourceRef(4929, 4951, "Recuerdo de la calma y avance hacia el décimo piso", CHAPTER_04_TITLE),
+          sourceRef(4955, 5035, "Rugido y aparición del Minotauro en el noveno piso", CHAPTER_04_TITLE),
+          sourceRef(5037, 5059, "Miedo de Bell ante el Minotauro", CHAPTER_04_TITLE),
+          sourceRef(5061, 5089, "Intervención de Lili y su herida", CHAPTER_04_TITLE),
+          sourceRef(5091, 5137, "Bell protege a Lili y responde con Firebolt", CHAPTER_04_TITLE),
+          sourceRef(5139, 5179, "El Minotauro resiste y Aiz salva a Bell", CHAPTER_04_TITLE),
+          sourceRef(5181, 5213, "Daño a la armadura y cierre desesperado del capítulo", CHAPTER_04_TITLE)
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v03-ch04-entity-aiz", name: "Aizu / Aizu-san / Aiz Wallenstein", category: "character-candidate-cross-reference", sourceRef: sourceRef(3823, 3849, "Anuncio público del nivel 6 de Aiz", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-tiona", name: "Tiona", category: "character-candidate", sourceRef: sourceRef(3609, 3621, "Tiona conversa con Aiz", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-bate", name: "Bate", category: "character-candidate-name-as-written-unresolved", sourceRef: sourceRef(3625, 3647, "Nombre escrito como Bate en el texto", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-tione", name: "Tione", category: "character-candidate", sourceRef: sourceRef(3629, 3647, "Tione interviene en la conversación", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-riviera", name: "Riviera", category: "character-candidate-name-as-written-unresolved", sourceRef: sourceRef(3651, 3677, "Nombre escrito como Riviera en la partida de ajedrez", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-finn", name: "Finn", category: "character-candidate", sourceRef: sourceRef(3663, 3679, "Finn juega al ajedrez y conversa con Aiz", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-bell", name: "Bell Cranel", category: "character-candidate-name-explicit", sourceRef: sourceRef(4813, 4819, "Nombre y nivel visibles durante la actualización", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-eina", name: "Eina Tulle", category: "character-candidate-name-explicit", sourceRef: sourceRef(4341, 4357, "Eina identifica su nombre completo", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-misha", name: "Misha", category: "character-candidate", sourceRef: sourceRef(4297, 4317, "Misha conversa con Eina en el Gremio", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-seal", name: "Seal-san", category: "character-candidate-name-as-written-unresolved", sourceRef: sourceRef(3895, 3917, "Encuentro de Bell con Seal-san", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-anya", name: "Anya-san", category: "character-candidate-name-as-written", sourceRef: sourceRef(3947, 3955, "Camarera que ordena a Bell lavar los platos", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-chloe", name: "Chloe-san", category: "character-candidate-name-as-written", sourceRef: sourceRef(3947, 3955, "Camarera que ordena a Bell lavar los platos", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-ryuu", name: "Ryuu-san", category: "character-candidate-cross-reference-pending", sourceRef: sourceRef(3971, 3999, "Ryuu ayuda a Bell y conversa con él", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-mia", name: "Mia-mama", category: "character-candidate-name-as-written", sourceRef: sourceRef(3935, 3945, "Mia-mama reprende a Seal por sus tareas", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-lili", name: "Lili / Hobbit Arde-san", category: "character-candidate-cross-reference", sourceRef: sourceRef(4397, 4403, "Eina menciona a Hobbit Arde-san", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-soma", name: "Soma", category: "deity-candidate", sourceRef: sourceRef(4387, 4395, "Posible intervención sobre la gestión de su Familia", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-freya", name: "Freya", category: "deity-candidate", sourceRef: sourceRef(4491, 4501, "Miembros de la Familia Freya y la Diosa asociada", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-ottar", name: "Ottar", category: "character-candidate-cross-reference", sourceRef: sourceRef(4491, 4519, "Ottar combate mientras roban su carga", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-kanu", name: "Kanu", category: "character-candidate-name-incomplete", sourceRef: sourceRef(4467, 4471, "Perspectiva inicial de Kanu", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-minotaur", name: "Minotauro de un cuerno", category: "creature-candidate-cross-chapter-link-pending", sourceRef: sourceRef(4515, 4519, "Minotauro encadenado dentro de la carga robada", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: sourceRef(3605, 3607, "Sede de la Familia Loki", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-soma-family", name: "Familia Soma", category: "organization-candidate", sourceRef: sourceRef(4321, 4349, "Informe de Eina sobre la gestión de la Familia Soma", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: sourceRef(3825, 3835, "Tablón y sede del Gremio", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-hostess", name: "Señora de la Abundancia", category: "location-candidate", sourceRef: sourceRef(3901, 3905, "Bell llega a las inmediaciones de la taberna", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-orario", name: "Orario", category: "location-candidate", sourceRef: sourceRef(3887, 3891, "Recorrido de Bell por la ciudad", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-central-square", name: "Plaza Central", category: "location-candidate", sourceRef: sourceRef(3891, 3893, "Bell se desvía hacia la Plaza Central", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: sourceRef(3837, 3845, "Referencia a los Pisos Inferiores y al Jefe de Piso", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-floor-boss", name: "Jefe de Piso", category: "creature-rank-candidate", sourceRef: sourceRef(3837, 3849, "Enemigo derrotado por Aiz", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-lone-king", name: "Rey Solitario del Calabozo", category: "boss-candidate-name-as-written", sourceRef: sourceRef(3837, 3843, "Denominación del Jefe de Piso", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-level-six", name: "Nivel 6", category: "adventurer-level-candidate", sourceRef: sourceRef(3823, 3827, "Nivel anunciado para Aiz", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-level-one", name: "Nivel 1", category: "adventurer-level-candidate", sourceRef: sourceRef(4813, 4819, "Nivel de Bell durante la actualización", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-great-sword", name: "Gran Espada", category: "weapon-candidate", sourceRef: sourceRef(4515, 4519, "Arma del Minotauro dentro de la carga", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-magic-sword", name: "Espada Mágica", category: "weapon-candidate", sourceRef: sourceRef(4665, 4679, "Arma mágica usada por Kanu", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-undying-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: sourceRef(4759, 4763, "Habilidad mencionada durante la actualización", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-basic-abilities", name: "Habilidades Básicas", category: "status-category-candidate", sourceRef: sourceRef(4045, 4053, "Rangos de las Habilidades Básicas", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-experience-points", name: "Puntos de Experiencia", category: "progression-system-candidate", sourceRef: sourceRef(4035, 4065, "Experiencia de rango superior", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-grace", name: "Gracia", category: "divine-system-candidate", sourceRef: sourceRef(4043, 4049, "La Gracia y el aumento de nivel", CHAPTER_04_TITLE) },
+      { id: "v03-ch04-entity-status-record", name: "Estado de Bell", category: "status-record-candidate", sourceRef: sourceRef(4813, 4823, "Registro de nivel y parámetros", CHAPTER_04_TITLE) }
+    ],
+    narrativeFindings: [
+      { id: "v03-ch04-f01", category: "training-motivation", statement: "Aiz consulta a la Familia Loki sobre cómo entrenar a un Aventurero y reconoce que lleva seis días pensando en cómo formar a Bell; su perseverancia la motiva a buscar un método para responder a su esfuerzo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(3683, 3719, "Aiz pregunta sobre entrenamiento", CHAPTER_04_TITLE), sourceRef(3741, 3761, "Motivo interior de Aiz", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f02", category: "loki-family-boundary", statement: "Finn comprende que Aiz está ayudando a alguien de otra facción y le permite continuar si mantiene la discreción; advierte que no debe exponer a la Familia Loki al peligro. El diálogo no revela a Finn la identidad de Bell.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(3763, 3793, "Secreto de Aiz y condición de Finn", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f03", category: "aiz-level-up", statement: "El Gremio publica que Aiz Wallenstein ha alcanzado el nivel 6 después de derrotar por sí sola a un Jefe de Piso de los Pisos Inferiores.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(3823, 3849, "Anuncio del nivel 6 y explicación de Eina", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f04", category: "bell-emotional-response", statement: "Bell se desanima al constatar la distancia entre él y Aiz. Recuerda que no pudo intervenir en la lucha del callejón y se pregunta si podrá alcanzarla.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(3831, 3835, "Reacción al anuncio", CHAPTER_04_TITLE), sourceRef(3853, 3867, "Reflexión sobre la distancia", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f05", category: "seal-meeting", statement: "Seal-san alcanza a Bell cerca de la Señora de la Abundancia, toma su mano y expresa que quería verlo. La escena no define por sí sola una relación formal.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(3895, 3917, "Encuentro y palabras de Seal-san", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f06", category: "level-up-requirements", statement: "Ryuu explica que un aumento de nivel exige una hazaña y experiencia de rango superior, por ejemplo al vencer a un enemigo más fuerte, y vincula la elegibilidad con las Habilidades Básicas. Se conserva como explicación de Ryuu en esta conversación.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4011, 4053, "Explicación de Ryuu sobre hazañas y requisitos", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f07", category: "party-and-experience", statement: "Ryuu aconseja formar equipo para enfrentar enemigos más fuertes: la cooperación permite compensar limitaciones individuales, aunque los puntos de experiencia obtenidos se reparten.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4055, 4067, "Equipo, cooperación y reparto de experiencia", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f08", category: "meaning-of-adventure", statement: "Ryuu pide a Bell que no aparte la vista de su aventura ni del significado de esa aventura; presenta el consejo como una opinión personal.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4077, 4105, "Consejo de Ryuu y matización posterior", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f09", category: "seal-concern", statement: "Seal-san expresa que teme por Bell y le pide que no se fuerce. Como persona ajena a la vida de Aventurero, no sabe qué consejo dar, pero espera que Bell siga pudiendo regresar y aceptar el almuerzo que ella prepara.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4141, 4173, "Advertencia de Seal-san y significado del almuerzo", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f10", category: "contrasting-advice", statement: "Bell reconoce la tensión entre el consejo de Ryuu y la preocupación expresada por Seal y Eina. El conflicto permanece abierto en el capítulo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4177, 4191, "Bell compara los dos consejos", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f11", category: "training-completion", statement: "Al amanecer, Bell demuestra la defensa aprendida y Aiz declara terminado el entrenamiento de una semana. Ambos se agradecen y se despiden.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4195, 4243, "Demostración final y fin del entrenamiento", CHAPTER_04_TITLE), sourceRef(4245, 4287, "Despedida y promesa de Bell", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f12", category: "guild-report-and-bias", statement: "Eina prepara un informe para revisar la gestión de la Familia Soma y reconoce que su preocupación personal por Bell y Lili compromete la neutralidad que debe mantener como empleada del Gremio.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4321, 4355, "Informe sobre Soma y conflicto de neutralidad", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f13", category: "soma-consequences", statement: "Eina considera que, si la Familia Soma ignora la advertencia, podría recibir sanciones graves, incluso la expulsión de Orario. Son posibilidades, no una sanción ya aplicada.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4387, 4395, "Posibles consecuencias del informe", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f14", category: "lili-flower-shop-testimony", statement: "Los propietarios de la tienda de flores cuentan a Eina que encontraron dinero frente al local después de la expulsión de Lili y que deseaban disculparse. Eina decide no transmitir la disculpa porque considera que corresponde a las partes hacerlo directamente.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4397, 4403, "Testimonio de la tienda de flores", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f15", category: "ottar-cargo-theft", statement: "Kanu y sus compañeros aprovechan una batalla en la que Ottar está ocupado para robar una carga que él protegía. Al abrirla descubren que contiene un Minotauro capturado y encadenado.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4491, 4519, "Batalla de Ottar, robo y contenido de la carga", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f16", category: "minotaur-escape", statement: "El Minotauro de la carga se libera, tiene un cuerno roto y utiliza una Gran Espada. Ataca a los ladrones y persigue a Kanu; la conciencia de Kanu colapsa cuando la criatura lo alcanza. La Diosa que planeó el ataque contra Ottar no queda nombrada en esta escena.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4521, 4579, "Liberación del Minotauro y huida de Kanu", CHAPTER_04_TITLE), sourceRef(4581, 4701, "Persecución y colapso de Kanu", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f17", category: "hestia-omen-and-status-update", statement: "Hestia rompe el asa de una taza y queda inquieta al ver a Bell prepararse para entrar temprano al Calabozo. No sabe explicar el presentimiento y le pide actualizar su Estado. La taza rota no se confirma como señal sobrenatural.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4705, 4741, "Taza rota y actualización del Estado", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f18", category: "bell-status-snapshot", statement: "El Estado de Bell sigue en nivel 1 y muestra Fuerza S 982, Resistencia S 900, Destreza S 988, Agilidad SS 1049 y Magia B 751. Bell sale antes de que Hestia termine de comunicarle todos los datos.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4795, 4823, "Valores del Estado de Bell", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f19", category: "training-experience", statement: "Hestia explica que el entrenamiento puede aportar puntos de experiencia si se realiza con concentración y esfuerzo, mientras que un juego o trabajo ordinario no se convierten por sí mismos en experiencia.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4777, 4793, "Explicación de Hestia sobre experiencia y entrenamiento", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f20", category: "aiz-expedition", statement: "Aiz alcanzó el nivel 6 doce días antes y se prepara para la expedición de la Familia Loki hacia los pisos inferiores del Calabozo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4827, 4851, "Fecha relativa del ascenso y preparación para la expedición", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f21", category: "dungeon-quiet-and-presence", statement: "Bell y Lili encuentran pocos monstruos en el noveno piso. Bell siente una mirada, pero no identifica a quien los observa.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4873, 4927, "Sensación de ser observado y ausencia de monstruos", CHAPTER_04_TITLE), sourceRef(4929, 4951, "Recuerdo de la calma y avance hacia el décimo piso", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f22", category: "minotaur-bell-confrontation", statement: "En el noveno piso aparece un Minotauro con un cuerno roto y una Gran Espada. Bell reconoce al monstruo que teme y queda paralizado. La descripción coincide con la criatura de la carga robada a Ottar y con el desafío preparado en el Capítulo 02, pero el vínculo se conserva pendiente de aprobación humana.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(4955, 5035, "Aparición del Minotauro y reacción de Bell", CHAPTER_04_TITLE), sourceRef(5037, 5059, "Miedo de Bell ante el monstruo", CHAPTER_04_TITLE)] },
+      { id: "v03-ch04-f23", category: "lili-firebolt-and-aiz-intervention", statement: "Lili aparta a Bell del primer golpe y resulta herida. Bell usa Firebolt repetidamente, pero el Minotauro resiste; Aiz interviene para salvar a Bell. La armadura de Bell queda destruida y el capítulo termina con su reconocimiento de que no puede ganar.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [sourceRef(5061, 5089, "Intervención de Lili y su herida", CHAPTER_04_TITLE), sourceRef(5091, 5137, "Firebolt repetido", CHAPTER_04_TITLE), sourceRef(5139, 5211, "Intervención de Aiz y cierre del capítulo", CHAPTER_04_TITLE)] }
+    ],
+    openQuestions: [
+      "Obtener aprobación humana de los veintitrés hallazgos antes de crear afirmaciones de canon o fichas definitivas.",
+      "Mantener Bate y Riviera como grafías del Markdown sin normalizarlas automáticamente.",
+      "Mantener Seal-san, Anya-san, Chloe-san y Mia-mama según la denominación de origen, sin resolver identidades por fuentes externas.",
+      "No inferir el piso o el nombre del Jefe de Piso derrotado por Aiz más allá de lo indicado en el anuncio.",
+      "Atribuir a Ryuu, y no a una regla universal ampliada, la explicación sobre hazañas, experiencia y rango de Habilidades Básicas.",
+      "No convertir la recomendación de Ryuu sobre equipos y reparto de experiencia en afirmaciones que excedan la conversación.",
+      "El informe de Eina es una propuesta; las sanciones descritas son posibles, no hechos consumados.",
+      "No identificar a la Diosa que planeó el ataque contra Ottar: el pasaje no la nombra expresamente.",
+      "La carga robada contiene un Minotauro encadenado y luego aparece otro Minotauro con un cuerno roto en el noveno piso. La continuidad parece probable, pero requiere aprobación humana.",
+      "Mantener pendiente la relación de esa criatura con el Minotauro preparado por Ottar en el Capítulo 02.",
+      "La taza rota y el presentimiento de Hestia no se convierten en señal sobrenatural confirmada.",
+      "El Estado de Bell es una instantánea del punto narrativo, no una ficha atemporal.",
+      "No inferir quién observa a Bell y Lili al entrar al Calabozo.",
+      "No inferir el desenlace posterior del combate ni el estado final de Lili: la fuente del capítulo termina en la línea 5214.",
+      "No trasladar hallazgos a fichas, Atlas, cronología ni Continuity Guard hasta la aprobación humana."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
-    ["v03:3", CHAPTER_03]
+    ["v03:3", CHAPTER_03],
+    ["v03:4", CHAPTER_04]
   ]);
 
   function clone(value) {
