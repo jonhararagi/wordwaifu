@@ -288,7 +288,7 @@ for(const f of chapter5.narrativeFindings){
 }
 assert.match(chapter5.narrativeFindings.find(f=>f.id==="v03-ch05-f13").statement,/Lili no abandona a Bell/);
 assert.match(chapter5.narrativeFindings.find(f=>f.id==="v03-ch05-f18").statement,/Espejo de Dios/);
-assert.match(chapter5.narrativeFindings.find(f=>f.id==="v03-ch05-f26").statement,/no hay tabla completa/);
+assert.match(chapter5.narrativeFindings.find(f=>f.id==="v03-ch05-f26").statement,/la tabla no es completa/);
 assert.match(chapter5.narrativeFindings.find(f=>f.id==="v03-ch05-f27").statement,/nivel 2 tres días antes/);
 const broken5=ledger.getChapterReview("v03",5);
 broken5.segments[1].lineStart+=1;
