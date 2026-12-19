@@ -48,3 +48,21 @@ La primera entrega solo puede alcanzar `INVENTORY_GENERATED`. No debe declararse
 ## Verificación
 
 Ejecutar `node tests/test_narrative_extraction.cjs`. La prueba cubre segmentación, SHA, localizadores y la regla de que los candidatos no son canon.
+
+
+## Avance documental · Volumen 03
+
+El registro de revisión por capítulo contiene ahora dos unidades con cobertura de fuente independiente:
+
+| Capítulo | Líneas | Segmentos | Hallazgos respaldados | Aprobación humana |
+|---|---:|---:|---:|---|
+| Capítulo 01 · Los Golpes de la Princesa de la Espada | 237–1114 | 4/4 | 8/8 | Pendiente |
+| Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 4/4 | 10/10 | Pendiente |
+
+Documentos de reconstrucción:
+- `docs/DMR-065_V03_CH01_RECONSTRUCTION.md`
+- `docs/DMR-065_V03_CH02_RECONSTRUCTION.md`
+
+El registro técnico `src/narrative-review-ledger.js` expone la lectura de ambos capítulos y sus auditorías por separado. La biblioteca permite saltar a cada segmento desde su línea original. Los veinte hallazgos entre ambos capítulos tienen respaldo textual, pero siguen pendientes de aprobación humana. La cantidad de hallazgos verificados no debe confundirse con porcentaje de canon extraído.
+
+Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revisión narrativa escena por escena todavía no está completada.
