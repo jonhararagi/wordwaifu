@@ -2,14 +2,14 @@
 
 ## Identidad de la fuente
 
-- Archivo: \`lore/danmachi/volumes/main/Volumen [04] • DanMachi.md\`
-- Git Blob SHA: \`5068001027434fde88a3973f458c8f7e4550698d\`
+- Archivo: `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`
+- Git Blob SHA: `5068001027434fde88a3973f458c8f7e4550698d`
 - Tamaño registrado en el manifiesto: 4.594.251 bytes.
 - Extensión: 7.616 líneas.
 - Imágenes Base64: 23 líneas detectadas y preservadas sin interpretación.
-- Estado: \`STRUCTURE_MAPPED_PENDING_SCENE_REVIEW\`.
+- Estado: `STRUCTURE_MAPPED_PENDING_SCENE_REVIEW`.
 
-El SHA del documento coincide con la entrada \`v04\` de \`src/volume-library.js\`. Los localizadores de este mapa solo son válidos para ese blob. Si cambia la fuente, la prueba estructural falla hasta que se vuelva a auditar.
+El SHA del documento coincide con la entrada `v04` de `src/volume-library.js`. Los localizadores de este mapa solo son válidos para ese blob. Si cambia la fuente, la prueba estructural falla hasta que se vuelva a auditar.
 
 ## Unidades narrativas
 
@@ -28,7 +28,7 @@ Las líneas 1–12 contienen material de imagen/portada previo al prólogo y no 
 
 ## Separadores y rangos exactos
 
-El separador Markdown \`# × × ×\` se conserva como primera línea del segmento que abre. Por eso, cada separador aparece como inicio del siguiente rango, no como una línea descartada.
+El separador Markdown `# × × ×` se conserva como primera línea del segmento que abre. Por eso, cada separador aparece como inicio del siguiente rango, no como una línea descartada.
 
 ### Prólogo
 - 13–180
@@ -67,7 +67,7 @@ Las imágenes no se decodificaron, describieron ni utilizaron como evidencia nar
 
 Este documento acredita la identidad del archivo, encabezados, separadores y cobertura de líneas. **No acredita lectura escena por escena, reconstrucción narrativa, hallazgos respaldados, candidatos de entidades ni aprobación humana.**
 
-Estado de cada unidad: \`STRUCTURE_MAPPED_PENDING_SCENE_REVIEW\`.
+Estado de cada unidad: `STRUCTURE_MAPPED_PENDING_SCENE_REVIEW`.
 
 | Control | Resultado |
 |---|---:|
@@ -85,7 +85,7 @@ Estado de cada unidad: \`STRUCTURE_MAPPED_PENDING_SCENE_REVIEW\`.
 
 ## Verificación automática
 
-La prueba \`tests/test_dmr065_v04_structure.cjs\`:
+La prueba `tests/test_dmr065_v04_structure.cjs`:
 
 1. Recalcula el Git Blob SHA a partir de los bytes originales.
 2. Comprueba las 7 cabeceras y sus líneas de comienzo.
@@ -93,6 +93,6 @@ La prueba \`tests/test_dmr065_v04_structure.cjs\`:
 4. Verifica los 36 rangos, sin huecos ni solapamientos.
 5. Confirma la presencia de 23 líneas Base64 sin extraer información de ellas.
 
-Ejecutar: \`node tests/test_dmr065_v04_structure.cjs\`.
+Ejecutar: `node tests/test_dmr065_v04_structure.cjs`.
 
-La prueba se incorpora al workflow \`Validate WordWaifu\`. La reconstrucción narrativa comenzará después, capítulo por capítulo, usando exclusivamente este Markdown como fuente primaria.
+La prueba se incorpora al workflow `Validate WordWaifu`. La reconstrucción narrativa comenzará después, capítulo por capítulo, usando exclusivamente este Markdown como fuente primaria.
