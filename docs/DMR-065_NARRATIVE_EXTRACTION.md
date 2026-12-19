@@ -86,6 +86,6 @@ Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revi
 
 ## Avance estructural · Volumen 04
 
-Se verificó el Markdown \`lore/danmachi/volumes/main/Volumen [04] • DanMachi.md\`, blob \`5068001027434fde88a3973f458c8f7e4550698d\`, 4.594.251 bytes y 7.616 líneas. El mapa registra siete unidades: prólogo, tres capítulos principales, epílogo y dos historias cortas. Sus 29 separadores definen 36 segmentos contiguos entre las líneas 13 y 7616. Se preservaron 23 líneas de imágenes Base64 sin interpretarlas.
+Se verificó el Markdown `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`, blob `5068001027434fde88a3973f458c8f7e4550698d`, 4.594.251 bytes y 7.616 líneas. El mapa registra siete unidades: prólogo, tres capítulos principales, epílogo y dos historias cortas. Sus 29 separadores definen 36 segmentos contiguos entre las líneas 13 y 7616. Se preservaron 23 líneas de imágenes Base64 sin interpretarlas.
 
-La cobertura del Volumen 04 permanece en estado \`STRUCTURE_MAPPED_PENDING_SCENE_REVIEW\`: todavía no hay hallazgos narrativos respaldados ni entidades aprobadas. La prueba \`tests/test_dmr065_v04_structure.cjs\` recalcula el blob SHA y audita encabezados, separadores, rangos e imágenes. Volumen 03 conserva sus cinco capítulos revisados desde la fuente; Volumen 05 permanece pendiente de revisión narrativa.
+La cobertura del Volumen 04 permanece en estado `STRUCTURE_MAPPED_PENDING_SCENE_REVIEW`: todavía no hay hallazgos narrativos respaldados ni entidades aprobadas. La prueba `tests/test_dmr065_v04_structure.cjs` recalcula el blob SHA y audita encabezados, separadores, rangos e imágenes. Volumen 03 conserva sus cinco capítulos revisados desde la fuente; Volumen 05 permanece pendiente de revisión narrativa.
