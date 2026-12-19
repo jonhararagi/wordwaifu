@@ -57,7 +57,7 @@ El registro de revisión por capítulo contiene ahora dos unidades con cobertura
 | Capítulo | Líneas | Segmentos | Hallazgos respaldados | Aprobación humana |
 |---|---:|---:|---:|---|
 | Capítulo 01 · Los Golpes de la Princesa de la Espada | 237–1114 | 4/4 | 8/8 | Pendiente |
-| Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 4/4 | 10/10 | Pendiente |
+| Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 5/5 | 10/10 | Pendiente |
 
 Documentos de reconstrucción:
 - `docs/DMR-065_V03_CH01_RECONSTRUCTION.md`
