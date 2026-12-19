@@ -89,3 +89,17 @@ Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revi
 Se verificó el Markdown `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`, blob `5068001027434fde88a3973f458c8f7e4550698d`, 4.594.251 bytes y 7.616 líneas. El mapa registra siete unidades: prólogo, tres capítulos principales, epílogo y dos historias cortas. Sus 29 separadores definen 36 segmentos contiguos entre las líneas 13 y 7616. Se preservaron 23 líneas de imágenes Base64 sin interpretarlas.
 
 La cobertura del Volumen 04 permanece en estado `STRUCTURE_MAPPED_PENDING_SCENE_REVIEW`: todavía no hay hallazgos narrativos respaldados ni entidades aprobadas. La prueba `tests/test_dmr065_v04_structure.cjs` recalcula el blob SHA y audita encabezados, separadores, rangos e imágenes. Volumen 03 conserva sus cinco capítulos revisados desde la fuente; Volumen 05 permanece pendiente de revisión narrativa.
+
+
+## Avance narrativo · Volumen 04 · Capítulo 01
+
+- Fuente: `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`.
+- Blob SHA: `5068001027434fde88a3973f458c8f7e4550698d`.
+- Líneas: 181–1616.
+- Segmentos leídos íntegramente: 4/4.
+- Hallazgos respaldados: 24/24, todos pendientes de aprobación humana.
+- Candidatos de entidades: 46 registros por capítulo, no necesariamente únicos.
+- Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
+- Reconstrucción: `docs/DMR-065_V04_CH01_RECONSTRUCTION.md`.
+
+Se mantiene la discrepancia entre la estimación de Eina (alrededor de un mes) y la de Loki (un mes y medio). También se conserva la diferencia entre «Deseo del Héroe (Argonaut)» en el Estado y «Deseo Inquebrantable» en el pasaje de Hestia. La versión de Freya sobre las Amazonas y el Minotauro queda atribuida a ella, no elevada a hecho independiente. El mito de Argonaut no se convierte en identidad de Bell. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
