@@ -7,7 +7,7 @@
 - Título: **Capítulo 02 – El Entrenamiento del Toro y el Conejo**.
 - Líneas del capítulo: **1115–2362**.
 - Extensión: **1248 líneas**.
-- Divisiones estructurales: **4 segmentos**; los tres límites internos son encabezados Markdown `× × ×` en las líneas 1729, 1989 y 2231.
+- Divisiones estructurales: **5 segmentos**; los cuatro límites internos son encabezados Markdown `× × ×` en las líneas 1507, 1729, 1989 y 2231.
 - El siguiente encabezado de capítulo empieza en la línea 2363.
 
 ## Estado real de cobertura
@@ -16,8 +16,8 @@
 |---|---|
 | Identidad del Markdown y SHA | PASS |
 | Límites del capítulo | PASS |
-| Segmentación estructural | PASS · 4/4 |
-| Lectura integral de los segmentos | SOURCE_REVIEW_COMPLETE · 4/4 |
+| Segmentación estructural | PASS · 5/5 |
+| Lectura integral de los segmentos | SOURCE_REVIEW_COMPLETE · 5/5 |
 | Hallazgos contrastados con la fuente | SOURCE_BACKED · 10/10 |
 | Aprobación humana para canon | PENDIENTE · 0/10 |
 | Fichas definitivas | 0 |
@@ -31,30 +31,34 @@
 
 | Segmento | Líneas | Reconstrucción documental |
 |---|---:|---|
-| 1. El entrenamiento de Aiz y la preparación del Minotauro | 1115–1728 | Bell se reúne con Aiz antes del amanecer en las murallas del noroeste de Orario. El entrenamiento debe mantenerse discreto y concluir cuando empiece la expedición de la Familia Loki. Aiz pide que Bell la llame Aizu; una demostración de Taijutsu sale mal y ella cambia a un combate de práctica con la vaina de su espada. Le enseña a leer movimientos, mantener visión amplia, defenderse y desarrollar técnica y adaptabilidad. La perspectiva cambia a Ottar, que entrena a un Minotauro con una Gran Espada por encargo de Freya para preparar un desafío futuro para Bell. |
-| 2. El cambio de funciones y la conversación con Lili | 1729–1988 | Bell llega herido por el entrenamiento. Para ocultar a Lili de miembros de la Familia Soma, intercambian funciones y equipo: él lleva la mochila y ella usa una apariencia de Beastman lobo y equipo ligero. Lili explica que lleva cerca de medio año sin actualizar su Estado y habla de las condiciones de Soma. Bell responde a su temor y a su autodescripción negativa con una expresión explícita de afecto. |
-| 3. Aplicación del entrenamiento y combate en el décimo piso | 1989–2230 | Bell aplica las técnicas de Aiz contra los Imps. Lili utiliza la niebla, una ballesta de mano y un saco de veneno derivado de Alas de Polilla Púrpura. Ambos coordinan sus acciones; cuando aparecen un Ogro, un Murciélago Cruel y más Imps, Bell usa Firebolt. |
-| 4. El análisis de Firebolt y el consejo de Lili | 2231–2362 | Durante el descanso, Bell pregunta si depende demasiado de la magia. Lili analiza la rapidez y utilidad práctica de Firebolt frente a la potencia de una magia de canto prolongado, y le aconseja conservar el equilibrio entre magia y técnica. También explica cambios y límites de Cinder Ella asociados al aumento de Magia. |
+| 1. El entrenamiento de Bell con Aiz | 1115–1506 | Bell se reúne con Aiz antes del amanecer en las murallas del noroeste de Orario. El entrenamiento debe mantenerse discreto y concluir cuando empiece la expedición de la Familia Loki. Aiz pide que Bell la llame Aizu; una demostración de Taijutsu sale mal y ella cambia a un combate de práctica con la vaina de su espada. Le enseña a leer movimientos, mantener visión amplia, defenderse y desarrollar técnica y adaptabilidad. |
+| 2. Ottar y la preparación del Minotauro | 1507–1728 | La perspectiva cambia a Ottar en el piso 17. Freya lo ha elegido para preparar un Minotauro como desafío futuro para Bell. Ottar le entrega una Gran Espada y lo entrena, a la vez que reconoce el peligro extremo que supone para un Aventurero de nivel 1 y su propia preocupación por Bell. |
+| 3. El cambio de funciones y la conversación con Lili | 1729–1988 | Bell llega herido por el entrenamiento. Para ocultar a Lili de miembros de la Familia Soma, intercambian funciones y equipo: él lleva la mochila y ella usa una apariencia de Beastman lobo y equipo ligero. Lili explica que lleva cerca de medio año sin actualizar su Estado y habla de las condiciones de Soma. Bell responde a su temor y a su autodescripción negativa con una expresión explícita de afecto. |
+| 4. Aplicación del entrenamiento y combate en el décimo piso | 1989–2230 | Bell aplica las técnicas de Aiz contra los Imps. Lili utiliza la niebla, una ballesta de mano y un saco de veneno derivado de Alas de Polilla Púrpura. Ambos coordinan sus acciones; cuando aparecen un Ogro, un Murciélago Cruel y más Imps, Bell usa Firebolt. |
+| 5. El análisis de Firebolt y el consejo de Lili | 2231–2362 | Durante el descanso, Bell pregunta si depende demasiado de la magia. Lili analiza la rapidez y utilidad práctica de Firebolt frente a la potencia de una magia de canto prolongado, y le aconseja conservar el equilibrio entre magia y técnica. También explica cambios y límites de Cinder Ella asociados al aumento de Magia. |
 
 ## Referencias de apoyo por segmento
 
 **Segmento 1**
 - Líneas 1121–1175: murallas, discreción, expedición y trato personal entre Aiz y Bell.
-- Líneas 1180–1329: demostración de Taijutsu, lesión accidental y cambio de método.
-- Líneas 1330–1555: combate de práctica, lectura del oponente, defensa, visión amplia, técnica y adaptabilidad.
-- Líneas 1561–1727: Ottar, Freya y preparación del Minotauro.
+- Líneas 1180–1329: demostración de Taijutsu y lesión accidental.
+- Líneas 1330–1505: combate de práctica, lectura del oponente, defensa, visión amplia, técnica y adaptabilidad.
 
 **Segmento 2**
+- Líneas 1509–1585: llegada de Ottar al piso 17 y aparición del Minotauro.
+- Líneas 1586–1727: orden de Freya, entrega de la Gran Espada y entrenamiento del Minotauro.
+
+**Segmento 3**
 - Líneas 1731–1819: heridas de Bell, intercambio de equipo y apariencia de Lili.
 - Líneas 1851–1920: actualización del Estado y condiciones impuestas por Soma.
 - Líneas 1921–1987: temor de Lili y respuesta de Bell.
 
-**Segmento 3**
+**Segmento 4**
 - Líneas 1991–2119: técnicas de Bell contra los Imps.
 - Líneas 2125–2190: apoyo de Lili y veneno.
 - Líneas 2191–2230: aparición del Ogro y el Murciélago Cruel, y uso de Firebolt.
 
-**Segmento 4**
+**Segmento 5**
 - Líneas 2232–2319: comparación entre Firebolt y las magias de canto prolongado.
 - Líneas 2321–2360: aumento de Magia y límites de Cinder Ella.
 
@@ -117,4 +121,4 @@ Los diez hallazgos tienen estado `SOURCE_BACKED`, pero conservan `PENDING_HUMAN_
 
 ## Regla de cierre
 
-El capítulo alcanzó `SOURCE_REVIEW_COMPLETE`: los cuatro segmentos fueron leídos íntegramente y los diez hallazgos contrastados contra el Markdown original. El estado `REVIEWED` queda reservado a la aprobación humana. No se han creado fichas, eventos ni afirmaciones canónicas.
+El capítulo alcanzó `SOURCE_REVIEW_COMPLETE`: los cinco segmentos fueron leídos íntegramente y los diez hallazgos contrastados contra el Markdown original. El estado `REVIEWED` queda reservado a la aprobación humana. No se han creado fichas, eventos ni afirmaciones canónicas.
