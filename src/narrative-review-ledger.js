@@ -878,11 +878,2332 @@
     canonAssertions: []
   });
 
+  const CHAPTER_05 = Object.freeze({
+  "id": "dmr-065-v03-ch05",
+  "volumeId": "v03",
+  "chapterNumber": 5,
+  "title": "Capítulo 05 - El Deseo de un Héroe",
+  "lineStart": 5215,
+  "lineEnd": 7267,
+  "status": "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+  "sourceRef": {
+    "volumeId": "v03",
+    "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+    "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+    "lineStart": 5215,
+    "lineEnd": 7267,
+    "chapter": "Capítulo 05 - El Deseo de un Héroe",
+    "sectionPath": [
+      "Capítulo 05 - El Deseo de un Héroe",
+      "Capítulo completo, epílogo y notas finales"
+    ]
+  },
+  "summary": "La expedición de la Familia Loki avanza por el Calabozo con apoyo de herreros de la Familia Hefesto. Cuatro Aventureros informan de un Minotauro en el noveno piso. Finn sospecha una intervención divina y Aiz corre hacia allí. Bell recuerda a su abuelo y pasa del miedo paralizante a elegir enfrentar al monstruo para proteger a Lili. Lili busca ayuda y guía a Aiz hasta él. Bell decide no permitir que lo salven de nuevo. La Familia Loki observa el combate; Tiona lo compara con Argonauta. Freya ve el deseo de Bell mediante el Espejo de Dios. Bell usa su agilidad y las técnicas aprendidas de Aiz; combina la Daga de Hestia, la Gran Espada arrebatada al Minotauro y Firebolt para derrotarlo. Aiz identifica su nombre como Bell Cranel. El interludio registra 3001 monstruos derrotados y el ascenso a nivel 2 tres días antes, tras aproximadamente un mes. El epílogo vuelve a un recuerdo de su abuelo y termina con Hestia felicitándolo en Babel.",
+  "segments": [
+    {
+      "id": "dmr-065-v03-ch05-s1",
+      "label": "La expedición de Loki y el aviso del Minotauro",
+      "lineStart": 5215,
+      "lineEnd": 5474,
+      "mappingStatus": "VERIFIED_UNIT_START",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "El capítulo explica el tamaño creciente del Calabozo y la división de fuerzas en las expediciones. La Familia Loki avanza con apoyo de herreros de la Familia Hefesto. Cuatro Aventureros huyen e informan de un Minotauro en el noveno piso, con una Gran Espada y enfrentándose a un chico de cabello blanco. Finn sospecha una intervención divina. Aiz corre hacia allí; Finn la sigue con Riviera y delega el mando del resto a Raul para continuar al piso 18.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5217,
+          "lineEnd": 5231,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Tamaño del Calabozo y división de la expedición"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5233,
+          "lineEnd": 5257,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Equipo de avanzada y herreros de Hefesto"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5259,
+          "lineEnd": 5313,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Conversación de Aiz, Tiona, Tione, Bate y Riviera"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5315,
+          "lineEnd": 5331,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Reflexión de Aiz sobre Bell"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5333,
+          "lineEnd": 5355,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "La expedición detiene su marcha"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5357,
+          "lineEnd": 5399,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Aventureros informan del Minotauro"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5401,
+          "lineEnd": 5431,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Relato del chico de cabello blanco y sospecha de Finn"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5433,
+          "lineEnd": 5473,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Aiz parte y Finn delega en Raul"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s2",
+      "label": "Bell recuerda a su abuelo y decide no quedarse inmóvil",
+      "lineStart": 5475,
+      "lineEnd": 6056,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bell recuerda a su abuelo, que lo cuidó tras perder a sus padres y le contaba historias de héroes. Le enseñó que huir o pedir ayuda no es vergonzoso, pero quedarse inmóvil sin decidir sí lo es. Bell permanece paralizado y recibe ataques. Pide a Lili que escape; ella finalmente corre. Bell entiende que si el Minotauro sale de la habitación podría perseguirla, por lo que decide quedarse. Combate con la Baselard usando su agilidad y técnicas aprendidas, pero el monstruo atraviesa su brazal con el cuerno y lo arroja al suelo. Aiz llega, se interpone, lo consuela y promete salvarlo. Bell se levanta y declara que no permitirá que ella vuelva a salvarlo.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5477,
+          "lineEnd": 5529,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Recuerdos y enseñanzas del abuelo"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5531,
+          "lineEnd": 5579,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Parálisis y primeras maniobras"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5581,
+          "lineEnd": 5650,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Ataques del Minotauro y necesidad de escapar"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5651,
+          "lineEnd": 5687,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell pide a Lili huir"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5689,
+          "lineEnd": 5711,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell decide contener al monstruo"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5713,
+          "lineEnd": 5795,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell combate y el Minotauro usa el cuerno"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5797,
+          "lineEnd": 5850,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell es arrojado por el aire"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5851,
+          "lineEnd": 5919,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell queda tendido y Aiz aparece"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5921,
+          "lineEnd": 5991,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Aiz promete salvarlo y Bell reacciona"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5993,
+          "lineEnd": 6055,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell se levanta y reclama su propia aventura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s3",
+      "label": "Lili consigue ayuda y la Familia Loki observa a Bell",
+      "lineStart": 6057,
+      "lineEnd": 6322,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bate y los miembros de Loki observan que Bell decide luchar. Tiona quiere intervenir, mientras Bate sostiene que deben respetar su decisión. Lili llega herida, sin su transformación, y suplica que salven a Bell. Riviera la cura. El texto aclara que Lili corrió para encontrar a Aiz y guiarla al noveno piso. Bate decide avanzar, aunque niega que lo haga por simpatía. La Familia Loki ve a Bell sostener un combate real. Finn recuerda que era un novato hacía aproximadamente un mes y Tiona compara la escena con el mito de Argonauta.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6059,
+          "lineEnd": 6097,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell inicia el combate y Bate recuerda el encuentro anterior"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6099,
+          "lineEnd": 6125,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Debate sobre intervenir y súplica de Lili"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6127,
+          "lineEnd": 6137,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Riviera cura a Lili y se explica cómo encontró a Aiz"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6139,
+          "lineEnd": 6177,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bate decide avanzar"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6179,
+          "lineEnd": 6255,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "La Familia Loki observa el crecimiento de Bell"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6257,
+          "lineEnd": 6321,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Reacción de Loki y mito de Argonauta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s4",
+      "label": "Bell formula por primera vez su deseo de ser un héroe",
+      "lineStart": 6323,
+      "lineEnd": 6354,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "En medio del combate, Bell siente que su cuerpo y su mente se aclaran. Por primera vez formula desde lo profundo de su corazón el deseo de convertirse en un héroe capaz de derrotar al Minotauro que tiene delante.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6325,
+          "lineEnd": 6349,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell reconoce su deseo de convertirse en héroe"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6351,
+          "lineEnd": 6353,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Repetición explícita del deseo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s5",
+      "label": "Freya observa el alma de Bell mediante el Espejo de Dios",
+      "lineStart": 6355,
+      "lineEnd": 6400,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Freya observa la batalla mediante el Espejo de Dios. La narración explica que permite ver lugares distantes del Mundo Inferior desde el Cielo y que su uso privado está prohibido. Freya abre un canal bajo condiciones excepcionales y percibe el brillo del alma de Bell, que interpreta como deseo puro de convertirse en héroe. El texto habla de posibilidades, pero no establece una habilidad concreta.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6357,
+          "lineEnd": 6373,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Freya observa y explicación del Espejo"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6375,
+          "lineEnd": 6385,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Freya abre el canal"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6387,
+          "lineEnd": 6399,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Brillo del alma de Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s6",
+      "label": "Bell aprovecha su agilidad y la técnica aprendida para equilibrar el combate",
+      "lineStart": 6401,
+      "lineEnd": 6992,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bell evita los ataques leyendo los movimientos musculares del Minotauro y anticipando la dirección de la Gran Espada. Utiliza la técnica defensiva de Aiz para desviar el arma. La Daga de Hestia permite defenderse, pero la Baselard apenas hiere. Firebolt obliga al Minotauro a retroceder, aunque no le causa daño decisivo. Cuando la Baselard se rompe, Bell arroja sus restos para distraer al monstruo, hiere su muñeca con la Daga de Hestia y lo desarma. Toma la Gran Espada, combina el arma con Firebolt a corta distancia y logra herir gravemente al Minotauro antes del asalto final.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6403,
+          "lineEnd": 6449,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Lectura de movimientos y evasión"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6451,
+          "lineEnd": 6473,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Técnica defensiva de Aiz"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6475,
+          "lineEnd": 6507,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Resistencia y brecha de nivel"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6509,
+          "lineEnd": 6533,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Lili observa y Bell anticipa al monstruo"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6535,
+          "lineEnd": 6579,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Firebolt y sus límites"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6581,
+          "lineEnd": 6615,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell queda a la defensiva y pierde la Baselard"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6617,
+          "lineEnd": 6675,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Distracción, herida y desarme"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6677,
+          "lineEnd": 6719,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell toma la Gran Espada y combina magia"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6721,
+          "lineEnd": 6775,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell hiere al Minotauro"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6777,
+          "lineEnd": 6991,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Contienda final y rotura del arma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s7",
+      "label": "Bell derrota al Minotauro y revela su nombre",
+      "lineStart": 6993,
+      "lineEnd": 7134,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Tras la explosión final, los miembros de Loki quedan atónitos ante la victoria. Bell permanece inmóvil de pie por el esfuerzo. Riviera examina su Texto Sagrado y Aiz afirma que las Habilidades Básicas que puede leer están en rango S; también aparece un valor SS observado por Riviera, pero no hay tabla completa y Magia está parcialmente cubierta. Finn pregunta por el nombre y Aiz lo pronuncia: Bell Cranel.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6995,
+          "lineEnd": 7019,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Reacción tras la victoria"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7021,
+          "lineEnd": 7049,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Lili llega y Bate pregunta por el Estado"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7051,
+          "lineEnd": 7087,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Riviera lee el Texto Sagrado y ve rangos S y SS"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7089,
+          "lineEnd": 7133,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Aiz dice Bell Cranel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s8",
+      "label": "Resumen del ascenso a nivel 2 y recuerdo del abuelo",
+      "lineStart": 7135,
+      "lineEnd": 7226,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Un interludio indica que el proceso tomó aproximadamente un mes, que fueron derrotados 3001 monstruos y que tres días antes Bell alcanzó el nivel 2, convirtiéndose en el conejo más rápido del mundo. El epílogo recuerda a Bell de niño cuando su abuelo lo sostiene después de que un Goblin lo hiere. El abuelo le dice que no perdió y que puede aspirar a algo más grande. Bell recuerda que quería hacerlo sentirse orgulloso; el consejo final es avanzar por la persona que ama o por quien se siente atraído, no para complacerlo.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7137,
+          "lineEnd": 7141,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Resumen del ascenso a nivel 2"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7145,
+          "lineEnd": 7175,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Epílogo y recuerdo infantil"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7177,
+          "lineEnd": 7225,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Deseo de Bell y consejo final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v03-ch05-s9",
+      "label": "Hestia felicita a Bell en Babel",
+      "lineStart": 7227,
+      "lineEnd": 7267,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Hestia pregunta qué sueño tuvo Bell mientras observa sus lágrimas. Bell duerme en el centro de tratamiento de Babel; el texto indica que fue llevado allí por Aiz y que Lili está presente. Hestia le limpia las lágrimas, lo felicita y besa su frente. Al mirar el Texto Sagrado declara que esta es la primera página. El segmento conserva imágenes Base64 y las notas al pie finales sin extraer datos adicionales.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7229,
+          "lineEnd": 7247,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell duerme en Babel y Hestia lo felicita"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7249,
+          "lineEnd": 7255,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "La primera página e imágenes"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7257,
+          "lineEnd": 7267,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Notas al pie originales"
+          ]
+        }
+      ]
+    }
+  ],
+  "entityCandidates": [
+    {
+      "id": "v03-ch05-entity-aiz",
+      "name": "Aizu / Aiz Wallenstein",
+      "category": "character-candidate-cross-reference",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5259,
+        "lineEnd": 5271,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Aiz en la expedición"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-tiona",
+      "name": "Tiona / Tiona Hiryute",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5233,
+        "lineEnd": 5245,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Tiona conversa"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-tione",
+      "name": "Tione",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5233,
+        "lineEnd": 5245,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Tione conversa"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-bate",
+      "name": "Bate",
+      "category": "character-candidate-name-as-written-unresolved",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5275,
+        "lineEnd": 5295,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Grafía Bate"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-finn",
+      "name": "Finn / Finn Deimne",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5243,
+        "lineEnd": 5249,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Finn dirige la avanzada"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-riviera",
+      "name": "Riviera",
+      "category": "character-candidate-name-as-written-unresolved",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5245,
+        "lineEnd": 5251,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Grafía Riviera"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-raul",
+      "name": "Raul",
+      "category": "character-candidate-name-as-written",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5455,
+        "lineEnd": 5461,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Finn entrega el mando"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-bell",
+      "name": "Bell / Bell Cranel",
+      "category": "character-candidate-explicit",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7117,
+        "lineEnd": 7133,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Aiz pronuncia su nombre"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-lili",
+      "name": "Lili / Hobbit-chan",
+      "category": "character-candidate-cross-reference",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6111,
+        "lineEnd": 6137,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Lili pide ayuda"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-hestia",
+      "name": "Hestia",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7229,
+        "lineEnd": 7247,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Hestia en Babel"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-freya",
+      "name": "Freya",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6359,
+        "lineEnd": 6385,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Freya observa la batalla"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-ottar",
+      "name": "Ottar",
+      "category": "character-candidate-cross-reference",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6881,
+        "lineEnd": 6889,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Gran Espada usada por Ottar"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-hephaestus",
+      "name": "Hefesto / Hephaestus",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5247,
+        "lineEnd": 5253,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Diosa Hefesto"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-grandfather",
+      "name": "Abuelo de Bell",
+      "category": "character-candidate-unnamed",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5477,
+        "lineEnd": 5509,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Bell recuerda a su abuelo"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-argonauta",
+      "name": "Argonauta",
+      "category": "mythic-hero-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6291,
+        "lineEnd": 6313,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Mito recordado por Tiona"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-minotaur",
+      "name": "Minotauro",
+      "category": "monster-candidate-cross-reference",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5383,
+        "lineEnd": 5417,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Aventureros informan del Minotauro"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-goblin",
+      "name": "Goblin",
+      "category": "monster-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5499,
+        "lineEnd": 5505,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Recuerdo del Goblin"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-killer-ants",
+      "name": "Hormigas Asesinas",
+      "category": "monster-group-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5369,
+        "lineEnd": 5377,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Mención de Hormigas Asesinas"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-loki-family",
+      "name": "Familia Loki",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5231,
+        "lineEnd": 5245,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Expedición Loki"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-hephaestus-family",
+      "name": "Familia Hefesto",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5247,
+        "lineEnd": 5259,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Herreros de Hefesto"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-hestia-family",
+      "name": "Familia Hestia",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7231,
+        "lineEnd": 7235,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Bell pertenece a la Familia"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-smiths",
+      "name": "Herreros de la Familia Hefesto",
+      "category": "support-group-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5247,
+        "lineEnd": 5257,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Apoyo de herrería"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-expedition",
+      "name": "Expedición de la Familia Loki",
+      "category": "event-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5229,
+        "lineEnd": 5235,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "División de fuerzas"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-four-adventurers",
+      "name": "Grupo de cuatro Aventureros",
+      "category": "unnamed-group-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5343,
+        "lineEnd": 5367,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Grupo que informa del Minotauro"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-advance-party",
+      "name": "Equipo de avanzada de Loki",
+      "category": "group-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5243,
+        "lineEnd": 5249,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Equipo de Finn"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-orario",
+      "name": "Orario",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5217,
+        "lineEnd": 5221,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Comparación de tamaño"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-dungeon",
+      "name": "Calabozo",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5217,
+        "lineEnd": 5225,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Geometría de pisos"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-babel",
+      "name": "Babel",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7231,
+        "lineEnd": 7235,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Centro de tratamiento"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-upper-floors",
+      "name": "Pisos Superiores",
+      "category": "dungeon-region-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5383,
+        "lineEnd": 5399,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Minotauro en pisos superiores"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-middle-floors",
+      "name": "Pisos Intermedios",
+      "category": "dungeon-region-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6491,
+        "lineEnd": 6493,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Minotauro en pisos intermedios"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-lower-floors",
+      "name": "Pisos Inferiores",
+      "category": "dungeon-region-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5223,
+        "lineEnd": 5229,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Expedición a pisos inferiores"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-floor-1",
+      "name": "Primer piso",
+      "category": "dungeon-floor-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5223,
+        "lineEnd": 5227,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Tamaño del primer piso"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-floor-5",
+      "name": "Quinto piso",
+      "category": "dungeon-floor-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5217,
+        "lineEnd": 5221,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Tamaño del quinto piso"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-floor-7",
+      "name": "Séptimo piso",
+      "category": "dungeon-floor-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5243,
+        "lineEnd": 5245,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Avanzada al séptimo piso"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-floor-9",
+      "name": "Noveno piso",
+      "category": "dungeon-floor-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5443,
+        "lineEnd": 5449,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Minotauro en el noveno piso"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-floor-18",
+      "name": "Piso 18",
+      "category": "dungeon-floor-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5455,
+        "lineEnd": 5461,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Destino de la expedición"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-floor-40",
+      "name": "Piso 40",
+      "category": "dungeon-floor-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5217,
+        "lineEnd": 5221,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Tamaño del piso 40"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-hestia-dagger",
+      "name": "Daga de Hestia",
+      "category": "weapon-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6453,
+        "lineEnd": 6471,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Daga de Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-baselard",
+      "name": "Baselard",
+      "category": "weapon-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5703,
+        "lineEnd": 5721,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Baselard"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-great-sword",
+      "name": "Gran Espada",
+      "category": "weapon-candidate-cross-reference",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 5411,
+        "lineEnd": 5417,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Arma del Minotauro"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-sacred-text",
+      "name": "Texto Sagrado",
+      "category": "status-record-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7031,
+        "lineEnd": 7049,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Texto Sagrado"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-divine-mirror",
+      "name": "Espejo de Dios",
+      "category": "divine-tool-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6367,
+        "lineEnd": 6379,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Espejo de Dios"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-divine-power",
+      "name": "Poder de Dios",
+      "category": "divine-system-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6367,
+        "lineEnd": 6373,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Poder divino"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-grace",
+      "name": "Gracia",
+      "category": "divine-system-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7111,
+        "lineEnd": 7115,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Gracia"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-magic-stone",
+      "name": "Piedra Mágica",
+      "category": "monster-drop-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6981,
+        "lineEnd": 6991,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Piedra Mágica"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-firebolt",
+      "name": "Firebolt",
+      "category": "magic-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6541,
+        "lineEnd": 6579,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Firebolt"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-basic-abilities",
+      "name": "Habilidades Básicas",
+      "category": "status-category-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7071,
+        "lineEnd": 7087,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Habilidades Básicas"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-level-1",
+      "name": "Nivel 1",
+      "category": "adventurer-level-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 6091,
+        "lineEnd": 6093,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Bell en nivel 1"
+        ]
+      }
+    },
+    {
+      "id": "v03-ch05-entity-level-2",
+      "name": "Nivel 2",
+      "category": "adventurer-level-candidate",
+      "sourceRef": {
+        "volumeId": "v03",
+        "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+        "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+        "lineStart": 7137,
+        "lineEnd": 7141,
+        "chapter": "Capítulo 05 - El Deseo de un Héroe",
+        "sectionPath": [
+          "Capítulo 05 - El Deseo de un Héroe",
+          "Bell alcanza nivel 2"
+        ]
+      }
+    }
+  ],
+  "narrativeFindings": [
+    {
+      "id": "v03-ch05-f01",
+      "category": "expedition-structure",
+      "statement": "La expedición de la Familia Loki divide sus fuerzas para desplazarse por el Calabozo, cuyos pisos y habitaciones limitan el movimiento de grupos grandes.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5217,
+          "lineEnd": 5231,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Tamaño del Calabozo y organización"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f02",
+      "category": "hephaestus-smith-support",
+      "statement": "Herreros de la Familia Hefesto acompañan la expedición para reparar armas y evitar cargar repuestos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5233,
+          "lineEnd": 5257,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Herreros y logística de armas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f03",
+      "category": "aiz-thoughts-and-bate",
+      "statement": "Aiz recuerda a Bell cuando Bate habla despectivamente de los débiles y del valor propio.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5275,
+          "lineEnd": 5331,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Conversación de Loki y reflexión de Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f04",
+      "category": "minotaur-upper-floor-report",
+      "statement": "Cuatro Aventureros informan que un Minotauro apareció en el noveno piso con una Gran Espada y luchando contra un chico de cabello blanco. Es un testimonio atribuido.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5357,
+          "lineEnd": 5399,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Relato de los Aventureros"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5405,
+          "lineEnd": 5427,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Descripción del chico y preguntas de Finn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f05",
+      "category": "aiz-and-finn-response",
+      "statement": "Finn sospecha una intervención divina. Aiz corre al noveno piso; Finn la sigue con Riviera y delega el resto de la expedición a Raul para continuar al piso 18.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5425,
+          "lineEnd": 5473,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Sospecha, partida y delegación"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f06",
+      "category": "grandfather-hero-ethic",
+      "statement": "Bell recuerda que su abuelo fue su primer modelo de héroe y le enseñó que huir o pedir ayuda no es vergonzoso; quedarse inmóvil sin decidir sí lo es.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5477,
+          "lineEnd": 5529,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Recuerdos del abuelo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f07",
+      "category": "bell-fear-and-survival",
+      "statement": "Bell queda paralizado por el miedo y evade ataques. Comprende que no podrá sobrevivir indefinidamente sin cambiar su actitud.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5531,
+          "lineEnd": 5579,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Parálisis y evasión"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5581,
+          "lineEnd": 5650,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Ataques y necesidad de escapar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f08",
+      "category": "lili-escape-decision",
+      "statement": "Bell pide a Lili que huya porque su presencia dificulta su escape. Lili se resiste inicialmente, pero finalmente corre.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5651,
+          "lineEnd": 5687,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell pide a Lili huir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f09",
+      "category": "bell-protects-lili",
+      "statement": "Bell comprende que el Minotauro podría perseguir a Lili si él escapa y decide quedarse para contenerlo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5689,
+          "lineEnd": 5711,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell decide no escapar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f10",
+      "category": "bell-agility-and-technique",
+      "statement": "Bell usa su agilidad y las técnicas aprendidas de Aiz para desviar los ataques, pero el Minotauro mantiene una ventaja enorme de fuerza.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5713,
+          "lineEnd": 5795,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell combate y recibe el ataque del cuerno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f11",
+      "category": "minotaur-injury",
+      "statement": "El Minotauro atraviesa el brazal de Bell con su cuerno, lo levanta y lo arroja al suelo. Bell queda lesionado y apenas puede moverse.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5791,
+          "lineEnd": 5850,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "El Minotauro hiere a Bell"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5851,
+          "lineEnd": 5889,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell queda tendido"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f12",
+      "category": "aiz-rescue-and-bell-choice",
+      "statement": "Aiz llega, se interpone, reconoce el esfuerzo de Bell y promete salvarlo. Bell se levanta y declara que no permitirá que Aiz vuelva a salvarlo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5891,
+          "lineEnd": 5959,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Aiz consuela a Bell"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 5961,
+          "lineEnd": 6055,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell decide luchar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f13",
+      "category": "lili-finds-help",
+      "statement": "Lili no abandona a Bell: encuentra a Aiz y la guía al noveno piso. Riviera cura sus heridas.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6107,
+          "lineEnd": 6137,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Lili pide ayuda y guía a Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f14",
+      "category": "bate-moral-conflict",
+      "statement": "Bate primero rechaza intervenir y después avanza para no convertirse en alguien que aplasta a una persona más débil.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6099,
+          "lineEnd": 6105,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Debate sobre intervenir"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6139,
+          "lineEnd": 6161,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bate cambia de postura"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f15",
+      "category": "bell-observed-growth",
+      "statement": "La Familia Loki observa que Bell cambió mucho desde que Bate lo vio como novato aproximadamente un mes antes.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6171,
+          "lineEnd": 6255,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "La Familia Loki observa el combate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f16",
+      "category": "argonauta-parallel",
+      "statement": "Tiona compara la lucha con el mito de Argonauta. Es una interpretación de Tiona, no una identidad de Bell.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6291,
+          "lineEnd": 6321,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Tiona recuerda Argonauta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f17",
+      "category": "bell-first-hero-desire",
+      "statement": "Bell expresa por primera vez que quiere convertirse en un héroe capaz de derrotar al Minotauro.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6325,
+          "lineEnd": 6353,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Deseo de Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f18",
+      "category": "freya-divine-mirror",
+      "statement": "Freya observa la batalla mediante el Espejo de Dios, cuyo uso privado está prohibido, y abre un canal bajo condiciones excepcionales.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6359,
+          "lineEnd": 6379,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Freya usa el Espejo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f19",
+      "category": "bell-soul-and-potential",
+      "statement": "Freya percibe que el alma de Bell brilla por un deseo puro de convertirse en héroe. No se nombra una habilidad nueva.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6381,
+          "lineEnd": 6400,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Brillo del alma de Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f20",
+      "category": "aiz-technique-in-combat",
+      "statement": "Bell lee los movimientos del Minotauro y utiliza la técnica defensiva de Aiz para desviar la Gran Espada.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6403,
+          "lineEnd": 6449,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Lectura de movimientos"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6451,
+          "lineEnd": 6473,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Técnica de Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f21",
+      "category": "minotaur-durability-and-firebolt",
+      "statement": "La Daga de Hestia le permite defenderse, pero la Baselard apenas hiere. Firebolt causa quemaduras y retroceso, no daño decisivo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6475,
+          "lineEnd": 6507,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Resistencia del Minotauro"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6535,
+          "lineEnd": 6579,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Límites de Firebolt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f22",
+      "category": "bell-disarms-minotaur",
+      "statement": "Bell arroja los restos de la Baselard para distraer al Minotauro, hiere su muñeca con la Daga de Hestia, lo desarma y toma la Gran Espada.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6601,
+          "lineEnd": 6675,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Distracción y desarme"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6677,
+          "lineEnd": 6693,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell toma la Gran Espada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f23",
+      "category": "bell-final-sword-duel",
+      "statement": "Bell combina Firebolt a corta distancia con golpes de la Gran Espada y logra herir al Minotauro antes de la contienda final.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6695,
+          "lineEnd": 6775,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Ataques combinados"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6777,
+          "lineEnd": 6829,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Duelo final"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f24",
+      "category": "great-sword-break-and-hidden-dagger",
+      "statement": "La Gran Espada se rompe tras el uso de Ottar y el Minotauro. Bell usa la Daga de Hestia oculta y canaliza Firebolt dentro del cuerpo del monstruo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6833,
+          "lineEnd": 6919,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Rotura de la Gran Espada"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6921,
+          "lineEnd": 6991,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Daga oculta y ataque decisivo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f25",
+      "category": "minotaur-defeat-and-magic-stone",
+      "statement": "El disparo final de Firebolt destruye la parte superior del Minotauro y una Piedra Mágica cae al suelo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6967,
+          "lineEnd": 6991,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Disparo final y Piedra Mágica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f26",
+      "category": "bell-status-and-name",
+      "statement": "Tras la victoria, Bell queda inmóvil por el esfuerzo. Aiz afirma que las Habilidades Básicas que puede leer están en rango S; también aparece un valor SS observado por Riviera, pero la tabla no es completa. Aiz pronuncia el nombre Bell Cranel.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 6995,
+          "lineEnd": 7049,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Reacción y Texto Sagrado"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7051,
+          "lineEnd": 7087,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Rangos S y SS"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7089,
+          "lineEnd": 7133,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Nombre de Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03-ch05-f27",
+      "category": "level-up-summary-and-epilogue",
+      "statement": "El interludio afirma que el proceso tomó un mes, se derrotaron 3001 monstruos y Bell alcanzó el nivel 2 tres días antes. El epílogo recuerda a su abuelo y termina con Hestia felicitándolo en Babel.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7137,
+          "lineEnd": 7141,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Resumen del ascenso"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7145,
+          "lineEnd": 7225,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Memoria del abuelo"
+          ]
+        },
+        {
+          "volumeId": "v03",
+          "path": "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
+          "expectedBlobSha": "574be0e9d7009a5ec4af26ce55dc31d071f3a620",
+          "lineStart": 7229,
+          "lineEnd": 7267,
+          "chapter": "Capítulo 05 - El Deseo de un Héroe",
+          "sectionPath": [
+            "Capítulo 05 - El Deseo de un Héroe",
+            "Bell en Babel y notas finales"
+          ]
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Aprobación humana de los 27 hallazgos pendiente.",
+    "No normalizar Bate ni Riviera con nombres de otras traducciones.",
+    "Separar el testimonio de los cuatro Aventureros sobre el Minotauro de la escena observada directamente.",
+    "Finn sospecha intervención divina, pero no identifica al Dios responsable.",
+    "No inferir destino ni identidad de los cuatro Aventureros.",
+    "Lili busca ayuda y guía a Aiz; no registrar su huida como abandono.",
+    "Mente Cero es una descripción traducida del estado posterior al combate, no una habilidad.",
+    "Argonauta es un paralelo mítico mencionado por Tiona, no identidad de Bell.",
+    "No inferir quién más conoce la observación de Freya mediante el Espejo.",
+    "El brillo del alma de Bell es interpretación de Freya, no una habilidad nueva.",
+    "Firebolt no derrota por sí solo al Minotauro.",
+    "La Gran Espada se rompe tras el uso de Ottar y del Minotauro, según el texto.",
+    "La lectura del Texto Sagrado es ambigua entre rangos S y SS; no completar una tabla.",
+    "3001 monstruos, aproximadamente un mes y nivel 2 tres días antes se conservan sin inventar fechas.",
+    "El epílogo es un recuerdo de Bell; no añadir biografía al abuelo.",
+    "Las cinco imágenes Base64 se preservan sin extraer datos.",
+    "Las notas al pie 1–5 son notas editoriales, no acontecimientos.",
+    "No integrar hallazgos a fichas, Atlas, cronología o Continuity Guard sin aprobación humana."
+  ],
+  "integration": {
+    "characterRecordsCreated": 0,
+    "eventRecordsCreated": 0,
+    "atlasLinksCreated": 0,
+    "continuityAssertionsCreated": 0
+  },
+  "canonAssertions": []
+});
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
-    ["v03:4", CHAPTER_04]
+    ["v03:4", CHAPTER_04],
+    ["v03:5", CHAPTER_05]
   ]);
 
   function clone(value) {

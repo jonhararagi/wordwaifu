@@ -52,7 +52,7 @@ Ejecutar `node tests/test_narrative_extraction.cjs`. La prueba cubre segmentaci�
 
 ## Avance documental · Volumen 03
 
-El registro por capítulo contiene ahora cuatro unidades con cobertura de fuente independiente:
+El registro por capítulo contiene ahora cinco unidades con cobertura de fuente independiente:
 
 | Capítulo | Líneas | Segmentos | Hallazgos respaldados | Candidatos de entidades | Aprobación humana |
 |---|---:|---:|---:|---:|---|
@@ -60,23 +60,25 @@ El registro por capítulo contiene ahora cuatro unidades con cobertura de fuente
 | Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 5/5 | 10/10 | 25 | Pendiente |
 | Capítulo 03 · Ataque Negro | 2363–3598 | 4/4 | 15/15 | 25 | Pendiente |
 | Capítulo 04 · El Significado de una Aventura | 3599–5214 | 9/9 | 23/23 | 38 | Pendiente |
+| Capítulo 05 · El Deseo de un Héroe | 5215–7267 | 9/9 | 27/27 | 49 | Pendiente |
 
 Documentos de reconstrucción:
 - `docs/DMR-065_V03_CH01_RECONSTRUCTION.md`
 - `docs/DMR-065_V03_CH02_RECONSTRUCTION.md`
 - `docs/DMR-065_V03_CH03_RECONSTRUCTION.md`
 - `docs/DMR-065_V03_CH04_RECONSTRUCTION.md`
+- `docs/DMR-065_V03_CH05_RECONSTRUCTION.md`
 
-El registro técnico `src/narrative-review-ledger.js` expone revisiones y auditorías independientes para los cuatro capítulos. La biblioteca de volúmenes consume el registro dinámicamente y presenta los segmentos sin mantener una lista paralela. Cada acceso de segmento conserva el salto a la línea original del Markdown.
+El ledger expone revisiones y auditorías independientes para los cinco capítulos. La biblioteca consume el registro dinámicamente y permite saltar a las líneas originales del Markdown.
 
-Los 56 hallazgos de los cuatro capítulos tienen soporte textual y siguen pendientes de aprobación humana. Los 98 registros de candidatos son conteos por capítulo, no un total de entidades únicas, y no representan porcentaje de canon extraído. Ninguno se ha transferido a fichas definitivas, Atlas, cronología o Continuity Guard.
+Los 83 hallazgos de los cinco capítulos tienen soporte textual y siguen pendientes de aprobación humana. Los 147 registros de candidatos son conteos por capítulo, no necesariamente entidades únicas. Ninguno se transfirió a fichas definitivas, Atlas, cronología o Continuity Guard.
 
-### Capítulo 04 · control de interpretación
+### Capítulo 05 · control de interpretación
 
-La fuente contiene tres imágenes Base64 en las líneas 4091, 4543 y 5213. Se conservaron como parte del Markdown y no se utilizaron para completar identidades ni crear hechos adicionales.
+La fuente cubre las líneas 5215–7267 e incluye epílogo y notas al pie finales. Los ocho encabezados `# × × ×` forman nueve segmentos contiguos. Las cinco imágenes Base64 de las líneas 6973, 7143, 7251, 7253 y 7255 se preservaron y no se utilizaron para completar información.
 
-Se mantienen abiertas la identidad de la Diosa que planeó el ataque contra Ottar, la posible vinculación del Minotauro robado con el que aparece después en el noveno piso y la relación de ese monstruo con el preparado por Ottar en el Capítulo 02. La identidad de quienes observan a Bell al entrar al Calabozo tampoco queda resuelta. El consejo de Ryuu sobre el aumento de nivel se registra como explicación pronunciada por ella en la escena, y el informe de Eina como una propuesta con consecuencias posibles, no ejecutadas.
+Se mantienen separados el testimonio de los cuatro Aventureros sobre el Minotauro en el noveno piso, la sospecha de Finn sobre una posible intervención divina y la escena de Bell enfrentándose a esa criatura. Lili se aleja para buscar ayuda y guía a Aiz; no se registra como abandono. La comparación con Argonauta es una interpretación de Tiona. Freya observa mediante el Espejo de Dios, pero sus interpretaciones sobre el alma de Bell no se convierten en habilidades. La lectura del Texto Sagrado contiene una ambigüedad entre rangos S y SS. El interludio informa que Bell alcanzó el nivel 2 tres días antes, tras aproximadamente un mes y 3001 monstruos derrotados.
 
-Los hallazgos se detienen en el límite de la fuente. No se infiere el desenlace posterior de la lucha contra el Minotauro ni el estado final de Lili.
+El epílogo se registra como recuerdo de Bell con su abuelo y escena de recuperación en Babel. Las imágenes y notas al pie se conservan como elementos originales, no como acontecimientos adicionales.
 
 Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revisión narrativa escena por escena todavía no está completada.
