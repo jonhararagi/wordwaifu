@@ -11,6 +11,16 @@
     path: "lore/danmachi/volumes/main/Volumen [03] • DanMachi.md",
     expectedBlobSha: "574be0e9d7009a5ec4af26ce55dc31d071f3a620"
   });
+
+  const SOURCES = Object.freeze({
+    v03: SOURCE,
+    v04: Object.freeze({
+      volumeId: "v04",
+      path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+      expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d"
+    })
+  });
+
   const CHAPTER_TITLE = "Capítulo 01 – Los Golpes de la Princesa de la Espada";
 
   function sourceRef(lineStart, lineEnd, section, chapterTitle = CHAPTER_TITLE) {
@@ -3198,12 +3208,1893 @@
   "canonAssertions": []
 });
 
+
+  const CHAPTER_01_V04 = Object.freeze({
+  "id": "dmr-065-v04-ch01",
+  "volumeId": "v04",
+  "chapterNumber": 1,
+  "title": "Capítulo 01 – Reunión de Dios",
+  "lineStart": 181,
+  "lineEnd": 1616,
+  "status": "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+  "sourceRef": {
+    "volumeId": "v04",
+    "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+    "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+    "lineStart": 181,
+    "lineEnd": 1616,
+    "chapter": "Capítulo 01 – Reunión de Dios",
+    "sectionPath": [
+      "Capítulo 01 – Reunión de Dios",
+      "Capítulo completo"
+    ]
+  },
+  "summary": "Bell informa a Eina de su ascenso y le relata que derrotó solo a un Minotauro en el piso 9. Eina estudia su crecimiento, le advierte que priorice volver vivo y le ayuda a decidir entre tres Habilidades de Desarrollo. Bell elige Suerte y Hestia actualiza su Estado a nivel 2, donde aparece Firebolt y la habilidad Deseo del Héroe (Argonaut), aún sin función plenamente conocida. El recuerdo del mito de Argonaut y del abuelo de Bell vincula la habilidad con su antiguo deseo de ser héroe sin afirmar que Bell sea Argonaut. En la Reunión de Dios, los participantes intercambian información, tratan la amenaza del Reino, deciden alias y discuten el rápido ascenso de Bell. Freya interviene para impedir que se exija el Estado de Bell; Loki más tarde advierte a Hestia que Freya ha protegido al niño. La sesión concluye con el alias Pequeño Novato. De regreso al Gremio, el superior decide no difundir el informe de crecimiento por considerarlo peligroso para Aventureros de nivel 1.",
+  "segments": [
+    {
+      "id": "dmr-065-v04-ch01-s01",
+      "label": "Eina, el informe de Bell y la elección de la Habilidad de Desarrollo",
+      "lineStart": 181,
+      "lineEnd": 484,
+      "mappingStatus": "VERIFIED_UNIT_START",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Eina se disculpa por revelar en público el ascenso de Bell. Le pide un registro de sus actividades para estudiar su crecimiento y valorar una difusión anónima que ayude a otros Aventureros, preservando la privacidad de Bell. El relato confirma que Bell informó haber derrotado solo a un Minotauro en el piso 9 tres días antes, dato que coincide con un informe de miembros de bajo nivel de la Familia Loki. Eina le insiste en volver vivo y no actuar imprudentemente. La conversación pasa a las Habilidades de Desarrollo: Bell dispone de tres candidatas, Resistencia Anormal, Hunter y Suerte. La tercera es desconocida para Eina; la hipótesis de Hestia sobre una Protección Divina y la conjetura de Eina sobre el Botín permanecen como especulaciones. Eina aconseja elegir según el objetivo vital de Bell, no solo por la utilidad inmediata. Sus cuatro líneas de tiempo no se usan para resolver la duración exacta del ascenso.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 191,
+          "lineEnd": 197,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · divulgación pública y disculpa de Eina"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 223,
+          "lineEnd": 241,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · solicitud de registro y posible difusión anónima"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 247,
+          "lineEnd": 263,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · informe del Minotauro en el piso 9"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 277,
+          "lineEnd": 287,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · advertencia de Eina sobre regresar vivo"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 323,
+          "lineEnd": 341,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · mecánica y retención de Habilidades de Desarrollo"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 343,
+          "lineEnd": 389,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · tres candidatas y rareza de Suerte"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 395,
+          "lineEnd": 407,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · especulación sobre Protección Divina y Botín"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 429,
+          "lineEnd": 475,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 1 · consejo de Eina según los objetivos de Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch01-s02",
+      "label": "Actualización de Estado, Deseo del Héroe y recuerdo de Argonaut",
+      "lineStart": 485,
+      "lineEnd": 826,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bell decide escoger Suerte tras la conversación con Eina, confiando en su criterio aunque no conozca sus efectos. Hestia actualiza su Estado y Bell alcanza oficialmente el nivel 2; el ascenso no produce una transformación física perceptible, aunque Hestia afirma que el crecimiento del Estado y del arma es genuino y explica los Parámetros Ocultos. El documento registra Firebolt y la Habilidad Deseo del Héroe (Argonaut), descrita como el derecho a cargar para una acción activa. El funcionamiento de la habilidad queda sin resolver: Hestia propone que podría actuar en acciones conscientes y quizá en contraataques, pero ambos admiten que hace falta observarla en combate. Bell recuerda el mito de Argonaut y la opinión de su abuelo de que el muchacho de esa historia se vuelve más extraordinario después. Se mantiene como recuerdo e inspiración, no como identidad de Bell. Hestia parte a la Reunión de Dios, donde se decidirá el alias de Bell.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 495,
+          "lineEnd": 511,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · decisión de Bell y comienzo de la actualización"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 521,
+          "lineEnd": 565,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · ascenso al nivel 2 y Parámetros Ocultos"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 577,
+          "lineEnd": 609,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · Estado de Bell, Firebolt y Deseo del Héroe"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 621,
+          "lineEnd": 651,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · reacción de Bell al nombre de la habilidad"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 701,
+          "lineEnd": 723,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · límites del conocimiento sobre la habilidad"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 727,
+          "lineEnd": 743,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · mito de Argonaut y recuerdo del abuelo"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 753,
+          "lineEnd": 767,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · periodicidad y propósito de la Reunión de Dios"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 817,
+          "lineEnd": 825,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 2 · promesa de Hestia sobre el alias"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch01-s03",
+      "label": "La Reunión de Dios, la protección de Freya y el nombramiento",
+      "lineStart": 827,
+      "lineEnd": 1428,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Se explica la evolución de la Reunión de Dios desde una reunión informal hasta un espacio de intercambio de información entre las principales Familias y de coordinación con el Gremio. Loki dirige la reunión en el piso 30; se menciona que el Reino prepara un ataque contra Orario y que la información debe comunicarse al Gremio. El nombramiento de alias se presenta como un ritual en el que los Dioses suelen burlarse de los Aventureros, aunque algunas Familias pueden evitarlo por influencia. En la conversación entre Freya e Ishtar, Freya afirma que un Minotauro de su Familia fue atacado por Amazonas enmascaradas y escapó hacia los Pisos Superiores; es una versión pronunciada por Freya, no una verdad corroborada independientemente en este capítulo. Loki cuestiona a Hestia por el rápido ascenso de Bell y compara el plazo con el primer ascenso de Aiz. Freya interviene para detener la exigencia de revelar el Estado y propone una explicación basada en la experiencia obtenida al derrotar al Minotauro. El texto no confirma sus motivos. Hestia teme revelar la habilidad de Bell; aquí surge la discrepancia entre el nombre registrado en su Estado y otra denominación que el narrador atribuye a la habilidad.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 829,
+          "lineEnd": 839,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · origen y evolución de la Reunión de Dios"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 845,
+          "lineEnd": 891,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · sede, asistentes e inicio de la reunión"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 937,
+          "lineEnd": 965,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · información sobre el Reino y el Gremio"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 981,
+          "lineEnd": 1089,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · dinámica de los alias y ejemplo de Mikoto"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1095,
+          "lineEnd": 1117,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · versión de Freya sobre el Minotauro y las Amazonas"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1131,
+          "lineEnd": 1135,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · reacción cautelosa de Hestia"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1201,
+          "lineEnd": 1229,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · interrogatorio de Loki y explicación de la Gracia"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1239,
+          "lineEnd": 1257,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · reserva de Hestia y nombre discordante de la habilidad"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1271,
+          "lineEnd": 1307,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · intervención de Freya y explicación alternativa"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1379,
+          "lineEnd": 1423,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 3 · advertencia final de Loki a Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch01-s04",
+      "label": "El alias de Bell y la decisión del Gremio sobre el informe",
+      "lineStart": 1429,
+      "lineEnd": 1616,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "La escena vuelve al Gremio. El superior de Eina rechaza difundir el informe de actividad de Bell: presentarlo como una guía de ascenso podría empujar a Aventureros de nivel 1 a imitar un método letal, en particular la caza en solitario de Hormigas Asesinas y el enfrentamiento con un Minotauro. El Gremio decide ocultar ese modelo de crecimiento y reprende a Eina por haber divulgado el nivel de Bell en público. Misha explica que la ficha presentada a la Reunión de Dios fue preparada con muy poco tiempo y estaba desordenada. Tras la reunión, los empleados reciben los resultados de los alias. Eina localiza el de Bell y lee que ha sido llamado Pequeño Novato. El título queda registrado como resultado anunciado; las bromas previas de los Dioses no son el alias definitivo.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1431,
+          "lineEnd": 1459,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 4 · revisión del informe por el superior"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1461,
+          "lineEnd": 1485,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 4 · método peligroso y confidencialidad"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1487,
+          "lineEnd": 1499,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 4 · ficha apresurada de Misha"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1527,
+          "lineEnd": 1557,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 4 · espera y llegada de resultados"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1569,
+          "lineEnd": 1577,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 4 · reacción de los empleados"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1585,
+          "lineEnd": 1613,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Bloque 4 · Eina descubre el alias Pequeño Novato"
+          ]
+        }
+      ]
+    }
+  ],
+  "entityCandidates": [
+    {
+      "id": "v04-ch01-entity-bell-cranel",
+      "name": "Bell Cranel",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 593,
+        "lineEnd": 607,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 2 · nombre y Estado de Bell"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-eina-tulle",
+      "name": "Eina Tulle",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 185,
+        "lineEnd": 191,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · disculpa de Eina; apellido referido como Tulle en la escena del Gremio"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-hestia",
+      "name": "Hestia",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 395,
+        "lineEnd": 405,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · recomendación atribuida a Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-loki",
+      "name": "Loki",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 891,
+        "lineEnd": 899,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · dirección de la Reunión de Dios"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-hephaestus",
+      "name": "Hefesto",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 865,
+        "lineEnd": 869,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · conversación con Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-freya",
+      "name": "Freya",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 857,
+        "lineEnd": 859,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · asistencia a la Reunión de Dios"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-ishtar",
+      "name": "Ishtar",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1095,
+        "lineEnd": 1103,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · diálogo con Freya"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-ares",
+      "name": "Ares",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 937,
+        "lineEnd": 943,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · Dios de la Guerra mencionado en el informe político"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-uranus",
+      "name": "Urano",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 961,
+        "lineEnd": 965,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · referencia a la información del Reino"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-soma",
+      "name": "Soma",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 913,
+        "lineEnd": 927,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · anécdota sobre el Dios Soma"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-ganesha",
+      "name": "Ganesha",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1365,
+        "lineEnd": 1369,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · intervención durante la discusión de alias"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-takemikazuchi",
+      "name": "Takemikazuchi",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1043,
+        "lineEnd": 1053,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · intervención por Mikoto"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-mikoto-yamato",
+      "name": "Mikoto Yamato",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1023,
+        "lineEnd": 1027,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · registro y nombramiento"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-aiz-wallenstein",
+      "name": "Aiz Wallenstein",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1145,
+        "lineEnd": 1149,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · registro de Aiz en el nombramiento"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-welf-incomplete",
+      "name": "Welf",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1357,
+        "lineEnd": 1363,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · mención de Welf sin apellido en este pasaje"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-seti-seruti",
+      "name": "Seti Seruti",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 981,
+        "lineEnd": 1003,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · Aventurero cuyo alias se decide"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-misha-flott",
+      "name": "Misha Flott",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1487,
+        "lineEnd": 1497,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 4 · conversación con el superior"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-hestia",
+      "name": "Familia Hestia",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 417,
+        "lineEnd": 421,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · Familia de Bell"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-loki",
+      "name": "Familia Loki",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 251,
+        "lineEnd": 255,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · informe coincidente sobre el Minotauro"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-soma",
+      "name": "Familia Soma",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 913,
+        "lineEnd": 923,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · referencia a Soma"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-freya",
+      "name": "Familia Freya",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1095,
+        "lineEnd": 1101,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · miembros a cargo de Freya"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-ishtar",
+      "name": "Familia Ishtar",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1093,
+        "lineEnd": 1097,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · miembros pendientes de Ishtar"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-hephaestus",
+      "name": "Familia Hefesto",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1093,
+        "lineEnd": 1093,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · lista de Familias"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-ganesha",
+      "name": "Familia Ganesha",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1093,
+        "lineEnd": 1093,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · lista de Familias"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-takemikazuchi",
+      "name": "Familia Takemikazuchi",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1023,
+        "lineEnd": 1025,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · afiliación de Mikoto"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-familia-set",
+      "name": "Familia Set",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 981,
+        "lineEnd": 1001,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · afiliación de Seti Seruti"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-guild",
+      "name": "Gremio",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 235,
+        "lineEnd": 241,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · uso y difusión de información"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-orario",
+      "name": "Orario",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 837,
+        "lineEnd": 837,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · ciudad cubierta por la reunión"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-floor-30",
+      "name": "Piso 30",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 845,
+        "lineEnd": 849,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · sede de la Reunión de Dios"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-kingdom",
+      "name": "Reino",
+      "category": "location-or-political-entity-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 937,
+        "lineEnd": 943,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · Reino que prepara una ofensiva"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-lower-world",
+      "name": "Mundo Inferior",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 989,
+        "lineEnd": 999,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · referencia al mundo de los Aventureros"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-minotaur",
+      "name": "Minotauro",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 247,
+        "lineEnd": 255,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · enfrentamiento de Bell"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-killer-ants",
+      "name": "Hormigas Asesinas",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1461,
+        "lineEnd": 1465,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 4 · criaturas que Bell cazó"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-goblin",
+      "name": "Goblin",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 517,
+        "lineEnd": 517,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 2 · primer logro recordado por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-masked-amazons",
+      "name": "Amazonas enmascaradas",
+      "category": "group-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1109,
+        "lineEnd": 1115,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · grupo mencionado en la versión de Freya"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-abnormal-resistance",
+      "name": "Resistencia Anormal",
+      "category": "development-skill-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 343,
+        "lineEnd": 349,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · primera habilidad candidata"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-hunter",
+      "name": "Hunter",
+      "category": "development-skill-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 349,
+        "lineEnd": 353,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · segunda habilidad candidata"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-luck",
+      "name": "Suerte",
+      "category": "development-skill-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 355,
+        "lineEnd": 387,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · tercera habilidad candidata"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-firebolt",
+      "name": "Firebolt",
+      "category": "magic-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 599,
+        "lineEnd": 603,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 2 · magia en el Estado"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-hero-wish-argonaut",
+      "name": "Deseo del Héroe (Argonaut)",
+      "category": "skill-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 605,
+        "lineEnd": 609,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 2 · nombre y descripción en el Estado"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-unbreakable-wish-variant",
+      "name": "Deseo Inquebrantable",
+      "category": "skill-name-variant-needs-human-resolution",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1237,
+        "lineEnd": 1243,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · nombre alternativo discordante atribuido a la habilidad de Bell"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-divine-grace",
+      "name": "Gracia de Dios",
+      "category": "power-system-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1219,
+        "lineEnd": 1229,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 3 · explicación de Loki"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-status",
+      "name": "Estado",
+      "category": "power-system-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 323,
+        "lineEnd": 341,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 1 · Habilidades de Desarrollo y actualización"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-hidden-parameters",
+      "name": "Parámetros Ocultos",
+      "category": "power-system-concept-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 561,
+        "lineEnd": 565,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 2 · explicación de valores acumulados"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-sword-princess",
+      "name": "Princesa de la Espada",
+      "category": "title-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 761,
+        "lineEnd": 763,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 2 · título de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch01-entity-little-rookie",
+      "name": "Pequeño Novato",
+      "category": "title-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1605,
+        "lineEnd": 1613,
+        "chapter": "Capítulo 01 – Reunión de Dios",
+        "sectionPath": [
+          "Capítulo 01 – Reunión de Dios",
+          "Bloque 4 · alias anunciado para Bell"
+        ]
+      }
+    }
+  ],
+  "narrativeFindings": [
+    {
+      "id": "v04-ch01-f01",
+      "category": "public-level-disclosure",
+      "statement": "Eina se disculpa con Bell porque reveló en voz alta su Aumento de Nivel en el vestíbulo del Gremio, exponiendo información de un Aventurero ante otras Familias.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 191,
+          "lineEnd": 197,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Divulgación pública y disculpa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f02",
+      "category": "guild-activity-record",
+      "statement": "Eina solicita el historial de actividades de Bell para analizar su crecimiento y considera que el Gremio podría compartirlo de forma anónima, con la finalidad de mejorar la seguridad y reducir víctimas sin divulgar datos privados.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 223,
+          "lineEnd": 241,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Registro de actividad y posible difusión anónima"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f03",
+      "category": "bell-minotaur-floor-nine",
+      "statement": "Bell informa que derrotó por sí solo a un Minotauro en el piso 9 tres días antes. El relato indica que un informe de miembros de bajo nivel de la Familia Loki coincide con su testimonio; Eina entiende por qué esos miembros no identificaron públicamente a la facción que lo derrotó.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 247,
+          "lineEnd": 263,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Testimonio de Bell y coincidencia con el informe de Loki"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f04",
+      "category": "eina-survival-warning",
+      "statement": "Eina reconoce que no presenció el enfrentamiento y evita afirmar que la decisión de Bell fuera necesariamente incorrecta, pero le insiste en que regresar vivo es lo más importante y que no debe actuar imprudentemente.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 271,
+          "lineEnd": 287,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Advertencia de Eina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f05",
+      "category": "development-skill-mechanics",
+      "statement": "Las Habilidades de Desarrollo se descubren al subir de nivel a partir de las acciones y los Puntos de Experiencia acumulados. Puede haber varios candidatos, pero se adquiere una sola habilidad por Aumento de Nivel y se incorpora al Estado durante la actualización.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 323,
+          "lineEnd": 341,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Mecánica de las Habilidades de Desarrollo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f06",
+      "category": "three-development-skill-options",
+      "statement": "Eina registra tres candidatas para Bell: Resistencia Anormal, Hunter y Suerte. El texto describe protección frente a estados anormales para la primera y refuerzo contra el mismo tipo de monstruo mediante experiencia para Hunter.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 343,
+          "lineEnd": 367,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Resistencia Anormal, Hunter y Suerte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f07",
+      "category": "luck-unknown-speculation",
+      "statement": "Suerte no tiene precedentes conocidos por Eina y su efecto exacto no está documentado. Hestia solo propone intuitivamente que podría parecerse a una Protección Divina; Eina especula que quizá facilite obtener Botín. Ninguna de esas interpretaciones queda confirmada.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 369,
+          "lineEnd": 407,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Incertidumbre de Suerte y conjeturas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f08",
+      "category": "eina-guides-long-term-choice",
+      "statement": "Eina aconseja a Bell elegir según sus objetivos: Hunter serviría para avanzar con fuerza por el Calabozo, mientras Suerte podría ser necesaria para un objetivo mucho más lejano. Bell decide escoger Suerte basándose en esa conversación y en su intuición.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 429,
+          "lineEnd": 475,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Consejo según los objetivos"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 495,
+          "lineEnd": 503,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Decisión de Bell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f09",
+      "category": "bell-level-two-state-update",
+      "statement": "Hestia realiza la actualización del Estado y Bell alcanza oficialmente el nivel 2. El texto indica que el ascenso no produce un cambio físico perceptible; Hestia explica que las habilidades vuelven a su rango inicial y que los valores acumulados se conservan como Parámetros Ocultos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 507,
+          "lineEnd": 565,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Actualización y Parámetros Ocultos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f10",
+      "category": "bell-level-two-status-entry",
+      "statement": "El Estado transcrito identifica a Bell Cranel como nivel 2, muestra Firebolt como magia y registra la habilidad Deseo del Héroe (Argonaut), descrita como el derecho a cargar para una acción activa. La línea de atributos presenta valores de rango I, sin que esta reconstrucción complete datos ilegibles o ausentes.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 591,
+          "lineEnd": 609,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Registro del Estado y habilidad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f11",
+      "category": "hero-wish-unresolved-function",
+      "statement": "Bell y Hestia no pueden determinar el funcionamiento de Deseo del Héroe. Hestia sugiere tentativamente que podría estar siempre activa y producir efectos durante acciones conscientes como atacar o contraatacar; el texto concluye que deberán observarla en combate.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 699,
+          "lineEnd": 723,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Hipótesis y límites de conocimiento de la habilidad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f12",
+      "category": "argonaut-myth-and-grandfather",
+      "statement": "Bell recuerda el mito de Argonaut como una historia modesta sobre un muchacho que intenta rescatar a una princesa de un Monstruo Toro, pero termina siendo salvado por ella. Su abuelo apreciaba el relato y le dijo que el muchacho se volvía más increíble después. El capítulo presenta un recuerdo e inspiración, no una identidad entre Bell y Argonaut.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 727,
+          "lineEnd": 743,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Recuerdo del mito y del abuelo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f13",
+      "category": "gods-meeting-purpose",
+      "statement": "La Reunión de Dios, celebrada cada tres meses según el diálogo, evolucionó desde una reunión informal hasta un espacio de intercambio de información entre Dioses y Familias, con coordinación sobre asuntos de la ciudad y el Gremio. La sesión descrita es presentada como la milésima y se celebra en el piso 30 con más de treinta Dioses.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 753,
+          "lineEnd": 767,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Periodicidad y función explicadas por Hestia"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 829,
+          "lineEnd": 859,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Evolución, sede y asistentes"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 887,
+          "lineEnd": 895,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Inicio de la milésima reunión"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f14",
+      "category": "kingdom-threat-information",
+      "statement": "Durante la reunión se informa que el Reino parece preparar un ataque contra Orario. Los participantes consideran que el asunto debe comunicarse al Gremio y mencionan a Urano como una posible fuente de información; el capítulo no narra un ataque consumado.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 937,
+          "lineEnd": 965,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Advertencia sobre el Reino y coordinación"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f15",
+      "category": "gods-alias-ritual",
+      "statement": "La reunión incluye un proceso de asignación de alias. El texto muestra que algunos Dioses usan el nombramiento para burlarse de los Aventureros, aunque la influencia de una Familia puede frenar esas bromas. Los títulos propuestos para otros Aventureros durante la sesión no deben confundirse con el alias definitivo de Bell.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 969,
+          "lineEnd": 1019,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Inicio del nombramiento y caso de Seti"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1023,
+          "lineEnd": 1089,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Nombramiento de Mikoto"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1145,
+          "lineEnd": 1173,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Aiz y presión de Loki"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f16",
+      "category": "freya-version-minotaur-ambush",
+      "statement": "Freya afirma ante Ishtar que miembros de su Familia jugaban con un Minotauro cuando Amazonas enmascaradas los atacaron y el monstruo escapó hacia los Pisos Superiores. El dato se conserva como versión expresada por Freya dentro de una disputa; no está corroborado de forma independiente en este capítulo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1095,
+          "lineEnd": 1117,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Versión de Freya ante Ishtar"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1131,
+          "lineEnd": 1135,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Hestia decide no especular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f17",
+      "category": "level-up-duration-discrepancy",
+      "statement": "La duración del progreso de Bell no queda unificada: Eina estima que alcanzó nivel 2 en alrededor de un mes, mientras Loki lo describe como un mes y medio. Loki compara el tiempo con el año que Aiz tardó en su primer Aumento de Nivel. Son estimaciones atribuidas a personajes distintos y deben mantenerse separadas.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 205,
+          "lineEnd": 213,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Estimación de Eina"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1201,
+          "lineEnd": 1217,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Estimación de Loki y comparación con Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f18",
+      "category": "loki-explains-grace-and-status",
+      "statement": "Loki explica que la Gracia de Dios no es un poder improvisado que eleva instantáneamente las estadísticas: el Estado actúa como catalizador y revela aptitudes construidas a partir de experiencias y Puntos de Experiencia acumulados. Esta es la explicación expuesta por Loki en la reunión.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1219,
+          "lineEnd": 1229,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Explicación de Loki sobre Gracia y Estado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f19",
+      "category": "skill-name-conflict",
+      "statement": "El Estado transcrito por Hestia registra Deseo del Héroe (Argonaut), pero durante la discusión sobre lo que Hestia oculta el texto denomina la habilidad Deseo Inquebrantable. El capítulo no explica si se trata de un error de traducción, una variante de nombre o dos referencias distintas; no deben normalizarse como equivalentes sin revisión humana.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 605,
+          "lineEnd": 609,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Nombre registrado en el Estado"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1237,
+          "lineEnd": 1243,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Nombre alternativo en el pasaje de Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f20",
+      "category": "hestia-withholds-status-information",
+      "statement": "Hestia teme que revelar información sobre la habilidad de Bell provoque que los Dioses se interesen excesivamente en él. Niega haber usado Poder Divino y queda sometida a preguntas sobre una posible Transformación; el relato no confirma esa acusación.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1231,
+          "lineEnd": 1257,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Reserva de Hestia y acusación no confirmada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f21",
+      "category": "freya-intervenes-in-status-inquiry",
+      "statement": "Freya interrumpe la presión sobre Hestia con el argumento de que no se debe interferir en asuntos internos de otra Familia ni exigir el Estado de un miembro. Después ofrece una explicación basada en la experiencia del enfrentamiento con el Minotauro. Loki termina aceptando que no es necesario forzar la revelación; el motivo personal de Freya queda sin resolver.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1261,
+          "lineEnd": 1307,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Intervención y explicación de Freya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f22",
+      "category": "loki-warns-hestia-about-freya",
+      "statement": "Al final de la reunión, Loki advierte a Hestia que Freya protegió al niño de su Familia. Hestia recuerda la conducta de Freya y empieza a sospechar que se refiere a Bell, pero el pasaje presenta esa conclusión como inferencia de Hestia.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1379,
+          "lineEnd": 1423,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Advertencia de Loki e inferencia de Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f23",
+      "category": "bell-title-little-rookie",
+      "statement": "Tras discutir distintos nombres posibles, los Dioses asignan a Bell el alias Pequeño Novato. Eina lee el resultado en la lista oficial que llega al Gremio; otros nombres humorísticos sugeridos antes no son el alias elegido.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1335,
+          "lineEnd": 1367,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Discusión de alias y referencia a Welf"
+          ]
+        },
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1595,
+          "lineEnd": 1613,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Eina lee el alias definitivo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch01-f24",
+      "category": "guild-withholds-growth-method",
+      "statement": "El superior del Gremio decide no difundir el informe de Bell porque presentar la caza en solitario de Hormigas Asesinas y la derrota de un Minotauro como método de crecimiento podría incitar a Aventureros de nivel 1 a imitar una conducta mortal. También reprende a Eina por haber divulgado el nivel de Bell. Misha explica que la ficha para la Reunión de Dios se preparó con muy poco tiempo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1451,
+          "lineEnd": 1499,
+          "chapter": "Capítulo 01 – Reunión de Dios",
+          "sectionPath": [
+            "Capítulo 01 – Reunión de Dios",
+            "Decisión de confidencialidad y corrección del informe"
+          ]
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    "Aprobación humana de los 24 hallazgos pendiente.",
+    "El texto presenta dos estimaciones del tiempo de ascenso: Eina dice alrededor de un mes y Loki un mes y medio; no resolver la diferencia sin contexto adicional de los Markdown.",
+    "El Estado dice Deseo del Héroe (Argonaut), pero otro pasaje dice Deseo Inquebrantable; conservar la discrepancia y no tratarlas como la misma habilidad sin validación.",
+    "El efecto de Suerte es desconocido; Protección Divina y mayor obtención de Botín son hipótesis, no efectos comprobados.",
+    "La descripción de Deseo del Héroe como carga para una acción activa no basta para concluir su funcionamiento completo.",
+    "Argonaut es un mito recordado por Bell, no identidad ni reencarnación confirmada.",
+    "La explicación de la Gracia y el Estado es exposición de Loki; no convertir cada formulación en regla canónica sin validación.",
+    "La acusación sobre una Transformación de Bell y el uso de Poder Divino no se confirma.",
+    "Freya presenta una versión sobre Amazonas enmascaradas y un Minotauro, pero el capítulo no la verifica independientemente.",
+    "La razón personal por la que Freya interviene en favor de Hestia no queda establecida.",
+    "Loki advierte que Freya protegió al niño; Hestia infiere que es Bell, pero no se ofrece confirmación adicional.",
+    "Los alias humorísticos de la reunión para Seti, Mikoto o Aiz no deben confundirse con el alias final de Bell.",
+    "El título definitivo de Bell es Pequeño Novato, leído por Eina en la lista enviada al Gremio.",
+    "El Gremio no publica el informe de actividad de Bell por el riesgo de que aventureros de nivel 1 imiten su método.",
+    "No se ha aprobado la creación de fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard."
+  ],
+  "integration": {
+    "characterRecordsCreated": 0,
+    "eventRecordsCreated": 0,
+    "atlasLinksCreated": 0,
+    "continuityAssertionsCreated": 0
+  },
+  "canonAssertions": []
+});
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
     ["v03:4", CHAPTER_04],
-    ["v03:5", CHAPTER_05]
+    ["v03:5", CHAPTER_05],
+    ["v04:1", CHAPTER_01_V04]
   ]);
 
   function clone(value) {
@@ -3231,8 +5122,10 @@
     if (!expectedChapter) {
       issues.push("UNKNOWN_CHAPTER_RECORD");
     }
-    if (chapter.volumeId !== SOURCE.volumeId || chapter.sourceRef?.path !== SOURCE.path ||
-        chapter.sourceRef?.expectedBlobSha !== SOURCE.expectedBlobSha) {
+    const expectedSource = SOURCES[chapter.volumeId];
+    if (!expectedSource || chapter.sourceRef?.volumeId !== expectedSource.volumeId ||
+        chapter.sourceRef?.path !== expectedSource.path ||
+        chapter.sourceRef?.expectedBlobSha !== expectedSource.expectedBlobSha) {
       issues.push("SOURCE_IDENTITY_MISMATCH");
     }
     if (!expectedChapter || chapter.title !== expectedChapter.title ||
@@ -3272,8 +5165,9 @@
       refs.push(...(finding.sourceRefs || []));
     });
     for (const ref of refs) {
-      if (!ref || ref.volumeId !== SOURCE.volumeId || ref.path !== SOURCE.path ||
-          ref.expectedBlobSha !== SOURCE.expectedBlobSha || ref.chapter !== chapter.title ||
+      if (!ref || !expectedSource || ref.volumeId !== expectedSource.volumeId ||
+          ref.path !== expectedSource.path || ref.expectedBlobSha !== expectedSource.expectedBlobSha ||
+          ref.chapter !== chapter.title ||
           !Number.isInteger(ref.lineStart) || !Number.isInteger(ref.lineEnd) ||
           ref.lineStart < chapter.lineStart || ref.lineEnd > chapter.lineEnd || ref.lineEnd < ref.lineStart) {
         issues.push("INVALID_EVIDENCE_REFERENCE");
@@ -3318,7 +5212,7 @@
   }
 
   return Object.freeze({
-    getSource: () => clone(SOURCE),
+    getSource: (volumeId = "v03") => clone(SOURCES[volumeId] || null),
     getChapterReview,
     getChapterReviews,
     inspectChapter,
