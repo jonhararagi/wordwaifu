@@ -13,15 +13,15 @@
   });
   const CHAPTER_TITLE = "Capítulo 01 – Los Golpes de la Princesa de la Espada";
 
-  function sourceRef(lineStart, lineEnd, section) {
+  function sourceRef(lineStart, lineEnd, section, chapterTitle = CHAPTER_TITLE) {
     return {
       volumeId: SOURCE.volumeId,
       path: SOURCE.path,
       expectedBlobSha: SOURCE.expectedBlobSha,
       lineStart,
       lineEnd,
-      chapter: CHAPTER_TITLE,
-      sectionPath: [CHAPTER_TITLE, section]
+      chapter: chapterTitle,
+      sectionPath: [chapterTitle, section]
     };
   }
 
@@ -187,13 +187,215 @@
     canonAssertions: []
   });
 
+  const CHAPTER_02_TITLE = "Capítulo 02 – El Entrenamiento del Toro y el Conejo";
+  const CHAPTER_02 = Object.freeze({
+    id: "dmr-065-v03-ch02",
+    volumeId: "v03",
+    chapterNumber: 2,
+    title: CHAPTER_02_TITLE,
+    lineStart: 1115,
+    lineEnd: 2362,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: sourceRef(1115, 2362, "Capítulo completo", CHAPTER_02_TITLE),
+    summary: "Bell comienza un entrenamiento discreto con Aiz en las murallas del noroeste de Orario, limitado por la próxima expedición de la Familia Loki. Aiz cambia de una demostración de Taijutsu que hiere accidentalmente a Bell a un combate de práctica con su vaina, y le enseña a leer al oponente, defenderse, mantener una visión amplia y desarrollar técnica y adaptabilidad más allá de depender solo de la Gracia. En una perspectiva paralela, Ottar entrena a un Minotauro con una Gran Espada por encargo de Freya para prepararlo como desafío futuro para Bell, aunque reconoce la dureza del plan y su propia preocupación por el muchacho. Bell y Lili intercambian funciones y equipo para ocultar la identidad de Lili; ella explica las limitaciones que enfrenta para actualizar su Estado mientras sigue vinculada a Soma. En el décimo piso ambos aplican tácticas coordinadas contra grupos de Imps y otros monstruos: Lili usa la niebla, una ballesta y un saco de veneno, mientras Bell aplica lo aprendido y termina usando Firebolt. Durante el descanso, Lili analiza las ventajas y límites de Firebolt y aconseja a Bell conservar el equilibrio entre magia y técnica.",
+    segments: [
+      {
+        id: "dmr-065-v03-ch02-s01",
+        label: "El entrenamiento de Aiz y la preparación del Minotauro",
+        lineStart: 1115,
+        lineEnd: 1728,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Antes del amanecer, Bell se reúne con Aiz en las murallas del noroeste de Orario. El entrenamiento se mantiene discreto porque Aiz pertenece a la Familia Loki y su familia prepara una expedición; ella dispone de tiempo limitado y pide a Bell que la llame Aizu. Al principio intenta enseñarle mediante una demostración de Taijutsu que termina hiriéndolo accidentalmente. Luego decide practicar mediante un combate controlado con la vaina de su espada. Aiz exige que Bell observe las acciones del rival, lea sus movimientos, mantenga una visión amplia y no deje ángulos muertos; insiste en que técnica y adaptabilidad son distintas de la Gracia y que la defensa será el primer tema. Bell persiste hasta el amanecer. La perspectiva cambia a Ottar, que recuerda la conversación con Freya y prepara a un Minotauro en el piso 17: le entrega una Gran Espada y lo entrena para que pueda convertirse en un adversario futuro de Bell. Ottar entiende que el desafío es extremo para un Aventurero de nivel 1 y reconoce su preocupación, pero considera que debe cumplir la misión encomendada por Freya.",
+        evidenceRefs: [
+          sourceRef(1121, 1175, "Segmento 1 · lugar, discreción, expedición y trato personal", CHAPTER_02_TITLE),
+          sourceRef(1180, 1329, "Segmento 1 · demostración de Taijutsu y cambio de método", CHAPTER_02_TITLE),
+          sourceRef(1330, 1555, "Segmento 1 · combate de práctica y principios de defensa", CHAPTER_02_TITLE),
+          sourceRef(1561, 1727, "Segmento 1 · Ottar, Freya y preparación del Minotauro", CHAPTER_02_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch02-s02",
+        label: "El cambio de funciones y la conversación con Lili",
+        lineStart: 1729,
+        lineEnd: 1988,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell llega a la reunión para explorar con Lili cubierto de heridas por el entrenamiento de Aiz. Para evitar que los miembros de la Familia Soma reconozcan a Lili, ambos intercambian funciones y equipo: Bell carga la mochila y Lili adopta la apariencia de un Beastman lobo con equipo ligero y la Baselard. Acuerdan cambiar de nuevo cuando haya menos ojos alrededor, antes de entrar en la zona con niebla. Lili explica que lleva cerca de medio año sin actualizar su Estado y que las condiciones de la Familia Soma, incluida la cuota que exige Soma, limitan sus posibilidades. También declara que conserva su aversión hacia otros Aventureros y que no piensa disculparse ni reflexionar sobre sus actos; Bell interpreta esa postura como una mentira nacida de su temor y le dice que, como le gusta, no puede despreciarla. La respuesta de Bell tranquiliza a Lili, que se marcha más animada.",
+        evidenceRefs: [
+          sourceRef(1731, 1819, "Segmento 2 · heridas de Bell, intercambio de equipo y disfraz", CHAPTER_02_TITLE),
+          sourceRef(1851, 1920, "Segmento 2 · actualización del Estado y condiciones de Soma", CHAPTER_02_TITLE),
+          sourceRef(1921, 1987, "Segmento 2 · temor de Lili y respuesta afectiva de Bell", CHAPTER_02_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch02-s03",
+        label: "Aplicación del entrenamiento y combate en el décimo piso",
+        lineStart: 1989,
+        lineEnd: 2230,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En el décimo piso, Bell demuestra que ha incorporado los métodos de Aiz: evita que los Imps lo rodeen, observa el entorno, usa ambas dagas y combina ataques con una patada. Lili cubre sus ángulos, dispara con una ballesta de mano y utiliza un saco con veneno elaborado a partir de Alas de Polilla Púrpura para debilitar a los Imps. Ambos coordinan señuelo, ataque a distancia y remate cuerpo a cuerpo. Cuando se suman un Ogro, un Murciélago Cruel y más Imps, Bell evalúa la situación y usa Firebolt; el texto dice que los monstruos quedan diezmados.",
+        evidenceRefs: [
+          sourceRef(1991, 2119, "Segmento 3 · técnicas de Bell contra los Imps", CHAPTER_02_TITLE),
+          sourceRef(2125, 2190, "Segmento 3 · apoyo de Lili y saco venenoso", CHAPTER_02_TITLE),
+          sourceRef(2191, 2230, "Segmento 3 · aparición de otros monstruos y Firebolt", CHAPTER_02_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch02-s04",
+        label: "El análisis de Firebolt y el consejo de Lili",
+        lineStart: 2231,
+        lineEnd: 2362,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Durante el descanso en la habitación de partida del décimo piso, Bell pregunta si depende demasiado de la magia. Lili explica que Firebolt destaca por su activación rápida, facilidad de uso y valor práctico, pero no funciona como un ataque final de gran potencia comparable con una magia de canto prolongado. Le aconseja no descuidar las habilidades de combate y confiar también en la rapidez y crecimiento de su magia. La conversación añade que el aumento del parámetro de Magia ha ampliado ligeramente Cinder Ella: Lili puede imitar algo de la ropa, aunque la transformación sigue limitada por el tamaño y la constitución y la ropa ilusoria desaparece si recibe un ataque. Bell acepta el consejo y ambos continúan explorando.",
+        evidenceRefs: [
+          sourceRef(2232, 2319, "Segmento 4 · balance entre rapidez, potencia y uso de Firebolt", CHAPTER_02_TITLE),
+          sourceRef(2321, 2360, "Segmento 4 · crecimiento de Magia y límites de Cinder Ella", CHAPTER_02_TITLE)
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v03-ch02-entity-bell", name: "Bell", category: "character-candidate-name-incomplete", sourceRef: sourceRef(1132, 1150, "Bell participa en el entrenamiento; el capítulo no aporta apellido", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-lili", name: "Lili / Liliruca Arde", category: "character-candidate", sourceRef: sourceRef(1731, 1775, "Lili y su identidad oculta", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-aiz", name: "Aizu-san", category: "character-candidate-name-incomplete-cross-reference", sourceRef: sourceRef(1148, 1174, "Aizu-san; vinculable con Aiz Wallenstein del Capítulo 01", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-ottar", name: "Ottar", category: "character-candidate", sourceRef: sourceRef(1580, 1605, "Perspectiva de Ottar en el piso 17", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-freya", name: "Freya", category: "character-candidate", sourceRef: sourceRef(1590, 1727, "Misión de Freya y motivación de Ottar", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-soma", name: "Soma", category: "deity-candidate", sourceRef: sourceRef(1851, 1905, "Soma y la actualización del Estado de Lili", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: sourceRef(1138, 1159, "Afiliación de Aiz y expedición", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-soma-family", name: "Familia Soma", category: "organization-candidate", sourceRef: sourceRef(1755, 1775, "Ocultamiento de Lili frente a miembros de Soma", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-orario", name: "Orario", category: "location-candidate", sourceRef: sourceRef(1120, 1142, "Murallas de la Ciudad Laberinto", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-babel", name: "Babel", category: "location-candidate", sourceRef: sourceRef(1750, 1765, "Ingreso de Bell y Lili por Babel", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-dungeon", name: "Calabozo · pisos 10 y 17", category: "location-candidate", sourceRef: sourceRef(1580, 1595, "Piso 17 y exploración de Ottar", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-minotaur", name: "Minotauro", category: "creature-candidate", sourceRef: sourceRef(1600, 1727, "Minotauro entrenado por Ottar", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-imp", name: "Imp", category: "creature-candidate", sourceRef: sourceRef(1991, 2019, "Primer encuentro con los Imps", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-ogre", name: "Ogro", category: "creature-candidate", sourceRef: sourceRef(2195, 2200, "Aparición del Ogro", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-cruel-bat", name: "Murciélago Cruel", category: "creature-candidate", sourceRef: sourceRef(2200, 2205, "Aparición del Murciélago Cruel", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-hestia-dagger", name: "Daga de Hestia", category: "weapon-candidate", sourceRef: sourceRef(2003, 2019, "Daga de Hestia en el combate", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-baselard", name: "Baselard", category: "weapon-candidate", sourceRef: sourceRef(2003, 2059, "Baselard en el combate", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-great-sword", name: "Gran Espada", category: "weapon-candidate", sourceRef: sourceRef(1655, 1722, "Arma entregada al Minotauro", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-sheath", name: "Vaina de espada", category: "training-equipment-candidate", sourceRef: sourceRef(1330, 1450, "Vaina usada por Aiz para el entrenamiento", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-hand-crossbow", name: "Ballesta de mano", category: "weapon-candidate", sourceRef: sourceRef(2205, 2215, "Equipo de Lili", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-purple-moth-wings", name: "Alas de Polilla Púrpura", category: "loot-and-material-candidate", sourceRef: sourceRef(2163, 2173, "Material usado para el veneno", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-cinder-ella", name: "Cinder Ella", category: "magic-candidate", sourceRef: sourceRef(2323, 2330, "Límites y modificación de la transformación", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-firebolt", name: "Firebolt", category: "magic-candidate", sourceRef: sourceRef(2225, 2229, "Uso de Firebolt en el combate", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-riviera", name: "Riviera", category: "character-candidate-name-as-written-unresolved", sourceRef: sourceRef(1290, 1330, "Referencia comparativa de Aiz sobre enseñanza", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-seal", name: "Seal-san", category: "character-candidate-name-incomplete", sourceRef: sourceRef(2243, 2245, "Mención de quien prepara la comida", CHAPTER_02_TITLE) }
+    ],
+    narrativeFindings: [
+      {
+        id: "v03-ch02-f01", category: "training-context",
+        statement: "Aiz entrena a Bell en secreto en las murallas del noroeste de Orario; la enseñanza está limitada por la próxima expedición de la Familia Loki y por el riesgo de que se descubra que ayuda a un miembro de otra facción.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1121, 1175, "Segmento 1 · lugar, discreción y expedición", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f02", category: "training-method",
+        statement: "Después de una demostración de Taijutsu que hiere accidentalmente a Bell, Aiz cambia a un combate de práctica con su vaina para enseñarle a reaccionar y aprender mediante la lectura de los movimientos del rival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1180, 1335, "Segmento 1 · demostración y transición al combate de práctica", CHAPTER_02_TITLE), sourceRef(1336, 1400, "Segmento 1 · postura y lectura del oponente", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f03", category: "combat-principles",
+        statement: "Aiz enseña a Bell a mantener una visión amplia, no dejar ángulos muertos, leer los ataques y desarrollar defensa, técnica y adaptabilidad en lugar de depender únicamente de la Gracia; Bell persevera durante la sesión.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1341, 1555, "Segmento 1 · correcciones, defensa y perseverancia", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f04", category: "planned-confrontation",
+        statement: "Ottar, siguiendo una misión encomendada por Freya, entrena a un Minotauro del piso 17 y le entrega una Gran Espada para prepararlo como desafío futuro para Bell; Ottar reconoce que el plan es extremadamente peligroso para un Aventurero de nivel 1 y que está preocupado por él.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1561, 1727, "Segmento 1 · entrenamiento del Minotauro y pensamientos de Ottar", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f05", category: "disguise-and-equipment",
+        statement: "Bell y Lili intercambian funciones y equipo para ocultar a Lili frente a los miembros de la Familia Soma: Bell lleva la mochila y Lili adopta la apariencia de un Beastman lobo con equipo ligero.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1755, 1819, "Segmento 2 · cambio de equipo y apariencia de Lili", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f06", category: "status-and-faction-constraints",
+        statement: "Lili explica que lleva aproximadamente medio año sin actualizar su Estado y que las condiciones de la Familia Soma, incluida la cuota impuesta por Soma, limitan su acceso a una actualización; también declara que mantiene su aversión hacia los Aventureros.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1851, 1949, "Segmento 2 · Estado, cuota de Soma y postura de Lili", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f07", category: "relationship-and-reassurance",
+        statement: "Bell responde al temor de Lili diciéndole que le gusta y que no puede despreciarla por no ser honesta; el capítulo presenta esta como una expresión afectiva de Bell, sin definirla por sí sola como relación romántica establecida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1921, 1987, "Segmento 2 · pregunta de Lili y respuesta de Bell", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f08", category: "teamwork-and-combat",
+        statement: "Bell aplica las técnicas aprendidas con Aiz contra los Imps y coordina el combate con Lili, quien usa la niebla, una ballesta y un saco de veneno derivado de Alas de Polilla Púrpura para apoyar el ataque.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(1991, 2119, "Segmento 3 · técnicas de Bell y enfrentamiento con Imps", CHAPTER_02_TITLE), sourceRef(2125, 2190, "Segmento 3 · táctica de Lili y ataque conjunto", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f09", category: "monster-encounter-and-magic",
+        statement: "Tras la aparición de un Ogro, un Murciélago Cruel y más Imps, Bell evalúa la situación y utiliza Firebolt; el texto afirma que los monstruos quedan diezmados.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2191, 2230, "Segmento 3 · grupo mixto de monstruos y Firebolt", CHAPTER_02_TITLE)]
+      },
+      {
+        id: "v03-ch02-f10", category: "magic-analysis-and-advice",
+        statement: "Lili distingue la rapidez y utilidad práctica de Firebolt de la potencia de una magia de canto prolongado y aconseja a Bell no descuidar la técnica. También explica que Cinder Ella ha ganado algo de capacidad para imitar ropa, aunque conserva límites de tamaño y la ropa ilusoria desaparece si recibe un ataque.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2232, 2319, "Segmento 4 · análisis de Firebolt y consejo de Lili", CHAPTER_02_TITLE), sourceRef(2321, 2360, "Segmento 4 · crecimiento y límites de Cinder Ella", CHAPTER_02_TITLE)]
+      }
+    ],
+    openQuestions: [
+      "No inferir la fecha exacta de las sesiones de entrenamiento ni convertir expresiones relativas como el segundo día en una fecha de calendario.",
+      "Mantener la identidad de Aizu-san vinculada al candidato Aiz Wallenstein del Capítulo 01 solo como resolución provisional entre unidades del mismo Markdown.",
+      "Conservar Riviera y Seal-san como menciones sin normalizar apellido, grafía o identidad.",
+      "No afirmar que el Minotauro entrenado por Ottar combate en este capítulo: aquí se registra la preparación y el propósito declarado, no el desenlace posterior.",
+      "No interpretar la frase de Bell sobre que Lili le gusta como confirmación automática de una relación romántica.",
+      "No convertir explicaciones de personajes sobre Gracia, cuotas, magia o monstruos en reglas generales fuera del contexto expresado.",
+      "No trasladar hallazgos a fichas, Atlas, cronología ni Continuity Guard hasta la aprobación humana."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const CHAPTERS = new Map([
+    ["v03:1", CHAPTER],
+    ["v03:2", CHAPTER_02]
+  ]);
+
   function clone(value) {
     return JSON.parse(JSON.stringify(value));
   }
 
   function getChapterReview(volumeId, chapterNumber) {
-    if (volumeId !== CHAPTER.volumeId || chapterNumber !== CHAPTER.chapterNumber) return null;
-    return clone(CHAPTER);
+    const chapter = CHAPTERS.get(String(volumeId) + ":" + Number(chapterNumber));
+    return chapter ? clone(chapter) : null;
+  }
+
+  function getChapterReviews(volumeId) {
+    return [...CHAPTERS.values()]
+      .filter((chapter) => chapter.volumeId === volumeId)
+      .sort((a, b) => a.chapterNumber - b.chapterNumber)
+      .map(clone);
   }
 
   function inspectChapter(chapter) {
@@ -201,12 +403,20 @@
     if (!chapter || typeof chapter !== "object") {
       return { valid: false, issues: ["CHAPTER_RECORD_MISSING"] };
     }
+    const expectedChapter = CHAPTERS.get(String(chapter.volumeId) + ":" + Number(chapter.chapterNumber));
+    if (!expectedChapter) {
+      issues.push("UNKNOWN_CHAPTER_RECORD");
+    }
     if (chapter.volumeId !== SOURCE.volumeId || chapter.sourceRef?.path !== SOURCE.path ||
         chapter.sourceRef?.expectedBlobSha !== SOURCE.expectedBlobSha) {
       issues.push("SOURCE_IDENTITY_MISMATCH");
     }
-    if (!Number.isInteger(chapter.lineStart) || !Number.isInteger(chapter.lineEnd) ||
-        chapter.lineStart !== 237 || chapter.lineEnd !== 1114) {
+    if (!expectedChapter || chapter.title !== expectedChapter.title ||
+        !Number.isInteger(chapter.lineStart) || !Number.isInteger(chapter.lineEnd) ||
+        chapter.lineStart !== expectedChapter.lineStart || chapter.lineEnd !== expectedChapter.lineEnd ||
+        chapter.sourceRef?.lineStart !== expectedChapter.lineStart ||
+        chapter.sourceRef?.lineEnd !== expectedChapter.lineEnd ||
+        chapter.sourceRef?.chapter !== expectedChapter.title) {
       issues.push("CHAPTER_RANGE_MISMATCH");
     }
     const segments = Array.isArray(chapter.segments) ? [...chapter.segments].sort((a, b) => a.lineStart - b.lineStart) : [];
@@ -239,7 +449,7 @@
     });
     for (const ref of refs) {
       if (!ref || ref.volumeId !== SOURCE.volumeId || ref.path !== SOURCE.path ||
-          ref.expectedBlobSha !== SOURCE.expectedBlobSha ||
+          ref.expectedBlobSha !== SOURCE.expectedBlobSha || ref.chapter !== chapter.title ||
           !Number.isInteger(ref.lineStart) || !Number.isInteger(ref.lineEnd) ||
           ref.lineStart < chapter.lineStart || ref.lineEnd > chapter.lineEnd || ref.lineEnd < ref.lineStart) {
         issues.push("INVALID_EVIDENCE_REFERENCE");
@@ -279,10 +489,16 @@
     return inspectChapter(getChapterReview("v03", 1));
   }
 
+  function inspectAllChapters(volumeId) {
+    return getChapterReviews(volumeId).map((chapter) => inspectChapter(chapter));
+  }
+
   return Object.freeze({
     getSource: () => clone(SOURCE),
     getChapterReview,
+    getChapterReviews,
     inspectChapter,
-    inspectLedger
+    inspectLedger,
+    inspectAllChapters
   });
 });
