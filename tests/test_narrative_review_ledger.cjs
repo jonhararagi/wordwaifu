@@ -119,10 +119,10 @@ const brokenAudit2 = ledger.inspectChapter(broken2);
 assert.equal(brokenAudit2.valid, false);
 assert.ok(brokenAudit2.issues.includes("SEGMENT_GAP_OR_OVERLAP"));
 
-assert.equal(ledger.getChapterReviews("v03").length, 2);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true]);
+assert.equal(ledger.getChapterReviews("v03").length, 3);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true]);
 assert.equal(ledger.getChapterReview("v04", 1), null);
-console.log("PASS DMR-065 chapter review ledger: Volumes 03 Chapters 01–02 source identity, scene coverage, evidence and canon gates.");
+console.log("PASS DMR-065 chapter review ledger: Volume 03 Chapters 01–03 source identity, scene coverage, evidence and canon gates.");
 
 
 const chapter3 = ledger.getChapterReview("v03", 3);
