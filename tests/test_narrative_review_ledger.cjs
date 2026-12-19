@@ -299,3 +299,81 @@ assert.equal(ledger.getChapterReviews("v03").length,5);
 assert.deepEqual(ledger.inspectAllChapters("v03").map(a=>a.sourceReviewComplete),[true,true,true,true,true]);
 assert.deepEqual(ledger.inspectAllChapters("v03").map(a=>a.narrativeReviewComplete),[false,false,false,false,false]);
 console.log("PASS DMR-065 chapter review ledger: Volume 03 Chapters 01–05 source identity, scene coverage, evidence bounds and human/canon gates.");
+
+
+// Volume 04 · Chapter 01 source-backed reconstruction.
+const sourceV04=ledger.getSource("v04");
+const manifestV04=library.getVolumes().find(volume=>volume.id==="v04");
+assert.ok(sourceV04);
+assert.ok(manifestV04);
+assert.equal(sourceV04.path,manifestV04.path);
+assert.equal(sourceV04.expectedBlobSha,manifestV04.sha);
+
+const chapterV04=ledger.getChapterReview("v04",1);
+assert.ok(chapterV04);
+assert.equal(chapterV04.title,"Capítulo 01 – Reunión de Dios");
+assert.equal(chapterV04.lineStart,181);
+assert.equal(chapterV04.lineEnd,1616);
+assert.equal(chapterV04.status,"SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION");
+assert.equal(chapterV04.segments.length,4);
+assert.deepEqual(chapterV04.segments.map(segment=>[segment.lineStart,segment.lineEnd]),[[181,484],[485,826],[827,1428],[1429,1616]]);
+
+const auditV04=ledger.inspectChapter(chapterV04);
+assert.equal(auditV04.valid,true,auditV04.issues.join(", "));
+assert.equal(auditV04.segmentCount,4);
+assert.equal(auditV04.mappedSegments,4);
+assert.equal(auditV04.sourceReviewedSegments,4);
+assert.equal(auditV04.humanReviewedSegments,0);
+assert.equal(auditV04.sourceBackedFindings,24);
+assert.equal(auditV04.sourceReviewComplete,true);
+assert.equal(auditV04.narrativeReviewComplete,false);
+assert.equal(auditV04.pendingNarrativeFindings,24);
+assert.equal(auditV04.entityCandidates,46);
+assert.equal(auditV04.integratedAssertions,0);
+assert.equal(auditV04.integrationComplete,false);
+assert.equal(chapterV04.canonAssertions.length,0);
+assert.ok(chapterV04.segments.every(segment=>segment.reviewStatus==="SOURCE_REVIEW_COMPLETE"));
+assert.ok(chapterV04.segments.every(segment=>segment.humanReviewStatus==="PENDING_HUMAN_VALIDATION"));
+
+let cursorV04=chapterV04.lineStart;
+for(const segment of chapterV04.segments){
+ assert.equal(segment.lineStart,cursorV04,"Los segmentos V04 deben ser contiguos.");
+ assert.ok(segment.evidenceRefs.length>0);
+ cursorV04=segment.lineEnd+1;
+}
+assert.equal(cursorV04,chapterV04.lineEnd+1);
+
+const idsV04=new Set();
+for(const entity of chapterV04.entityCandidates){
+ assert.ok(!idsV04.has(entity.id),"IDs de candidatos duplicados: "+entity.id);
+ idsV04.add(entity.id);
+ assert.equal(entity.sourceRef.volumeId,"v04");
+ assert.equal(entity.sourceRef.expectedBlobSha,sourceV04.expectedBlobSha);
+ assert.ok(entity.sourceRef.lineStart>=181&&entity.sourceRef.lineEnd<=1616);
+}
+for(const finding of chapterV04.narrativeFindings){
+ assert.equal(finding.status,"PENDING_HUMAN_VALIDATION");
+ assert.equal(finding.sourceReviewStatus,"SOURCE_BACKED");
+ assert.ok(finding.sourceRefs.length>0);
+ for(const ref of finding.sourceRefs){
+  assert.equal(ref.volumeId,"v04");
+  assert.equal(ref.expectedBlobSha,sourceV04.expectedBlobSha);
+  assert.equal(ref.chapter,chapterV04.title);
+  assert.ok(ref.lineStart>=181&&ref.lineEnd<=1616);
+ }
+}
+assert.match(chapterV04.narrativeFindings.find(f=>f.id==="v04-ch01-f17").statement,/alrededor de un mes/);
+assert.match(chapterV04.narrativeFindings.find(f=>f.id==="v04-ch01-f17").statement,/un mes y medio/);
+assert.match(chapterV04.narrativeFindings.find(f=>f.id==="v04-ch01-f19").statement,/Deseo del Héroe/);
+assert.match(chapterV04.narrativeFindings.find(f=>f.id==="v04-ch01-f19").statement,/Deseo Inquebrantable/);
+const brokenV04=ledger.getChapterReview("v04",1);
+brokenV04.segments[1].lineStart+=1;
+const brokenAuditV04=ledger.inspectChapter(brokenV04);
+assert.equal(brokenAuditV04.valid,false);
+assert.ok(brokenAuditV04.issues.includes("SEGMENT_GAP_OR_OVERLAP"));
+assert.equal(ledger.getChapterReviews("v04").length,1);
+assert.equal(ledger.getChapterReviews("v03").length,5);
+assert.equal(ledger.inspectAllChapters("v04")[0].sourceReviewComplete,true);
+assert.equal(ledger.inspectAllChapters("v04")[0].narrativeReviewComplete,false);
+assert.equal(ledger.getChapterReview("v05",1),null);
+console.log("PASS DMR-065 chapter review ledger: Volume 04 Chapter 01 source identity, 4 contiguous segments, 24 evidence-backed findings, 46 candidates and unresolved human/canon gates.");
