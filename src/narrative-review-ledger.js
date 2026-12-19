@@ -201,37 +201,50 @@
     segments: [
       {
         id: "dmr-065-v03-ch02-s01",
-        label: "El entrenamiento de Aiz y la preparación del Minotauro",
+        label: "El entrenamiento de Bell con Aiz",
         lineStart: 1115,
-        lineEnd: 1728,
+        lineEnd: 1506,
         mappingStatus: "VERIFIED_UNIT_START",
         reviewStatus: "SOURCE_REVIEW_COMPLETE",
         humanReviewStatus: "PENDING_HUMAN_VALIDATION",
-        summary: "Antes del amanecer, Bell se reúne con Aiz en las murallas del noroeste de Orario. El entrenamiento se mantiene discreto porque Aiz pertenece a la Familia Loki y su familia prepara una expedición; ella dispone de tiempo limitado y pide a Bell que la llame Aizu. Al principio intenta enseñarle mediante una demostración de Taijutsu que termina hiriéndolo accidentalmente. Luego decide practicar mediante un combate controlado con la vaina de su espada. Aiz exige que Bell observe las acciones del rival, lea sus movimientos, mantenga una visión amplia y no deje ángulos muertos; insiste en que técnica y adaptabilidad son distintas de la Gracia y que la defensa será el primer tema. Bell persiste hasta el amanecer. La perspectiva cambia a Ottar, que recuerda la conversación con Freya y prepara a un Minotauro en el piso 17: le entrega una Gran Espada y lo entrena para que pueda convertirse en un adversario futuro de Bell. Ottar entiende que el desafío es extremo para un Aventurero de nivel 1 y reconoce su preocupación, pero considera que debe cumplir la misión encomendada por Freya.",
+        summary: "Antes del amanecer, Bell se reúne con Aiz en las murallas del noroeste de Orario. El entrenamiento se mantiene discreto porque Aiz pertenece a la Familia Loki y su familia prepara una expedición; ella dispone de tiempo limitado y pide a Bell que la llame Aizu. Al principio intenta enseñarle mediante una demostración de Taijutsu que termina hiriéndolo accidentalmente. Luego decide practicar mediante un combate controlado con la vaina de su espada. Aiz exige que Bell observe las acciones del rival, lea sus movimientos, mantenga una visión amplia y no deje ángulos muertos; insiste en que técnica y adaptabilidad son distintas de la Gracia y que la defensa será el primer tema. Bell persevera hasta el amanecer.",
         evidenceRefs: [
           sourceRef(1121, 1175, "Segmento 1 · lugar, discreción, expedición y trato personal", CHAPTER_02_TITLE),
-          sourceRef(1180, 1329, "Segmento 1 · demostración de Taijutsu y cambio de método", CHAPTER_02_TITLE),
-          sourceRef(1330, 1555, "Segmento 1 · combate de práctica y principios de defensa", CHAPTER_02_TITLE),
-          sourceRef(1561, 1727, "Segmento 1 · Ottar, Freya y preparación del Minotauro", CHAPTER_02_TITLE)
+          sourceRef(1180, 1329, "Segmento 1 · demostración de Taijutsu y lesión accidental", CHAPTER_02_TITLE),
+          sourceRef(1330, 1505, "Segmento 1 · combate de práctica y principios de defensa", CHAPTER_02_TITLE)
         ]
       },
       {
         id: "dmr-065-v03-ch02-s02",
+        label: "Ottar y la preparación del Minotauro",
+        lineStart: 1507,
+        lineEnd: 1728,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La perspectiva cambia a Ottar, que explora el piso 17 del Calabozo y recuerda su conversación con Freya sobre los celos y su devoción. Freya lo ha elegido para preparar un Minotauro como desafío futuro para Bell. Ottar entrega al monstruo una Gran Espada y lo entrena para que pueda enfrentarse al muchacho. Reconoce que el desafío es extremo para un Aventurero de nivel 1 y que está preocupado por Bell, pero considera que debe cumplir la misión encomendada por Freya.",
+        evidenceRefs: [
+          sourceRef(1509, 1585, "Segmento 2 · llegada de Ottar al piso 17 y aparición del Minotauro", CHAPTER_02_TITLE),
+          sourceRef(1586, 1727, "Segmento 2 · orden de Freya y entrenamiento con la Gran Espada", CHAPTER_02_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch02-s03",
         label: "El cambio de funciones y la conversación con Lili",
         lineStart: 1729,
         lineEnd: 1988,
         mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
         reviewStatus: "SOURCE_REVIEW_COMPLETE",
         humanReviewStatus: "PENDING_HUMAN_VALIDATION",
-        summary: "Bell llega a la reunión para explorar con Lili cubierto de heridas por el entrenamiento de Aiz. Para evitar que los miembros de la Familia Soma reconozcan a Lili, ambos intercambian funciones y equipo: Bell carga la mochila y Lili adopta la apariencia de un Beastman lobo con equipo ligero y la Baselard. Acuerdan cambiar de nuevo cuando haya menos ojos alrededor, antes de entrar en la zona con niebla. Lili explica que lleva cerca de medio año sin actualizar su Estado y que las condiciones de la Familia Soma, incluida la cuota que exige Soma, limitan sus posibilidades. También declara que conserva su aversión hacia otros Aventureros y que no piensa disculparse ni reflexionar sobre sus actos; Bell interpreta esa postura como una mentira nacida de su temor y le dice que, como le gusta, no puede despreciarla. La respuesta de Bell tranquiliza a Lili, que se marcha más animada.",
+        summary: "Bell llega a la reunión para explorar con Lili cubierto de heridas por el entrenamiento de Aiz. Para evitar que los miembros de la Familia Soma reconozcan a Lili, ambos intercambian funciones y equipo: él lleva la mochila y ella usa una apariencia de Beastman lobo y equipo ligero. Acuerdan cambiar de nuevo cuando haya menos ojos alrededor, antes de entrar en la zona con niebla. Lili explica que lleva cerca de medio año sin actualizar su Estado y que las condiciones de la Familia Soma, incluida la cuota que exige Soma, limitan sus posibilidades. También declara que conserva su aversión hacia otros Aventureros y que no piensa disculparse ni reflexionar sobre sus actos; Bell interpreta esa postura como una mentira nacida de su temor y le dice que, como le gusta, no puede despreciarla. La respuesta de Bell tranquiliza a Lili, que se marcha más animada.",
         evidenceRefs: [
-          sourceRef(1731, 1819, "Segmento 2 · heridas de Bell, intercambio de equipo y disfraz", CHAPTER_02_TITLE),
-          sourceRef(1851, 1920, "Segmento 2 · actualización del Estado y condiciones de Soma", CHAPTER_02_TITLE),
-          sourceRef(1921, 1987, "Segmento 2 · temor de Lili y respuesta afectiva de Bell", CHAPTER_02_TITLE)
+          sourceRef(1731, 1819, "Segmento 3 · heridas de Bell, intercambio de equipo y disfraz", CHAPTER_02_TITLE),
+          sourceRef(1851, 1920, "Segmento 3 · actualización del Estado y condiciones de Soma", CHAPTER_02_TITLE),
+          sourceRef(1921, 1987, "Segmento 3 · temor de Lili y respuesta afectiva de Bell", CHAPTER_02_TITLE)
         ]
       },
       {
-        id: "dmr-065-v03-ch02-s03",
+        id: "dmr-065-v03-ch02-s04",
         label: "Aplicación del entrenamiento y combate en el décimo piso",
         lineStart: 1989,
         lineEnd: 2230,
@@ -240,13 +253,13 @@
         humanReviewStatus: "PENDING_HUMAN_VALIDATION",
         summary: "En el décimo piso, Bell demuestra que ha incorporado los métodos de Aiz: evita que los Imps lo rodeen, observa el entorno, usa ambas dagas y combina ataques con una patada. Lili cubre sus ángulos, dispara con una ballesta de mano y utiliza un saco con veneno elaborado a partir de Alas de Polilla Púrpura para debilitar a los Imps. Ambos coordinan señuelo, ataque a distancia y remate cuerpo a cuerpo. Cuando se suman un Ogro, un Murciélago Cruel y más Imps, Bell evalúa la situación y usa Firebolt; el texto dice que los monstruos quedan diezmados.",
         evidenceRefs: [
-          sourceRef(1991, 2119, "Segmento 3 · técnicas de Bell contra los Imps", CHAPTER_02_TITLE),
-          sourceRef(2125, 2190, "Segmento 3 · apoyo de Lili y saco venenoso", CHAPTER_02_TITLE),
-          sourceRef(2191, 2230, "Segmento 3 · aparición de otros monstruos y Firebolt", CHAPTER_02_TITLE)
+          sourceRef(1991, 2119, "Segmento 4 · técnicas de Bell contra los Imps", CHAPTER_02_TITLE),
+          sourceRef(2125, 2190, "Segmento 4 · apoyo de Lili y saco venenoso", CHAPTER_02_TITLE),
+          sourceRef(2191, 2230, "Segmento 4 · aparición de otros monstruos y Firebolt", CHAPTER_02_TITLE)
         ]
       },
       {
-        id: "dmr-065-v03-ch02-s04",
+        id: "dmr-065-v03-ch02-s05",
         label: "El análisis de Firebolt y el consejo de Lili",
         lineStart: 2231,
         lineEnd: 2362,
@@ -255,8 +268,8 @@
         humanReviewStatus: "PENDING_HUMAN_VALIDATION",
         summary: "Durante el descanso en la habitación de partida del décimo piso, Bell pregunta si depende demasiado de la magia. Lili explica que Firebolt destaca por su activación rápida, facilidad de uso y valor práctico, pero no funciona como un ataque final de gran potencia comparable con una magia de canto prolongado. Le aconseja no descuidar las habilidades de combate y confiar también en la rapidez y crecimiento de su magia. La conversación añade que el aumento del parámetro de Magia ha ampliado ligeramente Cinder Ella: Lili puede imitar algo de la ropa, aunque la transformación sigue limitada por el tamaño y la constitución y la ropa ilusoria desaparece si recibe un ataque. Bell acepta el consejo y ambos continúan explorando.",
         evidenceRefs: [
-          sourceRef(2232, 2319, "Segmento 4 · balance entre rapidez, potencia y uso de Firebolt", CHAPTER_02_TITLE),
-          sourceRef(2321, 2360, "Segmento 4 · crecimiento de Magia y límites de Cinder Ella", CHAPTER_02_TITLE)
+          sourceRef(2232, 2319, "Segmento 5 · balance entre rapidez, potencia y uso de Firebolt", CHAPTER_02_TITLE),
+          sourceRef(2321, 2360, "Segmento 5 · crecimiento de Magia y límites de Cinder Ella", CHAPTER_02_TITLE)
         ]
       }
     ],
