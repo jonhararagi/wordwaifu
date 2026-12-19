@@ -81,7 +81,7 @@ Se mantienen separados el testimonio de los cuatro Aventureros sobre el Minotaur
 
 El epílogo se registra como recuerdo de Bell con su abuelo y escena de recuperación en Babel. Las imágenes y notas al pie se conservan como elementos originales, no como acontecimientos adicionales.
 
-Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revisión narrativa escena por escena todavía no está completada.
+Volumen 04: inventario estructural completo; el Capítulo 01 cuenta con revisión integral de fuente y el resto de sus seis unidades sigue pendiente. Volumen 05: inventario disponible, con revisión narrativa pendiente.
 
 
 ## Avance estructural · Volumen 04
