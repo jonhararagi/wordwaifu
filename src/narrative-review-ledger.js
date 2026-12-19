@@ -284,7 +284,7 @@
       { id: "v03-ch02-entity-soma-family", name: "Familia Soma", category: "organization-candidate", sourceRef: sourceRef(1755, 1775, "Ocultamiento de Lili frente a miembros de Soma", CHAPTER_02_TITLE) },
       { id: "v03-ch02-entity-orario", name: "Orario", category: "location-candidate", sourceRef: sourceRef(1120, 1142, "Murallas de la Ciudad Laberinto", CHAPTER_02_TITLE) },
       { id: "v03-ch02-entity-babel", name: "Babel", category: "location-candidate", sourceRef: sourceRef(1750, 1765, "Ingreso de Bell y Lili por Babel", CHAPTER_02_TITLE) },
-      { id: "v03-ch02-entity-dungeon", name: "Calabozo · pisos 10 y 17", category: "location-candidate", sourceRef: sourceRef(1580, 1595, "Piso 17 y exploración de Ottar", CHAPTER_02_TITLE) },
+      { id: "v03-ch02-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: sourceRef(1521, 1525, "Segmento 2 · mención explícita del piso 17", CHAPTER_02_TITLE) },
       { id: "v03-ch02-entity-minotaur", name: "Minotauro", category: "creature-candidate", sourceRef: sourceRef(1600, 1727, "Minotauro entrenado por Ottar", CHAPTER_02_TITLE) },
       { id: "v03-ch02-entity-imp", name: "Imp", category: "creature-candidate", sourceRef: sourceRef(1991, 2019, "Primer encuentro con los Imps", CHAPTER_02_TITLE) },
       { id: "v03-ch02-entity-ogre", name: "Ogro", category: "creature-candidate", sourceRef: sourceRef(2195, 2200, "Aparición del Ogro", CHAPTER_02_TITLE) },
