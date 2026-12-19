@@ -390,9 +390,245 @@
     canonAssertions: []
   });
 
+
+  const CHAPTER_03_TITLE = "Capítulo 03 - Ataque Negro";
+  const CHAPTER_03 = Object.freeze({
+    id: "dmr-065-v03-ch03",
+    volumeId: "v03",
+    chapterNumber: 3,
+    title: CHAPTER_03_TITLE,
+    lineStart: 2363,
+    lineEnd: 3598,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: sourceRef(2363, 3598, "Capítulo completo", CHAPTER_03_TITLE),
+    summary: "Bell continúa el entrenamiento con Aiz y despierta tras otro combate en el que ella reconoce haber calculado mal parte de su fuerza. Conversan sobre la motivación de Bell para alcanzar a una persona cuyo nombre no expresa; Aiz responde con una frase que el viento impide oír. Aiz presenta el descanso y la capacidad de dormir en condiciones difíciles como parte del entrenamiento de un Aventurero. Mientras ambos descansan, Bell experimenta una voz que identifica como la de su abuelo y otra que asocia con Hestia; el texto no confirma que sean presencias externas ni que Aiz despierte. En paralelo, Freya observa desde Babel las almas de Bell y Aiz, siente celos y decide intervenir. Más tarde Bell y Aiz salen a buscar comida y encuentran a Hestia, que se opone a su relación y al entrenamiento entre miembros de distintas Familias. Tras conocer el plazo de dos días antes de la expedición de la Familia Loki, Hestia acepta bajo la condición de mantenerlo en secreto y decide observar la sesión. De noche, al salir de las murallas, un grupo de aventureros enmascarados los embosca: cinco atacan a Aiz y otros cuatro se enfrentan a Bell y Hestia. Bell aplica las técnicas aprendidas, protege a Hestia y usa seis disparos consecutivos de Firebolt para ayudar a Aiz. Los atacantes se retiran sin revelar su identidad ni la de la persona a quien informarán. Después del combate, los personajes consideran que la emboscada pudo haber sido preparada y que los oponentes de Bell parecían elegidos para igualar su capacidad, pero el propósito permanece sin resolver. Bell siente una mirada desde la dirección de Babel, sin identificar quién lo observa.",
+    segments: [
+      {
+        id: "dmr-065-v03-ch03-s01",
+        label: "Entrenamiento, descanso y la voz del abuelo",
+        lineStart: 2363,
+        lineEnd: 2832,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell despierta después de perder otra vez la conciencia durante el entrenamiento con Aiz. Ella comprueba su estado y reconoce que parte de los desmayos se debe a que calculó mal su propia fuerza; también le dice que ha cambiado de manera sorprendente. Bell explica que quiere alcanzar a una persona a la que persigue y llegar a cierto lugar, pero no da su nombre. Aiz responde «Yo también…», aunque el viento oculta el resto. Después propone un entrenamiento de siesta: explica que un Aventurero debe poder dormir y recuperar fuerzas incluso en el Calabozo, y ella misma se duerme en las murallas. Bell permanece cerca, oye en su mente una voz que identifica con su abuelo y experimenta otra voz que atribuye a Hestia; ambas influyen en su conflicto interior. Aiz no despierta y Bell se aparta. Su interpretación de un movimiento de los labios como «espérame un poco» es subjetiva y no se registra como diálogo confirmado.",
+        evidenceRefs: [
+          sourceRef(2379, 2441, "Segmento 1 · recuperación, desmayos y evaluación de Aiz", CHAPTER_03_TITLE),
+          sourceRef(2463, 2501, "Segmento 1 · motivación incompleta de Bell y respuesta de Aiz", CHAPTER_03_TITLE),
+          sourceRef(2545, 2597, "Segmento 1 · descanso como parte del entrenamiento", CHAPTER_03_TITLE),
+          sourceRef(2641, 2781, "Segmento 1 · voces internas, conflicto de Bell y Aiz dormida", CHAPTER_03_TITLE),
+          sourceRef(2807, 2831, "Segmento 1 · reflexión de Bell antes de descansar", CHAPTER_03_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch03-s02",
+        label: "Freya observa desde Babel",
+        lineStart: 2833,
+        lineEnd: 2912,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La narración cambia a Freya, situada en una habitación del piso superior de Babel. Desde allí puede distinguir a Bell y Aiz en las murallas mediante su Ojo, que reconoce la esencia de las almas incluso a gran distancia. Los ha observado entrenar desde el amanecer y contrasta la luz de ambos con el escenario que Ottar prepara en el Calabozo. Freya admite sentir celos de la cercanía entre Bell y Aiz, expresa hambre y sed y decide entrometerse una vez más. El capítulo no identifica todavía la forma ni el resultado de esa intervención.",
+        evidenceRefs: [
+          sourceRef(2835, 2863, "Segmento 2 · ubicación de Freya y observación de las almas", CHAPTER_03_TITLE),
+          sourceRef(2865, 2911, "Segmento 2 · reacción celosa y decisión de intervenir", CHAPTER_03_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch03-s03",
+        label: "Encuentro con Hestia y permiso condicionado",
+        lineStart: 2913,
+        lineEnd: 3146,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Después de dormir, Bell y Aiz abandonan temporalmente las murallas para buscar comida en la Calle Principal del Norte. Allí encuentran a Hestia en un puesto de croquetas. Bell admite que ocultó el entrenamiento porque temía que Hestia se opusiera a que se relacionara con una integrante de la Familia Loki; Aiz explica con franqueza que está enseñándole a luchar. Hestia reacciona con celos y preocupación por el crecimiento de Bell, y primero ordena que ambos no vuelvan a relacionarse. Bell le ruega que permita continuar solo dos días, hasta la expedición de la Familia Loki. Hestia finalmente acepta con la condición de que el entrenamiento no se revele a la Familia Loki, advierte a Aiz que no haga nada impropio y decide acompañarlos para observar la práctica.",
+        evidenceRefs: [
+          sourceRef(2915, 2945, "Segmento 3 · salida de las murallas y destino de la comida", CHAPTER_03_TITLE),
+          sourceRef(2965, 3001, "Segmento 3 · encuentro con Hestia y explicación de Bell", CHAPTER_03_TITLE),
+          sourceRef(3025, 3059, "Segmento 3 · Aiz explica el entrenamiento y reacción de Hestia", CHAPTER_03_TITLE),
+          sourceRef(3071, 3117, "Segmento 3 · prohibición inicial y acuerdo de dos días", CHAPTER_03_TITLE),
+          sourceRef(3119, 3145, "Segmento 3 · condición de secreto y observación de Hestia", CHAPTER_03_TITLE)
+        ]
+      },
+      {
+        id: "dmr-065-v03-ch03-s04",
+        label: "La emboscada nocturna",
+        lineStart: 3147,
+        lineEnd: 3598,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El entrenamiento continúa hasta la noche y Hestia acompaña a Bell y Aiz al salir por las murallas. En un callejón de la zona exterior, una lámpara de Piedra Mágica aparece destruida y un Catman enmascarado inicia el ataque contra Aiz; cuatro Hobbit con el mismo equipo se suman para rodearla. A la vez, otros cuatro atacantes enmascarados, dos hombres y dos mujeres según la narración, aparecen desde los edificios y se enfrentan a Bell y Hestia. Bell aplica las técnicas y la adaptabilidad aprendidas con Aiz, usa sus dagas, desvía una Gran Espada con la Daga de Hestia y emplea después la Gran Espada contra tres rivales. Para abrir una oportunidad a Aiz, lanza seis ataques consecutivos de Firebolt. El esfuerzo deja temporalmente paralizados su brazo derecho y su cabeza; los agresores se recuperan de las llamas y se retiran, diciendo que informarán a «esa persona», cuya identidad no se revela. Tras el combate, Hestia y Aiz señalan que el lugar parecía preparado y que las capacidades de los rivales de Bell coincidían con las suyas, pero no conocen el objetivo. Bell siente una mirada desde Babel y un presagio oscuro, sin confirmar quién lo observa.",
+        evidenceRefs: [
+          sourceRef(3149, 3205, "Segmento 4 · regreso del entrenamiento y detección del callejón oscuro", CHAPTER_03_TITLE),
+          sourceRef(3219, 3343, "Segmento 4 · Catman, cuatro Hobbits y segundo grupo enmascarado", CHAPTER_03_TITLE),
+          sourceRef(3353, 3439, "Segmento 4 · Bell protege a Hestia y combate con técnicas aprendidas", CHAPTER_03_TITLE),
+          sourceRef(3445, 3489, "Segmento 4 · seis ataques de Firebolt y retirada", CHAPTER_03_TITLE),
+          sourceRef(3501, 3571, "Segmento 4 · estado posterior y preguntas sobre la emboscada", CHAPTER_03_TITLE),
+          sourceRef(3573, 3595, "Segmento 4 · mirada percibida hacia Babel y presagio", CHAPTER_03_TITLE)
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v03-ch03-entity-bell", name: "Bell", category: "character-candidate-name-incomplete", sourceRef: sourceRef(2371, 2397, "Bell despierta tras el entrenamiento; el capítulo no aporta apellido", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-aiz", name: "Aizu-san", category: "character-candidate-name-incomplete-cross-reference", sourceRef: sourceRef(2379, 2435, "Aizu-san; candidata a continuidad con Aiz del Capítulo 01", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-freya", name: "Freya", category: "deity-candidate", sourceRef: sourceRef(2851, 2863, "Freya observa desde su habitación en Babel", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-hestia", name: "Hestia / Kami-sama", category: "deity-candidate", sourceRef: sourceRef(2971, 3001, "Hestia aparece en el puesto y Bell explica el entrenamiento", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-loki", name: "Loki-sama", category: "deity-candidate", sourceRef: sourceRef(2999, 3001, "Mención de Loki como deidad vinculada a Aiz", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-tiona", name: "Tiona", category: "character-candidate", sourceRef: sourceRef(2941, 2945, "Aiz atribuye a Tiona la recomendación de la tienda", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-grandfather", name: "Abuelo de Bell", category: "character-candidate-unidentified", sourceRef: sourceRef(2641, 2655, "Voz que Bell identifica como la de su abuelo; sin nombre", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-catman", name: "Catman enmascarado", category: "hostile-character-candidate-unidentified", sourceRef: sourceRef(3219, 3255, "Líder o primer atacante descrito como Catman", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-hobbits", name: "Cuatro Hobbits enmascarados", category: "hostile-group-candidate", sourceRef: sourceRef(3279, 3305, "Cuatro atacantes que se unen al combate contra Aiz", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-second-attackers", name: "Segundo grupo de cuatro atacantes", category: "hostile-group-candidate-unidentified", sourceRef: sourceRef(3341, 3359, "Cuatro figuras adicionales rodean a Bell y Hestia", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-shopkeeper", name: "Empleada Beastman del puesto", category: "character-candidate-unidentified", sourceRef: sourceRef(3053, 3059, "Empleada que reprende a Hestia por interrumpir el negocio", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-orario", name: "Orario", category: "location-candidate", sourceRef: sourceRef(2835, 2845, "Murallas que rodean Orario", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-babel", name: "Babel", category: "location-candidate", sourceRef: sourceRef(2851, 2859, "Habitación de Freya en el piso superior de Babel", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: sourceRef(2553, 2561, "Referencia al descanso durante incursiones en el Calabozo", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-walls", name: "Murallas circundantes", category: "location-candidate", sourceRef: sourceRef(2835, 2845, "Estructura y recorrido superior de las murallas de Orario", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-north-main-street", name: "Calle Principal del Norte", category: "location-candidate", sourceRef: sourceRef(2941, 2959, "Destino de Bell y Aiz para comprar comida", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: sourceRef(3093, 3117, "Expedición próxima y condición de secreto", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-magic-stone-lamp", name: "Lámpara de Piedra Mágica", category: "object-candidate", sourceRef: sourceRef(3201, 3205, "Lámpara del callejón que aparece destruida", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-first-class-adventurers", name: "Aventureros de Primera Clase", category: "adventurer-rank-candidate", sourceRef: sourceRef(3313, 3319, "Comparación de la habilidad de los cinco atacantes contra Aiz", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-level-one", name: "Nivel 1", category: "status-rank-candidate", sourceRef: sourceRef(3385, 3391, "Bell compara su nivel con el de los rivales que enfrenta", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-hestia-dagger", name: "Daga de Hestia", category: "weapon-candidate", sourceRef: sourceRef(3399, 3405, "Bell desvía la Gran Espada con la Daga de Hestia", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-great-sword", name: "Gran Espada", category: "weapon-candidate", sourceRef: sourceRef(3397, 3431, "Arma usada por un atacante y luego por Bell", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-firebolt", name: "Firebolt", category: "magic-candidate", sourceRef: sourceRef(3455, 3467, "Seis ataques consecutivos de Firebolt", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-agility", name: "Agilidad", category: "ability-parameter-candidate", sourceRef: sourceRef(3241, 3245, "La velocidad de desplazamiento del Catman", CHAPTER_03_TITLE) },
+      { id: "v03-ch03-entity-magic", name: "Magia", category: "ability-candidate", sourceRef: sourceRef(3455, 3461, "Bell concentra su poder mental y libera magia", CHAPTER_03_TITLE) }
+    ],
+    narrativeFindings: [
+      {
+        id: "v03-ch03-f01", category: "training-progress",
+        statement: "Bell despierta después de otro desmayo durante el entrenamiento con Aiz. Ella reconoce que parte de los desmayos se debe a que calculó mal su fuerza y afirma que Bell ha cambiado de manera sorprendente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2379, 2441, "Segmento 1 · desmayos y evaluación del progreso", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f02", category: "motivation-and-unresolved-dialogue",
+        statement: "Bell explica que quiere alcanzar a una persona y llegar a un lugar que considera importante, pero no identifica a esa persona. Aiz responde «Yo también…», aunque el viento impide escuchar la continuación; no se completa el sentido de la frase.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2463, 2501, "Segmento 1 · motivación de Bell y frase incompleta de Aiz", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f03", category: "recovery-training",
+        statement: "Aiz plantea que poder dormir y recuperar fuerzas en lugares incómodos del Calabozo también forma parte de la preparación de un Aventurero; durante el descanso ella misma se duerme en las murallas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2545, 2597, "Segmento 1 · explicación de Aiz sobre dormir y recuperar fuerzas", CHAPTER_03_TITLE), sourceRef(2611, 2631, "Segmento 1 · Bell intenta descansar mientras Aiz duerme", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f04", category: "internal-voice-and-interpretation",
+        statement: "Mientras Aiz duerme, Bell experimenta una voz que identifica como la de su abuelo y una voz que asocia con Hestia, y describe el episodio como una ilusión o conflicto interior. Aiz permanece dormida; la interpretación de Bell sobre sus labios no se convierte en diálogo confirmado ni en consentimiento.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2641, 2781, "Segmento 1 · experiencia interior de Bell y reacción de Hestia", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f05", category: "observation-and-soul-perception",
+        statement: "Desde una habitación en el piso superior de Babel, Freya observa a Bell y Aiz en las murallas mediante su Ojo, que la narración describe como capaz de reconocer la esencia de las almas a gran distancia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2851, 2863, "Segmento 2 · ubicación y percepción de Freya", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f06", category: "freya-motivation",
+        statement: "Freya ha observado el entrenamiento desde el amanecer, siente celos de la cercanía entre Bell y Aiz y decide entrometerse una vez más; el capítulo no desarrolla todavía el resultado de esa decisión.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2865, 2911, "Segmento 2 · celos y decisión de Freya", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f07", category: "meeting-and-concealed-training",
+        statement: "Bell y Aiz salen de las murallas para comprar comida en la Calle Principal del Norte y encuentran a Hestia en un puesto. Bell reconoce que ocultó el entrenamiento por temor a la oposición de Hestia hacia una integrante de la Familia Loki.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(2915, 2945, "Segmento 3 · salida y destino", CHAPTER_03_TITLE), sourceRef(2965, 3001, "Segmento 3 · encuentro con Hestia y motivo del secreto", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f08", category: "hestia-reaction",
+        statement: "Aiz explica que está enseñando a luchar a Bell. Hestia reacciona con celos y preocupación por la velocidad de crecimiento de Bell, y trata de apartar a Aiz de él; la escena también muestra a Bell protegiendo la explicación de Aiz y calmando a Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3025, 3059, "Segmento 3 · explicación de Aiz y reacción de Hestia", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f09", category: "conditional-permission",
+        statement: "Hestia pasa de prohibir el contacto entre ambos a permitir que el entrenamiento continúe durante los dos días previos a la expedición de la Familia Loki, bajo la condición de que la relación de entrenamiento no se revele a esa Familia. Hestia decide observar la práctica.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3071, 3117, "Segmento 3 · negociación y acuerdo limitado", CHAPTER_03_TITLE), sourceRef(3119, 3145, "Segmento 3 · condición de secreto y decisión de observar", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f10", category: "night-return-and-setting",
+        statement: "El entrenamiento continúa hasta tarde y, al salir por las murallas, Bell, Hestia y Aiz atraviesan una zona exterior oscura. Aiz lleva una pequeña lámpara mágica y Hestia toma la mano de Bell durante el trayecto.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3149, 3205, "Segmento 4 · entrenamiento nocturno, salida y callejón", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f11", category: "ambush-and-hostile-groups",
+        statement: "En el callejón aparece un Catman enmascarado que ataca a Aiz; cuatro Hobbits equipados de la misma forma se suman al combate. Otros cuatro atacantes enmascarados, dos hombres y dos mujeres según el texto, aparecen desde los edificios para enfrentarse a Bell y Hestia. No llevan insignias de una Familia identificable.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3219, 3343, "Segmento 4 · composición y despliegue de los grupos atacantes", CHAPTER_03_TITLE), sourceRef(3521, 3527, "Segmento 4 · ausencia de emblemas y preparación del lugar", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f12", category: "bell-combat-application",
+        statement: "Bell protege a Hestia y aplica las técnicas y la adaptabilidad aprendidas con Aiz contra rivales que considera de su mismo ámbito de capacidad. Usa sus dagas, desvía una Gran Espada con la Daga de Hestia y luego emplea la Gran Espada para rechazar a tres atacantes.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3353, 3439, "Segmento 4 · combate de Bell y uso de las armas", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f13", category: "firebolt-and-retreat",
+        statement: "Bell lanza seis ataques consecutivos de Firebolt para abrir una oportunidad a Aiz. El uso excesivo deja temporalmente paralizados su brazo derecho y su cabeza; los atacantes se recuperan de las llamas y se retiran después de decir que informarán a «esa persona», que permanece sin identificar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3445, 3489, "Segmento 4 · seis Firebolt, efecto del esfuerzo y retirada", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f14", category: "ambush-analysis-unresolved",
+        statement: "Después del ataque, Bell, Hestia y Aiz observan que el lugar parece preparado y que las capacidades de los adversarios de Bell coincidían con las suyas. Consideran que el grupo pudo haber sido seleccionado para medirlo, pero no identifican el propósito ni a quien organizó la emboscada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3501, 3571, "Segmento 4 · consecuencias y evaluación provisional de la emboscada", CHAPTER_03_TITLE)]
+      },
+      {
+        id: "v03-ch03-f15", category: "babel-observation-suspicion",
+        statement: "Al final, Bell siente una mirada intensa, observa hacia Babel y experimenta un presagio oscuro. La escena no confirma quién lo observa ni identifica a esa presencia con Freya.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [sourceRef(3573, 3595, "Segmento 4 · sensación de ser observado y mirada hacia Babel", CHAPTER_03_TITLE)]
+      }
+    ],
+    openQuestions: [
+      "Obtener aprobación humana de los quince hallazgos antes de crear afirmaciones de canon o fichas definitivas.",
+      "No completar la identidad de la persona que Bell quiere alcanzar ni la continuación de la frase «Yo también…» de Aiz, porque el capítulo no las revela.",
+      "Mantener la voz del abuelo y la voz asociada a Hestia como experiencia interna de Bell; no transformarlas en apariciones externas o control sobrenatural confirmado.",
+      "No interpretar el movimiento de labios de Aiz mientras duerme como una frase objetiva, consentimiento o confirmación de relación romántica.",
+      "Mantener a Aizu-san como candidato de continuidad con Aiz del Capítulo 01, no como una normalización automática de identidad.",
+      "No identificar a «esa persona» mencionada por los atacantes ni concluir que Freya organizó la emboscada.",
+      "La sospecha de que el grupo fue elegido para medir a Bell es una hipótesis de los personajes, no un objetivo confirmado.",
+      "No convertir la percepción del Ojo de Freya ni la frecuencia de ataques nocturnos en reglas generales fuera del contexto narrado.",
+      "Revisar las dos imágenes Base64 conservadas en las líneas 2609 y 3597 como material visual de la fuente; no inferir canon adicional ni traducir el rótulo de la segunda ilustración sin una revisión independiente.",
+      "No trasladar hallazgos a fichas, Atlas, cronología ni Continuity Guard hasta la aprobación humana."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
-    ["v03:2", CHAPTER_02]
+    ["v03:2", CHAPTER_02],
+    ["v03:3", CHAPTER_03]
   ]);
 
   function clone(value) {

@@ -52,17 +52,25 @@ Ejecutar `node tests/test_narrative_extraction.cjs`. La prueba cubre segmentaci�
 
 ## Avance documental · Volumen 03
 
-El registro de revisión por capítulo contiene ahora dos unidades con cobertura de fuente independiente:
+El registro de revisión por capítulo contiene ahora tres unidades con cobertura de fuente independiente:
 
-| Capítulo | Líneas | Segmentos | Hallazgos respaldados | Aprobación humana |
-|---|---:|---:|---:|---|
-| Capítulo 01 · Los Golpes de la Princesa de la Espada | 237–1114 | 4/4 | 8/8 | Pendiente |
-| Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 5/5 | 10/10 | Pendiente |
+| Capítulo | Líneas | Segmentos | Hallazgos respaldados | Candidatos de entidades | Aprobación humana |
+|---|---:|---:|---:|---:|---|
+| Capítulo 01 · Los Golpes de la Princesa de la Espada | 237–1114 | 4/4 | 8/8 | Pendientes en el registro | Pendiente |
+| Capítulo 02 · El Entrenamiento del Toro y el Conejo | 1115–2362 | 5/5 | 10/10 | 25 | Pendiente |
+| Capítulo 03 · Ataque Negro | 2363–3598 | 4/4 | 15/15 | 25 | Pendiente |
 
 Documentos de reconstrucción:
 - `docs/DMR-065_V03_CH01_RECONSTRUCTION.md`
 - `docs/DMR-065_V03_CH02_RECONSTRUCTION.md`
+- `docs/DMR-065_V03_CH03_RECONSTRUCTION.md`
 
-El registro técnico `src/narrative-review-ledger.js` expone la lectura de ambos capítulos y sus auditorías por separado. La biblioteca permite saltar a cada segmento desde su línea original. Los veinte hallazgos entre ambos capítulos tienen respaldo textual, pero siguen pendientes de aprobación humana. La cantidad de hallazgos verificados no debe confundirse con porcentaje de canon extraído.
+El registro técnico `src/narrative-review-ledger.js` expone revisiones y auditorías independientes para los tres capítulos. La biblioteca de volúmenes consume el registro dinámicamente, por lo que presenta los nuevos segmentos sin mantener una lista paralela de capítulos. Cada botón de segmento conserva el salto a la línea original del Markdown.
+
+Los 33 hallazgos de los tres capítulos tienen soporte textual, pero siguen pendientes de aprobación humana. Esta suma no representa porcentaje de canon extraído. Ninguno se ha transferido a fichas definitivas, Atlas, cronología o Continuity Guard.
+
+### Capítulo 03 · control de interpretación
+
+La fuente contiene dos imágenes Base64 en las líneas 2609 y 3597. Se conservaron como parte del Markdown; no se usaron para completar nombres ni para crear afirmaciones adicionales. Se mantienen sin resolver la identidad de la persona a la que aluden los atacantes, el propósito de la emboscada y la identidad de la mirada que Bell percibe hacia Babel. La frase incompleta de Aiz y la experiencia interior de Bell tampoco se completan por inferencia.
 
 Volúmenes 04 y 05: el inventario estructural permanece disponible, pero su revisión narrativa escena por escena todavía no está completada.
