@@ -78,7 +78,7 @@ Todos son candidatos locales de esta unidad; no se crean fichas definitivas.
 | Familia Soma | Organización | 1755–1775 |
 | Orario | Lugar | 1120–1142 |
 | Babel | Lugar | 1750–1765 |
-| Calabozo | Lugar | 1580–1595; 2073–2077 |
+| Calabozo | Lugar | 1521–1525; 2073–2077 |
 | Minotauro | Criatura | 1600–1727 |
 | Imp | Criatura | 1991–2019 |
 | Ogro | Criatura | 2195–2200 |
