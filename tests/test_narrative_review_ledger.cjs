@@ -70,17 +70,17 @@ assert.equal(chapter2.title, "Capítulo 02 – El Entrenamiento del Toro y el Co
 assert.equal(chapter2.lineStart, 1115);
 assert.equal(chapter2.lineEnd, 2362);
 assert.equal(chapter2.status, "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION");
-assert.equal(chapter2.segments.length, 4);
+assert.equal(chapter2.segments.length, 5);
 assert.deepEqual(
   chapter2.segments.map(segment => [segment.lineStart, segment.lineEnd]),
-  [[1115,1728],[1729,1988],[1989,2230],[2231,2362]]
+  [[1115,1506],[1507,1728],[1729,1988],[1989,2230],[2231,2362]]
 );
 
 const audit2 = ledger.inspectChapter(chapter2);
 assert.equal(audit2.valid, true, audit2.issues.join(", "));
-assert.equal(audit2.segmentCount, 4);
-assert.equal(audit2.mappedSegments, 4);
-assert.equal(audit2.sourceReviewedSegments, 4);
+assert.equal(audit2.segmentCount, 5);
+assert.equal(audit2.mappedSegments, 5);
+assert.equal(audit2.sourceReviewedSegments, 5);
 assert.equal(audit2.humanReviewedSegments, 0);
 assert.equal(audit2.sourceBackedFindings, 10);
 assert.equal(audit2.sourceReviewComplete, true);
