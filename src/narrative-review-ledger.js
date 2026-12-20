@@ -6486,6 +6486,2276 @@
   "canonAssertions": []
 });
 
+
+  const v04Chapter03Ref = (lineStart, lineEnd, section) => ({
+    volumeId: "v04",
+    path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+    expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d",
+    lineStart,
+    lineEnd,
+    chapter: "Capitulo 03 – El Secreto Oculto del Herrero",
+    sectionPath: [
+      "Capitulo 03 – El Secreto Oculto del Herrero",
+      section
+    ]
+  });
+
+  const CHAPTER_03_V04 = Object.freeze({
+  "id": "dmr-065-v04-ch03",
+  "volumeId": "v04",
+  "chapterNumber": 3,
+  "title": "Capitulo 03 – El Secreto Oculto del Herrero",
+  "lineStart": 2691,
+  "lineEnd": 5122,
+  "status": "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+  "sourceRef": {
+    "volumeId": "v04",
+    "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+    "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+    "lineStart": 2691,
+    "lineEnd": 5122,
+    "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+    "sectionPath": [
+      "Capitulo 03 – El Secreto Oculto del Herrero",
+      "Capítulo completo"
+    ]
+  },
+  "summary": "Bell acepta a Welf en el equipo para que pueda avanzar hacia la Habilidad de Desarrollo Herrería. En el piso 11, el grupo combate Orcos, Imps, Duro Blindado y Silverbacks; Bell prueba su fuerza de nivel 2 y ayuda a Welf cuando queda rodeado. La coordinación de Lili resulta esencial. Bell recuerda Argonaut y su deseo de ser héroe; al proteger a Lili de un Dragón Infantil, lanza un Firebolt amplificado por la luz blanca de la habilidad. Hestia interpreta ese poder como el Golpe de un Héroe. Un interludio muestra a la Familia Loki comentando la hazaña del Minotauro y a Aiz preguntándose por los límites de las habilidades. Ryuu cuenta a Bell la historia de Rakia y el resentimiento de parte de los Elfos hacia los Crosso. Después, Welf lleva a Bell a su taller, utiliza el Cuerno de Minotauro para fabricar una daga carmesí y explica su rechazo a las Espadas Mágicas y el pasado de su linaje.",
+  "segments": [
+    {
+      "id": "dmr-065-v04-ch03-s01",
+      "label": "Welf se integra al equipo y comienza la exploración del piso 11",
+      "lineStart": 2691,
+      "lineEnd": 3150,
+      "mappingStatus": "VERIFIED_UNIT_START",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bell confirma que aceptó a Welf en el equipo después de conocer su objetivo: conseguir la Habilidad de Desarrollo Herrería. Welf explica que los miembros de su propia Familia lo excluían de las expediciones y que no piensa abandonarla. Lili cuestiona que Bell haya decidido sin consultarla y teme que Welf se marche cuando alcance su objetivo. En el piso 11, el grupo afronta la aparición simultánea de monstruos; Bell prueba su fuerza de nivel 2 contra Imps y Duro Blindado.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2691,
+          "lineEnd": 3150,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s02",
+      "label": "Welf combate a los Orcos y Bell lo salva de los Silverbacks",
+      "lineStart": 3151,
+      "lineEnd": 3344,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Welf demuestra su capacidad de combate frente a Orcos, aunque destruye por accidente una Piedra Mágica y Lili protesta por la pérdida de ingresos. Después, varios Silverbacks lo rodean y lo dejan en desventaja numérica. Bell irrumpe, derriba a dos y crea la oportunidad para que Welf elimine al restante. Welf reconoce el valor de tener compañeros.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3151,
+          "lineEnd": 3344,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 2 · combate en la sala de inicio y rescate de Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s03",
+      "label": "Trabajo en equipo, activación de Argonaut y Dragón Infantil",
+      "lineStart": 3345,
+      "lineEnd": 3608,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Welf reconoce el apoyo táctico de Lili y el valor de coordinarse. Bell recuerda la Habilidad Deseo del Héroe (Argonaut) y, mientras piensa en su deseo de convertirse en héroe, partículas blancas envuelven su mano. La aparición de un Dragón Infantil pone a Lili en peligro; Bell lanza Firebolt con un efecto extraordinariamente amplificado y golpea al monstruo.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3345,
+          "lineEnd": 3608,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s04",
+      "label": "Hestia habla de Welf y explica el Golpe de un Héroe",
+      "lineStart": 3609,
+      "lineEnd": 3926,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "En casa, Bell cuenta a Hestia lo sucedido. Hestia aprueba que Welf permanezca en el equipo y aconseja no depender solo de Bell y Lili. Explica que Hephaestus valora el talento de Welf aunque la Familia lo trate mal, y que Welf podría crear Espadas Mágicas pero se niega a hacerlo. Al revisar el Estado de Bell, Hestia interpreta Argonaut como un poder para concentrar la fuerza en un Golpe de un Héroe capaz de cambiar una situación adversa.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3609,
+          "lineEnd": 3926,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s05",
+      "label": "Interludio de la expedición Loki: Finn, Gareth, Riveria y Aiz",
+      "lineStart": 3927,
+      "lineEnd": 4112,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "En una escena de la expedición de la Familia Loki en el piso 44, Bete, Tione y Tiona combaten con intensidad. Finn cuenta a Gareth y Riveria que vieron a un Aventurero de nivel 1 derrotar solo a un Minotauro en el piso 9 y que Aiz también vio su Estado. Aiz pregunta por superar los límites de las habilidades; Riveria sostiene que el límite físico y mental está determinado por los niveles. Aiz decide perseguir más fuerza.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3927,
+          "lineEnd": 4112,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Interludio · expedición de la Familia Loki y reacción de Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s06",
+      "label": "Ryuu cuenta el conflicto histórico entre Rakia, los Elfos y los Crosso",
+      "lineStart": 4113,
+      "lineEnd": 4270,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Ryuu advierte a Bell que debe evaluar los antecedentes de un miembro de otra Familia. Al oír el apellido Crosso, explica la relación histórica de las Espadas Mágicas con Rakia, un país belicoso. Según su relato, el uso militar de esas armas devastó un bosque y una aldea de Elfos, motivo por el que parte de los Elfos mantiene resentimiento hacia los Crosso. Ryuu aclara que no comparte ese odio por una pérdida personal equivalente.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4113,
+          "lineEnd": 4270,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s07",
+      "label": "Lili falta a la expedición y Welf acompaña a Bell",
+      "lineStart": 4271,
+      "lineEnd": 4316,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Lili avisa que no puede participar porque el propietario Gnomo de la tienda donde vive está agotado por el trabajo y necesita que alguien lo cuide. Welf busca a Bell para comunicarle la ausencia y propone que ambos exploren juntos. Le recuerda que prometió rehacer su equipo.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4271,
+          "lineEnd": 4316,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 7 · ausencia de Lili y reencuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s08",
+      "label": "Taller de Welf, cuerno del Minotauro y origen de la aversión a las Espadas Mágicas",
+      "lineStart": 4317,
+      "lineEnd": 5032,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Welf lleva a Bell a su taller individual de la Familia Hefesto, explica la fabricación de equipo a medida y acepta utilizar el Cuerno de Minotauro como material. Bell elige una daga en lugar de una espada corta. Mientras calienta y trabaja el botín, Welf explica por qué rechaza las Espadas Mágicas: el linaje Crosso, según su relato, recibió sangre de un Espíritu, luego despertó una habilidad de forja de Espadas Mágicas, pero el uso bélico de esas armas provocó la ira de Elfos y Espíritus y la caída de su Familia. Welf afirma que puede fabricarlas, pero no quiere que su trabajo se reduzca a ellas.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4317,
+          "lineEnd": 5032,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch03-s09",
+      "label": "Welf termina la daga carmesí y la llama Ushiwakamaru",
+      "lineStart": 5033,
+      "lineEnd": 5122,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Welf termina una daga carmesí hecha a partir del Cuerno de Minotauro y la considera su mejor trabajo hasta el momento. Propone los nombres Ushiwakamaru y Mino-tan; Bell insiste en el primero. Welf entrega la daga con una vaina provisional y pide a Bell que deje de hablarle con tanta formalidad y lo trate como compañero.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 5033,
+          "lineEnd": 5122,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 9 · forja de la daga carmesí y nombre Ushiwakamaru"
+          ]
+        }
+      ]
+    }
+  ],
+  "entityCandidates": [
+    {
+      "id": "v04-ch03-entity-bell-cranel",
+      "name": "Bell Cranel",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2965,
+        "lineEnd": 2980,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-welf-crosso",
+      "name": "Welf Crosso",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2700,
+        "lineEnd": 2725,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-liliruca-arde",
+      "name": "Liliruca Arde",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2785,
+        "lineEnd": 2820,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-hestia",
+      "name": "Hestia",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3615,
+        "lineEnd": 3640,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-ryuu",
+      "name": "Ryuu",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4118,
+        "lineEnd": 4135,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-seal",
+      "name": "Seal",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4115,
+        "lineEnd": 4128,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-eina",
+      "name": "Eina",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3700,
+        "lineEnd": 3715,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-hephaestus",
+      "name": "Hefesto",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3705,
+        "lineEnd": 3735,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-loki",
+      "name": "Loki",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3928,
+        "lineEnd": 3960,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-finn",
+      "name": "Finn",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3935,
+        "lineEnd": 3990,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-gareth",
+      "name": "Gareth",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3935,
+        "lineEnd": 3975,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-riveria",
+      "name": "Riveria",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3990,
+        "lineEnd": 4100,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-aiz-wallenstein",
+      "name": "Aiz Wallenstein",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4015,
+        "lineEnd": 4105,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-bete",
+      "name": "Bete",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3927,
+        "lineEnd": 3945,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-tione",
+      "name": "Tione",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3927,
+        "lineEnd": 3945,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-tiona",
+      "name": "Tiona",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3935,
+        "lineEnd": 3950,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-raul",
+      "name": "Raul",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3945,
+        "lineEnd": 3970,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-gnome-shop-owner",
+      "name": "Propietario Gnomo de la tienda",
+      "category": "character-candidate-unidentified",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4290,
+        "lineEnd": 4305,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 7 · ausencia de Lili y reencuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-first-crosso",
+      "name": "Primera generación Crosso",
+      "category": "ancestor-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4770,
+        "lineEnd": 4800,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-crosso-lineage",
+      "name": "Linaje Crosso",
+      "category": "lineage-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2830,
+        "lineEnd": 2865,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-elves",
+      "name": "Elfos",
+      "category": "people-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4225,
+        "lineEnd": 4255,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-spirits",
+      "name": "Espíritus",
+      "category": "species-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4805,
+        "lineEnd": 4910,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-rakia",
+      "name": "Rakia",
+      "category": "country-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4200,
+        "lineEnd": 4245,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-familia-hestia",
+      "name": "Familia Hestia",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3670,
+        "lineEnd": 3695,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-familia-hephaestus",
+      "name": "Familia Hefesto",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2705,
+        "lineEnd": 2755,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-familia-loki",
+      "name": "Familia Loki",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3927,
+        "lineEnd": 4010,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-familia-crosso",
+      "name": "Familia Crosso",
+      "category": "lineage-organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2828,
+        "lineEnd": 2868,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-familia-rakia",
+      "name": "Familia gobernante de Rakia",
+      "category": "organization-candidate-unidentified",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4200,
+        "lineEnd": 4230,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-orc",
+      "name": "Orco",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2880,
+        "lineEnd": 2950,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-imp",
+      "name": "Imp",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2960,
+        "lineEnd": 3045,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-armored-duro",
+      "name": "Duro Blindado",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3050,
+        "lineEnd": 3140,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-silverback",
+      "name": "Silverback",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3248,
+        "lineEnd": 3335,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 2 · combate en la sala de inicio y rescate de Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-child-dragon",
+      "name": "Dragón Infantil",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3535,
+        "lineEnd": 3590,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-flaming-rock",
+      "name": "Roca Llameante",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4675,
+        "lineEnd": 4695,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-minotaur",
+      "name": "Minotauro",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4490,
+        "lineEnd": 4560,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-dungeon",
+      "name": "Calabozo",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2695,
+        "lineEnd": 2705,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-orario",
+      "name": "Orario",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3650,
+        "lineEnd": 3675,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-babel",
+      "name": "Babel",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4280,
+        "lineEnd": 4310,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 7 · ausencia de Lili y reencuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-floor-10",
+      "name": "Piso 10",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2920,
+        "lineEnd": 2945,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-floor-11",
+      "name": "Piso 11",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2691,
+        "lineEnd": 2715,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-floor-12",
+      "name": "Piso 12",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3060,
+        "lineEnd": 3075,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-floor-44",
+      "name": "Piso 44",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3945,
+        "lineEnd": 3958,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-middle-floors",
+      "name": "Pisos Intermedios",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4200,
+        "lineEnd": 4220,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-upper-floors",
+      "name": "Pisos Superiores",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3075,
+        "lineEnd": 3090,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-lower-floors",
+      "name": "Pisos Inferiores",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3930,
+        "lineEnd": 3950,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-floor-start-room",
+      "name": "Habitación de inicio del piso 11",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2695,
+        "lineEnd": 2712,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-northwest-main-street",
+      "name": "Calle Principal Noroeste",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4370,
+        "lineEnd": 4390,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-west-main-street",
+      "name": "Calle Principal del Oeste",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4271,
+        "lineEnd": 4285,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 7 · ausencia de Lili y reencuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-industrial-zone",
+      "name": "Zona Industrial",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4375,
+        "lineEnd": 4400,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-welf-workshop",
+      "name": "Taller de Welf",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4325,
+        "lineEnd": 4410,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-hostess-of-fertility",
+      "name": "Señora de la Abundancia",
+      "category": "establishment-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4113,
+        "lineEnd": 4125,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-dungeon-arsenal",
+      "name": "Arsenal del Calabozo",
+      "category": "material-location-concept-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2698,
+        "lineEnd": 2712,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-magic-sword",
+      "name": "Espada Mágica",
+      "category": "weapon-concept-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3705,
+        "lineEnd": 3765,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-crosso-magic-swords",
+      "name": "Espadas Mágicas de Crosso",
+      "category": "weapon-family-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4200,
+        "lineEnd": 4260,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-hero-argonaut",
+      "name": "Deseo del Héroe (Argonaut)",
+      "category": "skill-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3440,
+        "lineEnd": 3485,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-her-smithing",
+      "name": "Herrería",
+      "category": "development-skill-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2710,
+        "lineEnd": 2750,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-hero-blow",
+      "name": "Golpe de un Héroe",
+      "category": "skill-effect-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3850,
+        "lineEnd": 3905,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-firebolt",
+      "name": "Firebolt",
+      "category": "magic-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3570,
+        "lineEnd": 3595,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-hestia-dagger",
+      "name": "Daga de Hestia",
+      "category": "weapon-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2985,
+        "lineEnd": 3010,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-guild-dagger",
+      "name": "Daga suministrada por el Gremio",
+      "category": "weapon-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4570,
+        "lineEnd": 4590,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-minotaur-horn",
+      "name": "Cuerno de Minotauro",
+      "category": "material-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4500,
+        "lineEnd": 4585,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-adamantite",
+      "name": "Adamantita",
+      "category": "material-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4620,
+        "lineEnd": 4690,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-firestone",
+      "name": "Piedra de Fuego de Roca Llameante",
+      "category": "material-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4675,
+        "lineEnd": 4695,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-magic-stone",
+      "name": "Piedra Mágica",
+      "category": "material-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3230,
+        "lineEnd": 3260,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 2 · combate en la sala de inicio y rescate de Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-rabbit-armor-mk3",
+      "name": "Armadura de Conejo MKIII",
+      "category": "equipment-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 3730,
+        "lineEnd": 3760,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-greatsword",
+      "name": "Gran Espada",
+      "category": "weapon-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4445,
+        "lineEnd": 4510,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-ushiwakamaru",
+      "name": "Ushiwakamaru",
+      "category": "weapon-name-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 5045,
+        "lineEnd": 5105,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 9 · forja de la daga carmesí y nombre Ushiwakamaru"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-mino-tan",
+      "name": "Mino-tan",
+      "category": "weapon-name-candidate-rejected",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 5050,
+        "lineEnd": 5085,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Bloque 9 · forja de la daga carmesí y nombre Ushiwakamaru"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch03-entity-valkyria",
+      "name": "Valkyria",
+      "category": "title-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 4085,
+        "lineEnd": 4110,
+        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+        "sectionPath": [
+          "Capitulo 03 – El Secreto Oculto del Herrero",
+          "Interludio · expedición de la Familia Loki y reacción de Aiz"
+        ]
+      }
+    }
+  ],
+  "narrativeFindings": [
+    {
+      "id": "v04-ch03-f01",
+      "category": "welf-joins-for-blacksmithing",
+      "statement": "Bell acepta que Welf se incorpore al equipo después de conocer su objetivo: obtener la Habilidad de Desarrollo Herrería. El motivo de Welf es avanzar como Aventurero y alcanzar esa habilidad; la escena inicial confirma que ya exploran juntos el piso 11.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2700,
+          "lineEnd": 2735,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f02",
+      "category": "welf-excluded-but-loyal",
+      "statement": "Welf cuenta que los miembros de su propia Familia no lo llevan a explorar el Calabozo. La imposibilidad de conseguir suficientes Puntos de Experiencia por su cuenta lo obliga a buscar otro equipo, pero afirma que no piensa abandonar la Familia Hefesto.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2725,
+          "lineEnd": 2770,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f03",
+      "category": "lili-objects-to-temporary-member",
+      "statement": "Lili reprocha a Bell que aceptara a Welf sin consultarla. Teme que sea un miembro temporal que se marche al conseguir Herrería y que el equipo quede demasiado reducido; su objeción se presenta como preocupación por la seguridad y estabilidad del grupo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2760,
+          "lineEnd": 2825,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f04",
+      "category": "crosso-magic-sword-reputation",
+      "statement": "Lili explica que los Crosso fueron una Familia de herreros célebre por fabricar Espadas Mágicas y que su linaje recibió nobleza al suministrarlas a la familia real. Dice que su prestigio decayó después de perder la confianza de la realeza; los detalles se amplían mediante los relatos posteriores de Ryuu y Welf.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2820,
+          "lineEnd": 2870,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f05",
+      "category": "floor-eleven-start-room",
+      "statement": "El piso 11 tiene una amplia sala de inicio, pradera baja, madera muerta llamada Arsenal del Calabozo y una disposición de niebla distinta a la del piso 10. En esa sala no se observa niebla que limite la visión inmediata del grupo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2691,
+          "lineEnd": 2715,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f06",
+      "category": "monster-party-emergence",
+      "statement": "Desde el piso 10 puede aparecer una gran cantidad de monstruos a la vez en una misma zona, fenómeno que el capítulo denomina Equipo de Monstruos. Lili advierte que puede rodear a los aventureros, aunque la amplitud y visibilidad de la sala permiten considerar una retirada al piso 10.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2910,
+          "lineEnd": 2955,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f07",
+      "category": "welf-fights-orcs",
+      "statement": "Welf toma la iniciativa contra los Orcos y demuestra una técnica de combate eficaz con su espada larga. En uno de los ataques destruye la Piedra Mágica oculta en el pecho del monstruo, lo que provoca la protesta de Lili por la pérdida de ingresos del equipo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3155,
+          "lineEnd": 3260,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 2 · combate en la sala de inicio y rescate de Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f08",
+      "category": "bell-level-two-combat-speed",
+      "statement": "Bell descubre en combate que su velocidad, fuerza, reacción y capacidad mágica han aumentado notablemente tras el Aumento de Nivel. El texto atribuye ese cambio inmediato al nuevo nivel, no a la activación de Argonaut, que Bell todavía no comprende.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2960,
+          "lineEnd": 3050,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f09",
+      "category": "armored-duro-weakness",
+      "statement": "El Duro Blindado aparece como un monstruo característico del piso 11. Su caparazón es muy duro, pero el pecho está menos protegido; Bell aprovecha sus puntos ciegos y corta uno con la Daga de Hestia. Después destruye a otro con Firebolt.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3050,
+          "lineEnd": 3150,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 1 · Welf entra al equipo y primera exploración del piso 11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f10",
+      "category": "welf-surrounded-by-silverbacks",
+      "statement": "Después del combate con los Orcos, varios Silverbacks sorprenden y rodean a Welf. El herrero reconoce que está en desventaja numérica y recuerda una experiencia anterior en la que entró solo al piso 10 y apenas sobrevivió.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3260,
+          "lineEnd": 3315,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 2 · combate en la sala de inicio y rescate de Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f11",
+      "category": "bell-rescues-welf",
+      "statement": "Bell interviene antes de que los Silverbacks ataquen a Welf, golpea a uno y usa su daga para abrir una oportunidad. Welf aprovecha el movimiento para derrotar a otro; Bell ya había eliminado al resto. Welf reconoce que tener compañeros mejora su supervivencia.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3305,
+          "lineEnd": 3344,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 2 · combate en la sala de inicio y rescate de Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f12",
+      "category": "lili-tactical-support",
+      "statement": "Welf destaca que Lili sostiene la coordinación del equipo desde la retaguardia. Ella recupera Piedras Mágicas, observa el campo, marca las presas derrotadas para identificar la propiedad del grupo y evita conflictos con otros equipos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3345,
+          "lineEnd": 3425,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f13",
+      "category": "floor-eleven-other-parties",
+      "statement": "La sala inicial del piso 11 se llena de equipos que la utilizan como punto de descanso por su amplitud y ausencia de niebla. Bell y Welf deciden comer allí, pero reconocen que cazar en una zona compartida puede generar disputas por las presas y entre Familias.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3370,
+          "lineEnd": 3425,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f14",
+      "category": "bell-remembers-argonaut",
+      "statement": "Bell recuerda que el Estado registra Deseo del Héroe (Argonaut), pero no ha conseguido activar un efecto consciente durante sus movimientos ordinarios. Se pregunta si requiere una condición previa y relaciona su origen con el deseo de convertirse en héroe.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3425,
+          "lineEnd": 3505,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f15",
+      "category": "argonaut-particles-appear",
+      "statement": "Mientras Bell piensa en su deseo de ser un héroe, partículas blancas comienzan a reunirse alrededor de su mano derecha y producen un sonido rítmico. Bell y Welf no entienden el fenómeno cuando aparece por primera vez.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3485,
+          "lineEnd": 3535,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f16",
+      "category": "child-dragon-appearance",
+      "statement": "Un Dragón Infantil aparece en la sala del piso 11. El capítulo lo describe como un monstruo raro de los pisos 11 y 12, con potencial superior al Orco y como el verdadero jefe de piso de esa zona. Se menciona un informe previo sobre un grupo de Aventureros de bajo nivel eliminado, sin identificarlo como testigo directo de Bell.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3535,
+          "lineEnd": 3575,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f17",
+      "category": "bell-argonaut-firebolt",
+      "statement": "El Dragón Infantil se dirige hacia Lili y Bell reacciona antes de comprender completamente la situación. La luz blanca que envuelve su mano acompaña un Firebolt de escala extraordinaria que impacta al dragón y destruye parte de la pared del Calabozo. Los Aventureros presentes reaccionan con sorpresa y sentimientos diversos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3560,
+          "lineEnd": 3608,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 3 · descanso, recuerdo de Argonaut y aparición del Dragón Infantil"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f18",
+      "category": "hestia-approves-welf",
+      "statement": "En casa, Bell cuenta a Hestia que Welf se unió al equipo. Hestia aprueba la incorporación y considera más seguro mantener un equipo con más miembros que depender solo de Bell y Lili; la conversación reafirma que Welf permanece vinculado a la Familia Hefesto.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3650,
+          "lineEnd": 3695,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f19",
+      "category": "hephaestus-praises-welf",
+      "statement": "Hestia dice que investigó a Welf mediante los trabajadores de la tienda donde ella trabaja. Según el relato de Hestia, Hephaestus suele elogiar su talento y lo considera prometedor, aunque lo describe como un muchacho desafortunado; la evaluación es información de segunda mano atribuida a Hestia.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3700,
+          "lineEnd": 3755,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f20",
+      "category": "welf-can-make-magic-swords",
+      "statement": "Hestia explica que Welf aparentemente puede crear Espadas Mágicas auténticas, pese a que todavía no ha obtenido la Habilidad de Desarrollo Herrería. Aclara que no conoce completamente cómo es posible y que Hephaestus también cree que el talento existe; Welf no está produciendo esas armas.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3740,
+          "lineEnd": 3810,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f21",
+      "category": "argonaut-hero-blow-interpretation",
+      "statement": "Al revisar el Estado de Bell, Hestia interpreta Deseo del Héroe (Argonaut) como un poder que concentra fuerza en una acción activa y permite revertir una situación abrumadora. Lo denomina Golpe de un Héroe y lo vincula con el deseo de Bell de convertirse en héroe. Es la explicación de Hestia en esta conversación, no una especificación exhaustiva del sistema.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3830,
+          "lineEnd": 3915,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 4 · conversación doméstica y evaluación de Welf por Hestia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f22",
+      "category": "loki-expedition-hears-about-bell",
+      "statement": "En un interludio en el piso 44, Finn, Gareth y Riveria hablan de un Aventurero de nivel 1 que derrotó solo a un Minotauro en el piso 9. Finn dice que pudo verificar su Estado y que Aiz también lo vio; el grupo vincula esa escena con la inquietud que sienten Bete, Tione y Tiona.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 3927,
+          "lineEnd": 4025,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Interludio · expedición de la Familia Loki y reacción de Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f23",
+      "category": "aiz-asks-about-limits",
+      "statement": "Aiz pregunta si es posible superar los límites de las habilidades. Riveria responde que los límites físicos y mentales dependen del nivel y que superar el límite de la Gracia de los Dioses no está a su alcance. Aiz se dirige al campo de batalla con la determinación de hacerse más fuerte.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4035,
+          "lineEnd": 4112,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Interludio · expedición de la Familia Loki y reacción de Aiz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f24",
+      "category": "ryuu-cautions-about-welf",
+      "statement": "Ryuu pregunta si Welf es digno de confianza porque pertenece a otra Familia. Bell responde que es de la Familia Hefesto y que ambas Diosas parecen tener buena relación; Ryuu explica que los contratos de la organización de herreros establecen límites comerciales claros, aunque eso no elimina toda precaución entre Familias.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4135,
+          "lineEnd": 4185,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f25",
+      "category": "rakia-elf-forest-history",
+      "statement": "Ryuu relata que Rakia utilizó las Espadas Mágicas de Crosso en guerras y que su poder de fuego devastó un territorio habitado por Elfos, incluido un bosque y una aldea. Explica que parte de los Elfos mantiene resentimiento hacia el apellido Crosso por esa historia; deja claro que ella no lo comparte por una pérdida directa equivalente.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4200,
+          "lineEnd": 4270,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f26",
+      "category": "lili-absent-to-care-for-owner",
+      "statement": "Lili no puede acompañar a Bell y Welf porque el propietario Gnomo de la tienda donde vive está agotado por el trabajo y necesita cuidados. No se registra que Lili abandone al equipo; su ausencia es una obligación de cuidado y trabajo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4280,
+          "lineEnd": 4316,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 7 · ausencia de Lili y reencuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f27",
+      "category": "welf-offers-custom-equipment",
+      "statement": "Welf lleva a Bell a su taller para rehacer el equipo prometido. Le explica que el trabajo a medida permite ajustar armas y protecciones a la talla y necesidades del usuario, y que los talleres individuales de la Familia Hefesto protegen las técnicas propias de cada herrero.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4317,
+          "lineEnd": 4405,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f28",
+      "category": "bell-selects-existing-greatsword",
+      "statement": "En el taller, Bell se interesa por una Gran Espada que había sido devuelta y no se vendió. El texto muestra su interés y la reacción de Welf, pero no confirma de manera inequívoca que Bell se la lleve o que pase a formar parte de su equipo definitivo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4440,
+          "lineEnd": 4510,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f29",
+      "category": "minotaur-horn-used-as-material",
+      "statement": "Welf propone utilizar el Cuerno de Minotauro que Bell conserva como material para una nueva arma. Bell acepta entregárselo para la forja; Welf examina el material y pide libertad para decidir el diseño.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4510,
+          "lineEnd": 4585,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f30",
+      "category": "dagger-chosen-from-horn",
+      "statement": "Welf considera que el Cuerno de Minotauro permite crear una espada corta o un par de dagas, pero recomienda una daga porque la espada corta sería demasiado delgada. Bell decide reemplazar la daga común proporcionada por el Gremio y encarga una daga a medida.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4585,
+          "lineEnd": 4645,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f31",
+      "category": "monster-material-metal-properties",
+      "statement": "Welf explica que los cuernos y garras de algunos monstruos contienen materiales con propiedades metálicas. Relaciona el Cuerno de Minotauro con ese comportamiento y dice que necesita calentarse para poder trabajarlo; compara esa dureza con la Adamantita, mineral del Calabozo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4615,
+          "lineEnd": 4705,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f32",
+      "category": "firestone-heats-minotaur-horn",
+      "statement": "Welf utiliza la Piedra de Fuego del monstruo Roca Llameante para encender y calentar el horno, porque el Cuerno de Minotauro no puede procesarse con calor ordinario. Bell abre puertas y ventanas por indicación de Welf y observa el trabajo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4670,
+          "lineEnd": 4760,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f33",
+      "category": "welf-rejects-magic-sword-customers",
+      "statement": "Welf explica que muchas personas se acercaban a su taller solo para pedir una Espada Mágica, sin mirar ni valorar sus armas normales. Considera que no reconocían su trabajo ni a él como herrero, sino únicamente el apellido Crosso y el poder asociado a esas armas.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4735,
+          "lineEnd": 4785,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f34",
+      "category": "crosso-spirit-origin-account",
+      "statement": "Welf cuenta que la primera generación Crosso recibió sangre de un Espíritu que lo curó tras una herida grave. Según su relato, esa sangre permitió al antepasado utilizar Magia y fabricar Espadas Mágicas; el origen sobrenatural se registra como testimonio de Welf, sin validación externa.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4780,
+          "lineEnd": 4865,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f35",
+      "category": "crosso-development-skill-and-curse",
+      "statement": "Welf dice que, generaciones después, la Familia recibió una Gracia y despertó una Habilidad de Desarrollo relacionada con la creación de Espadas Mágicas. Relata que el uso bélico y masivo de esas armas provocó la ira de los Espíritus, que las Espadas Mágicas se rompieron en el campo de batalla y que la Familia perdió su capacidad de fabricarlas. Afirma que él es una excepción capaz de crearlas, aunque desconoce la razón.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4850,
+          "lineEnd": 4940,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f36",
+      "category": "welf-father-demands-magic-sword",
+      "statement": "Welf cuenta que su padre le exigió crear una Espada Mágica para restaurar el prestigio y la posición de la Familia Crosso. Welf rechaza esa finalidad y sostiene que un arma debe ser parte de la vida de quien la usa, no una herramienta política para recuperar estatus.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4940,
+          "lineEnd": 4995,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f37",
+      "category": "welfs-blacksmith-principle",
+      "statement": "Mientras forja, Welf afirma que el herrero debe crear un arma que no traicione al usuario cuando se enfrente a una situación abrumadora. Rechaza depender de la sangre o del linaje en lugar del oficio y repite que odia las Espadas Mágicas porque considera que su poder corrompe tanto al usuario como el orgullo del herrero.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 4960,
+          "lineEnd": 5032,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 8 · taller de Welf, elección de equipo y explicación de las Espadas Mágicas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f38",
+      "category": "ushiwakamaru-dagger-completed",
+      "statement": "Welf termina la daga carmesí creada a partir del Cuerno de Minotauro y la considera su mejor trabajo hasta ese momento. Propone llamarla Ushiwakamaru o Mino-tan; Bell insiste en Ushiwakamaru. La vaina entregada es provisional y Welf planea preparar una propia.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 5033,
+          "lineEnd": 5095,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 9 · forja de la daga carmesí y nombre Ushiwakamaru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch03-f39",
+      "category": "welf-asks-bell-to-speak-casually",
+      "statement": "Al entregar la daga, Welf pide a Bell que deje de tratarlo con tanta formalidad y que le hable como a un compañero. Bell acepta llamarlo Welf y recibe la daga; la escena refuerza el vínculo personal entre ambos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 5085,
+          "lineEnd": 5122,
+          "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
+          "sectionPath": [
+            "Capitulo 03 – El Secreto Oculto del Herrero",
+            "Bloque 9 · forja de la daga carmesí y nombre Ushiwakamaru"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "La incorporación de Welf al equipo ya está aceptada al comienzo de este capítulo. Su objetivo de conseguir la Habilidad de Desarrollo Herrería se atribuye a sus propias palabras; no se infiere que vaya a abandonar la Familia Hefesto.",
+    "Las razones del rechazo de los miembros de la Familia Hefesto hacia Welf y su supuesto talento oculto se conservan como explicaciones y percepciones de los personajes, no como una auditoría independiente de la Familia.",
+    "La descripción de la aparición masiva de monstruos, el rango de los monstruos y las recomendaciones sobre los pisos se atribuyen al narrador o a los personajes que las explican.",
+    "La activación de Argonaut y su interpretación como Golpe de un Héroe se registran como la manifestación narrada y la explicación de Hestia. No se completa una fórmula de carga ni una lista exhaustiva de condiciones de activación.",
+    "El episodio de Loki en el piso 44 es un interludio narrativo. No se inventa una fecha absoluta ni se fuerza una sincronización exacta con cada escena de Bell.",
+    "Las historias de Rakia, los Elfos, los Espíritus y la Familia Crosso se conservan como testimonios atribuidos a Ryuu y Welf. La información no se eleva automáticamente a una cronología o genealogía canónica.",
+    "Welf afirma que puede fabricar Espadas Mágicas, pero no se registra una demostración de una Espada Mágica creada por él en este capítulo. La daga de Bell se forja a partir del Cuerno de Minotauro y no se identifica como Espada Mágica.",
+    "Bell muestra interés por una Gran Espada devuelta en el taller, pero el capítulo no deja inequívocamente asentado que la adquiera. No se crea una ficha de equipo poseído para esa arma.",
+    "El nombre final de la daga elegida es Ushiwakamaru. Mino-tan se registra solo como la propuesta descartada de Welf.",
+    "La vaina con que Welf entrega la daga es prestada temporalmente; el herrero promete hacer una funda propia después."
+  ],
+  "integration": {
+    "characterRecordsCreated": 0,
+    "eventRecordsCreated": 0,
+    "atlasLinksCreated": 0,
+    "continuityAssertionsCreated": 0
+  },
+  "canonAssertions": []
+});
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
@@ -6493,7 +8763,8 @@
     ["v03:4", CHAPTER_04],
     ["v03:5", CHAPTER_05],
     ["v04:1", CHAPTER_01_V04],
-    ["v04:2", CHAPTER_02_V04]
+    ["v04:2", CHAPTER_02_V04],
+    ["v04:3", CHAPTER_03_V04]
   ]);
 
   function clone(value) {
