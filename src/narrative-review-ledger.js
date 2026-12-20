@@ -5088,13 +5088,1412 @@
   "canonAssertions": []
 });
 
+
+  const v04Chapter02Ref = (lineStart, lineEnd, section) => ({
+    volumeId: "v04",
+    path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+    expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d",
+    lineStart,
+    lineEnd,
+    chapter: "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+    sectionPath: [
+      "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+      section
+    ]
+  });
+
+  const CHAPTER_02_V04 = Object.freeze({
+  "id": "dmr-065-v04-ch02",
+  "volumeId": "v04",
+  "chapterNumber": 2,
+  "title": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+  "lineStart": 1617,
+  "lineEnd": 2690,
+  "status": "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+  "sourceRef": {
+    "volumeId": "v04",
+    "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+    "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+    "lineStart": 1617,
+    "lineEnd": 2690,
+    "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+    "sectionPath": [
+      "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+      "Capítulo completo"
+    ]
+  },
+  "summary": "Tres días después de derrotar al Minotauro, Bell sigue recuperándose y conserva el cuerno de la criatura. Durante una celebración en la Señora de la Abundancia, varios Dioses intentan reclutarlo y otros Aventureros ponen en duda su logro. Ryuu aconseja a Bell y Lili que no se apresuren hacia los Pisos Intermedios y que amplíen su equipo con una formación suficiente. Un grupo de Aventureros de nivel 2 intenta aprovecharse de las camareras y es expulsado por Ryuu y el personal de la taberna. Al día siguiente, Bell busca una nueva armadura en Babel y conoce a Welf Crosso, un herrero de la Familia Hefesto que propone un contrato de beneficio mutuo. Welf ofrece reconstruir gratis el equipo de Bell y termina pidiendo incorporarse a su equipo; la aceptación queda pendiente.",
+  "segments": [
+    {
+      "id": "dmr-065-v04-ch02-s01",
+      "label": "Recuperación de Bell, el Cuerno de Minotauro y persecución de los Dioses",
+      "lineStart": 1617,
+      "lineEnd": 1774,
+      "mappingStatus": "VERIFIED_UNIT_START",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bell permanece en la habitación subterránea de la iglesia tres días después del enfrentamiento, todavía recuperándose de sus secuelas. Reflexiona sobre el valor emocional de la victoria y conserva el Cuerno de Minotauro, mientras la Piedra Mágica ya fue intercambiada. Decide asistir a la fiesta organizada en la Señora de la Abundancia. Al salir, varios Dioses lo rodean, intentan reclutarlo y preguntan por su rápido crecimiento; Bell escapa.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1617,
+          "lineEnd": 1774,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch02-s02",
+      "label": "Fiesta en la Señora de la Abundancia, consejo de Ryuu y altercado",
+      "lineStart": 1775,
+      "lineEnd": 2330,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Bell llega a la fiesta con Lili, Seal y Ryuu. Los clientes ya hablan de su alias y de la derrota del Minotauro, aunque algunos ponen en duda el relato. Ryuu recomienda no apresurarse hacia los Pisos Intermedios y explica la utilidad de una formación de tres aventureros. Un grupo de aventureros de nivel 2 ofrece ayuda a cambio de que las camareras los atiendan; Ryuu y el personal del establecimiento rechazan la conducta y expulsan al grupo.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1775,
+          "lineEnd": 2330,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch02-s03",
+      "label": "Búsqueda de armadura y primer encuentro con Welf Crosso",
+      "lineStart": 2331,
+      "lineEnd": 2490,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "A la mañana siguiente, Bell visita la tienda de la Familia Hefesto en el octavo piso de Babel para sustituir su armadura destruida. Dispone de más de cien mil Varisu y recuerda que la Piedra Mágica del Minotauro le reportó cincuenta mil. Busca sin éxito la armadura que recuerda como Armadura de Conejo y pregunta por los trabajos de Welf Crosso. La pregunta revela que el propio herrero está discutiendo con empleados por la escasa salida comercial de sus productos.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2331,
+          "lineEnd": 2490,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmr-065-v04-ch02-s04",
+      "label": "Welf explica el contrato de herrero y solicita unirse al equipo",
+      "lineStart": 2491,
+      "lineEnd": 2690,
+      "mappingStatus": "VERIFIED_MARKDOWN_SEPARATOR",
+      "reviewStatus": "SOURCE_REVIEW_COMPLETE",
+      "humanReviewStatus": "PENDING_HUMAN_VALIDATION",
+      "summary": "Welf invita a Bell a conversar, cuenta que tiene diecisiete años y pide que lo llamen Welf, no Crosso. Explica la competencia de los herreros de bajo nivel por conseguir clientes y propone un contrato directo de beneficio mutuo: el aventurero aporta Botín y el herrero fabrica equipo a menor precio. Bell acepta avanzar con el contrato, cuyos detalles formales quedan para otra ocasión. Welf ofrece reconstruir gratis el equipo destruido y termina pidiendo unirse al equipo de Bell; el capítulo no registra una respuesta.",
+      "evidenceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2491,
+          "lineEnd": 2690,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 4 · propuesta de contrato y petición de unirse al equipo"
+          ]
+        }
+      ]
+    }
+  ],
+  "entityCandidates": [
+    {
+      "id": "v04-ch02-entity-bell-cranel",
+      "name": "Bell Cranel",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1625,
+        "lineEnd": 1630,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-hestia",
+      "name": "Hestia",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1690,
+        "lineEnd": 1714,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-lili-arde",
+      "name": "Lili Arde",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1787,
+        "lineEnd": 1810,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-seal-incomplete",
+      "name": "Seal",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1780,
+        "lineEnd": 1800,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-ryuu-incomplete",
+      "name": "Ryuu",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1780,
+        "lineEnd": 1800,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-anya",
+      "name": "Anya",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1778,
+        "lineEnd": 1782,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-runoa",
+      "name": "Runoa",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1778,
+        "lineEnd": 1782,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-chloe",
+      "name": "Chloe",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2280,
+        "lineEnd": 2287,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-mia",
+      "name": "Mia",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2027,
+        "lineEnd": 2040,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-welf-crosso",
+      "name": "Welf Crosso",
+      "category": "character-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2443,
+        "lineEnd": 2488,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-eina-incomplete",
+      "name": "Eina",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2336,
+        "lineEnd": 2342,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-aizu-incomplete",
+      "name": "Aizu-san",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1800,
+        "lineEnd": 1815,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-naaza",
+      "name": "Naaza",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2081,
+        "lineEnd": 2095,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-miach",
+      "name": "Miach",
+      "category": "character-candidate-name-incomplete",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2081,
+        "lineEnd": 2095,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-hephaestus",
+      "name": "Hefesto",
+      "category": "deity-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2335,
+        "lineEnd": 2340,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-minotaur",
+      "name": "Minotauro",
+      "category": "creature-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1622,
+        "lineEnd": 1669,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-gods-recruiters",
+      "name": "Dioses que buscan reclutar a Bell",
+      "category": "group-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1715,
+        "lineEnd": 1774,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-level-two-adventurers",
+      "name": "Aventureros de nivel 2",
+      "category": "group-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2098,
+        "lineEnd": 2158,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-hostile-adventurer-group",
+      "name": "Grupo de aventureros que intenta captar a Bell",
+      "category": "group-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2107,
+        "lineEnd": 2158,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-hestia-familia",
+      "name": "Familia Hestia",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1720,
+        "lineEnd": 1735,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-hephaestus-familia",
+      "name": "Familia Hefesto",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2335,
+        "lineEnd": 2345,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-miach-familia",
+      "name": "Familia Miach",
+      "category": "organization-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2084,
+        "lineEnd": 2095,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-abundance-hostess",
+      "name": "Señora de la Abundancia",
+      "category": "establishment-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1778,
+        "lineEnd": 1795,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-babel",
+      "name": "Babel",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2331,
+        "lineEnd": 2353,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-orario",
+      "name": "Orario",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2344,
+        "lineEnd": 2352,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-dungeon",
+      "name": "Calabozo",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2031,
+        "lineEnd": 2120,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-upper-floors",
+      "name": "Pisos Superiores",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2038,
+        "lineEnd": 2075,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-middle-floors",
+      "name": "Pisos Intermedios",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2038,
+        "lineEnd": 2115,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-floor-eleven",
+      "name": "Piso 11",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2038,
+        "lineEnd": 2050,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-floor-twelve",
+      "name": "Piso 12",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2038,
+        "lineEnd": 2055,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-floor-eight",
+      "name": "Piso 8",
+      "category": "location-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2346,
+        "lineEnd": 2355,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-magic-stone",
+      "name": "Piedra Mágica",
+      "category": "item-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1665,
+        "lineEnd": 1678,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-minotaur-horn",
+      "name": "Cuerno de Minotauro",
+      "category": "item-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1650,
+        "lineEnd": 1675,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-rabbit-armor",
+      "name": "Armadura de Conejo (nombre recordado con incertidumbre)",
+      "category": "equipment-candidate-name-uncertain",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2370,
+        "lineEnd": 2410,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-blue-iron-armor",
+      "name": "Armadura ligera de hierro azul",
+      "category": "equipment-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2460,
+        "lineEnd": 2480,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-varisu",
+      "name": "Varisu",
+      "category": "currency-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2340,
+        "lineEnd": 2350,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-little-rookie",
+      "name": "Pequeño Novato",
+      "category": "title-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1695,
+        "lineEnd": 1715,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-fastest-rabbit",
+      "name": "Conejo más rápido / Poseedor del Récord",
+      "category": "title-variant-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1818,
+        "lineEnd": 1835,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-blacksmith-adventurer-contract",
+      "name": "Contrato entre herrero y Aventurero",
+      "category": "system-concept-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2560,
+        "lineEnd": 2607,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 4 · propuesta de contrato y petición de unirse al equipo"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-three-person-party",
+      "name": "Formación de tres Aventureros",
+      "category": "tactical-concept-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 2070,
+        "lineEnd": 2115,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+        ]
+      }
+    },
+    {
+      "id": "v04-ch02-entity-level-up",
+      "name": "Aumento de Nivel",
+      "category": "power-system-concept-candidate",
+      "sourceRef": {
+        "volumeId": "v04",
+        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+        "lineStart": 1635,
+        "lineEnd": 1650,
+        "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+        "sectionPath": [
+          "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+        ]
+      }
+    }
+  ],
+  "narrativeFindings": [
+    {
+      "id": "v04-ch02-f01",
+      "category": "recovery-after-minotaur",
+      "statement": "Bell lleva tres días desde el enfrentamiento con el Minotauro. Después de la batalla durmió dos días en la sala de tratamiento de Babel y continuó descansando tras ser reprendido por Hestia y Lili. El texto lo presenta todavía recuperándose de las secuelas físicas y mentales del combate.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1622,
+          "lineEnd": 1638,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f02",
+      "category": "meaning-of-the-duel",
+      "statement": "Bell se siente feliz por alcanzar el nivel 2, pero describe la derrota del Minotauro como una experiencia de importancia excepcional para él. El capítulo presenta una mezcla de satisfacción, incredulidad y pérdida difícil de nombrar, sin reducir su reacción al simple ascenso de nivel.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1638,
+          "lineEnd": 1655,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f03",
+      "category": "minotaur-horn-keepsake",
+      "statement": "Bell conserva el Cuerno de Minotauro como recuerdo del combate. El cuerpo de la criatura se convirtió en cenizas y dejó el cuerno y la Piedra Mágica; Bell ya había intercambiado la Piedra Mágica por dinero, pero mantuvo el cuerno, que está dañado y deja ver un núcleo carmesí.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1656,
+          "lineEnd": 1678,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f04",
+      "category": "celebration-at-hostess",
+      "statement": "Bell asiste a una fiesta en la Señora de la Abundancia después de haber contado a Seal que alcanzó el nivel 2 durante una entrega matutina de una canasta. El relato dice que no sabe cómo la noticia terminó convirtiéndose en una fiesta; no atribuye su organización a una persona concreta.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1680,
+          "lineEnd": 1707,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f05",
+      "category": "hestia-unavailable-at-party",
+      "statement": "Bell espera que Hestia pueda asistir a la celebración, pero entiende que ella participa en otro encuentro de Dioses. Dice que podrá contarle el título Pequeño Novato cuando regrese; Hestia no aparece en la fiesta de la taberna.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1698,
+          "lineEnd": 1718,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f06",
+      "category": "gods-surround-bell",
+      "statement": "Al salir de la iglesia, Bell es rodeado por varios Dioses que lo habían buscado y vigilado. Le ofrecen incorporarse a sus Familias y lo interrogan sobre la velocidad de su crecimiento, su físico y una posible Habilidad rara; algunos llegan a pedir examinar su espalda o quitarle la ropa. Bell escapa.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1718,
+          "lineEnd": 1774,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 1 · recuperación, recuerdo del Minotauro y emboscada divina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f07",
+      "category": "public-rumors-and-skepticism",
+      "statement": "En la taberna, varios clientes reconocen a Bell como Pequeño Novato y repiten el apodo de conejo más rápido o poseedor del récord. También circulan comentarios sobre su derrota del Minotauro y dudas acerca de si un Aventurero de nivel 1 pudo lograrlo solo; son rumores y opiniones de los presentes.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1807,
+          "lineEnd": 1862,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f08",
+      "category": "party-attendees-and-aiz-absence",
+      "statement": "Lili participa en la fiesta junto con Bell, Seal y Ryuu. Bell piensa que habría sido bueno que Aiz estuviera presente, pero recuerda que ella se encuentra en una Expedición en las profundidades del Calabozo y no puede asistir.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1780,
+          "lineEnd": 1817,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f09",
+      "category": "ryuu-and-lili-acknowledge-bell",
+      "statement": "Ryuu felicita a Bell y afirma que derrotar a un Minotauro es un logro importante incluso para alguien de nivel 2. Lili cuenta que estuvo preocupada por él durante el combate y luego también lo felicita; Bell se muestra incómodo ante los elogios.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1898,
+          "lineEnd": 1962,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f10",
+      "category": "lili-cannot-buy-equipment",
+      "statement": "Bell planea comprar equipo al día siguiente porque su armadura quedó casi destruida. Lili le comunica que no podrá acompañarlo debido a que el lugar donde vive tiene mucho trabajo; Bell decide que puede intentar comprar solo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1940,
+          "lineEnd": 1965,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f11",
+      "category": "seal-offer-and-mia-intervention",
+      "statement": "Seal ofrece acompañar a Bell a comprar equipo, pero Mia la golpea con una placa y le prohíbe dejar sus tareas sin autorización. Mia encarga a Ryuu vigilar a Seal al día siguiente; no se produce la salida conjunta.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 1966,
+          "lineEnd": 2030,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f12",
+      "category": "bell-floor-eleven-and-twelve-plan",
+      "statement": "Bell explica que primero comprobará su condición en el piso 11 y que, si puede combatir allí con facilidad, intentará avanzar al piso 12. Es un plan condicionado a evaluar su capacidad después del Aumento de Nivel, no un descenso inmediato a los Pisos Intermedios.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2031,
+          "lineEnd": 2049,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f13",
+      "category": "ryuu-warns-about-middle-floors",
+      "statement": "Ryuu aconseja no aventurarse todavía en los Pisos Intermedios. Explica que sus monstruos y terreno plantean condiciones distintas a las de los Pisos Superiores y que Bell no podría manejar por sí solo esa combinación, aun con un crecimiento personal considerable.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2050,
+          "lineEnd": 2072,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f14",
+      "category": "three-person-party-recommendation",
+      "statement": "Ryuu indica que el Gremio recomienda como formación básica un equipo de tres aventureros: vanguardia, defensor en el centro y retaguardia de apoyo a distancia o tratamiento. Explica que cada posición cubre riesgos de las otras y que un grupo de dos carga demasiado a uno de sus miembros.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2072,
+          "lineEnd": 2103,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f15",
+      "category": "prevention-over-escape",
+      "statement": "Seal plantea que un equipo pequeño podría escapar con más facilidad. Ryuu responde que planear la retirada supone imaginar que el grupo ya está en una situación crítica y considera más constructivo prevenir que esa situación ocurra, recomendando sumar al menos una persona al equipo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2103,
+          "lineEnd": 2126,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f16",
+      "category": "no-obvious-third-member",
+      "statement": "Bell y Lili no tienen un candidato claro para ampliar el equipo. Bell piensa que Ryuu parece ocultar algo y que no puede contar con ella; también descarta presionar a Naaza, vinculada a la Familia de Miach, porque conoce su trauma relacionado con los monstruos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2126,
+          "lineEnd": 2146,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f17",
+      "category": "exploitative-party-offer",
+      "statement": "Un Aventurero que afirma ser de nivel 2 ofrece que Bell se una a su equipo para ir a los Pisos Intermedios. Cuando explica lo que espera a cambio, pide que Seal y Lili sean prestadas para atenderlos; sus compañeros observan a las camareras de forma lasciva. Bell considera inaceptable cooperar con ellos.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2147,
+          "lineEnd": 2160,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f18",
+      "category": "ryuu-calls-bell-her-friend",
+      "statement": "Ryuu interviene antes de que Bell acepte o responda y ordena al grupo retirarse. Ante la provocación, declara que no quiere que Bell se una a ese equipo y que no permitirá que lo menosprecien porque es su amigo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2161,
+          "lineEnd": 2230,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f19",
+      "category": "ryuu-stops-unwanted-touch",
+      "statement": "Cuando uno de los Aventureros intenta tocarla, Ryuu reacciona de inmediato y lo inmoviliza usando el tarro de vino que Bell estaba usando. La acción se produce después de que el hombre ignora su petición de retirarse; el relato no presenta una afiliación de ese grupo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2190,
+          "lineEnd": 2225,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f20",
+      "category": "hostess-staff-defends-the-bar",
+      "statement": "Chloe y Anya derriban a los dos compañeros del hombre; Runoa advierte al último y Mia destruye parte de la barra con un golpe para imponer que los problemas se resuelvan fuera del establecimiento. Mia amenaza con expulsarlos, el grupo se marcha y deja dinero para la cuenta.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2226,
+          "lineEnd": 2314,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 2 · celebración, planificación del Calabozo y conflicto en la taberna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f21",
+      "category": "bell-budget-and-hephaestus-shop",
+      "statement": "A la mañana siguiente, Bell visita la tienda de la Familia Hefesto en el octavo piso de Babel para buscar equipo. Calcula que dispone de más de 100.000 Varisu y recuerda que la Piedra Mágica del Minotauro le produjo 50.000 Varisu al intercambiarla; el capítulo atribuye la valoración llamativa a que el Minotauro llevaba una gran espada.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2331,
+          "lineEnd": 2363,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f22",
+      "category": "search-for-old-rabbit-armor",
+      "statement": "Bell busca la armadura ligera que usaba antes del combate, cuyo nombre recuerda con incertidumbre como Armadura de Conejo. Aunque encuentra otras armaduras de mejor calidad, no quiere decidirse por ellas y no localiza el trabajo que buscaba.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2364,
+          "lineEnd": 2432,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f23",
+      "category": "welf-conflict-with-store",
+      "statement": "Bell encuentra a un joven herrero discutiendo con empleados por el tratamiento comercial de sus trabajos. El joven protesta porque sus productos no se venden y porque le piden devolver trabajos ya vendidos; el empleado responde que la decisión proviene de arriba. El capítulo no explica la causa concreta del rechazo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2396,
+          "lineEnd": 2461,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f24",
+      "category": "welf-identifies-himself",
+      "statement": "La pregunta de Bell sobre los productos de Welf Crosso revela que el joven es el propio herrero. Welf muestra una armadura ligera de hierro azul, dice que es obra suya, declara tener 17 años y pide que Bell lo llame Welf en lugar de usar su apellido Crosso.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2438,
+          "lineEnd": 2545,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 3 · compra de equipo en Babel y encuentro con Welf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f25",
+      "category": "blacksmith-client-competition",
+      "statement": "Welf explica que los herreros de bajo nivel compiten por conseguir clientes y que la fama de un Aventurero puede atraer atención hacia el equipo que utiliza. Considera a Bell su primer cliente real y quiere establecer una relación directa con él; también señala que otros herreros observan a Bell porque desean contratarlo.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2546,
+          "lineEnd": 2620,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 4 · propuesta de contrato y petición de unirse al equipo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04-ch02-f26",
+      "category": "mutual-benefit-contract-and-party-request",
+      "statement": "Welf describe un contrato de beneficio mutuo: el Aventurero aporta Botín del Calabozo y el herrero fabrica armas y equipo para él a menor precio. Bell acepta avanzar con el contrato y Welf promete reconstruir gratis su equipo destruido; después formula una petición distinta y final: que Bell lo deje unirse a su equipo. El capítulo termina sin respuesta ni aceptación documentada.",
+      "status": "PENDING_HUMAN_VALIDATION",
+      "sourceReviewStatus": "SOURCE_BACKED",
+      "sourceRefs": [
+        {
+          "volumeId": "v04",
+          "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+          "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
+          "lineStart": 2580,
+          "lineEnd": 2690,
+          "chapter": "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+          "sectionPath": [
+            "Capítulo 02 – Cambiando de Ambiente, Relación Adicional",
+            "Bloque 4 · propuesta de contrato y petición de unirse al equipo"
+          ]
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "La expresión «Armadura de Conejo» aparece como recuerdo incierto de Bell («o algo así»); no se normaliza como nombre oficial del equipo.",
+    "Seal, Ryuu, Anya, Chloe, Runoa, Mia, Eina, Aizu, Naaza y Miach se registran solo con la forma que ofrece el capítulo cuando el texto no aporta un nombre completo.",
+    "La ausencia de Hestia en la fiesta se atribuye a otro encuentro de Dioses; no se registra como abandono de la Familia ni como conflicto.",
+    "La invitación del grupo de nivel 2 no constituye una incorporación de Bell a ese equipo. Su identidad y afiliación no quedan establecidas.",
+    "El consejo de Ryuu sobre los Pisos Intermedios se conserva como intervención atribuida a ella. La formación de tres personas se presenta como recomendación del Gremio según el diálogo.",
+    "El contrato entre Bell y Welf se acuerda en principio, con formalización posterior. La petición de Welf para unirse al equipo es un pedido distinto y queda sin respuesta en el límite del capítulo.",
+    "Las imágenes Base64 incrustadas en el Markdown no se utilizaron para extraer datos narrativos ni completar descripciones."
+  ],
+  "integration": {
+    "characterRecordsCreated": 0,
+    "eventRecordsCreated": 0,
+    "atlasLinksCreated": 0,
+    "continuityAssertionsCreated": 0
+  },
+  "canonAssertions": []
+});
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
     ["v03:4", CHAPTER_04],
     ["v03:5", CHAPTER_05],
-    ["v04:1", CHAPTER_01_V04]
+    ["v04:1", CHAPTER_01_V04],
+    ["v04:2", CHAPTER_02_V04]
   ]);
 
   function clone(value) {
