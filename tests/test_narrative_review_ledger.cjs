@@ -430,7 +430,7 @@ for(const finding of chapterV04_02.narrativeFindings){
   assert.ok(sourceRef.lineStart>=1617&&sourceRef.lineEnd<=2690);
  }
 }
-assert.match(chapterV04_02.narrativeFindings.find(f=>f.id==="v04-ch02-f26").statement,/pidiendo incorporarse/);
+assert.match(chapterV04_02.narrativeFindings.find(f=>f.id==="v04-ch02-f26").statement,/deje unirse a su equipo/);
 assert.match(chapterV04_02.narrativeFindings.find(f=>f.id==="v04-ch02-f26").statement,/sin respuesta/);
 assert.match(chapterV04_02.narrativeFindings.find(f=>f.id==="v04-ch02-f15").statement,/prevenir/);
 assert.match(chapterV04_02.narrativeFindings.find(f=>f.id==="v04-ch02-f17").statement,/prestadas para atenderlos/);
