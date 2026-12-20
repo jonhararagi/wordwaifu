@@ -467,7 +467,7 @@ assert.equal(auditV04_03.sourceBackedFindings,39);
 assert.equal(auditV04_03.sourceReviewComplete,true);
 assert.equal(auditV04_03.narrativeReviewComplete,false);
 assert.equal(auditV04_03.pendingNarrativeFindings,39);
-assert.equal(auditV04_03.entityCandidates,69);
+assert.equal(auditV04_03.entityCandidates,68);
 assert.equal(auditV04_03.integratedAssertions,0);
 assert.equal(auditV04_03.integrationComplete,false);
 assert.equal(chapterV04_03.canonAssertions.length,0);
@@ -499,12 +499,12 @@ for(const finding of chapterV04_03.narrativeFindings){
   assert.ok(sourceRef.lineStart>=2691&&sourceRef.lineEnd<=5122);
  }
 }
-assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-f01").statement,/Herrería/);
-assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-f17").statement,/Firebolt/);
-assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-f21").statement,/Golpe de un Héroe/);
-assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-f25").statement,/aldea/);
-assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-f35").statement,/Espíritus/);
-assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-f38").statement,/Ushiwakamaru/);
+assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-welf-joins-for-blacksmithing").statement,/Herrería/);
+assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-bell-argonaut-firebolt").statement,/Firebolt/);
+assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-argonaut-hero-blow-interpretation").statement,/Golpe de un Héroe/);
+assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-rakia-elf-forest-history").statement,/aldea/);
+assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-crosso-development-skill-and-curse").statement,/Espíritus/);
+assert.match(chapterV04_03.narrativeFindings.find(f=>f.id==="v04-ch03-ushiwakamaru-dagger-completed").statement,/Ushiwakamaru/);
 const brokenV04_03=ledger.getChapterReview("v04",3);
 brokenV04_03.segments[1].lineStart+=1;
 const brokenAuditV04_03=ledger.inspectChapter(brokenV04_03);
