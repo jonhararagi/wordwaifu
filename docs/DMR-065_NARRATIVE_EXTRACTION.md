@@ -130,7 +130,7 @@ No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
 - Separadores: 3151, 3345, 3609, 3927, 4113, 4271, 4317 y 5033.
 - Segmentos leídos íntegramente: 9/9.
 - Hallazgos respaldados: 39/39, todos pendientes de aprobación humana.
-- Candidatos provisionales: 69.
+- Candidatos provisionales: 68.
 - Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
 - Reconstrucción: `docs/DMR-065_V04_CH03_RECONSTRUCTION.md`.
 
