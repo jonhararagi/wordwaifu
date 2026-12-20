@@ -6850,8 +6850,8 @@
         "volumeId": "v04",
         "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
         "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
-        "lineStart": 3700,
-        "lineEnd": 3715,
+        "lineStart": 3735,
+        "lineEnd": 3775,
         "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
         "sectionPath": [
           "Capitulo 03 – El Secreto Oculto del Herrero",
@@ -7591,23 +7591,6 @@
       }
     },
     {
-      "id": "v04-ch03-entity-hostess-of-fertility",
-      "name": "Señora de la Abundancia",
-      "category": "establishment-candidate",
-      "sourceRef": {
-        "volumeId": "v04",
-        "path": "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
-        "expectedBlobSha": "5068001027434fde88a3973f458c8f7e4550698d",
-        "lineStart": 4113,
-        "lineEnd": 4125,
-        "chapter": "Capitulo 03 – El Secreto Oculto del Herrero",
-        "sectionPath": [
-          "Capitulo 03 – El Secreto Oculto del Herrero",
-          "Bloque 6 · charla con Ryuu sobre Rakia y los Crosso"
-        ]
-      }
-    },
-    {
       "id": "v04-ch03-entity-dungeon-arsenal",
       "name": "Arsenal del Calabozo",
       "category": "material-location-concept-candidate",
@@ -7676,7 +7659,7 @@
       }
     },
     {
-      "id": "v04-ch03-entity-her-smithing",
+      "id": "v04-ch03-entity-blacksmithing",
       "name": "Herrería",
       "category": "development-skill-candidate",
       "sourceRef": {
