@@ -103,3 +103,20 @@ La cobertura del Volumen 04 permanece en estado `STRUCTURE_MAPPED_PENDING_SCENE_
 - Reconstrucción: `docs/DMR-065_V04_CH01_RECONSTRUCTION.md`.
 
 Se mantiene la discrepancia entre la estimación de Eina (alrededor de un mes) y la de Loki (un mes y medio). También se conserva la diferencia entre «Deseo del Héroe (Argonaut)» en el Estado y «Deseo Inquebrantable» en el pasaje de Hestia. La versión de Freya sobre las Amazonas y el Minotauro queda atribuida a ella, no elevada a hecho independiente. El mito de Argonaut no se convierte en identidad de Bell. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
+
+
+## Avance narrativo · Volumen 04 · Capítulo 02
+
+- Fuente: `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`.
+- Blob SHA: `5068001027434fde88a3973f458c8f7e4550698d`.
+- Líneas: 1617–2690.
+- Separadores: 1775, 2331 y 2491.
+- Segmentos leídos íntegramente: 4/4.
+- Hallazgos respaldados: 26/26, todos pendientes de aprobación humana.
+- Candidatos provisionales: 41.
+- Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
+- Reconstrucción: `docs/DMR-065_V04_CH02_RECONSTRUCTION.md`.
+
+La escena final registra que Welf acepta avanzar con un contrato de herrero y Aventurero, ofrece reconstruir gratis el equipo y pide incorporarse al equipo de Bell. La petición queda sin respuesta en el límite del capítulo. No se afirma que ya se haya unido. Ryuu recomienda ampliar el grupo antes de entrar a los Pisos Intermedios, y el rechazo del grupo de Aventureros de nivel 2 se mantiene atribuido a su comportamiento en la taberna. Los nombres incompletos y la denominación incierta «Armadura de Conejo» permanecen sin normalizar.
+
+No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
