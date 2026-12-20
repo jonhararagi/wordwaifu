@@ -70,7 +70,7 @@ Los **39 hallazgos** están en `SOURCE_BACKED` y `PENDING_HUMAN_VALIDATION`. Ten
 
 ## Candidatos de entidades
 
-Se registraron **69 candidatos provisionales**. No se deduplican entre capítulos ni se convierten en fichas definitivas.
+Se registraron **68 candidatos provisionales**. No se deduplican entre capítulos ni se convierten en fichas definitivas.
 
 | Nombre provisional | Categoría | Líneas |
 |---|---|---:|
@@ -124,7 +124,6 @@ Se registraron **69 candidatos provisionales**. No se deduplican entre capítulo
 | Calle Principal del Oeste | `location-candidate` | 4271–4285 |
 | Zona Industrial | `location-candidate` | 4375–4400 |
 | Taller de Welf | `location-candidate` | 4325–4410 |
-| Señora de la Abundancia | `establishment-candidate` | 4113–4125 |
 | Arsenal del Calabozo | `material-location-concept-candidate` | 2698–2712 |
 | Espada Mágica | `weapon-concept-candidate` | 3705–3765 |
 | Espadas Mágicas de Crosso | `weapon-family-candidate` | 4200–4260 |
