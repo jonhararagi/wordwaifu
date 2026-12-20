@@ -120,3 +120,20 @@ Se mantiene la discrepancia entre la estimación de Eina (alrededor de un mes) y
 La escena final registra que Welf acepta avanzar con un contrato de herrero y Aventurero, ofrece reconstruir gratis el equipo y pide incorporarse al equipo de Bell. La petición queda sin respuesta en el límite del capítulo. No se afirma que ya se haya unido. Ryuu recomienda ampliar el grupo antes de entrar a los Pisos Intermedios, y el rechazo del grupo de Aventureros de nivel 2 se mantiene atribuido a su comportamiento en la taberna. Los nombres incompletos y la denominación incierta «Armadura de Conejo» permanecen sin normalizar.
 
 No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
+
+
+## Avance narrativo · Volumen 04 · Capítulo 03
+
+- Fuente: `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`.
+- Blob SHA: `5068001027434fde88a3973f458c8f7e4550698d`.
+- Líneas: 2691–5122.
+- Separadores: 3151, 3345, 3609, 3927, 4113, 4271, 4317 y 5033.
+- Segmentos leídos íntegramente: 9/9.
+- Hallazgos respaldados: 39/39, todos pendientes de aprobación humana.
+- Candidatos provisionales: 69.
+- Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
+- Reconstrucción: `docs/DMR-065_V04_CH03_RECONSTRUCTION.md`.
+
+La revisión registra la incorporación de Welf al equipo, las batallas del piso 11, la manifestación de Argonaut como la interpreta Hestia, el interludio de la Familia Loki, el relato de Ryuu sobre Rakia y los Elfos y la explicación de Welf sobre el linaje Crosso y su rechazo a las Espadas Mágicas. El capítulo termina con la daga carmesí forjada a partir del Cuerno de Minotauro, llamada Ushiwakamaru.
+
+Los relatos sobre Espíritus, la maldición Crosso y el pasado de Rakia se mantienen atribuidos a los personajes que los cuentan. La Gran Espada que Bell examina en el taller no se registra como adquirida. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
