@@ -120,7 +120,7 @@ assert.equal(brokenAudit2.valid, false);
 assert.ok(brokenAudit2.issues.includes("SEGMENT_GAP_OR_OVERLAP"));
 
 assert.equal(ledger.getChapterReviews("v03").length, 5);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true,true,true,true]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true,true,true]);
 assert.equal(ledger.getChapterReviews("v04").length,6);
 console.log("PASS DMR-065 chapter review ledger: Volume 03 Chapters 01–03 source identity, scene coverage, evidence and canon gates.");
 
@@ -186,8 +186,8 @@ assert.equal(brokenAudit3.valid, false);
 assert.ok(brokenAudit3.issues.includes("SEGMENT_GAP_OR_OVERLAP"));
 
 assert.equal(ledger.getChapterReviews("v03").length, 5);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true,true,true,true]);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.narrativeReviewComplete), [false,false,false,false,false,false]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true,true,true]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.narrativeReviewComplete), [false,false,false,false,false]);
 console.log("PASS DMR-065 chapter review ledger: Volume 03 Chapters 01–03 source identity, scene coverage, evidence bounds and human/canon gates.");
 
 
@@ -250,8 +250,8 @@ const brokenAudit4 = ledger.inspectChapter(broken4);
 assert.equal(brokenAudit4.valid, false);
 assert.ok(brokenAudit4.issues.includes("SEGMENT_GAP_OR_OVERLAP"));
 assert.equal(ledger.getChapterReviews("v03").length, 5);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true,true,true,true]);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.narrativeReviewComplete), [false,false,false,false,false,false]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.sourceReviewComplete), [true,true,true,true,true]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(audit => audit.narrativeReviewComplete), [false,false,false,false,false]);
 console.log("PASS DMR-065 chapter review ledger: Volume 03 Chapters 01–04 source identity, scene coverage, evidence bounds and human/canon gates.");
 
 
@@ -296,8 +296,8 @@ const brokenAudit5=ledger.inspectChapter(broken5);
 assert.equal(brokenAudit5.valid,false);
 assert.ok(brokenAudit5.issues.includes("SEGMENT_GAP_OR_OVERLAP"));
 assert.equal(ledger.getChapterReviews("v03").length,5);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(a=>a.sourceReviewComplete),[true,true,true,true,true,true]);
-assert.deepEqual(ledger.inspectAllChapters("v03").map(a=>a.narrativeReviewComplete),[false,false,false,false,false,false]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(a=>a.sourceReviewComplete),[true,true,true,true,true]);
+assert.deepEqual(ledger.inspectAllChapters("v03").map(a=>a.narrativeReviewComplete),[false,false,false,false,false]);
 console.log("PASS DMR-065 chapter review ledger: Volume 03 Chapters 01–05 source identity, scene coverage, evidence bounds and human/canon gates.");
 
 
