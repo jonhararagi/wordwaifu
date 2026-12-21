@@ -8922,6 +8922,336 @@
     canonAssertions: []
   });
 
+
+  const EPILOGUE_V04_TITLE = "Epílogo – La Siguiente Etapa";
+  function epilogueV04Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v04",
+      path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+      expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d",
+      lineStart,
+      lineEnd,
+      chapter: EPILOGUE_V04_TITLE,
+      sectionPath: [EPILOGUE_V04_TITLE, section]
+    };
+  }
+
+  const EPILOGUE_V04 = Object.freeze({
+    id: "dmr-065-v04-epilogue",
+    volumeId: "v04",
+    chapterNumber: 4,
+    unitType: "epilogue",
+    unitNumber: 0,
+    title: EPILOGUE_V04_TITLE,
+    lineStart: 5123,
+    lineEnd: 5490,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: epilogueV04Ref(5123, 5490, "Epílogo completo"),
+    summary: "Una semana después de recibir la daga que Welf fabricó, Bell le cuenta a Eina que el herrero pertenece a la familia Crosso y vuelve a mostrar su Estado. Diez días después de subir al nivel 2, Bell ya presenta F como su capacidad más alta y propone que el equipo de tres integrantes avance a los Pisos Intermedios. Eina autoriza el intento bajo la condición de que todos lleven Lana de Salamandra y regresen si aparece peligro. En el Calabozo, Bell, Welf y Lili combaten coordinadamente: Bell utiliza Ushiwakamaru y la Daga de Hestia, Welf cubre sus flancos y Lili aporta apoyo táctico. Antes de cruzar, organizan la formación y expresan qué significa para ellos aventurarse juntos. Bell entra en los Pisos Intermedios consciente del peligro, pero confiando en sus compañeros.",
+    segments: [
+      {
+        id: "dmr-065-v04-epilogue-s01",
+        label: "Welf, el Estado de Bell y la autorización de Eina",
+        lineStart: 5123,
+        lineEnd: 5232,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Una semana después de obtener la daga, Bell informa a Eina de su contrato directo con Welf. Eina reconoce el apellido Crosso por la reputación de la familia en la fabricación de Espadas Mágicas, mientras el texto explica que Welf rechaza esos encargos y recibe comentarios despectivos de algunos clientes. Bell piensa que no debería juzgarlo por esa medida. Luego muestra su Estado: nivel 2, con F como su mejor valor. El texto sitúa la escena diez días después de su ascenso. Bell propone avanzar con un equipo de tres; Eina lo considera apenas apto para los Pisos Intermedios y entrega cupones para Lana de Salamandra, cuyo uso exige a todos los integrantes. Le pide prudencia y que vuelva inmediatamente si hay peligro.",
+        evidenceRefs: [
+          epilogueV04Ref(5125, 5129, "Bloque 1 · reunión de Bell y Eina en el Gremio"),
+          epilogueV04Ref(5131, 5143, "Bloque 1 · reconocimiento del apellido Crosso"),
+          epilogueV04Ref(5147, 5153, "Bloque 1 · rechazo de Welf a fabricar Espadas Mágicas y perspectiva de Bell"),
+          epilogueV04Ref(5155, 5169, "Bloque 1 · solicitud de Bell y Estado mostrado"),
+          epilogueV04Ref(5173, 5177, "Bloque 1 · diez días desde el ascenso y crecimiento de capacidades"),
+          epilogueV04Ref(5179, 5189, "Bloque 1 · propuesta de avanzar y evaluación del equipo"),
+          epilogueV04Ref(5193, 5213, "Bloque 1 · cupones y requisito de Lana de Salamandra"),
+          epilogueV04Ref(5215, 5231, "Bloque 1 · advertencia de Eina y partida al Calabozo")
+        ]
+      },
+      {
+        id: "dmr-065-v04-epilogue-s02",
+        label: "Combate en la niebla y cooperación del equipo",
+        lineStart: 5233,
+        lineEnd: 5384,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En la niebla del piso 12, Bell combate con la daga roja en la mano izquierda y la Daga de Hestia en la derecha. Lili reconoce la proximidad de la salida hacia el piso 13. El grupo localiza la abertura que conduce a los Pisos Intermedios. Bell utiliza Ushiwakamaru, fabricada por Welf con un Cuerno de Minotauro, para destruir a un Duro Blindado. Welf elimina otros monstruos y queda desestabilizado por el sonido del Murciélago Malvado cuando un Orco lo amenaza. Bell no puede usar Firebolt porque Welf obstruye la trayectoria y pide a Lili la Espada Larga que llevaba guardada; con ella detiene el golpe del Orco y Welf lo remata. Lili dispara contra el Murciélago Malvado.",
+        evidenceRefs: [
+          epilogueV04Ref(5235, 5249, "Bloque 2 · dagas de Bell contra Silverback e Imp"),
+          epilogueV04Ref(5251, 5265, "Bloque 2 · niebla, orientación de Lili y ruta de salida"),
+          epilogueV04Ref(5267, 5275, "Bloque 2 · abertura hacia los Pisos Intermedios"),
+          epilogueV04Ref(5277, 5295, "Bloque 2 · Ushiwakamaru y el Duro Blindado"),
+          epilogueV04Ref(5297, 5303, "Bloque 2 · apoyo de Welf y protección del flanco"),
+          epilogueV04Ref(5305, 5325, "Bloque 2 · avance del Orco y efecto del Murciélago Malvado"),
+          epilogueV04Ref(5327, 5349, "Bloque 2 · decisión de Bell y entrega coordinada de la Espada Larga"),
+          epilogueV04Ref(5351, 5383, "Bloque 2 · defensa de Bell, remate de Welf y disparo de Lili")
+        ]
+      },
+      {
+        id: "dmr-065-v04-epilogue-s03",
+        label: "Formación, entusiasmo y entrada a los Pisos Intermedios",
+        lineStart: 5385,
+        lineEnd: 5490,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Después del combate, Lili asigna a Welf la vanguardia, a Bell la defensa intermedia y el apoyo, y a sí misma la retaguardia. Advierte que el equipo es inestable y tiene poco poder de fuego desde esa posición. Welf no quiere retroceder porque busca convertirse pronto en un herrero de alto rango. Bell reconoce que disfruta de la dinámica del grupo y de descubrir cosas nuevas con compañeros. Los tres se preparan y se acercan a la entrada. Bell siente el terror de lo que hay delante, pero piensa que no está solo y confía en sus compañeros, aunque pertenezcan a Familias distintas. El segmento incluye imágenes Base64 después del cierre textual; ninguna se usa como evidencia.",
+        evidenceRefs: [
+          epilogueV04Ref(5387, 5405, "Bloque 3 · distribución de posiciones del equipo"),
+          epilogueV04Ref(5405, 5409, "Bloque 3 · advertencia táctica de Lili"),
+          epilogueV04Ref(5411, 5415, "Bloque 3 · motivación de Welf para avanzar"),
+          epilogueV04Ref(5419, 5437, "Bloque 3 · Bell reconoce que se siente parte del equipo"),
+          epilogueV04Ref(5439, 5453, "Bloque 3 · aventura, descubrimiento y reacción de los compañeros"),
+          epilogueV04Ref(5455, 5467, "Bloque 3 · preparación y aproximación a la entrada"),
+          epilogueV04Ref(5469, 5481, "Bloque 3 · pensamientos de Bell y entrada a los Pisos Intermedios")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v04-epilogue-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: epilogueV04Ref(5125, 5129, "Bloque 1 · sede del Gremio") },
+      { id: "v04-epilogue-entity-eina", name: "Eina", category: "character-candidate-name-incomplete", sourceRef: epilogueV04Ref(5129, 5137, "Bloque 1 · conversación con Bell") },
+      { id: "v04-epilogue-entity-welf", name: "Welf", category: "character-candidate-name-incomplete", sourceRef: epilogueV04Ref(5137, 5153, "Bloque 1 · contrato y reputación de Welf") },
+      { id: "v04-epilogue-entity-crosso", name: "Familia Crosso", category: "lineage-organization-candidate", sourceRef: epilogueV04Ref(5131, 5151, "Bloque 1 · apellido y reputación Crosso") },
+      { id: "v04-epilogue-entity-hephaestus", name: "Familia Hefesto", category: "organization-candidate", sourceRef: epilogueV04Ref(5147, 5149, "Bloque 1 · afiliación de Welf") },
+      { id: "v04-epilogue-entity-orario", name: "Orario", category: "location-candidate", sourceRef: epilogueV04Ref(5143, 5143, "Bloque 1 · presencia de un Crosso en Orario") },
+      { id: "v04-epilogue-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: epilogueV04Ref(5165, 5169, "Bloque 1 · encabezado del Estado") },
+      { id: "v04-epilogue-entity-lili", name: "Lili", category: "character-candidate-name-incomplete", sourceRef: epilogueV04Ref(5185, 5185, "Bloque 1 · composición del equipo") },
+      { id: "v04-epilogue-entity-babel", name: "Babel", category: "location-candidate", sourceRef: epilogueV04Ref(5201, 5205, "Bloque 1 · lugar del descuento") },
+      { id: "v04-epilogue-entity-salamander-wool", name: "Lana de Salamandra", category: "protective-equipment-candidate", sourceRef: epilogueV04Ref(5201, 5209, "Bloque 1 · cupones y requisito de protección") },
+      { id: "v04-epilogue-entity-spirit", name: "Espíritu", category: "being-concept-candidate", sourceRef: epilogueV04Ref(5209, 5209, "Bloque 1 · explicación de la protección") },
+      { id: "v04-epilogue-entity-middle-floors", name: "Pisos Intermedios", category: "location-candidate", sourceRef: epilogueV04Ref(5181, 5189, "Bloque 1 · destino propuesto") },
+      { id: "v04-epilogue-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: epilogueV04Ref(5231, 5231, "Bloque 1 · destino de la expedición") },
+      { id: "v04-epilogue-entity-floor12", name: "Piso 12", category: "location-candidate", sourceRef: epilogueV04Ref(5253, 5257, "Bloque 2 · niebla y escalera") },
+      { id: "v04-epilogue-entity-floor13", name: "Piso 13", category: "location-candidate", sourceRef: epilogueV04Ref(5183, 5185, "Bloque 1 · comienzo de los Pisos Intermedios") },
+      { id: "v04-epilogue-entity-silverback", name: "Silverback", category: "creature-candidate", sourceRef: epilogueV04Ref(5235, 5239, "Bloque 2 · primer monstruo de la secuencia") },
+      { id: "v04-epilogue-entity-hestia-knife", name: "Daga de Hestia", category: "weapon-candidate", sourceRef: epilogueV04Ref(5241, 5241, "Bloque 2 · arma de la mano derecha") },
+      { id: "v04-epilogue-entity-imp", name: "Imp", category: "creature-candidate", sourceRef: epilogueV04Ref(5245, 5249, "Bloque 2 · monstruo abatido por Bell") },
+      { id: "v04-epilogue-entity-armored", name: "Duro Blindado", category: "creature-candidate", sourceRef: epilogueV04Ref(5283, 5287, "Bloque 2 · monstruo destruido por Ushiwakamaru") },
+      { id: "v04-epilogue-entity-ushiwakamaru", name: "Ushiwakamaru", category: "weapon-name-candidate", sourceRef: epilogueV04Ref(5289, 5295, "Bloque 2 · daga creada por Welf") },
+      { id: "v04-epilogue-entity-minotaur-horn", name: "Cuerno de Minotauro", category: "material-candidate", sourceRef: epilogueV04Ref(5291, 5291, "Bloque 2 · material de Ushiwakamaru") },
+      { id: "v04-epilogue-entity-orc", name: "Orco", category: "creature-candidate", sourceRef: epilogueV04Ref(5305, 5321, "Bloque 2 · monstruo que ataca a Welf") },
+      { id: "v04-epilogue-entity-deadwood", name: "Madera Muerta", category: "weapon-candidate", sourceRef: epilogueV04Ref(5311, 5321, "Bloque 2 · arma natural del Orco") },
+      { id: "v04-epilogue-entity-evil-bat", name: "Murciélago Malvado", category: "creature-candidate", sourceRef: epilogueV04Ref(5313, 5319, "Bloque 2 · ataque sonoro") },
+      { id: "v04-epilogue-entity-long-sword", name: "Espada Larga", category: "weapon-candidate", sourceRef: epilogueV04Ref(5335, 5361, "Bloque 2 · arma utilizada para defender a Welf") },
+      { id: "v04-epilogue-entity-firebolt", name: "Firebolt", category: "magic-candidate", sourceRef: epilogueV04Ref(5327, 5329, "Bloque 2 · magia que Bell no puede utilizar en esa trayectoria") },
+      { id: "v04-epilogue-entity-magic-stone", name: "Piedra Mágica", category: "material-candidate", sourceRef: epilogueV04Ref(5285, 5287, "Bloque 2 · piedra destruida junto al monstruo") },
+      { id: "v04-epilogue-entity-status", name: "Estado", category: "system-concept-candidate", sourceRef: epilogueV04Ref(5161, 5175, "Bloque 1 · revisión del Estado de Bell") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v04-epilogue-f01",
+        category: "chronology-and-party",
+        statement: "Una semana después de obtener la daga recién creada, Bell informa a Eina que Welf es su nuevo compañero herrero y que ambos han establecido un contrato directo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5137, 5137, "Una semana después de obtener la daga")]
+      },
+      {
+        id: "v04-epilogue-f02",
+        category: "identity-and-reputation",
+        statement: "Eina reconoce el apellido Crosso como el de una familia conocida en Orario por sus herreros de Espadas Mágicas; el pasaje presenta ese reconocimiento desde su conocimiento.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5131, 5143, "Reconocimiento de Crosso por Eina")]
+      },
+      {
+        id: "v04-epilogue-f03",
+        category: "character-and-reputation",
+        statement: "La reputación de Welf no se ha extendido como cabría esperar porque continúa rechazando solicitudes de clientes para fabricar Espadas Mágicas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5147, 5151, "Rechazo de encargos de Espadas Mágicas")]
+      },
+      {
+        id: "v04-epilogue-f04",
+        category: "attributed-opinion",
+        statement: "El juicio despectivo de que un Crosso incapaz de fabricar Espadas Mágicas sería basura se atribuye a algunos clientes; no se registra como valoración objetiva del narrador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5149, 5153, "Comentarios atribuidos a clientes y reflexión de Bell")]
+      },
+      {
+        id: "v04-epilogue-f05",
+        category: "character-perspective",
+        statement: "Bell considera injusto medir el valor de Welf por su disposición a fabricar Espadas Mágicas y siente tristeza al pensar en el trato que recibe.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5151, 5153, "Pensamiento de Bell sobre Welf")]
+      },
+      {
+        id: "v04-epilogue-f06",
+        category: "status-and-progression",
+        statement: "Bell vuelve a mostrar su Estado, que lo identifica como nivel 2 y presenta Fuerza G267, Resistencia H144, Destreza G288, Agilidad F375, Magia H189 y Suerte I; el panel es el contenido mostrado en la escena.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5155, 5169, "Solicitud de revisión y valores del Estado")]
+      },
+      {
+        id: "v04-epilogue-f07",
+        category: "status-and-progression",
+        statement: "El narrador sitúa la escena diez días después del ascenso de Bell al nivel 2 y dice que su capacidad más alta ya alcanzó F, tres rangos por encima de I.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5173, 5177, "Tiempo desde el ascenso y aumento de capacidad")]
+      },
+      {
+        id: "v04-epilogue-f08",
+        category: "party-planning-and-risk",
+        statement: "Bell sostiene que el equipo ya tiene tres integrantes y propone avanzar a los Pisos Intermedios; Eina evalúa que la composición, con Welf en nivel 1 como vanguardia, Lili como Ayudante y el poder de Bell, apenas alcanza el margen para intentarlo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5179, 5189, "Propuesta de Bell y evaluación de Eina")]
+      },
+      {
+        id: "v04-epilogue-f09",
+        category: "equipment-and-safety",
+        statement: "Eina entrega tres cupones de descuento para Lana de Salamandra y condiciona el permiso para entrar en los Pisos Intermedios a que todo el equipo prepare esa protección, que describe como un encanto de un Espíritu.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5193, 5213, "Cupones y condición de protección")]
+      },
+      {
+        id: "v04-epilogue-f10",
+        category: "safety-instruction",
+        statement: "Eina prohíbe a Bell actuar imprudentemente y le exige regresar de inmediato si la situación se vuelve peligrosa; Bell acepta su advertencia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5215, 5225, "Advertencia y promesa de Bell")]
+      },
+      {
+        id: "v04-epilogue-f11",
+        category: "combat-and-equipment",
+        statement: "En el combate dentro de la niebla, Bell utiliza una daga roja en la mano izquierda y la Daga de Hestia en la derecha; la primera incapacita a un Silverback y la segunda corta a un Imp.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5235, 5249, "Dagas de Bell contra Silverback e Imp")]
+      },
+      {
+        id: "v04-epilogue-f12",
+        category: "dungeon-navigation",
+        statement: "La niebla del piso 12 oculta parcialmente la habitación y Lili, gracias a su buena visión, identifica que se aproximan a la escalera que conecta con el piso 13.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5251, 5265, "Orientación de Lili en la niebla")]
+      },
+      {
+        id: "v04-epilogue-f13",
+        category: "dungeon-geography",
+        statement: "El grupo localiza una gran abertura en una pared rocosa, identificada por Bell como la entrada que conduce a los Pisos Intermedios; hay grupos de monstruos en la habitación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5267, 5275, "Entrada a los Pisos Intermedios")]
+      },
+      {
+        id: "v04-epilogue-f14",
+        category: "weapon-and-crafting",
+        statement: "Ushiwakamaru es una daga de unos quince centímetros de ancho creada por Welf con un Cuerno de Minotauro; el texto la distingue de la Daga de Hestia por su poder destructivo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5289, 5295, "Descripción y origen de Ushiwakamaru")]
+      },
+      {
+        id: "v04-epilogue-f15",
+        category: "combat",
+        statement: "Bell utiliza Ushiwakamaru para destruir a un Duro Blindado y romper inmediatamente su Piedra Mágica; el resultado se describe en esta escena de combate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5277, 5287, "Ataque contra el Duro Blindado")]
+      },
+      {
+        id: "v04-epilogue-f16",
+        category: "teamwork-and-combat",
+        statement: "Welf observa con satisfacción el uso que Bell hace de su creación y corta a dos Imps que Bell había pasado por alto, mostrando apoyo directo durante el avance.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5297, 5303, "Apoyo de Welf")]
+      },
+      {
+        id: "v04-epilogue-f17",
+        category: "combat-and-threat",
+        statement: "Un Murciélago Malvado emite una onda sonora que destruye temporalmente el equilibrio de Welf mientras un Orco avanza para golpearlo con Madera Muerta.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5305, 5325, "Amenaza del Orco y ataque sonoro")]
+      },
+      {
+        id: "v04-epilogue-f18",
+        category: "combat-and-coordination",
+        statement: "Bell descarta usar Firebolt porque Welf bloquea la trayectoria hacia el Orco y pide a Lili la Espada Larga que lleva en la mochila; Lili prepara el arma para que Bell pueda extraerla al pasar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5327, 5349, "Intercambio coordinado de la Espada Larga")]
+      },
+      {
+        id: "v04-epilogue-f19",
+        category: "teamwork-and-combat",
+        statement: "Bell rompe el arma del Orco con la Espada Larga y lo supera con una cuchillada; Welf, ya recuperado, remata al monstruo y Bell le responde que son compañeros. Lili dispara después contra el Murciélago Malvado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5351, 5383, "Defensa de Bell, remate de Welf y disparo de Lili")]
+      },
+      {
+        id: "v04-epilogue-f20",
+        category: "party-roles",
+        statement: "Lili organiza la formación prevista para los Pisos Intermedios: Welf será la vanguardia, Bell ocupará la posición intermedia y lo apoyará, y Lili quedará en la retaguardia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5387, 5405, "Distribución de posiciones")]
+      },
+      {
+        id: "v04-epilogue-f21",
+        category: "party-risk-assessment",
+        statement: "Lili advierte que el equipo es extremadamente inestable y que usar a una Ayudante como retaguardia reduce el poder de fuego, por lo que una situación difícil sería muy complicada de revertir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5405, 5409, "Advertencia táctica de Lili")]
+      },
+      {
+        id: "v04-epilogue-f22",
+        category: "character-motivation",
+        statement: "Welf rechaza la idea de retroceder porque necesita convertirse pronto en un herrero de alto rango y considera que tienen un atajo delante; la motivación se mantiene atribuida a su diálogo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5411, 5415, "Motivación expresada por Welf")]
+      },
+      {
+        id: "v04-epilogue-f23",
+        category: "character-perspective-and-theme",
+        statement: "Bell se siente contento porque él, Lili y Welf ya funcionan como un equipo; expresa entusiasmo por aventurarse juntos, descubrir lugares y cosas nuevas, ayudarse y compartir la alegría del recorrido.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5419, 5453, "Entusiasmo de Bell y significado de la aventura")]
+      },
+      {
+        id: "v04-epilogue-f24",
+        category: "transition-and-character-perspective",
+        statement: "El grupo se prepara para entrar en los Pisos Intermedios. Bell reconoce el peligro del entorno, pero piensa que no está solo porque cuenta con compañeros fiables de Familias distintas y avanza con confianza; la aspiración dorada se conserva como imagen narrativa, no como habilidad nueva.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [epilogueV04Ref(5455, 5481, "Entrada, confianza en los compañeros y aspiración dorada")]
+      }
+    ],
+    interpretationLimits: [
+      "La reputación de los Crosso y el juicio negativo sobre Welf se conservan como conocimiento de Eina y comentarios atribuidos a algunos clientes; no se convierten en una evaluación universal.",
+      "La reflexión de Bell sobre el valor de Welf es una perspectiva del personaje, no un hecho externo ni una descripción objetiva de la Familia Crosso.",
+      "El Estado se registra tal como aparece reproducido en la escena; no se trata de una verificación externa o una segunda captura independiente.",
+      "La evaluación de Eina sobre la aptitud del equipo para los Pisos Intermedios y su condición de equipar Lana de Salamandra son instrucciones de Eina en esta conversación.",
+      "La composición del equipo y la formación prevista no garantizan que cualquier combate futuro sea seguro; Lili advierte explícitamente sobre la vulnerabilidad del grupo.",
+      "La desventaja de Firebolt se limita a la trayectoria bloqueada por Welf en esa situación; no implica una limitación general de la magia.",
+      "El entusiasmo de Bell y la aspiración dorada se mantienen como perspectiva e imagen narrativa, no como un nuevo poder o afirmación de Continuity Guard.",
+      "Las imágenes Base64 de las líneas 5483, 5485, 5487 y 5489 se preservan en el Markdown y no se utilizan como evidencia."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
@@ -8931,7 +9261,8 @@
     ["v04:0", PROLOGUE_V04],
     ["v04:1", CHAPTER_01_V04],
     ["v04:2", CHAPTER_02_V04],
-    ["v04:3", CHAPTER_03_V04]
+    ["v04:3", CHAPTER_03_V04],
+    ["v04:4", EPILOGUE_V04]
   ]);
 
   function clone(value) {

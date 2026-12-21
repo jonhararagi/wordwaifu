@@ -81,7 +81,7 @@ Se mantienen separados el testimonio de los cuatro Aventureros sobre el Minotaur
 
 El epílogo se registra como recuerdo de Bell con su abuelo y escena de recuperación en Babel. Las imágenes y notas al pie se conservan como elementos originales, no como acontecimientos adicionales.
 
-Volumen 04: el prólogo y los capítulos 01–03 cuentan con revisión integral de fuente; siguen pendientes el epílogo y las dos historias cortas. Volumen 05: inventario disponible, con revisión narrativa pendiente.
+Volumen 04: el prólogo, los capítulos 01–03 y el epílogo cuentan con revisión integral de fuente; siguen pendientes las dos historias cortas. Volumen 05: inventario disponible, con revisión narrativa pendiente.
 
 
 ## Avance estructural · Volumen 04
@@ -153,3 +153,21 @@ Los relatos sobre Espíritus, la maldición Crosso y el pasado de Rakia se manti
 El prólogo reconstruye la inquietud del Gremio por los informes de Minotauros en los Pisos Superiores y la reacción de Eina al reencontrarse con Bell. Se conservan como atribuciones el informe reciente difundido por la Familia Loki, la explicación anterior sobre un accidente durante su regreso de una Expedición y las hipótesis de los Aventureros sobre cambios en el Calabozo. Bell comunica que alcanzó el nivel 2 tres días antes y que llevaba mes y medio como Aventurero; el dato se registra como declaración dentro de esta escena.
 
 La única imagen Base64 del prólogo, línea 179, permanece en el Markdown original y se excluye de las referencias probatorias. No se crearon fichas de personaje, eventos, enlaces Atlas ni afirmaciones de Continuity Guard.
+
+
+## Avance narrativo · Volumen 04 · Epílogo
+
+- Fuente: lore/danmachi/volumes/main/Volumen [04] • DanMachi.md.
+- Git Blob SHA: 5068001027434fde88a3973f458c8f7e4550698d.
+- Unidad: Epílogo – La Siguiente Etapa, líneas 5123–5490.
+- Separadores: 5233 y 5385.
+- Segmentos leídos íntegramente: 3/3 (5123–5232, 5233–5384 y 5385–5490).
+- Hallazgos respaldados: 24/24, todos pendientes de aprobación humana.
+- Candidatos provisionales: 28 registros.
+- Estado: SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION.
+- Reconstrucción: docs/DMR-065_V04_EPILOGUE_RECONSTRUCTION.md.
+
+La reconstrucción registra el contrato de Bell con Welf, el Estado mostrado diez días después del ascenso a nivel 2, la evaluación de Eina sobre el equipo y su requisito de Lana de Salamandra, la entrada a los Pisos Intermedios, el combate coordinado con Ushiwakamaru y la formación que Lili asigna al equipo. Se conservan como opiniones atribuidas el juicio de algunos clientes sobre Welf y la perspectiva de Bell sobre su valor. La advertencia de Lili sobre la fragilidad de la formación no se elimina por el entusiasmo final de los personajes.
+
+Las imágenes Base64 de las líneas 5483, 5485, 5487 y 5489 permanecen intactas y no se utilizan como evidencia. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
+
