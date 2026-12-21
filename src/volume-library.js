@@ -45,13 +45,14 @@ function mount(options){
   const chapters=typeof reviewApi.getChapterReviews==="function"
     ? reviewVolumes.flatMap(volumeId=>reviewApi.getChapterReviews(volumeId))
     : reviewVolumes.flatMap(volumeId=>[reviewApi.getChapterReview(volumeId,1)].filter(Boolean));
+  const labelForUnit=chapter=>chapter.unitType==="prologue"?"Prólogo":chapter.unitType==="epilogue"?"Epílogo":chapter.unitType==="short-story"?"Historia corta "+String(chapter.unitNumber||0).padStart(2,"0"):"Capítulo "+String(chapter.chapterNumber).padStart(2,"0");
   chapterReviewResults.replaceChildren();
   chapterReviewStatus.textContent=chapters.map(chapter=>{
     const audit=reviewApi.inspectChapter(chapter);
-    const unitLabel=chapter.unitType==="prologue"?"Prólogo":chapter.unitType==="epilogue"?"Epílogo":chapter.unitType==="short-story"?"Historia corta "+String(chapter.unitNumber||0).padStart(2,"0"):"Capítulo "+String(chapter.chapterNumber).padStart(2,"0");
+
     return audit.valid
-      ? chapter.volumeId.toUpperCase()+" · "+unitLabel+" · revisión de fuente "+audit.sourceReviewedSegments+"/"+audit.segmentCount+" segmentos · "+audit.sourceBackedFindings+"/"+chapter.narrativeFindings.length+" hallazgos respaldados · aprobación humana pendiente · "+audit.integratedAssertions+" afirmaciones integradas."
-      : unitLabel+" · registro inválido: "+audit.issues.join(", ");
+      ? chapter.volumeId.toUpperCase()+" · "+labelForUnit(chapter)+" · revisión de fuente "+audit.sourceReviewedSegments+"/"+audit.segmentCount+" segmentos · "+audit.sourceBackedFindings+"/"+chapter.narrativeFindings.length+" hallazgos respaldados · aprobación humana pendiente · "+audit.integratedAssertions+" afirmaciones integradas."
+      : labelForUnit(chapter)+" · registro inválido: "+audit.issues.join(", ");
   }).join(" | ");
   chapters.forEach(chapter=>{
     const summary=root.ownerDocument.createElement("p");
@@ -65,7 +66,7 @@ function mount(options){
       button.className="outline-button";
       button.dataset.reviewVolume=chapter.volumeId;
       button.dataset.reviewLine=String(segment.lineStart);
-      button.textContent=chapter.volumeId.toUpperCase()+" · "+unitLabel+" · "+segment.label+" · líneas "+segment.lineStart+"–"+segment.lineEnd;
+      button.textContent=chapter.volumeId.toUpperCase()+" · "+labelForUnit(chapter)+" · "+segment.label+" · líneas "+segment.lineStart+"–"+segment.lineEnd;
       description.textContent=segment.summary;
       item.append(button,description);
       chapterReviewResults.appendChild(item);
