@@ -9252,6 +9252,348 @@
     canonAssertions: []
   });
 
+
+  const SHORT_STORY_V04_01_TITLE = "Historia Corta 01 – MisionxMision";
+  function shortStoryV04_01Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v04",
+      path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+      expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d",
+      lineStart,
+      lineEnd,
+      chapter: SHORT_STORY_V04_01_TITLE,
+      sectionPath: [SHORT_STORY_V04_01_TITLE, section]
+    };
+  }
+
+  const SHORT_STORY_V04_01 = Object.freeze({
+    id: "dmr-065-v04-short-story-01",
+    volumeId: "v04",
+    chapterNumber: 5,
+    unitType: "short-story",
+    unitNumber: 1,
+    title: SHORT_STORY_V04_01_TITLE,
+    lineStart: 5491,
+    lineEnd: 6806,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: shortStoryV04_01Ref(5491, 6806, "Historia Corta 01 completa"),
+    summary: "Durante un día de descanso del entrenamiento y la exploración, Bell recibe de Naaza una misión para conseguir Alas de Mariposa Azul. Lili sospecha que el encargo puede aprovecharse de la ingenuidad de Bell y le enseña a distinguir las misiones oficiales de las peticiones dudosas. Ambos encuentran las Mariposas Azules en una Despensa del séptimo piso y consiguen cinco alas. Al entregar el botín, Lili descubre que las pociones ofrecidas como recompensa están diluidas. Miach se disculpa y revela la deuda de su Familia con Dian Cecht, originada por el brazo artificial de Naaza. Bell decide ayudar con una segunda misión: obtener huevos de monstruos en la Jungla de Theoro para que Naaza cree una nueva poción junto con las alas. Bell distrae a un Bradsaurus mientras Naaza y los demás recogen los huevos; Naaza demuestra su precisión con el arco y Bell combate con una Gran Espada. Con los ingredientes desarrollan la Poción Dual y venden una partida a Dian Cecht, evitando el desalojo inmediato y pagando parte de la deuda. Naaza entrega a Bell una Poción Dual adicional como recompensa final.",
+    segments: [
+      {
+        id: "dmr-065-v04-short-story-01-s01",
+        label: "Naaza encarga una misión a Bell",
+        lineStart: 5491,
+        lineEnd: 5564,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La historia comienza con Bell agotado por el tercer día de entrenamiento matutino con Aiz antes de explorar el Calabozo. En la Calle Principal del Oeste, Naaza, miembro de la Familia Miach, lo espera porque sabe que Bell pasa por allí. Le entrega un pergamino y solicita ayuda con una pequeña misión en nombre de ella y de Miach. Promete una recompensa adecuada y aclara que no hay una fecha límite, aunque preferiría que terminara pronto. Bell guarda el encargo y sigue hacia su encuentro con Lili.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(5493, 5501, "Bloque 1 · mañana en Orario"),
+          shortStoryV04_01Ref(5503, 5515, "Bloque 1 · cansancio y entrenamiento de Bell"),
+          shortStoryV04_01Ref(5525, 5529, "Bloque 1 · encuentro con Naaza"),
+          shortStoryV04_01Ref(5531, 5543, "Bloque 1 · motivo por el que Naaza esperaba a Bell"),
+          shortStoryV04_01Ref(5545, 5557, "Bloque 1 · solicitud, recompensa y plazo"),
+          shortStoryV04_01Ref(5559, 5563, "Bloque 1 · entrega del pergamino")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s02",
+        label: "Lili sospecha del encargo y propone descansar",
+        lineStart: 5565,
+        lineEnd: 5628,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell le cuenta a Lili que Naaza le entregó una misión. Lili considera inusual que una Familia encomiende directamente un trabajo a un Aventurero de menor rango y sospecha que podrían estar aprovechándose de él porque aún desconoce la recompensa. Tras leer el pergamino, identifica las Alas de Mariposa Azul como parte del encargo. Recuerda que Eina había advertido a Bell que no aceptara misiones extrañas. Como Bell está agotado por entrenar con Aiz, Lili propone dedicar el día a misiones y tomarlo como descanso. Bell acepta y ambos se dirigen al Gremio para aprender cómo funcionan esos encargos.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(5567, 5579, "Bloque 2 · sorpresa de Lili y encargos directos"),
+          shortStoryV04_01Ref(5581, 5593, "Bloque 2 · revisión del pergamino y sospecha de explotación"),
+          shortStoryV04_01Ref(5597, 5605, "Bloque 2 · advertencia previa y propuesta de Lili"),
+          shortStoryV04_01Ref(5607, 5617, "Bloque 2 · descanso y aceptación de Bell"),
+          shortStoryV04_01Ref(5619, 5627, "Bloque 2 · decisión de ir al Gremio")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s03",
+        label: "Lili explica las misiones oficiales y las dudosas",
+        lineStart: 5629,
+        lineEnd: 5766,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Lili define una misión como una solicitud de un cliente a un Aventurero a cambio de una recompensa. En el Gremio, los pergaminos muestran el encargo, la recompensa y datos para identificar al cliente, como firma o emblema de Familia. Explica que muchas solicitudes se dirigen a los Pisos Intermedios o Inferiores, donde hay menos Aventureros capaces de llegar. También existen misiones no oficiales intermediadas por bares de Familias; algunas ocultan al cliente o presentan condiciones sospechosas. Lili recomienda evitar esas misiones incluso cuando proceden de una Familia conocida. Bell comprende que el encargo de Naaza no pasó por el Gremio y que pudo haber sido imprudente aceptarlo sin verificarlo. La misión requiere Alas de Mariposa Azul, botín de un monstruo raro del séptimo piso.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(5631, 5641, "Bloque 3 · definición e intercambio de una misión"),
+          shortStoryV04_01Ref(5645, 5667, "Bloque 3 · Gremio y datos de los pergaminos"),
+          shortStoryV04_01Ref(5669, 5691, "Bloque 3 · ejemplos y distribución de las solicitudes"),
+          shortStoryV04_01Ref(5693, 5707, "Bloque 3 · misiones con recompensa definida"),
+          shortStoryV04_01Ref(5715, 5727, "Bloque 3 · intermediarios y misiones no oficiales"),
+          shortStoryV04_01Ref(5729, 5741, "Bloque 3 · advertencia de Lili y reflexión de Bell"),
+          shortStoryV04_01Ref(5745, 5765, "Bloque 3 · objetivo de la misión y plan de Lili")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s04",
+        label: "La Despensa del séptimo piso y las Mariposas Azules",
+        lineStart: 5767,
+        lineEnd: 5974,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell recuerda que la Mariposa Azul aparece en el séptimo piso y es un monstruo raro, difícil de encontrar. Sus escamas azules tienen un efecto que cura heridas de otros monstruos. Lili conduce al grupo hacia una Despensa situada en la parte profunda del piso, donde un Cuarzo Reina libera un líquido que sirve de alimento a Hormigas Asesinas, Polillas Púrpuras y Conejos Aguja. Lili explica que los monstruos acuden allí para alimentarse y propone esperar escondidos en vez de buscar al azar. La Despensa es poco frecuentada por Aventureros porque llegar puede consumir horas y una emboscada de monstruos puede ser peligrosa. Lili cubre a ambos con una tela verde de camuflaje. Tras esperar, aparecen Mariposas Azules. Sus escamas curan heridas de monstruos; Bell supone que Naaza podría utilizarlas para desarrollar una poción. Siguiendo el plan de Lili, esperan a que salgan de la Despensa y las persiguen para recoger el botín.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(5769, 5783, "Bloque 4 · descripción y rareza de la Mariposa Azul"),
+          shortStoryV04_01Ref(5785, 5795, "Bloque 4 · recorrido hacia el séptimo piso"),
+          shortStoryV04_01Ref(5797, 5817, "Bloque 4 · cambio del entorno y aproximación a la Despensa"),
+          shortStoryV04_01Ref(5821, 5837, "Bloque 4 · Cuarzo Reina y monstruos que se alimentan"),
+          shortStoryV04_01Ref(5839, 5861, "Bloque 4 · explicación de Lili y estrategia de espera"),
+          shortStoryV04_01Ref(5863, 5885, "Bloque 4 · riesgo de la Despensa y camuflaje"),
+          shortStoryV04_01Ref(5887, 5899, "Bloque 4 · ocultamiento bajo la tela"),
+          shortStoryV04_01Ref(5903, 5921, "Bloque 4 · explicación de los hábitos alimenticios y riesgo"),
+          shortStoryV04_01Ref(5923, 5943, "Bloque 4 · paisaje de la Despensa visto por Bell"),
+          shortStoryV04_01Ref(5945, 5959, "Bloque 4 · aparición de las Mariposas Azules"),
+          shortStoryV04_01Ref(5961, 5973, "Bloque 4 · escamas y seguimiento de las mariposas")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s05",
+        label: "Entrega de las alas y descubrimiento de las pociones diluidas",
+        lineStart: 5975,
+        lineEnd: 6102,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell y Lili regresan a la superficie con cinco Alas de Mariposa Azul sin daños. Lili calcula que, si las vendieran al Gremio, podrían obtener alrededor de 9000 Varisu, aunque esa suma es una estimación y no la recompensa acordada. Naaza recibe el paquete en la sede de la Familia Miach y expresa alivio y gratitud. Ofrece dos docenas de pociones, que Bell valora en 120 000 Varisu según el precio habitual que paga. Antes de aceptar la entrega, Lili toma una muestra, examina su color y aroma y prueba una gota. Detecta que es una tintura diluida con menos de la mitad del efecto de la original y sabor añadido para disimularlo; estima que cada una vale como máximo 200 Varisu y que no alcanza para la recompensa.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(5977, 5989, "Bloque 5 · regreso con cinco alas"),
+          shortStoryV04_01Ref(5991, 5999, "Bloque 5 · estimación de Lili y descanso de Bell"),
+          shortStoryV04_01Ref(6001, 6017, "Bloque 5 · entrega del botín a Naaza"),
+          shortStoryV04_01Ref(6019, 6027, "Bloque 5 · reacción de Naaza"),
+          shortStoryV04_01Ref(6029, 6045, "Bloque 5 · intervención de Lili antes de aceptar la recompensa"),
+          shortStoryV04_01Ref(6047, 6057, "Bloque 5 · dos docenas de pociones y cálculo de Bell"),
+          shortStoryV04_01Ref(6061, 6077, "Bloque 5 · inspección de la muestra"),
+          shortStoryV04_01Ref(6079, 6099, "Bloque 5 · dilución, valoración y reclamación de Lili")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s06",
+        label: "Miach reconoce el engaño y aparece Dian Cecht",
+        lineStart: 6103,
+        lineEnd: 6242,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Miach se disculpa profundamente ante Bell y promete devolver todo el dinero que la Familia Miach obtuvo engañándolo. Hestia acepta que asuma la responsabilidad y le pide que evite que vuelva a ocurrir. Miach no conocía las prácticas de Naaza, quien admite que las cuentas de la Familia estaban en una situación desesperada y que Bell fue un blanco fácil. Miach reprende a Naaza porque la fe y la confianza son esenciales para el comercio. Naaza responde que la generosidad de Miach, sus pociones gratuitas y los malentendidos que provoca con otras mujeres también perjudican las finanzas de la Familia; esto queda como su reproche. La discusión revela un préstamo pendiente. Dian Cecht llega a cobrar la cuota mensual y amenaza con desalojarlos y vender la casa si no pagan al día siguiente. Airmid lo acompaña.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(6105, 6117, "Bloque 6 · disculpa y promesa de reembolso de Miach"),
+          shortStoryV04_01Ref(6119, 6137, "Bloque 6 · Hestia acepta la disculpa y Miach reconoce la falta de supervisión"),
+          shortStoryV04_01Ref(6139, 6159, "Bloque 6 · admisión de Naaza y reprensión de Miach"),
+          shortStoryV04_01Ref(6161, 6173, "Bloque 6 · reproche de Naaza y presión financiera"),
+          shortStoryV04_01Ref(6175, 6185, "Bloque 6 · revelación del préstamo"),
+          shortStoryV04_01Ref(6187, 6217, "Bloque 6 · llegada de Dian Cecht y explicación de Lili"),
+          shortStoryV04_01Ref(6219, 6231, "Bloque 6 · cuota mensual y amenaza de desalojo"),
+          shortStoryV04_01Ref(6233, 6241, "Bloque 6 · salida de Dian Cecht acompañado por Airmid")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s07",
+        label: "El pasado de Naaza y la deuda de la Familia Miach",
+        lineStart: 6243,
+        lineEnd: 6392,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Miach explica que Dian Cecht fue su rival desde el Cielo y que ambos compitieron después de llegar al Mundo Inferior. Naaza revela que fue Aventurera y que los monstruos le devoraron el brazo derecho; Miach consiguió para ella una prótesis de plata llamada Airgetlám a través de la Familia Dian Cecht. El costo obligó a Miach a tomar un préstamo y los antiguos miembros abandonaron la Familia al conocer la deuda. Naaza ya no puede combatir y trabaja fabricando pociones, pero se culpa por la situación y por no poder pagar. Hestia pregunta qué pueden hacer ante la amenaza sobre la casa. Con su permiso implícito, Bell ofrece aceptar más misiones. Él recuerda que una poción de Naaza los salvó a Lili y a él de las Hormigas Asesinas, por lo que no quiere abandonarla. Se formaliza otra misión para la Familia Miach: recolectar huevos de monstruo a cambio de un producto terminado de la nueva poción.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(6245, 6255, "Bloque 7 · rivalidad de Miach y Dian Cecht"),
+          shortStoryV04_01Ref(6257, 6279, "Bloque 7 · pasado de Naaza y brazo artificial"),
+          shortStoryV04_01Ref(6281, 6293, "Bloque 7 · Airgetlám, préstamo y salida de miembros"),
+          shortStoryV04_01Ref(6295, 6307, "Bloque 7 · trabajo de Naaza y culpa"),
+          shortStoryV04_01Ref(6309, 6315, "Bloque 7 · perspectiva compasiva de Bell"),
+          shortStoryV04_01Ref(6317, 6333, "Bloque 7 · amenaza financiera y dificultad para pedir ayuda"),
+          shortStoryV04_01Ref(6335, 6343, "Bloque 7 · Bell busca la aprobación de Hestia"),
+          shortStoryV04_01Ref(6345, 6359, "Bloque 7 · oferta de Bell y aceptación de Miach"),
+          shortStoryV04_01Ref(6361, 6377, "Bloque 7 · razón de Bell para ayudar"),
+          shortStoryV04_01Ref(6381, 6389, "Bloque 7 · registro escrito de la segunda misión")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s08",
+        label: "Viaje a la Jungla de Theoro y preparación de la Poción Dual",
+        lineStart: 6393,
+        lineEnd: 6616,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Al día siguiente, Bell, Naaza, Miach, Hestia y Lili salen de Orario en un carro prestado para recolectar huevos de monstruo en la Jungla de Theoro. Naaza explica que planea desarrollar una nueva poción y venderla directamente a la Familia Dian Cecht para conseguir el dinero necesario. Durante el viaje, Lili pregunta por la Habilidad de Desarrollo Mezcla. Naaza confirma que la obtuvo cuando la experiencia de fabricar pociones se manifestó en su Estado; se explica que esa habilidad mejora la calidad de las pociones. Bell descubre que Naaza es nivel 2 y escucha su relato sobre el accidente que le dejó un trauma que le impide enfrentarse a monstruos. La Jungla de Theoro se encuentra al este de Orario, en la base de las montañas Alb. Allí, el grupo busca huevos de monstruos de superficie. Naaza separa a Bell, le entrega una Gran Espada y una mochila con un cebo oloroso. El objeto atrae a un Bradsaurus de cinco metros, asociado al piso 30 del Calabozo; Naaza dice que los monstruos de superficie son mucho más débiles que sus equivalentes del Calabozo.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(6395, 6415, "Bloque 8 · salida de Orario y plan de Naaza"),
+          shortStoryV04_01Ref(6417, 6431, "Bloque 8 · destino y viaje"),
+          shortStoryV04_01Ref(6433, 6445, "Bloque 8 · Habilidad de Desarrollo Mezcla"),
+          shortStoryV04_01Ref(6447, 6459, "Bloque 8 · nivel 2 y heridas de Naaza"),
+          shortStoryV04_01Ref(6461, 6475, "Bloque 8 · trauma y advertencia sobre el peligro"),
+          shortStoryV04_01Ref(6477, 6487, "Bloque 8 · prótesis y camino hacia la jungla"),
+          shortStoryV04_01Ref(6489, 6501, "Bloque 8 · conversación durante el trayecto"),
+          shortStoryV04_01Ref(6503, 6521, "Bloque 8 · ubicación y llegada a la Jungla de Theoro"),
+          shortStoryV04_01Ref(6523, 6531, "Bloque 8 · huevos como ingrediente y reproducción de monstruos"),
+          shortStoryV04_01Ref(6533, 6555, "Bloque 8 · formación y preparación del señuelo"),
+          shortStoryV04_01Ref(6557, 6571, "Bloque 8 · Naaza deja a Bell con el cebo"),
+          shortStoryV04_01Ref(6573, 6587, "Bloque 8 · aparición del Bradsaurus y cebo"),
+          shortStoryV04_01Ref(6589, 6615, "Bloque 8 · persecución y evaluación de Naaza")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s09",
+        label: "Recolección de huevos y combate contra los Bradsaurus",
+        lineStart: 6617,
+        lineEnd: 6694,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Naaza conduce a Hestia, Miach y Lili hasta un claro con el nido de los Bradsaurus, donde hay varias decenas de huevos. Explica que los monstruos de superficie se reproducen y que su núcleo mágico se divide entre descendientes, lo que reduce la fuerza individual respecto a los monstruos del Calabozo. Mientras Bell atrae a los Bradsaurus, los demás recogen huevos. Naaza usa su arco a distancia y dispara a los ojos de los monstruos con ayuda de su brazo artificial, derribando a dos. Bell se enfrenta al restante con la Gran Espada y lo corta con el apoyo de Naaza. Miach llama a Naaza cuando la recolección termina y el grupo regresa.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(6619, 6633, "Bloque 9 · nido y recolección de huevos"),
+          shortStoryV04_01Ref(6635, 6649, "Bloque 9 · explicación de reproducción y núcleo mágico"),
+          shortStoryV04_01Ref(6651, 6667, "Bloque 9 · arco de Naaza y derribo de monstruos"),
+          shortStoryV04_01Ref(6669, 6681, "Bloque 9 · Bell combate al Bradsaurus restante"),
+          shortStoryV04_01Ref(6683, 6693, "Bloque 9 · final de la recolección y regreso")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-01-s10",
+        label: "La Poción Dual y el cierre de la misión",
+        lineStart: 6695,
+        lineEnd: 6806,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Miach presenta a Dian Cecht el nuevo producto de la Familia Miach: una Poción Dual que cura el cuerpo y la mente. Airmid la prueba y confirma su eficacia. Miach ofrece veinte unidades para cubrir el pago que deben afrontar; Dian Cecht reconoce que el producto tiene valor comercial y las negociaciones concluyen favorablemente. El grupo espera fuera de la mansión. Naaza explica que la combinación de huevos de monstruos de superficie y Alas de Mariposa Azul permitió desarrollar la nueva poción. Miach regresa y confirma que ya no corre peligro de ser desalojado, aunque Hestia y Lili hablan de haber pagado parte de la deuda, no de haberla cancelado por completo. Miach le dice a Naaza que nunca la consideró inútil y que ella también lo ha salvado muchas veces. Naaza agradece a Bell y le entrega una Poción Dual adicional como recompensa. La misión concluye.",
+        evidenceRefs: [
+          shortStoryV04_01Ref(6697, 6717, "Bloque 10 · presentación y venta de la Poción Dual"),
+          shortStoryV04_01Ref(6719, 6729, "Bloque 10 · resultado de la negociación"),
+          shortStoryV04_01Ref(6731, 6743, "Bloque 10 · fabricación y combinación de ingredientes"),
+          shortStoryV04_01Ref(6745, 6757, "Bloque 10 · regreso de Miach y alivio por la casa"),
+          shortStoryV04_01Ref(6759, 6777, "Bloque 10 · Miach rechaza que Naaza sea inútil"),
+          shortStoryV04_01Ref(6779, 6783, "Bloque 10 · respuesta emocional de Naaza"),
+          shortStoryV04_01Ref(6785, 6803, "Bloque 10 · recompensa de Bell y cierre de la misión")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v04-short01-entity-bell", name: "Bell", category: "character-candidate-name-incomplete", sourceRef: shortStoryV04_01Ref(5515, 5523, "Bloque 1 · protagonista") },
+      { id: "v04-short01-entity-lili", name: "Lili", category: "character-candidate-name-incomplete", sourceRef: shortStoryV04_01Ref(5567, 5573, "Bloque 2 · compañera de Bell") },
+      { id: "v04-short01-entity-aiz", name: "Aizu-san", category: "character-name-variant-candidate", sourceRef: shortStoryV04_01Ref(5507, 5513, "Bloque 1 · mentora de Bell, forma escrita de la fuente") },
+      { id: "v04-short01-entity-naaza", name: "Naaza", category: "character-candidate", sourceRef: shortStoryV04_01Ref(5525, 5545, "Bloque 1 · integrante de la Familia Miach") },
+      { id: "v04-short01-entity-miach-familia", name: "Familia Miach", category: "organization-candidate", sourceRef: shortStoryV04_01Ref(5525, 5559, "Bloque 1 · afiliación de Naaza") },
+      { id: "v04-short01-entity-miach", name: "Miach", category: "deity-candidate-name-variant", sourceRef: shortStoryV04_01Ref(5553, 5553, "Bloque 1 · referencia a Miach-sama") },
+      { id: "v04-short01-entity-hestia", name: "Hestia", category: "deity-candidate-name-variant", sourceRef: shortStoryV04_01Ref(6123, 6127, "Bloque 6 · intervención de Hestia") },
+      { id: "v04-short01-entity-dian-cecht", name: "Dian Cecht", category: "deity-candidate", sourceRef: shortStoryV04_01Ref(6193, 6203, "Bloque 6 · acreedor de Miach") },
+      { id: "v04-short01-entity-dian-familia", name: "Familia Dian Cecht", category: "organization-candidate", sourceRef: shortStoryV04_01Ref(6211, 6217, "Bloque 6 · organización rival y proveedora médica") },
+      { id: "v04-short01-entity-airmid", name: "Airmid", category: "character-candidate-name-incomplete", sourceRef: shortStoryV04_01Ref(6233, 6239, "Bloque 6 · acompañante de Dian Cecht") },
+      { id: "v04-short01-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: shortStoryV04_01Ref(5625, 5667, "Bloque 3 · intermediación de misiones") },
+      { id: "v04-short01-entity-orario", name: "Orario", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5495, 5501, "Bloque 1 · ciudad") },
+      { id: "v04-short01-entity-west-street", name: "Calle Principal del Oeste", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5505, 5515, "Bloque 1 · ruta de Bell") },
+      { id: "v04-short01-entity-northwest-street", name: "Calle Principal Noroeste", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5633, 5635, "Bloque 3 · ruta al Gremio") },
+      { id: "v04-short01-entity-central-park", name: "Parque Central", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5571, 5573, "Bloque 2 · lugar de encuentro") },
+      { id: "v04-short01-entity-babel", name: "Babel", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5571, 5571, "Bloque 2 · referencia al parque cercano") },
+      { id: "v04-short01-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5507, 5515, "Bloque 1 · destino de exploración") },
+      { id: "v04-short01-entity-blue-butterfly", name: "Mariposa Azul", category: "creature-candidate", sourceRef: shortStoryV04_01Ref(5583, 5583, "Bloque 2 · monstruo objetivo") },
+      { id: "v04-short01-entity-blue-wings", name: "Alas de Mariposa Azul", category: "drop-item-candidate", sourceRef: shortStoryV04_01Ref(5583, 5583, "Bloque 2 · botín solicitado") },
+      { id: "v04-short01-entity-rare-monster", name: "Monstruo Raro", category: "creature-class-concept-candidate", sourceRef: shortStoryV04_01Ref(5775, 5781, "Bloque 4 · clasificación de la Mariposa Azul") },
+      { id: "v04-short01-entity-floor-seven", name: "Séptimo Piso", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5771, 5775, "Bloque 4 · hábitat de la Mariposa Azul") },
+      { id: "v04-short01-entity-middle-floors", name: "Pisos Intermedios", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5677, 5679, "Bloque 3 · clases de misiones del Calabozo") },
+      { id: "v04-short01-entity-lower-floors", name: "Pisos Inferiores", category: "location-candidate", sourceRef: shortStoryV04_01Ref(5677, 5689, "Bloque 3 · clases de misiones del Calabozo") },
+      { id: "v04-short01-entity-queen-quartz", name: "Cuarzo Reina", category: "creature-environment-concept-candidate", sourceRef: shortStoryV04_01Ref(5827, 5835, "Bloque 4 · árbol de cristal y líquido") },
+      { id: "v04-short01-entity-pantry", name: "Despensa", category: "dungeon-location-concept-candidate", sourceRef: shortStoryV04_01Ref(5797, 5803, "Bloque 4 · nombre de la zona profunda") },
+      { id: "v04-short01-entity-killer-ant", name: "Hormiga Asesina", category: "creature-candidate", sourceRef: shortStoryV04_01Ref(5793, 5795, "Bloque 4 · monstruo del séptimo piso") },
+      { id: "v04-short01-entity-purple-moth", name: "Polilla Púrpura", category: "creature-candidate", sourceRef: shortStoryV04_01Ref(5837, 5837, "Bloque 4 · criatura que bebe del manantial") },
+      { id: "v04-short01-entity-needle-rabbit", name: "Conejo Aguja", category: "creature-candidate", sourceRef: shortStoryV04_01Ref(5837, 5837, "Bloque 4 · criatura que bebe del manantial") },
+      { id: "v04-short01-entity-magic-stone", name: "Piedra Mágica", category: "material-candidate", sourceRef: shortStoryV04_01Ref(5795, 5795, "Bloque 4 · núcleo del monstruo") },
+      { id: "v04-short01-entity-potion", name: "Poción", category: "consumable-concept-candidate", sourceRef: shortStoryV04_01Ref(5593, 5593, "Bloque 2 · compras previas de Bell") },
+      { id: "v04-short01-entity-original-tincture", name: "Tintura original", category: "consumable-concept-candidate", sourceRef: shortStoryV04_01Ref(6085, 6085, "Bloque 5 · producto diluido") },
+      { id: "v04-short01-entity-varisu", name: "Varisu", category: "currency-concept-candidate", sourceRef: shortStoryV04_01Ref(5991, 5991, "Bloque 5 · valoración de las alas") },
+      { id: "v04-short01-entity-loan", name: "Préstamo de la Familia Miach", category: "financial-obligation-candidate", sourceRef: shortStoryV04_01Ref(6173, 6181, "Bloque 6 · deuda con Dian Cecht") },
+      { id: "v04-short01-entity-airgetlam", name: "Airgetlám", category: "prosthetic-equipment-candidate", sourceRef: shortStoryV04_01Ref(6271, 6283, "Bloque 7 · prótesis de Naaza") },
+      { id: "v04-short01-entity-mix", name: "Mezcla", category: "development-skill-candidate", sourceRef: shortStoryV04_01Ref(6433, 6445, "Bloque 8 · habilidad de fabricación de pociones") },
+      { id: "v04-short01-entity-blacksmithing", name: "Herrería", category: "development-skill-candidate", sourceRef: shortStoryV04_01Ref(6441, 6445, "Bloque 8 · comparación de habilidades profesionales") },
+      { id: "v04-short01-entity-experience", name: "Puntos de Experiencia", category: "system-concept-candidate", sourceRef: shortStoryV04_01Ref(6433, 6439, "Bloque 8 · manifestación de Mezcla") },
+      { id: "v04-short01-entity-theoro", name: "Jungla de Theoro", category: "location-candidate", sourceRef: shortStoryV04_01Ref(6423, 6427, "Bloque 8 · destino de la segunda misión") },
+      { id: "v04-short01-entity-alb-mountains", name: "Montañas Alb", category: "location-candidate", sourceRef: shortStoryV04_01Ref(6511, 6517, "Bloque 8 · ubicación geográfica de la jungla") },
+      { id: "v04-short01-entity-monster-eggs", name: "Huevos de monstruo", category: "ingredient-candidate", sourceRef: shortStoryV04_01Ref(6381, 6389, "Bloque 7 · objetivo de la segunda misión") },
+      { id: "v04-short01-entity-great-sword", name: "Gran Espada", category: "weapon-candidate", sourceRef: shortStoryV04_01Ref(6543, 6551, "Bloque 8 · arma entregada a Bell") },
+      { id: "v04-short01-entity-bradsaurus", name: "Bradsaurus", category: "creature-candidate", sourceRef: shortStoryV04_01Ref(6601, 6607, "Bloque 8 · monstruo atraído por el cebo") },
+      { id: "v04-short01-entity-bait", name: "Ítem trampa", category: "item-concept-candidate", sourceRef: shortStoryV04_01Ref(6583, 6587, "Bloque 8 · cebo oloroso") },
+      { id: "v04-short01-entity-surface-monsters", name: "Monstruos de superficie", category: "creature-population-concept-candidate", sourceRef: shortStoryV04_01Ref(6611, 6611, "Bloque 8 · diferencia con monstruos del Calabozo") },
+      { id: "v04-short01-entity-dual-potion", name: "Poción Dual", category: "consumable-name-candidate", sourceRef: shortStoryV04_01Ref(6711, 6711, "Bloque 10 · nuevo producto") }
+    ],
+    narrativeFindings: [
+      { id: "v04-short01-f01", category: "character-perspective-and-training", statement: "Bell lleva tres días entrenando con Aiz antes del amanecer y llega agotado al recorrido por Orario; explica que busca hacerse más fuerte para alcanzar a su mentora.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5503, 5515, "Entrenamiento previo y motivación de Bell")] },
+      { id: "v04-short01-f02", category: "mission-and-request", statement: "Naaza, integrante de la Familia Miach, espera a Bell en la Calle Principal del Oeste porque conoce su ruta habitual y le entrega un encargo en nombre de ella y de Miach.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5525, 5543, "Encuentro y motivo de la solicitud")] },
+      { id: "v04-short01-f03", category: "mission-terms", statement: "Naaza promete una recompensa adecuada por la misión y aclara que no hay fecha límite, aunque agradecería que Bell terminara pronto.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5545, 5557, "Condiciones iniciales del encargo")] },
+      { id: "v04-short01-f04", category: "risk-assessment", statement: "Lili considera inusual que una Familia encargue directamente una misión a un Aventurero de menor rango y sospecha que Naaza podría estar aprovechándose de Bell porque todavía no conoce la recompensa.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5575, 5593, "Sospecha de Lili ante el encargo")] },
+      { id: "v04-short01-f05", category: "character-care-and-rest", statement: "Lili propone dedicar el día a misiones y tomarlo como descanso porque Bell parece agotado por sus entrenamientos matutinos; Bell acepta la propuesta.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5597, 5617, "Propuesta de descanso y aceptación")] },
+      { id: "v04-short01-f06", category: "mission-system", statement: "Lili define una misión como una solicitud de un cliente a un Aventurero a cambio de una recompensa cuyo valor debería corresponder al trabajo realizado.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5631, 5641, "Definición de misión")] },
+      { id: "v04-short01-f07", category: "guild-procedure", statement: "Los pergaminos del Gremio presentan el contenido de la misión, su recompensa y datos para acreditar al cliente, como una firma o el emblema de una Familia.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5663, 5667, "Información en los pergaminos")] },
+      { id: "v04-short01-f08", category: "mission-economy", statement: "Lili explica que muchas solicitudes oficiales del Calabozo se dirigen a los Pisos Intermedios o Inferiores, donde hay menos Aventureros capaces de llegar; los encargos de los Pisos Superiores son menos necesarios porque muchos equipos pueden acceder a ellos.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5677, 5691, "Distribución de misiones por pisos")] },
+      { id: "v04-short01-f09", category: "mission-risk-and-trust", statement: "Lili advierte que los encargos no aprobados por el Gremio y los intermediados por bares pueden ocultar al cliente o presentar condiciones sospechosas; recomienda evitarlos incluso cuando proceden de una Familia conocida.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5703, 5727, "Advertencia sobre misiones no oficiales")] },
+      { id: "v04-short01-f10", category: "mission-and-attribution", statement: "Bell comprende que la solicitud de Naaza no fue gestionada por el Gremio y reconoce que quizá fue imprudente aceptarla sin verificar las condiciones.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5729, 5739, "Reflexión de Bell sobre el encargo")] },
+      { id: "v04-short01-f11", category: "quest-objective", statement: "El encargo de Naaza requiere obtener Alas de Mariposa Azul, botín de un monstruo raro que aparece en los Pisos Superiores, concretamente en el séptimo piso.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5581, 5583, "Objetivo en el pergamino"), shortStoryV04_01Ref(5745, 5753, "Identificación del objetivo y ubicación")] },
+      { id: "v04-short01-f12", category: "creature-and-item-properties", statement: "La narración describe a la Mariposa Azul como un monstruo raro y difícil de encontrar; sus escamas azules tienen un efecto que cura heridas de otros monstruos.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5769, 5781, "Rareza de la Mariposa Azul"), shortStoryV04_01Ref(5961, 5967, "Propiedades de sus escamas")] },
+      { id: "v04-short01-f13", category: "strategy-and-dungeon-location", statement: "Lili propone buscar las Mariposas Azules en una Despensa del séptimo piso y esperar a que acudan allí, en lugar de rastrearlas al azar.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5853, 5861, "Estrategia de Lili")] },
+      { id: "v04-short01-f14", category: "dungeon-ecology", statement: "En la Despensa, un Cuarzo Reina libera un líquido que atrae a Hormigas Asesinas, Polillas Púrpuras y Conejos Aguja; Lili explica que los monstruos lo consumen como fuente de alimento.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5827, 5837, "Cuarzo Reina y criaturas que se alimentan"), shortStoryV04_01Ref(5843, 5851, "Explicación de Lili sobre la Despensa")] },
+      { id: "v04-short01-f15", category: "dungeon-risk", statement: "Las Despensas suelen encontrarse en zonas profundas; el tiempo de viaje y el riesgo de quedar rodeado por hordas hacen que los Aventureros no suelan elegirlas como campo de batalla.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5867, 5875, "Riesgo de ser descubierto"), shortStoryV04_01Ref(5915, 5921, "Distancia y riesgo de las Despensas")] },
+      { id: "v04-short01-f16", category: "stealth-and-equipment", statement: "Lili utiliza una tela verde de camuflaje para ocultarse con Bell entre las paredes de la Despensa y evitar que los monstruos los detecten mientras esperan.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5873, 5885, "Tela de camuflaje y ocultamiento"), shortStoryV04_01Ref(5903, 5909, "Conversación mientras permanecen escondidos")] },
+      { id: "v04-short01-f17", category: "mission-completion", statement: "Bell y Lili esperan a que las Mariposas Azules abandonen la Despensa, las siguen y obtienen cinco alas sin daños antes de regresar a la superficie.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5969, 5973, "Decisión de seguirlas"), shortStoryV04_01Ref(5981, 5989, "Regreso con cinco alas")] },
+      { id: "v04-short01-f18", category: "reward-estimate", statement: "Lili estima que las cinco alas podrían venderse por unos 9000 Varisu en el Gremio si permanecen intactas; es una valoración hipotética, no una recompensa cobrada.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(5987, 5993, "Estimación de Lili sobre el botín")] },
+      { id: "v04-short01-f19", category: "reward-and-inspection", statement: "Naaza ofrece dos docenas de pociones como recompensa por las alas; Bell calcula que valdrían 120 000 Varisu al precio habitual que paga por unidad.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6047, 6055, "Caja de recompensa y cálculo de Bell")] },
+      { id: "v04-short01-f20", category: "fraud-detection", statement: "Lili inspecciona una poción y descubre que es una tintura diluida, con menos de la mitad del efecto de la original y sabor añadido para disimular la alteración; estima que vale como máximo 200 Varisu y que la cantidad ofrecida no cubre la recompensa.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6067, 6077, "Inspección de la muestra"), shortStoryV04_01Ref(6079, 6099, "Conclusión de Lili sobre la dilución y el valor")] },
+      { id: "v04-short01-f21", category: "accountability-and-restitution", statement: "Miach se disculpa ante Bell y promete devolver todo el dinero que la Familia Miach le había obtenido mediante el engaño; afirma que no conocía esas prácticas y asume la responsabilidad de supervisión.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6105, 6117, "Disculpa y promesa de reembolso"), shortStoryV04_01Ref(6129, 6135, "Miach explica que desconocía la conducta")] },
+      { id: "v04-short01-f22", category: "character-conflict-and-finances", statement: "Naaza reconoce que las cuentas de la Familia Miach estaban en una situación desesperada y que Bell fue un blanco fácil; Miach le reprocha haber sacrificado la confianza de los clientes por dinero.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6151, 6159, "Admisión de Naaza y respuesta de Miach")] },
+      { id: "v04-short01-f23", category: "attributed-character-opinion", statement: "Naaza reprocha a Miach su generosidad con las pociones y que provoque malentendidos con otras mujeres sin darse cuenta; el pasaje conserva ese reclamo como perspectiva de Naaza.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6161, 6171, "Reproche de Naaza y respuesta de Miach")] },
+      { id: "v04-short01-f24", category: "debt-and-risk", statement: "Dian Cecht llega a cobrar la cuota mensual de un préstamo y amenaza con desalojar a la Familia Miach y vender su casa si no reciben el pago al día siguiente; Airmid lo acompaña.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6173, 6183, "Revelación de la deuda"), shortStoryV04_01Ref(6193, 6203, "Llegada del acreedor"), shortStoryV04_01Ref(6221, 6239, "Amenaza y acompañante")] },
+      { id: "v04-short01-f25", category: "history-and-rivalry", statement: "Miach cuenta que Dian Cecht fue su rival desde el Cielo y que la competencia entre ambas Familias continuó después de su llegada al Mundo Inferior.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6245, 6255, "Historia de la rivalidad")] },
+      { id: "v04-short01-f26", category: "character-history-and-injury", statement: "Naaza había sido Aventurera; durante un encuentro con monstruos perdió el brazo derecho y otras extremidades resultaron dañadas. El brazo derecho no pudo recuperarse y fue sustituido por una prótesis de plata llamada Airgetlám.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6257, 6279, "Relato del accidente y prótesis"), shortStoryV04_01Ref(6281, 6283, "Nombre y uso de Airgetlám")] },
+      { id: "v04-short01-f27", category: "debt-and-family-history", statement: "Miach compró la prótesis de Naaza mediante un préstamo con la Familia Dian Cecht; la deuda contribuyó a que los demás miembros abandonaran la Familia Miach.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6281, 6293, "Compra de la prótesis y salida de miembros")] },
+      { id: "v04-short01-f28", category: "character-role-and-trauma", statement: "Después del accidente, Naaza dejó de poder luchar contra monstruos, desarrolla pociones y explica que el recuerdo del ataque le provoca un trauma y temblores ante enemigos.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6295, 6303, "Cambio de trabajo y culpa"), shortStoryV04_01Ref(6455, 6475, "Trauma y advertencia de Naaza")] },
+      { id: "v04-short01-f29", category: "character-progression-and-skill", statement: "Naaza es nivel 2 y dice que tardó seis años en conseguir el Aumento de Nivel; durante su trabajo con pociones se manifestó la Habilidad de Desarrollo Mezcla a partir de sus Puntos de Experiencia.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6433, 6453, "Mezcla y nivel de Naaza"), shortStoryV04_01Ref(6473, 6475, "Tiempo que tardó en subir de nivel")] },
+      { id: "v04-short01-f30", category: "party-decision-and-consent", statement: "Ante la deuda y la amenaza de perder la casa, Bell decide ofrecer más trabajo a la Familia Miach; busca la aprobación de Hestia antes de hablar y explica que Naaza ya los había ayudado a él y a Lili en una crisis anterior.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6317, 6343, "Situación y gesto de Hestia"), shortStoryV04_01Ref(6345, 6359, "Oferta de Bell y respuesta de Miach"), shortStoryV04_01Ref(6365, 6377, "Motivo de Bell para ayudar")] },
+      { id: "v04-short01-f31", category: "second-mission", statement: "La segunda misión queda registrada a nombre de la Familia Miach: recolectar huevos de monstruo a cambio de un producto terminado de la nueva poción.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6381, 6389, "Registro escrito de la misión")] },
+      { id: "v04-short01-f32", category: "journey-and-party", statement: "Al día siguiente, Bell, Naaza, Miach, Hestia y Lili salen de Orario en un carro prestado y viajan hacia la Jungla de Theoro para conseguir los ingredientes de la segunda misión.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6395, 6415, "Preparativos y salida de Orario"), shortStoryV04_01Ref(6423, 6429, "Destino y composición del carro")] },
+      { id: "v04-short01-f33", category: "potion-development-plan", statement: "Naaza planea crear una nueva poción con los ingredientes recolectados y venderla directamente a la Familia Dian Cecht para conseguir el dinero que necesita la Familia Miach.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6409, 6421, "Plan de Naaza")] },
+      { id: "v04-short01-f34", category: "location-and-geography", statement: "La Jungla de Theoro se encuentra al este de Orario, en la base de las montañas Alb, y el grupo llega allí después de atravesar las praderas.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6501, 6521, "Llegada y ubicación de la jungla")] },
+      { id: "v04-short01-f35", category: "monster-ecology", statement: "La segunda misión requiere huevos de monstruos de superficie. La narración contrasta su reproducción natural con los monstruos que Bell suele encontrar naciendo del Calabozo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6523, 6531, "Huevos y reflexión sobre la reproducción")] },
+      { id: "v04-short01-f36", category: "mission-tactics-and-risk", statement: "Naaza divide al grupo, deja a Hestia y Miach protegidos por Lili y conduce a Bell hacia un claro; allí le entrega una Gran Espada y una mochila con un cebo para atraer a los monstruos.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6533, 6555, "Formación y preparación"), shortStoryV04_01Ref(6557, 6571, "Cebo y separación de Bell")] },
+      { id: "v04-short01-f37", category: "creature-and-threat", statement: "El cebo atrae a un Bradsaurus de unos cinco metros; Lili lo identifica como un monstruo del piso 30 y Naaza explica que las variantes de superficie son mucho más débiles que las del Calabozo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6573, 6615, "Aparición del Bradsaurus y comparación de fuerza")] },
+      { id: "v04-short01-f38", category: "monster-biology-and-attribution", statement: "Naaza explica que los monstruos de superficie se reproducen y que, al compartir fragmentos de su Piedra Mágica con sus descendientes, reducen la fuerza individual de cada generación.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6635, 6649, "Explicación atribuida a Naaza")] },
+      { id: "v04-short01-f39", category: "combat-and-support", statement: "Naaza usa el arco desde una posición distante y, con la ayuda de Airgetlám, dispara a los ojos de dos Bradsaurus; Bell combate al restante con la Gran Espada y logra abatirlo con el apoyo de Naaza.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6651, 6667, "Disparos de Naaza"), shortStoryV04_01Ref(6669, 6681, "Combate de Bell con la Gran Espada")] },
+      { id: "v04-short01-f40", category: "crafting-and-commercial-outcome", statement: "Naaza combina huevos de monstruos de superficie y Alas de Mariposa Azul para desarrollar una Poción Dual que cura el cuerpo y la mente; Miach ofrece veinte unidades a Dian Cecht y la negociación termina favorablemente.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6697, 6717, "Presentación y oferta de la Poción Dual"), shortStoryV04_01Ref(6735, 6743, "Ingredientes combinados y desarrollo")] },
+      { id: "v04-short01-f41", category: "debt-resolution-and-reward", statement: "La venta evita el desalojo inmediato de la Familia Miach y permite pagar parte de la deuda, no cancelarla por completo. Miach anima a Naaza a no considerarse inútil y ella entrega a Bell una Poción Dual adicional como recompensa final.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_01Ref(6721, 6729, "Resultado de la negociación"), shortStoryV04_01Ref(6745, 6757, "Regreso y alivio por la casa"), shortStoryV04_01Ref(6765, 6783, "Palabras de Miach a Naaza"), shortStoryV04_01Ref(6785, 6803, "Recompensa final de Bell")] }
+    ],
+    interpretationLimits: [
+      "La sospecha inicial de Lili es una advertencia; el engaño se identifica después mediante la inspección de la poción.",
+      "Los 9000 Varisu son una estimación de posible venta de las alas, no dinero recibido por Bell.",
+      "La dilución, el efecto reducido y la valoración de 200 Varisu son conclusiones de Lili. No se afirma que Bell haya recibido ese valor.",
+      "La promesa de Miach de devolver el dinero no se presenta como un reembolso ya ejecutado.",
+      "El reproche de Naaza sobre Miach y otras mujeres queda atribuido a Naaza.",
+      "La deuda procede de la compra de Airgetlám. La venta de la Poción Dual evita el desalojo inmediato y permite pagar parte de la deuda; no se confirma la cancelación total del préstamo.",
+      "El accidente y el trauma de Naaza se registran sin añadir detalles médicos no expresados.",
+      "La Habilidad Mezcla no implica que todas las pociones futuras tengan eficacia ilimitada.",
+      "La explicación sobre la reproducción de monstruos de superficie y la fragmentación de su Piedra Mágica se atribuye a Naaza.",
+      "Bell actúa como señuelo únicamente en esta misión.",
+      "La comparación de fuerza de los Bradsaurus de superficie se mantiene dentro de la explicación de Naaza.",
+      "La Poción Dual se describe con el efecto mencionado en la escena; no se inventan dosis ni duración.",
+      "Las imágenes Base64 de las líneas 5901, 6379, 6391 y 6805 se preservan en el Markdown y no se utilizan como evidencia."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
@@ -9262,7 +9604,8 @@
     ["v04:1", CHAPTER_01_V04],
     ["v04:2", CHAPTER_02_V04],
     ["v04:3", CHAPTER_03_V04],
-    ["v04:4", EPILOGUE_V04]
+    ["v04:4", EPILOGUE_V04],
+    ["v04:5", SHORT_STORY_V04_01]
   ]);
 
   function clone(value) {

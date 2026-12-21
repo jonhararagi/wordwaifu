@@ -81,7 +81,7 @@ Se mantienen separados el testimonio de los cuatro Aventureros sobre el Minotaur
 
 El epílogo se registra como recuerdo de Bell con su abuelo y escena de recuperación en Babel. Las imágenes y notas al pie se conservan como elementos originales, no como acontecimientos adicionales.
 
-Volumen 04: el prólogo, los capítulos 01–03 y el epílogo cuentan con revisión integral de fuente; siguen pendientes las dos historias cortas. Volumen 05: inventario disponible, con revisión narrativa pendiente.
+Volumen 04: el prólogo, los capítulos 01–03, el epílogo y la Historia Corta 01 cuentan con revisión integral de fuente; queda pendiente la Historia Corta 02. Volumen 05: inventario disponible, con revisión narrativa pendiente.
 
 
 ## Avance estructural · Volumen 04
@@ -170,4 +170,24 @@ La única imagen Base64 del prólogo, línea 179, permanece en el Markdown origi
 La reconstrucción registra el contrato de Bell con Welf, el Estado mostrado diez días después del ascenso a nivel 2, la evaluación de Eina sobre el equipo y su requisito de Lana de Salamandra, la entrada a los Pisos Intermedios, el combate coordinado con Ushiwakamaru y la formación que Lili asigna al equipo. Se conservan como opiniones atribuidas el juicio de algunos clientes sobre Welf y la perspectiva de Bell sobre su valor. La advertencia de Lili sobre la fragilidad de la formación no se elimina por el entusiasmo final de los personajes.
 
 Las imágenes Base64 de las líneas 5483, 5485, 5487 y 5489 permanecen intactas y no se utilizan como evidencia. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
+
+
+
+## Avance narrativo · Volumen 04 · Historia Corta 01 · MisionxMision
+
+- Fuente: lore/danmachi/volumes/main/Volumen [04] • DanMachi.md.
+- Git Blob SHA: 5068001027434fde88a3973f458c8f7e4550698d.
+- Unidad: Historia Corta 01 – MisionxMision, líneas 5491–6806.
+- Separadores: 5565, 5629, 5767, 5975, 6103, 6243, 6393, 6617 y 6695.
+- Segmentos leídos íntegramente: 10/10.
+- Hallazgos respaldados: 41/41, todos pendientes de aprobación humana.
+- Candidatos provisionales: 44.
+- Estado: SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION.
+- Reconstrucción: docs/DMR-065_V04_SHORT_STORY_01_RECONSTRUCTION.md.
+
+La historia registra el encargo inicial de Naaza a Bell, la explicación de Lili sobre misiones oficiales y no oficiales, la búsqueda de Alas de Mariposa Azul en una Despensa del séptimo piso y el hallazgo de pociones diluidas como recompensa. La segunda parte revela el préstamo de la Familia Miach con Dian Cecht, el origen de Airgetlám y el trauma de Naaza. Bell acepta una segunda misión para recolectar huevos de monstruos en la Jungla de Theoro. El grupo desarrolla la Poción Dual con huevos y alas de Mariposa Azul y la vende a Dian Cecht, evitando el desalojo inmediato y pagando parte de la deuda.
+
+Se conserva como estimación de Lili el posible valor de 9000 Varisu para las alas; la promesa de reembolso de Miach no se registra como ejecutada; la segunda negociación no se interpreta como cancelación total de la deuda. El reproche de Naaza a Miach y la explicación de la biología de los monstruos de superficie permanecen atribuidos a ella.
+
+Las imágenes Base64 de las líneas 5901, 6379, 6391 y 6805 se preservan en el Markdown original y no aparecen en las referencias probatorias. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
 
