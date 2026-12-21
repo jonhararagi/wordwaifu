@@ -125,7 +125,7 @@ Todos permanecen en SOURCE_BACKED y PENDING_HUMAN_VALIDATION.
 
 ## Candidatos provisionales
 
-Se registran 44 candidatos locales. Pueden repetirse en otras unidades y no son fichas definitivas.
+Se registran 45 candidatos locales. Pueden repetirse en otras unidades y no son fichas definitivas.
 
 | Candidato | Categoría | Evidencia |
 |---|---|---:|
@@ -197,7 +197,7 @@ Se registran 44 candidatos locales. Pueden repetirse en otras unidades y no son 
 |---|---:|
 | Segmentos leídos íntegramente | 10/10 |
 | Hallazgos con evidencia | 41/41 |
-| Candidatos provisionales | 44 |
+| Candidatos provisionales | 45 |
 | Hallazgos aprobados por una persona | 0 |
 | Segmentos aprobados por una persona | 0/10 |
 | Fichas definitivas creadas | 0 |

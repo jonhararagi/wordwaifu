@@ -685,7 +685,7 @@ assert.equal(shortStoryAudit.sourceBackedFindings,41);
 assert.equal(shortStoryAudit.sourceReviewComplete,true);
 assert.equal(shortStoryAudit.narrativeReviewComplete,false);
 assert.equal(shortStoryAudit.pendingNarrativeFindings,41);
-assert.equal(shortStoryAudit.entityCandidates,44);
+assert.equal(shortStoryAudit.entityCandidates,45);
 assert.equal(shortStoryAudit.integratedAssertions,0);
 assert.equal(shortStoryAudit.integrationComplete,false);
 assert.equal(shortStoryV04_01.canonAssertions.length,0);

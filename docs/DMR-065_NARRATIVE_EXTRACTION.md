@@ -181,7 +181,7 @@ Las imágenes Base64 de las líneas 5483, 5485, 5487 y 5489 permanecen intactas 
 - Separadores: 5565, 5629, 5767, 5975, 6103, 6243, 6393, 6617 y 6695.
 - Segmentos leídos íntegramente: 10/10.
 - Hallazgos respaldados: 41/41, todos pendientes de aprobación humana.
-- Candidatos provisionales: 44.
+- Candidatos provisionales: 45.
 - Estado: SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION.
 - Reconstrucción: docs/DMR-065_V04_SHORT_STORY_01_RECONSTRUCTION.md.
 
