@@ -81,7 +81,7 @@ Se mantienen separados el testimonio de los cuatro Aventureros sobre el Minotaur
 
 El epílogo se registra como recuerdo de Bell con su abuelo y escena de recuperación en Babel. Las imágenes y notas al pie se conservan como elementos originales, no como acontecimientos adicionales.
 
-Volumen 04: inventario estructural completo; el Capítulo 01 cuenta con revisión integral de fuente y el resto de sus seis unidades sigue pendiente. Volumen 05: inventario disponible, con revisión narrativa pendiente.
+Volumen 04: el prólogo y los capítulos 01–03 cuentan con revisión integral de fuente; siguen pendientes el epílogo y las dos historias cortas. Volumen 05: inventario disponible, con revisión narrativa pendiente.
 
 
 ## Avance estructural · Volumen 04
@@ -137,3 +137,19 @@ No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
 La revisión registra la incorporación de Welf al equipo, las batallas del piso 11, la manifestación de Argonaut como la interpreta Hestia, el interludio de la Familia Loki, el relato de Ryuu sobre Rakia y los Elfos y la explicación de Welf sobre el linaje Crosso y su rechazo a las Espadas Mágicas. El capítulo termina con la daga carmesí forjada a partir del Cuerno de Minotauro, llamada Ushiwakamaru.
 
 Los relatos sobre Espíritus, la maldición Crosso y el pasado de Rakia se mantienen atribuidos a los personajes que los cuentan. La Gran Espada que Bell examina en el taller no se registra como adquirida. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
+
+
+## Avance narrativo · Volumen 04 · Prólogo
+
+- Fuente: `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`.
+- Blob SHA: `5068001027434fde88a3973f458c8f7e4550698d`.
+- Unidad: `Prólogo – El Chico más Rápido en las Calles`, líneas 13–180.
+- Segmentos leídos íntegramente: 1/1.
+- Hallazgos respaldados: 13/13, todos pendientes de aprobación humana.
+- Candidatos provisionales: 10 registros; no son fichas definitivas ni necesariamente únicos.
+- Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
+- Reconstrucción: `docs/DMR-065_V04_PROLOGUE_RECONSTRUCTION.md`.
+
+El prólogo reconstruye la inquietud del Gremio por los informes de Minotauros en los Pisos Superiores y la reacción de Eina al reencontrarse con Bell. Se conservan como atribuciones el informe reciente difundido por la Familia Loki, la explicación anterior sobre un accidente durante su regreso de una Expedición y las hipótesis de los Aventureros sobre cambios en el Calabozo. Bell comunica que alcanzó el nivel 2 tres días antes y que llevaba mes y medio como Aventurero; el dato se registra como declaración dentro de esta escena.
+
+La única imagen Base64 del prólogo, línea 179, permanece en el Markdown original y se excluye de las referencias probatorias. No se crearon fichas de personaje, eventos, enlaces Atlas ni afirmaciones de Continuity Guard.

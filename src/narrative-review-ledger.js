@@ -8739,12 +8739,196 @@
   "canonAssertions": []
 });
 
+
+  const PROLOGUE_V04_TITLE = "Prólogo – El Chico más Rápido en las Calles";
+  function prologueV04Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v04",
+      path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+      expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d",
+      lineStart,
+      lineEnd,
+      chapter: PROLOGUE_V04_TITLE,
+      sectionPath: [PROLOGUE_V04_TITLE, section]
+    };
+  }
+
+  const PROLOGUE_V04 = Object.freeze({
+    id: "dmr-065-v04-prologue",
+    volumeId: "v04",
+    chapterNumber: 0,
+    unitType: "prologue",
+    unitNumber: 0,
+    title: PROLOGUE_V04_TITLE,
+    lineStart: 13,
+    lineEnd: 180,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: prologueV04Ref(13, 180, "Prólogo completo"),
+    summary: "El Gremio recibe un flujo creciente de Aventureros y circulan noticias inquietantes sobre Minotauros en los Pisos Superiores. El informe más reciente, difundido por la Familia Loki, sitúa a un Minotauro en el noveno piso; los Aventureros comparan el desplazamiento con el patrón habitual y temen que el Calabozo esté cambiando. Eina, preocupada porque no ha sabido de Bell desde el incidente, lo ve regresar de buen ánimo. Bell le anuncia que alcanzó el nivel 2 tres días antes, cuando llevaba apenas mes y medio como Aventurero, y la revelación deja a Eina completamente sorprendida.",
+    segments: [
+      {
+        id: "dmr-065-v04-prologue-s01",
+        label: "Rumores de Minotauros en los Pisos Superiores y regreso de Bell",
+        lineStart: 13,
+        lineEnd: 180,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Gremio está concurrido por Aventureros que buscan información y novedades. Eina y Misha comentan el próximo encuentro de los Dioses y la preocupación extendida por un Minotauro reportado en el noveno piso. El informe, llevado por la Familia Loki, contrasta con el desplazamiento habitual de monstruos entre pisos y reaviva el temor de los Aventureros de nivel 1; la explicación anterior de un accidente durante el regreso de la Familia Loki no ha convencido a todos. Eina teme no volver a ver a Bell, pero él aparece y le comunica que alcanzó el nivel 2 hace tres días, tras solo mes y medio como Aventurero.",
+        evidenceRefs: [
+          prologueV04Ref(17, 35, "Bloque único · actividad cotidiana e información del Gremio"),
+          prologueV04Ref(37, 49, "Bloque único · rumores del Minotauro en el noveno piso"),
+          prologueV04Ref(41, 47, "Bloque único · informe reciente y desplazamiento entre pisos"),
+          prologueV04Ref(51, 57, "Bloque único · antecedente atribuido a la Familia Loki y temor de los Aventureros"),
+          prologueV04Ref(59, 65, "Bloque único · preocupación de Eina por la ausencia de Bell"),
+          prologueV04Ref(67, 105, "Bloque único · llegada de Bell y conversación con Eina"),
+          prologueV04Ref(113, 117, "Bloque único · anuncio del ascenso al nivel 2"),
+          prologueV04Ref(121, 159, "Bloque único · confirmación verbal y tiempo desde que Bell se hizo Aventurero"),
+          prologueV04Ref(161, 177, "Bloque único · reacción de Eina")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v04-prologue-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: prologueV04Ref(17, 19, "Bloque único · institución y cartelera") },
+      { id: "v04-prologue-entity-eina", name: "Eina", category: "character-candidate-name-incomplete", sourceRef: prologueV04Ref(29, 39, "Bloque único · conversación en el mostrador") },
+      { id: "v04-prologue-entity-misha", name: "Misha", category: "character-candidate-name-incomplete", sourceRef: prologueV04Ref(25, 29, "Bloque único · conversación en el mostrador") },
+      { id: "v04-prologue-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: prologueV04Ref(45, 53, "Bloque único · difusión del informe y antecedente") },
+      { id: "v04-prologue-entity-orario", name: "Orario", category: "location-candidate", sourceRef: prologueV04Ref(45, 45, "Bloque único · Aventureros de Orario") },
+      { id: "v04-prologue-entity-minotauro", name: "Minotauro", category: "creature-candidate", sourceRef: prologueV04Ref(37, 47, "Bloque único · informe sobre el monstruo") },
+      { id: "v04-prologue-entity-calabozo", name: "Calabozo", category: "location-candidate", sourceRef: prologueV04Ref(47, 57, "Bloque único · desplazamiento de monstruos entre pisos") },
+      { id: "v04-prologue-entity-pisos-superiores", name: "Pisos Superiores", category: "location-candidate", sourceRef: prologueV04Ref(43, 47, "Bloque único · ubicación del informe") },
+      { id: "v04-prologue-entity-pisos-intermedios", name: "Pisos Intermedios", category: "location-candidate", sourceRef: prologueV04Ref(57, 57, "Bloque único · riesgo para Aventureros de nivel 1") },
+      { id: "v04-prologue-entity-bell", name: "Bell", category: "character-candidate-name-incomplete", sourceRef: prologueV04Ref(73, 85, "Bloque único · llegada de Bell al Gremio") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v04-prologue-f01",
+        category: "guild-and-context",
+        statement: "El Gremio recibe durante la mañana un flujo sostenido de Aventureros que buscan información actualizada, noticias de sus compañeros y novedades sobre productos y Botín.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(17, 35, "Actividad cotidiana del Gremio")]
+      },
+      {
+        id: "v04-prologue-f02",
+        category: "rumor-and-public-concern",
+        statement: "Eina y Misha comentan que se aproxima la Reunión de los Dioses y que los rumores sobre un Minotauro en el noveno piso se han extendido entre los Aventureros.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(37, 39, "Conversación de Eina y Misha")]
+      },
+      {
+        id: "v04-prologue-f03",
+        category: "reported-event",
+        statement: "El Gremio ha recibido la noticia de que, tres días antes, un Aventurero de nivel 1 con el rostro pálido informó de la aparición de un Minotauro en el noveno piso; el prólogo presenta este dato como un informe, no como una escena presenciada por Eina o Bell.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(41, 45, "Informe reciente del Minotauro")]
+      },
+      {
+        id: "v04-prologue-f04",
+        category: "reported-event",
+        statement: "La noticia fue difundida por la Familia Loki y sorprendió a más de la mitad de los Aventureros de Orario, que solicitaron al Gremio información detallada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(45, 45, "Reacción pública y atribución de la noticia")]
+      },
+      {
+        id: "v04-prologue-f05",
+        category: "dungeon-geography",
+        statement: "El pasaje contrasta el movimiento habitual de monstruos, que según la creencia común suele abarcar dos pisos, con el informe del Minotauro que habría llegado al noveno piso desde el piso 15, una diferencia de seis pisos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(47, 47, "Comparación del desplazamiento entre pisos")]
+      },
+      {
+        id: "v04-prologue-f06",
+        category: "chronology-and-reported-event",
+        statement: "El texto recuerda que aproximadamente un mes antes, el día en que Bell conoció a Aiz, ya había aparecido otro Minotauro en los Pisos Superiores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(51, 51, "Antecedente de otro Minotauro")]
+      },
+      {
+        id: "v04-prologue-f07",
+        category: "attribution-and-uncertainty",
+        statement: "Sobre el incidente anterior se dijo que había sido un accidente causado por la Familia Loki al regresar de una Expedición; el Gremio había repetido esa explicación, pero muchos Aventureros no la aceptaban.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(53, 53, "Explicación atribuida al Gremio")]
+      },
+      {
+        id: "v04-prologue-f08",
+        category: "rumor-and-hypothesis",
+        statement: "Entre los Aventureros surgió la hipótesis de que la estructura del Calabozo podía estar cambiando y que los Minotauros quizá estuvieran naciendo en los Pisos Superiores; el texto lo presenta como temor y especulación, no como explicación confirmada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(53, 55, "Especulación sobre cambios del Calabozo")]
+      },
+      {
+        id: "v04-prologue-f09",
+        category: "risk-and-context",
+        statement: "El prólogo explica que para los Aventureros de nivel 1 el posible ingreso de monstruos de los Pisos Intermedios en los Pisos Superiores representa un riesgo de vida o muerte y dificulta explorar con tranquilidad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(55, 57, "Temor de los Aventureros de nivel 1")]
+      },
+      {
+        id: "v04-prologue-f10",
+        category: "character-perspective",
+        statement: "Eina está preocupada porque ha perdido contacto con Bell después del incidente; aunque no ha pasado una semana desde su última visita al Gremio, recuerda que el Minotauro estuvo a punto de matarlo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(59, 65, "Preocupación de Eina")]
+      },
+      {
+        id: "v04-prologue-f11",
+        category: "character-perspective",
+        statement: "Bell reaparece en el Gremio con buen ánimo; Misha bromea con Eina sobre su Aventurero favorito y Eina experimenta alivio al verlo regresar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(67, 81, "Llegada de Bell y reacción de Eina")]
+      },
+      {
+        id: "v04-prologue-f12",
+        category: "level-progression",
+        statement: "Bell le comunica a Eina que alcanzó el nivel 2 tres días antes; se trata de la revelación verbal de Bell en esta escena.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(113, 117, "Anuncio del nivel 2"), prologueV04Ref(139, 141, "Reiteración de Bell")]
+      },
+      {
+        id: "v04-prologue-f13",
+        category: "level-progression-and-reaction",
+        statement: "Al preguntarle desde cuándo es Aventurero, Bell responde que hace mes y medio; Eina reacciona con incredulidad y exclama por la rapidez del ascenso al nivel 2.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [prologueV04Ref(145, 159, "Comprobación de la cronología de Bell"), prologueV04Ref(161, 177, "Reacción de Eina")]
+      }
+    ],
+    notes: [
+      "El informe de la aparición del Minotauro en el noveno piso se conserva como noticia recibida por el Gremio y difundida por la Familia Loki, no como observación directa de los personajes de esta escena.",
+      "La aparición anterior se mantiene atribuida al relato de que fue un accidente en el regreso de la Familia Loki; no se confirma su causa.",
+      "La posible alteración de la estructura del Calabozo y el nacimiento de Minotauros en los Pisos Superiores son hipótesis de los Aventureros.",
+      "El ascenso al nivel 2 queda registrado como declaración de Bell en el prólogo, sin sustituir la revisión de su Estado en otras escenas.",
+      "La imagen Base64 de la línea 179 se preserva en el Markdown y no se interpreta como evidencia."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
     ["v03:4", CHAPTER_04],
     ["v03:5", CHAPTER_05],
+    ["v04:0", PROLOGUE_V04],
     ["v04:1", CHAPTER_01_V04],
     ["v04:2", CHAPTER_02_V04],
     ["v04:3", CHAPTER_03_V04]
