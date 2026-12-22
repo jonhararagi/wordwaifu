@@ -200,7 +200,7 @@ Las imágenes Base64 de las líneas 5901, 6379, 6391 y 6805 se preservan en el M
 - Unidad: Historia Corta 02, líneas 6807–7616.
 - Separadores: 6919, 7047, 7231 y 7415.
 - Segmentos leídos íntegramente: 5/5 (6807–6918, 6919–7046, 7047–7230, 7231–7414 y 7415–7616).
-- Hallazgos respaldados: 24/24, todos pendientes de aprobación humana.
+- Hallazgos respaldados: 24/24; 1 aprobado por revisión humana (`v04-short02-f01`) y 23 pendientes.
 - Candidatos provisionales: 33 registros.
 - Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
 - Reconstrucción: `docs/DMR-065_V04_SHORT_STORY_02_RECONSTRUCTION.md`.
@@ -209,4 +209,4 @@ La historia sigue la primera exploración de Bell tras unirse a la Familia Hesti
 
 Se mantienen como pensamientos de Hestia sus sospechas sobre otra mujer y su reacción posesiva. La empleada semielfa solo ayuda a Bell a revisar el regalo; no es su destinataria. El precio de la daga no implica compra, y los valores del Estado se registran solo en la escena de actualización. La explicación administrativa y de impuestos queda atribuida a Miach. La imagen Base64 de la línea 7579 y las notas del traductor de las líneas 7581–7615 permanecen fuera de las evidencias.
 
-No se crearon fichas definitivas, eventos de cronología, enlaces Atlas ni afirmaciones Continuity Guard. Las 24 afirmaciones y los 33 candidatos requieren aprobación humana; la reconstrucción no las convierte en canon.
+No se crearon fichas definitivas, eventos de cronología, enlaces Atlas ni afirmaciones Continuity Guard. La afirmación `v04-short02-f01` fue aprobada expresamente el 2026-12-22. Las otras 23 afirmaciones siguen pendientes, al igual que la revisión de los 33 candidatos. La aprobación individual no crea fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
