@@ -8,7 +8,8 @@
 **Segmentos leídos:** 5/5  
 **Hallazgos respaldados:** 24/24  
 **Candidatos provisionales:** 33  
-**Aprobaciones humanas:** 0  
+**Aprobaciones humanas:** 1 (`v04-short02-f01`)  
+**Hallazgos pendientes de aprobación humana:** 23  
 **Integración canónica:** 0
 
 ## Segmentación verificada
@@ -65,7 +66,7 @@ Bell confirma que pasó más tiempo explorando el Calabozo para reunir el dinero
 
 ## Hallazgos con respaldo textual
 
-Todos están en estado SOURCE_BACKED y PENDING_HUMAN_VALIDATION.
+Los 24 hallazgos cuentan con respaldo del Markdown. El hallazgo `v04-short02-f01` recibió aprobación humana expresa el 2026-12-22; los otros 23 siguen pendientes. La aprobación de un hallazgo no lo integra automáticamente al canon.
 
 | ID | Hallazgo | Evidencia |
 |---|---|---:|
@@ -156,8 +157,8 @@ Los 33 registros son candidatos locales de esta unidad, no fichas definitivas ni
 | Segmentos leídos | 5/5 |
 | Hallazgos con evidencia | 24/24 |
 | Candidatos provisionales | 33 |
-| Hallazgos aprobados por una persona | 0 |
-| Segmentos aprobados por una persona | 0/5 |
+| Hallazgos aprobados por una persona | 1/24 (`v04-short02-f01`) |
+| Segmentos aprobados por una persona | 0/5 (la aprobación individual no aprueba el segmento completo) |
 | Fichas definitivas creadas | 0 |
 | Eventos de cronología integrados | 0 |
 | Enlaces Atlas | 0 |
@@ -165,4 +166,4 @@ Los 33 registros son candidatos locales de esta unidad, no fichas definitivas ni
 
 Estado: SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION.
 
-La revisión acredita que los hallazgos están respaldados por el Markdown; no equivale a aprobación humana ni a canon confirmado.
+La revisión acredita el respaldo textual de los hallazgos. La aprobación humana individual queda registrada por separado; todavía no equivale a canon confirmado ni autoriza integración automática.
