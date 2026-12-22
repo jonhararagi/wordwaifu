@@ -9742,7 +9742,7 @@
       { id: "v04-short02-entity-magic-stone-lamp", name: "Lámpara de Piedra Mágica", category: "equipment-candidate", sourceRef: shortStoryV04_02Ref(6819, 6819, "Iluminación de la sede") }
     ],
     narrativeFindings: [
-      { id: "v04-short02-f01", category: "first-dungeon-victory", statement: "Bell entra orgulloso a la sede para contarle a Hestia que derrotó a un Goblin; recuerda que de niño estuvo a punto de morir por ese monstruo y que siempre le tuvo miedo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6809, 6827, "Anuncio de Bell y recuerdo del Goblin")] },
+      { id: "v04-short02-f01", category: "first-dungeon-victory", statement: "Bell entra orgulloso a la sede para contarle a Hestia que derrotó a un Goblin; recuerda que de niño estuvo a punto de morir por ese monstruo y que siempre le tuvo miedo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", humanReviewStatus: "APPROVED", humanReview: { decision: "APPROVED", reviewedAt: "2026-12-22", reviewer: "user", channel: "ChatGPT conversation", note: "Aprobado expresamente sin cambios." }, sourceRefs: [shortStoryV04_02Ref(6809, 6827, "Anuncio de Bell y recuerdo del Goblin")] },
       { id: "v04-short02-f02", category: "misunderstanding-and-reconciliation", statement: "Hestia pregunta si Bell solo derrotó a un Goblin; él interpreta la pregunta como una descalificación, se avergüenza y vuelve al Calabozo. Hestia intenta disculparse y, después de su regreso, ambos conversan con tranquilidad.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6829, 6843, "Reacción de Bell y disculpa de Hestia"), shortStoryV04_02Ref(6855, 6863, "Disculpa mutua después del regreso")] },
       { id: "v04-short02-f03", category: "family-timeline-and-adventurer-registration", statement: "La narración sitúa el episodio tres días después de la formación de la Familia Hestia y dice que Bell completó el contrato y los trámites del Gremio para convertirse oficialmente en Aventurero.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6845, 6849, "Cronología local y alta de Bell")] },
       { id: "v04-short02-f04", category: "first-exploration-and-celebration", statement: "Hestia y Bell comparten una cena sencilla para celebrar la primera exploración; el texto indica que Bell había gastado rápidamente los 300 Varisu obtenidos y que ahora puede derrotar con más facilidad a Goblins y Kobolds.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6863, 6875, "Cena y balance de la primera exploración")] },
@@ -9894,7 +9894,8 @@
       humanReviewedSegments: segments.filter((segment) => segment.humanReviewStatus === "APPROVED").length,
       fullyReviewedSegments: segments.filter((segment) => segment.humanReviewStatus === "APPROVED").length,
       sourceBackedFindings: (chapter.narrativeFindings || []).filter((finding) => finding.sourceReviewStatus === "SOURCE_BACKED").length,
-      pendingNarrativeFindings: (chapter.narrativeFindings || []).filter((finding) => finding.status !== "CONFIRMED").length,
+      approvedNarrativeFindings: (chapter.narrativeFindings || []).filter((finding) => finding.humanReviewStatus === "APPROVED").length,
+      pendingNarrativeFindings: (chapter.narrativeFindings || []).filter((finding) => finding.humanReviewStatus !== "APPROVED").length,
       entityCandidates: (chapter.entityCandidates || []).length,
       integratedAssertions: (chapter.canonAssertions || []).length,
       sourceReviewComplete: segments.length > 0 &&
@@ -9902,7 +9903,7 @@
         (chapter.narrativeFindings || []).every((finding) => finding.sourceReviewStatus === "SOURCE_BACKED"),
       narrativeReviewComplete: segments.length > 0 &&
         segments.every((segment) => segment.humanReviewStatus === "APPROVED") &&
-        (chapter.narrativeFindings || []).every((finding) => finding.status === "CONFIRMED"),
+        (chapter.narrativeFindings || []).every((finding) => finding.humanReviewStatus === "APPROVED"),
       integrationComplete: (chapter.canonAssertions || []).length > 0 && issues.length === 0,
       state: issues.length ? "INVALID" :
         (segments.length > 0 && segments.every((segment) => segment.reviewStatus === "SOURCE_REVIEW_COMPLETE") &&
