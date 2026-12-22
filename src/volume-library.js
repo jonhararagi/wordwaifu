@@ -27,7 +27,7 @@ function mount(options){
  '<section class="volume-library-controls"><label>Volumen<select data-role="volume" aria-label="Elegir volumen"></select></label><label>Capítulo o sección<select data-role="heading" disabled><option>Esperando volumen…</option></select></label><label>Buscar<input data-role="query" type="search" placeholder="Palabra, nombre o frase…"></label><button class="outline-button" data-role="search">Buscar</button></section>',
  '<p id="volume-library-status" class="volume-library-status" data-state="idle" role="status" aria-live="polite">Elegí un volumen para cargar el Markdown original.</p>',
  '<div class="volume-library-layout"><aside class="volume-library-results"><strong>Coincidencias · <span data-role="count">0</span></strong><div data-role="results">Los resultados aparecerán acá.</div></aside><section class="volume-reader"><header><strong data-role="title">Sin volumen cargado</strong><small data-role="meta"></small></header><pre data-role="content" tabindex="0">El contenido se carga al abrir la biblioteca.</pre><footer><button class="outline-button" data-role="prev" disabled>← Anterior</button><span data-role="page">Página 0</span><button class="outline-button" data-role="next" disabled>Siguiente →</button></footer></section></div>',
- '<p class="volume-library-note">El visor usa textContent y no ejecuta HTML. Las imágenes Base64 solo se ocultan en esta vista; los Markdown originales no se modifican.</p></div>'
+ '<section class="narrative-extraction-audit" aria-labelledby="narrative-extraction-title"><h3 id="narrative-extraction-title">Inventario narrativo · DMR-065</h3><p>Auditoría local de prólogos, capítulos y epílogos de los volúmenes 3, 4 y 5. Los nombres detectados son candidatos, no canon confirmado.</p><button class="outline-button" type="button" data-role="extract-audit">Generar inventario verificable</button><p class="volume-library-status" data-role="extract-status" role="status" aria-live="polite">Pendiente · requiere verificar los tres Git blob SHA.</p><div data-role="extract-results" aria-live="polite"></div></section><section class="narrative-extraction-audit" aria-labelledby="chapter-review-title"><h3 id="chapter-review-title">Reconstrucción documental · Volúmenes 03–04</h3><p>Capítulos revisados por bloques, con referencias a los Markdown originales. La revisión de fuente no equivale a aprobación humana ni crea canon automáticamente.</p><p data-role="chapter-review-status" class="volume-library-status" role="status" aria-live="polite">Cargando registro de revisión…</p><div data-role="chapter-review-results"></div></section><p class="volume-library-note">El visor usa textContent y no ejecuta HTML. Las imágenes Base64 solo se ocultan en esta vista; los Markdown originales no se modifican.</p></div>'
  ].join("");
  const $=s=>root.querySelector(s),select=$('[data-role="volume"]'),heading=$('[data-role="heading"]'),query=$('[data-role="query"]'),results=$('[data-role="results"]'),count=$('[data-role="count"]'),content=$('[data-role="content"]'),status=$("#volume-library-status"),title=$('[data-role="title"]'),meta=$('[data-role="meta"]'),pageLabel=$('[data-role="page"]'),prev=$('[data-role="prev"]'),next=$('[data-role="next"]');
  V.forEach(v=>{const o=document.createElement("option");o.value=v.id;o.textContent=v.label;select.appendChild(o);});
@@ -39,7 +39,48 @@ function mount(options){
  catch(e){if(token!==seq)return;status.dataset.state="error";status.textContent="No se pudo cargar "+v.label+": "+e.message;content.textContent="Revisá el preview local y la disponibilidad del Markdown.";}
  }
  function search(){if(!doc)return;const report=findMatches(doc,query.value,80);count.textContent=String(report.total);results.replaceChildren();if(!report.total){results.textContent="Sin coincidencias.";return;}report.matches.forEach(m=>{const b=document.createElement("button");b.type="button";b.className="volume-search-result";b.dataset.line=String(m.line);b.textContent="Línea "+m.line+" · "+m.text;results.appendChild(b);});}
- select.addEventListener("change",()=>load(select.value));heading.addEventListener("change",()=>{const h=doc&&doc.headings[Number(heading.value)];if(h)jump(h.line);});$('[data-role="search"]').addEventListener("click",search);query.addEventListener("keydown",e=>{if(e.key==="Enter")search();});prev.addEventListener("click",()=>{if(page>0){page--;draw();}});next.addEventListener("click",()=>{if(doc&&page<Math.ceil(doc.lineCount/PAGE)-1){page++;draw();}});root.addEventListener("click",e=>{const b=e.target.closest("button[data-line]");if(b&&root.contains(b))jump(Number(b.dataset.line));});
+ const extractButton=root.querySelector('[data-role="extract-audit"]'),extractStatus=root.querySelector('[data-role="extract-status"]'),extractResults=root.querySelector('[data-role="extract-results"]');const chapterReviewStatus=root.querySelector('[data-role="chapter-review-status"]'),chapterReviewResults=root.querySelector('[data-role="chapter-review-results"]');if(global.WordWaifuNarrativeReviewLedger&&chapterReviewStatus&&chapterReviewResults){
+  const reviewApi=global.WordWaifuNarrativeReviewLedger;
+  const reviewVolumes=["v03","v04"];
+  const chapters=typeof reviewApi.getChapterReviews==="function"
+    ? reviewVolumes.flatMap(volumeId=>reviewApi.getChapterReviews(volumeId))
+    : reviewVolumes.flatMap(volumeId=>[reviewApi.getChapterReview(volumeId,1)].filter(Boolean));
+  const labelForUnit=chapter=>chapter.unitType==="prologue"?"Prólogo":chapter.unitType==="epilogue"?"Epílogo":chapter.unitType==="short-story"?"Historia corta "+String(chapter.unitNumber||0).padStart(2,"0"):"Capítulo "+String(chapter.chapterNumber).padStart(2,"0");
+  chapterReviewResults.replaceChildren();
+  chapterReviewStatus.textContent=chapters.map(chapter=>{
+    const audit=reviewApi.inspectChapter(chapter);
+
+    return audit.valid
+      ? chapter.volumeId.toUpperCase()+" · "+labelForUnit(chapter)+" · revisión de fuente "+audit.sourceReviewedSegments+"/"+audit.segmentCount+" segmentos · "+audit.sourceBackedFindings+"/"+chapter.narrativeFindings.length+" hallazgos respaldados · aprobación humana pendiente · "+audit.integratedAssertions+" afirmaciones integradas."
+      : labelForUnit(chapter)+" · registro inválido: "+audit.issues.join(", ");
+  }).join(" | ");
+  chapters.forEach(chapter=>{
+    const summary=root.ownerDocument.createElement("p");
+    summary.textContent=chapter.title+" · líneas "+chapter.lineStart+"–"+chapter.lineEnd+" · "+chapter.segments.length+" segmentos · "+chapter.narrativeFindings.length+" hallazgos pendientes de aprobación humana · "+chapter.entityCandidates.length+" candidatos de entidades.";
+    chapterReviewResults.appendChild(summary);
+    chapter.segments.forEach(segment=>{
+      const item=root.ownerDocument.createElement("article");
+      const button=root.ownerDocument.createElement("button");
+      const description=root.ownerDocument.createElement("p");
+      button.type="button";
+      button.className="outline-button";
+      button.dataset.reviewVolume=chapter.volumeId;
+      button.dataset.reviewLine=String(segment.lineStart);
+      button.textContent=chapter.volumeId.toUpperCase()+" · "+labelForUnit(chapter)+" · "+segment.label+" · líneas "+segment.lineStart+"–"+segment.lineEnd;
+      description.textContent=segment.summary;
+      item.append(button,description);
+      chapterReviewResults.appendChild(item);
+    });
+  });
+  chapterReviewResults.addEventListener("click",event=>{
+    const button=event.target.closest("button[data-review-volume][data-review-line]");
+    if(!button||!chapterReviewResults.contains(button))return;
+    const view=root.ownerDocument.defaultView;
+    root.dispatchEvent(new view.CustomEvent("wordwaifu:open-source",{
+      detail:{volumeId:button.dataset.reviewVolume,line:Number(button.dataset.reviewLine)}
+    }));
+  });
+}if(extractButton&&global.WordWaifuNarrativeExtraction){extractButton.addEventListener("click",async()=>{extractButton.disabled=true;extractResults.replaceChildren();extractStatus.textContent="Verificando SHA y analizando los volúmenes 3, 4 y 5 secuencialmente…";try{const report=await global.WordWaifuNarrativeExtraction.analyzeAll();extractStatus.textContent=report.complete?"Inventario generado · "+report.volumesVerified+"/"+report.volumesRequested+" fuentes verificadas.":"Inventario parcial · "+report.volumesVerified+"/"+report.volumesRequested+" fuentes verificadas; revisá los errores.";const summary=document.createElement("p");summary.textContent=report.totals.units+" unidades · "+report.totals.words.toLocaleString("es-AR")+" palabras aproximadas · "+report.totals.candidates+" candidatos pendientes · "+report.totals.images+" imágenes Base64 detectadas.";extractResults.appendChild(summary);report.reports.forEach(item=>{const section=document.createElement("section"),heading=document.createElement("h4"),list=document.createElement("ul");heading.textContent=item.volumeId+" · "+item.unitCount+" unidades · "+item.totals.words.toLocaleString("es-AR")+" palabras";item.units.forEach(unit=>{const li=document.createElement("li");li.textContent=unit.title+" · líneas "+unit.lineStart+"–"+unit.lineEnd+" · "+unit.candidateCount+" candidatos · revisión humana pendiente";list.appendChild(li);});section.append(heading,list);extractResults.appendChild(section);});report.errors.forEach(error=>{const p=document.createElement("p");p.textContent=error.volumeId+": "+error.message;extractResults.appendChild(p);});const note=document.createElement("p");note.textContent=report.warning;extractResults.appendChild(note);}catch(error){extractStatus.textContent="No se pudo generar el inventario: "+String(error.message||error);}finally{extractButton.disabled=false;}});}select.addEventListener("change",()=>load(select.value));heading.addEventListener("change",()=>{const h=doc&&doc.headings[Number(heading.value)];if(h)jump(h.line);});$('[data-role="search"]').addEventListener("click",search);query.addEventListener("keydown",e=>{if(e.key==="Enter")search();});prev.addEventListener("click",()=>{if(page>0){page--;draw();}});next.addEventListener("click",()=>{if(doc&&page<Math.ceil(doc.lineCount/PAGE)-1){page++;draw();}});root.addEventListener("click",e=>{const b=e.target.closest("button[data-line]");if(b&&root.contains(b))jump(Number(b.dataset.line));});
  root.addEventListener("wordwaifu:open-source",async event=>{const detail=event.detail||{};if(!V.some(item=>item.id===detail.volumeId)||!Number.isInteger(detail.line)||detail.line<1)return;select.value=detail.volumeId;await load(detail.volumeId);if(doc&&volume&&volume.id===detail.volumeId&&detail.line<=doc.lineCount)jump(detail.line);});
  mounted={activate:()=>load(select.value)};if(global.WordWaifuNarrativeIndex)global.WordWaifuNarrativeIndex.mount(root);return mounted;
 }

@@ -17,6 +17,8 @@ ALLOWED_FILES = {
     "/src/app.js": "src/app.js",
     "/src/project-workspace.js": "src/project-workspace.js",
     "/src/narrative-index.js": "src/narrative-index.js",
+    "/src/narrative-extraction.js": "src/narrative-extraction.js",
+    "/src/narrative-review-ledger.js": "src/narrative-review-ledger.js",
     "/src/continuity-guard.js": "src/continuity-guard.js",
     "/src/evidence-dock.js": "src/evidence-dock.js",
     "/src/continuity-workbench.js": "src/continuity-workbench.js",
