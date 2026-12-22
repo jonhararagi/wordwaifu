@@ -81,7 +81,7 @@ Se mantienen separados el testimonio de los cuatro Aventureros sobre el Minotaur
 
 El epílogo se registra como recuerdo de Bell con su abuelo y escena de recuperación en Babel. Las imágenes y notas al pie se conservan como elementos originales, no como acontecimientos adicionales.
 
-Volumen 04: el prólogo, los capítulos 01–03, el epílogo y la Historia Corta 01 cuentan con revisión integral de fuente; queda pendiente la Historia Corta 02. Volumen 05: inventario disponible, con revisión narrativa pendiente.
+Volumen 04: sus siete unidades (prólogo, capítulos 01–03, epílogo e historias cortas 01–02) cuentan con revisión integral de fuente. Volumen 05: inventario disponible, con revisión narrativa pendiente.
 
 
 ## Avance estructural · Volumen 04
@@ -191,3 +191,22 @@ Se conserva como estimación de Lili el posible valor de 9000 Varisu para las al
 
 Las imágenes Base64 de las líneas 5901, 6379, 6391 y 6805 se preservan en el Markdown original y no aparecen en las referencias probatorias. No se crearon fichas, eventos, enlaces Atlas ni afirmaciones Continuity Guard.
 
+
+
+## Avance narrativo · Volumen 04 · Historia Corta 02 · Una Campañilla para la Diosa
+
+- Fuente: `lore/danmachi/volumes/main/Volumen [04] • DanMachi.md`.
+- Git Blob SHA: `5068001027434fde88a3973f458c8f7e4550698d`.
+- Unidad: Historia Corta 02, líneas 6807–7616.
+- Separadores: 6919, 7047, 7231 y 7415.
+- Segmentos leídos íntegramente: 5/5 (6807–6918, 6919–7046, 7047–7230, 7231–7414 y 7415–7616).
+- Hallazgos respaldados: 24/24, todos pendientes de aprobación humana.
+- Candidatos provisionales: 33 registros.
+- Estado: `SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION`.
+- Reconstrucción: `docs/DMR-065_V04_SHORT_STORY_02_RECONSTRUCTION.md`.
+
+La historia sigue la primera exploración de Bell tras unirse a la Familia Hestia, su deseo de sorprender a Hestia con unas cintas nuevas y los malentendidos que surgen mientras ahorra para comprarlas. Hestia observa a Bell ante una tienda de armas y cree que quiere una daga de ocho millones de Varisu, pero después descubre que las cintas que ella había mirado son el verdadero regalo. El texto también presenta el trabajo de Hestia, la actualización del Estado de Bell, la visita de Miach y la explicación sobre el registro y rango de las Familias en el Gremio.
+
+Se mantienen como pensamientos de Hestia sus sospechas sobre otra mujer y su reacción posesiva. La empleada semielfa solo ayuda a Bell a revisar el regalo; no es su destinataria. El precio de la daga no implica compra, y los valores del Estado se registran solo en la escena de actualización. La explicación administrativa y de impuestos queda atribuida a Miach. La imagen Base64 de la línea 7579 y las notas del traductor de las líneas 7581–7615 permanecen fuera de las evidencias.
+
+No se crearon fichas definitivas, eventos de cronología, enlaces Atlas ni afirmaciones Continuity Guard. Las 24 afirmaciones y los 33 candidatos requieren aprobación humana; la reconstrucción no las convierte en canon.

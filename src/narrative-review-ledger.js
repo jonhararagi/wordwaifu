@@ -9594,6 +9594,202 @@
     canonAssertions: []
   });
 
+
+  const SHORT_STORY_V04_02_TITLE = "Historia Corta 02 – Una Campañilla para la Diosa";
+  function shortStoryV04_02Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v04",
+      path: "lore/danmachi/volumes/main/Volumen [04] • DanMachi.md",
+      expectedBlobSha: "5068001027434fde88a3973f458c8f7e4550698d",
+      lineStart,
+      lineEnd,
+      chapter: SHORT_STORY_V04_02_TITLE,
+      sectionPath: [SHORT_STORY_V04_02_TITLE, section]
+    };
+  }
+
+  const SHORT_STORY_V04_02 = Object.freeze({
+    id: "dmr-065-v04-short-story-02",
+    volumeId: "v04",
+    chapterNumber: 6,
+    unitType: "short-story",
+    unitNumber: 2,
+    title: SHORT_STORY_V04_02_TITLE,
+    lineStart: 6807,
+    lineEnd: 7616,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: shortStoryV04_02Ref(6807, 7616, "Historia Corta 02 completa"),
+    summary: "La historia comienza tres días después de la formación de la Familia Hestia, cuando Bell regresa orgulloso de haber derrotado a un Goblin y Hestia, sin querer, minimiza su logro. Después de reconciliarse, ambos comparten una cena y Bell habla de su deseo de vivir un encuentro como los héroes de sus historias. Hestia trabaja vendiendo croquetas, observa a Bell frente a una tienda de armas y descubre que no puede costear la daga que cree que él desea; también nota que sus propias cintas están gastadas. Una semana después Bell empieza a volver tarde y exhausto del Calabozo, ahorrando dinero para un secreto que no revela. Hestia actualiza su Estado y trata de interrogarlo, pero Bell mantiene que no oculta nada. Al día siguiente Miach visita a Hestia, le ofrece una poción y la acompaña al Gremio para registrar formalmente la Familia. Allí explica el rango de las Familias y Hestia ve a Bell consultando a una empleada semielfa sobre un objeto, lo que interpreta erróneamente como un regalo para ella. Finalmente Bell prepara comida para Hestia y le entrega las cintas que ella había mirado: tienen pétalos azules y pequeñas campanas plateadas. La empleada solo había revisado la calidad y el posible gusto de Hestia. Ambos expresan que están felices de haberse conocido, y el sonido de las campanas cierra la historia.",
+    segments: [
+      {
+        id: "dmr-065-v04-short-story-02-s01",
+        label: "El primer Goblin y la cena de celebración",
+        lineStart: 6807,
+        lineEnd: 6918,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia lee en la sede cuando Bell entra orgulloso para anunciar que derrotó a un Goblin. Ella pregunta si solo derrotó a uno, y Bell interpreta la reacción como una crítica, se avergüenza y vuelve a salir hacia el Calabozo. Hestia se disculpa y ambos conversan después de que Bell regresa sano y salvo. El texto sitúa la escena tres días después de la formación de la Familia Hestia y señala que Bell completó el contrato y los trámites del Gremio para convertirse oficialmente en Aventurero. Comparten una cena sencilla con el dinero de su debut, y Bell explica que Goblins y Kobolds le resultan más fáciles después de haberlos derrotado. También habla de su deseo de tener un encuentro con una chica como los de las historias de héroes y cita un consejo de su abuelo.",
+        evidenceRefs: [
+          shortStoryV04_02Ref(6809, 6843, "Segmento 1 · victoria del Goblin y malentendido"),
+          shortStoryV04_02Ref(6845, 6853, "Segmento 1 · tres días desde la formación y registro de Bell"),
+          shortStoryV04_02Ref(6855, 6875, "Segmento 1 · reconciliación y cena"),
+          shortStoryV04_02Ref(6885, 6917, "Segmento 1 · deseo de encuentro y relato del abuelo")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-02-s02",
+        label: "El trabajo de Hestia y las cintas gastadas",
+        lineStart: 6919,
+        lineEnd: 7046,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia trabaja vendiendo croquetas de patata y recibe 180 Varisu por seis horas a razón de 30 Varisu la hora; una pérdida anterior en el local había reducido gran parte de su salario. La mujer Beastman que la emplea vuelve a rechazar la invitación de Hestia para unirse a su Familia. De camino a casa, Hestia encuentra a Bell mirando una tienda de armas de la Calle de los Aventureros. Cree que él desea una daga blanca, pero el precio de ocho millones de Varisu le impide comprarla; reconoce que el local pertenece a la Familia Hefesto. Después nota que sus propias cintas están muy gastadas y mira unas cintas azules en una muñeca de exhibición, aunque decide no gastar dinero en ellas.",
+        evidenceRefs: [
+          shortStoryV04_02Ref(6921, 6943, "Segmento 2 · empleo y salario de Hestia"),
+          shortStoryV04_02Ref(6945, 6955, "Segmento 2 · invitación rechazada y regreso"),
+          shortStoryV04_02Ref(6961, 6977, "Segmento 2 · recorrido y Bell ante la tienda"),
+          shortStoryV04_02Ref(6991, 7021, "Segmento 2 · daga, precio y Familia Hefesto"),
+          shortStoryV04_02Ref(7023, 7045, "Segmento 2 · cintas deterioradas y deseo contenido")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-02-s03",
+        label: "El secreto de Bell y la actualización de su Estado",
+        lineStart: 7047,
+        lineEnd: 7230,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Una semana después de la creación de la Familia Hestia, Bell vuelve repetidamente tarde y exhausto del Calabozo, con la ropa y la armadura deterioradas, y entrega a Hestia el dinero obtenido. Ella sospecha que está ahorrando para algo y le pregunta qué oculta; Bell se marcha a ducharse sin explicarlo. Hestia cocina y, después de la cena, actualiza su Estado: continúa en nivel 1; Fuerza pasa de I49 a I58, Destreza de I66 a I72 y Agilidad de I98 a H107; Resistencia queda en I5 y Magia en I0. Luego intenta interrogarlo sujetándolo y abrazándolo, pero Bell niega repetidamente que esté ocultando algo y no revela el motivo de sus ahorros.",
+        evidenceRefs: [
+          shortStoryV04_02Ref(7049, 7081, "Segmento 3 · cansancio, ingresos y ahorro"),
+          shortStoryV04_02Ref(7083, 7133, "Segmento 3 · pregunta de Hestia y reacción de Bell"),
+          shortStoryV04_02Ref(7135, 7175, "Segmento 3 · cena y actualización del Estado"),
+          shortStoryV04_02Ref(7177, 7229, "Segmento 3 · intento de interrogatorio y negativa de Bell")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-02-s04",
+        label: "Miach, el registro de Familias y el malentendido",
+        lineStart: 7231,
+        lineEnd: 7414,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Al día siguiente Hestia continúa molesta e imagina que Bell podría estar gastando dinero para agradar a otra mujer; la narración conserva la idea como una sospecha suya. Miach visita a Hestia, le entrega una poción de recuperación y le explica que la formación de una Familia debe notificarse y registrarse en el Gremio. La acompaña a completar el trámite y explica que el rango de una Familia refleja su tamaño, actividades y poder organizativo, influye en la confianza y los clientes, y afecta a los impuestos. Miach identifica el rango H de su Familia y el rango I de la nueva Familia Hestia. Durante el trámite ambos ven a Bell mostrando una caja a una empleada semielfa del Gremio; Hestia interpreta la escena como si Bell estuviera regalándole algo a la chica y se marcha disgustada. El texto describe sus celos y posesividad como sentimientos internos de Hestia.",
+        evidenceRefs: [
+          shortStoryV04_02Ref(7233, 7245, "Segmento 4 · sospechas imaginadas de Hestia"),
+          shortStoryV04_02Ref(7255, 7285, "Segmento 4 · visita de Miach y poción"),
+          shortStoryV04_02Ref(7287, 7319, "Segmento 4 · obligación y trámite de registro"),
+          shortStoryV04_02Ref(7327, 7343, "Segmento 4 · rangos y tributación"),
+          shortStoryV04_02Ref(7345, 7379, "Segmento 4 · Bell con la empleada y malentendido"),
+          shortStoryV04_02Ref(7381, 7413, "Segmento 4 · posesividad de Hestia y regreso")
+        ]
+      },
+      {
+        id: "dmr-065-v04-short-story-02-s05",
+        label: "El regalo de Bell y las campanillas",
+        lineStart: 7415,
+        lineEnd: 7616,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia despierta y ve que Bell ha preparado una comida sencilla porque la encontró cansada. Él le entrega una caja con cintas para el cabello decoradas con pétalos azules y pequeñas campanas plateadas, y explica que se fijó en que las que ella llevaba estaban gastadas. La narración aclara que en el Gremio no estaba regalándole el objeto a la empleada semielfa: le había pedido que comprobara la calidad y si el regalo resultaría agradable para alguien de su mismo sexo. Bell confirma que pasó más tiempo explorando el Calabozo para reunir el dinero. Hestia le agradece y le pide que la ayude a colocarlas; ambos expresan que están felices de haberse conocido y el relato cierra con el sonido de una campana plateada. La imagen Base64 de la línea 7579 y las notas del traductor no se utilizan como evidencia.",
+        evidenceRefs: [
+          shortStoryV04_02Ref(7417, 7459, "Segmento 5 · Bell prepara comida y despierta a Hestia"),
+          shortStoryV04_02Ref(7461, 7487, "Segmento 5 · presentación del regalo"),
+          shortStoryV04_02Ref(7489, 7501, "Segmento 5 · explicación del encuentro con la empleada"),
+          shortStoryV04_02Ref(7505, 7539, "Segmento 5 · esfuerzo de Bell y colocación de las cintas"),
+          shortStoryV04_02Ref(7541, 7577, "Segmento 5 · agradecimiento, vínculo y campanilla final")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v04-short02-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: shortStoryV04_02Ref(6821, 6849, "Bell y su contrato con Hestia") },
+      { id: "v04-short02-entity-hestia", name: "Hestia", category: "deity-candidate", sourceRef: shortStoryV04_02Ref(6813, 6821, "Hestia en la sede") },
+      { id: "v04-short02-entity-hestia-familia", name: "Familia Hestia", category: "organization-candidate", sourceRef: shortStoryV04_02Ref(6817, 6849, "Sede y formación de la Familia Hestia") },
+      { id: "v04-short02-entity-goblin", name: "Goblin", category: "creature-candidate", sourceRef: shortStoryV04_02Ref(6825, 6827, "Monstruo derrotado por Bell") },
+      { id: "v04-short02-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: shortStoryV04_02Ref(6825, 6827, "Primera exploración de Bell") },
+      { id: "v04-short02-entity-kobold", name: "Kobold", category: "creature-candidate", sourceRef: shortStoryV04_02Ref(6871, 6871, "Monstruos mencionados por Bell") },
+      { id: "v04-short02-entity-varisu", name: "Varisu", category: "currency-concept-candidate", sourceRef: shortStoryV04_02Ref(6865, 6865, "Dinero obtenido en el debut de Bell") },
+      { id: "v04-short02-entity-grandfather", name: "Abuelo de Bell", category: "character-candidate-unidentified", sourceRef: shortStoryV04_02Ref(6901, 6913, "Pariente mencionado por Bell y Hestia") },
+      { id: "v04-short02-entity-adventurers", name: "Aventureros", category: "profession-candidate", sourceRef: shortStoryV04_02Ref(6849, 6849, "Alta de Bell como Aventurero") },
+      { id: "v04-short02-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: shortStoryV04_02Ref(6849, 6849, "Trámites de Bell") },
+      { id: "v04-short02-entity-orario", name: "Orario", category: "location-candidate", sourceRef: shortStoryV04_02Ref(6961, 6965, "Recorrido de Hestia") },
+      { id: "v04-short02-entity-lower-world", name: "Mundo Inferior", category: "world-concept-candidate", sourceRef: shortStoryV04_02Ref(6923, 6923, "Descenso reciente de Hestia") },
+      { id: "v04-short02-entity-heaven", name: "Cielo", category: "world-concept-candidate", sourceRef: shortStoryV04_02Ref(6923, 6923, "Origen de Hestia y Miach") },
+      { id: "v04-short02-entity-beastwoman", name: "Mujer Beastman empleadora de Hestia", category: "character-candidate-unidentified", sourceRef: shortStoryV04_02Ref(6925, 6929, "Empleadora de Hestia") },
+      { id: "v04-short02-entity-north-street", name: "Calle Principal del Norte", category: "location-candidate", sourceRef: shortStoryV04_02Ref(6931, 6931, "Lugar de trabajo de Hestia") },
+      { id: "v04-short02-entity-croquette", name: "Croquetas de patata", category: "food-item-candidate", sourceRef: shortStoryV04_02Ref(6931, 6933, "Producto vendido por Hestia") },
+      { id: "v04-short02-entity-northwest-street", name: "Calle Principal Noroeste", category: "location-candidate", sourceRef: shortStoryV04_02Ref(6961, 6965, "Camino de Hestia a casa") },
+      { id: "v04-short02-entity-east-street", name: "Calle Principal del Este", category: "location-candidate", sourceRef: shortStoryV04_02Ref(6961, 6961, "Ubicación de la sede de la Familia Hestia") },
+      { id: "v04-short02-entity-adventurer-street", name: "Calle de los Aventureros", category: "location-candidate", sourceRef: shortStoryV04_02Ref(6965, 6965, "Nombre de la gran calle") },
+      { id: "v04-short02-entity-hephaistos-familia", name: "Familia Hefesto", category: "organization-candidate", sourceRef: shortStoryV04_02Ref(7015, 7019, "Identificación de la tienda de armas") },
+      { id: "v04-short02-entity-hephaistos", name: "Hefesto (Ήφαιστος)", category: "deity-name-candidate", sourceRef: shortStoryV04_02Ref(7015, 7019, "Marca de la Familia Hefesto") },
+      { id: "v04-short02-entity-white-dagger", name: "Daga blanca de la vitrina", category: "weapon-candidate", sourceRef: shortStoryV04_02Ref(6997, 7003, "Daga exhibida y precio marcado") },
+      { id: "v04-short02-entity-hair-ribbons", name: "Cintas para el cabello", category: "personal-item-candidate", sourceRef: shortStoryV04_02Ref(7027, 7035, "Cintas gastadas y modelo azul") },
+      { id: "v04-short02-entity-silver-bells", name: "Campanillas plateadas", category: "item-feature-candidate", sourceRef: shortStoryV04_02Ref(7477, 7479, "Adornos del regalo") },
+      { id: "v04-short02-entity-miach", name: "Miach", category: "deity-candidate", sourceRef: shortStoryV04_02Ref(7257, 7267, "Visita de Miach") },
+      { id: "v04-short02-entity-miach-familia", name: "Familia Miach", category: "organization-candidate", sourceRef: shortStoryV04_02Ref(7273, 7277, "Actividad de la Familia Miach") },
+      { id: "v04-short02-entity-potion", name: "Poción de recuperación", category: "consumable-candidate", sourceRef: shortStoryV04_02Ref(7275, 7279, "Poción entregada por Miach") },
+      { id: "v04-short02-entity-labyrinth-city", name: "Ciudad Laberinto", category: "location-candidate", sourceRef: shortStoryV04_02Ref(7287, 7291, "Jurisdicción del Gremio") },
+      { id: "v04-short02-entity-sacred-text", name: "Texto Sagrado", category: "writing-system-candidate", sourceRef: shortStoryV04_02Ref(7313, 7319, "Firma en el registro") },
+      { id: "v04-short02-entity-family-rank", name: "Rango de las Familias", category: "organization-system-concept-candidate", sourceRef: shortStoryV04_02Ref(7327, 7343, "Clasificación de las Familias e impuestos") },
+      { id: "v04-short02-entity-half-elf", name: "Empleada semielfa del Gremio", category: "character-candidate-unidentified", sourceRef: shortStoryV04_02Ref(7359, 7367, "Atención a Bell en el Gremio") },
+      { id: "v04-short02-entity-status", name: "Estado", category: "character-progression-system-candidate", sourceRef: shortStoryV04_02Ref(7145, 7171, "Actualización del Estado de Bell") },
+      { id: "v04-short02-entity-magic-stone-lamp", name: "Lámpara de Piedra Mágica", category: "equipment-candidate", sourceRef: shortStoryV04_02Ref(6819, 6819, "Iluminación de la sede") }
+    ],
+    narrativeFindings: [
+      { id: "v04-short02-f01", category: "first-dungeon-victory", statement: "Bell entra orgulloso a la sede para contarle a Hestia que derrotó a un Goblin; recuerda que de niño estuvo a punto de morir por ese monstruo y que siempre le tuvo miedo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6809, 6827, "Anuncio de Bell y recuerdo del Goblin")] },
+      { id: "v04-short02-f02", category: "misunderstanding-and-reconciliation", statement: "Hestia pregunta si Bell solo derrotó a un Goblin; él interpreta la pregunta como una descalificación, se avergüenza y vuelve al Calabozo. Hestia intenta disculparse y, después de su regreso, ambos conversan con tranquilidad.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6829, 6843, "Reacción de Bell y disculpa de Hestia"), shortStoryV04_02Ref(6855, 6863, "Disculpa mutua después del regreso")] },
+      { id: "v04-short02-f03", category: "family-timeline-and-adventurer-registration", statement: "La narración sitúa el episodio tres días después de la formación de la Familia Hestia y dice que Bell completó el contrato y los trámites del Gremio para convertirse oficialmente en Aventurero.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6845, 6849, "Cronología local y alta de Bell")] },
+      { id: "v04-short02-f04", category: "first-exploration-and-celebration", statement: "Hestia y Bell comparten una cena sencilla para celebrar la primera exploración; el texto indica que Bell había gastado rápidamente los 300 Varisu obtenidos y que ahora puede derrotar con más facilidad a Goblins y Kobolds.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6863, 6875, "Cena y balance de la primera exploración")] },
+      { id: "v04-short02-f05", category: "character-motivation-and-attribution", statement: "Bell explica que desea conocer a una chica mediante un encuentro como los de las historias de héroes y cita el consejo de su abuelo. Las conclusiones de Hestia sobre cómo ese pariente formó su personalidad son pensamientos de Hestia, no hechos independientes confirmados por el capítulo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6885, 6893, "Deseo de Bell y referencia a historias"), shortStoryV04_02Ref(6901, 6913, "Reflexión de Hestia y frase atribuida al abuelo")] },
+      { id: "v04-short02-f06", category: "work-and-income", statement: "Hestia trabaja en un local de la Calle Principal del Norte vendiendo croquetas de patata y recibe 180 Varisu por seis horas, calculadas a 30 Varisu por hora; una pérdida anterior en el local redujo gran parte de su salario.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6931, 6941, "Trabajo, pago y descuento")] },
+      { id: "v04-short02-f07", category: "family-recruitment", statement: "Hestia vuelve a invitar a la mujer Beastman que la emplea a unirse a su Familia, pero la mujer rechaza la propuesta; Hestia regresa a casa con una croqueta y unas palmaditas en la cabeza.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6945, 6955, "Invitación rechazada y despedida")] },
+      { id: "v04-short02-f08", category: "observation-and-gift-motivation", statement: "En la Calle de los Aventureros, Hestia ve a Bell detenido frente a la vitrina de una tienda de armas; él se marcha después de observarla durante un tiempo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6961, 6977, "Bell frente a la vitrina")] },
+      { id: "v04-short02-f09", category: "item-and-price", statement: "Hestia considera comprar para Bell una daga blanca de la vitrina, pero el precio mostrado es de ocho millones de Varisu, por lo que se retira; reconoce que la tienda pertenece a la Familia Hefesto.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(6991, 7021, "Daga, precio y tienda")] },
+      { id: "v04-short02-f10", category: "personal-item-and-foreshadowing", statement: "Hestia nota que sus propias cintas para el cabello están muy gastadas y observa unas cintas azules en una muñeca de exhibición; decide no comprarlas porque considera que no debe gastar dinero de forma imprudente.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7023, 7045, "Cintas gastadas y decisión de no comprarlas")] },
+      { id: "v04-short02-f11", category: "effort-and-hidden-intention", statement: "Una semana después de la creación de la Familia Hestia, Bell empieza a salir temprano al Calabozo y volver tarde, agotado y con el equipo deteriorado; entrega sus ganancias a Hestia y guarda dinero para una finalidad que no revela.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7049, 7081, "Rutina, cansancio y dinero entregado")] },
+      { id: "v04-short02-f12", category: "relationship-and-concern", statement: "Hestia pregunta a Bell qué está ocultando; él evita responder y se va a duchar. Hestia se siente herida porque él no le cuenta el secreto, aunque el texto también describe su afecto y deseo de protegerlo.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7083, 7119, "Pregunta, evasión y sentimientos de Hestia"), shortStoryV04_02Ref(7121, 7133, "Afecto y decisión de Hestia")] },
+      { id: "v04-short02-f13", category: "status-update", statement: "Hestia actualiza el Estado de Bell cuando sigue en nivel 1: Fuerza pasa de I49 a I58, Destreza de I66 a I72 y Agilidad de I98 a H107; Resistencia figura como I5 y Magia como I0.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7145, 7171, "Actualización del Estado y valores visibles")] },
+      { id: "v04-short02-f14", category: "interrogation-and-character-interaction", statement: "Después de actualizar el Estado, Hestia intenta averiguar el secreto de Bell mediante un abrazo y preguntas insistentes; Bell niega estar ocultando algo y no revela para qué ahorra.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7177, 7229, "Interrogatorio y respuesta de Bell")] },
+      { id: "v04-short02-f15", category: "attributed-jealousy-and-speculation", statement: "Al día siguiente Hestia sigue molesta e imagina que Bell podría estar ahorrando para una mujer que conoció en el Calabozo; la historia presenta esa idea como sospecha e imaginación de Hestia, no como un hecho.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7233, 7245, "Pensamientos y conjetura de Hestia")] },
+      { id: "v04-short02-f16", category: "friendship-and-gift", statement: "Miach visita a Hestia tras enterarse de la formación de su Familia, recuerda la amistad que desarrollaron al llegar a Orario y le entrega una poción azul de recuperación como obsequio.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7255, 7280, "Visita, amistad y poción")] },
+      { id: "v04-short02-f17", category: "guild-registration", statement: "Miach explica que una Familia recién formada debe informar y registrar su facción en el Gremio; acompaña a Hestia para completar la documentación y le recuerda que debe firmar con Texto Sagrado.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7281, 7293, "Obligación de informar y registrar"), shortStoryV04_02Ref(7301, 7319, "Acompañamiento y firma")] },
+      { id: "v04-short02-f18", category: "family-ranking-and-taxation", statement: "Miach describe el rango de las Familias como una evaluación de su tamaño, actividades y poder organizativo, que influye en la confianza y los clientes; identifica a la Familia Miach como rango H y a la Familia Hestia como rango I, y dice que los impuestos aumentan con el rango.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7327, 7343, "Explicación de rango, ejemplos e impuestos")] },
+      { id: "v04-short02-f19", category: "misunderstanding-at-the-guild", statement: "Durante el trámite Hestia ve a Bell mostrar una caja a una empleada semielfa del Gremio; Miach bromea con que Bell está entregando un objeto a una chica, y Hestia interpreta la escena como un regalo para la empleada.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7351, 7379, "Bell y la empleada vistos por Hestia")] },
+      { id: "v04-short02-f20", category: "attributed-possessiveness", statement: "Hestia se describe a sí misma como posesiva con Bell, se pregunta por el origen de sus celos y regresa sola a la sede, donde se acuesta molesta; la posesividad queda atribuida a su estado interno.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7381, 7413, "Celos, posesividad y regreso de Hestia")] },
+      { id: "v04-short02-f21", category: "care-and-domestic-scene", statement: "Cuando Hestia despierta, encuentra a Bell preparando silenciosamente ensalada, patatas y sopa porque la había visto cansada.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7417, 7459, "Bell prepara comida y despierta a Hestia")] },
+      { id: "v04-short02-f22", category: "gift-and-personal-item", statement: "Bell entrega a Hestia un par de cintas para el cabello con pétalos azules y pequeñas campanas plateadas; explica que las eligió porque las cintas que ella llevaba parecían estar rotas.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7461, 7487, "Regalo y motivo expresado por Bell")] },
+      { id: "v04-short02-f23", category: "clarification-of-misunderstanding", statement: "La caja que Bell mostró a la empleada semielfa no era un regalo para ella: Bell le pidió revisar la calidad del objeto y valorar si alguien del mismo sexo encontraría agradable el regalo. Hestia comprende que Bell la había visto observar las cintas en la vitrina.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7489, 7501, "Aclaración de la consulta y recuerdo de la vitrina")] },
+      { id: "v04-short02-f24", category: "relationship-and-emotional-resolution", statement: "Bell confirma que pasó más tiempo explorando el Calabozo para reunir el dinero del regalo. Hestia le agradece, le pide que la ayude a colocar las cintas y se disculpa; ambos dicen estar felices de haberse conocido. El relato termina con el sonido de una campanilla plateada.", status: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [shortStoryV04_02Ref(7505, 7539, "Esfuerzo de Bell y colocación"), shortStoryV04_02Ref(7541, 7577, "Agradecimiento mutuo y cierre")] }
+    ],
+    interpretationLimits: [
+      "Los marcadores temporales de la historia (tres días después de la formación y una semana después) se conservan como referencias locales de la narración y no se sincronizan automáticamente con otras unidades.",
+      "La lectura de Hestia sobre la influencia del abuelo de Bell es una inferencia interna de Hestia; el texto solo atribuye a Bell la frase que recuerda de su abuelo.",
+      "La daga blanca de ocho millones de Varisu es un objeto expuesto y no comprado; no se convierte en equipo de Bell.",
+      "Los celos y la sospecha de que Bell busca agradar a otra mujer pertenecen a los pensamientos de Hestia y no describen una relación real.",
+      "La empleada semielfa del Gremio revisa la calidad y posible aceptación del regalo; no es la destinataria de las cintas.",
+      "La búsqueda de dinero y el cansancio de Bell se relacionan con la compra del regalo según su explicación final; no se agregan peligros concretos que la historia no describa.",
+      "Los 300 Varisu del debut de Bell, los 180 Varisu del salario de Hestia y el precio de ocho millones de la daga son cantidades distintas y no deben combinarse.",
+      "Los valores del Estado de Bell se registran tal como aparecen en esta actualización de nivel 1; no se extrapolan a unidades posteriores.",
+      "La explicación del rango de las Familias, sus ejemplos y sus impuestos se atribuye a Miach dentro de esta conversación.",
+      "La clasificación H de la Familia Miach y la clasificación I de la Familia Hestia quedan vinculadas al momento de la historia.",
+      "La relación con Miach, la empleadora Beastman y la empleada semielfa se registra sin completar nombres que el texto no proporciona.",
+      "La línea Base64 7579 se preserva y no se usa como evidencia. Las notas del traductor en las líneas 7581–7615 tampoco se utilizan como evidencia narrativa."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
@@ -9605,7 +9801,8 @@
     ["v04:2", CHAPTER_02_V04],
     ["v04:3", CHAPTER_03_V04],
     ["v04:4", EPILOGUE_V04],
-    ["v04:5", SHORT_STORY_V04_01]
+    ["v04:5", SHORT_STORY_V04_01],
+    ["v04:6", SHORT_STORY_V04_02]
   ]);
 
   function clone(value) {
