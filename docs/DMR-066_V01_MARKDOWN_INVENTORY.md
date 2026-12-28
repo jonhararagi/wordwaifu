@@ -82,19 +82,21 @@ DMR-061 conserva su historial y sus resultados. Su matriz indica que parte de la
 
 ## Primera reconstrucción fuente · Prólogo
 
-El prólogo y el Capítulo 01 ya pasaron de inventario estructural a revisión directa del texto:
+El prólogo y los capítulos 01–02 ya pasaron de inventario estructural a revisión directa del texto:
 
 | Unidad | Segmentos revisados | Hallazgos respaldados | Candidatos provisionales | Aprobaciones humanas |
 |---|---:|---:|---:|---:|
 | Prólogo · líneas 15–177 | 1/1 | 8/8 | 9 | 0/8 |
 | Capítulo 01 · líneas 178–825 | 3/3 | 15/15 | 18 | 0/15 |
-| **Total revisado** | **4/4** | **23/23** | **27 registros por unidad** | **0/23** |
+| Capítulo 02 · líneas 826–2055 | 5/5 | 22/22 | 23 | 0/22 |
+| **Total revisado** | **9/9** | **45/45** | **50 registros por unidad** | **0/45** |
 
-Los 27 candidatos son entradas provisionales por unidad, no necesariamente 27 entidades únicas. El ledger de WordWaifu ofrece las dos unidades para revisión individual y enlaza cada segmento a su rango de líneas del Markdown.
+Los 50 candidatos son entradas provisionales por unidad, no necesariamente entidades únicas. El ledger de WordWaifu ofrece estas tres unidades para revisión individual y enlaza cada segmento a su rango de líneas del Markdown.
 
 Informes detallados:
 - [DMR-066 · Reconstrucción del prólogo](DMR-066_V01_PROLOGUE_RECONSTRUCTION.md).
 - [DMR-066 · Reconstrucción del Capítulo 01](DMR-066_V01_CH01_RECONSTRUCTION.md).
+- [DMR-066 · Reconstrucción del Capítulo 02](DMR-066_V01_CH02_RECONSTRUCTION.md).
 
 ## Puerta de calidad y siguiente trabajo
 
@@ -102,7 +104,7 @@ Este documento acredita la estructura del volumen y la revisión de fuente del p
 
 Siguiente secuencia:
 
-1. Continuar con el Capítulo 02, líneas 826–2055, en lectura directa del Markdown y respetar sus cinco segmentos.
+1. Continuar con el Capítulo 03, líneas 2056–2511, en lectura directa del Markdown y respetar sus tres segmentos.
 2. Redactar hallazgos concisos con referencias exactas; separar hechos, atribuciones, inferencias y dudas.
 3. Comparar cada candidato con los IDs existentes antes de proponer fichas nuevas.
 4. Solicitar validación humana antes de cualquier integración canónica.
