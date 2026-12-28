@@ -11570,6 +11570,411 @@
     canonAssertions: []
   });
 
+  const V01_CHAPTER_06_TITLE = "Capitulo 06 - ¡Golpe de Pollo!";
+  function v01Chapter06Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_06_TITLE,
+      sectionPath: [V01_CHAPTER_06_TITLE, section]
+    };
+  }
+
+  const CHAPTER_06_V01 = Object.freeze({
+    id: "dmr-066-v01-ch06",
+    volumeId: "v01",
+    chapterNumber: 6,
+    unitType: "chapter",
+    title: V01_CHAPTER_06_TITLE,
+    lineStart: 5578,
+    lineEnd: 7105,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter06Ref(5578, 7105, "Capítulo completo"),
+    summary: "Durante el Festival de Monstruos, Ganesha recibe el aviso de que nueve monstruos escaparon de los establos y ordena responder sin provocar pánico entre el público. Eina identifica entre los fugitivos un Silverback, un Troll y un Sword Deer, y teme por Bell, que se encuentra en la Calle Principal del Este. El Silverback persigue a Bell y Hestia por Daedalus Street; Bell está en desventaja y Hestia decide actualizar su Estado y entregarle la Daga de Hestia. El Estado de Bell aumenta de forma extraordinaria: Fuerza E403, Resistencia H199, Destreza E412, Agilidad D512 y Magia I0. La daga tiene su propio Estado y crece con la experiencia del portador; el texto la vincula a la Familia Hestia. Bell atraviesa la Piedra Mágica del Silverback con la daga y lo derrota, pero Hestia se desploma después del esfuerzo. Freya observa la escena desde un tejado. Aizu y Loki intervienen en la búsqueda de los monstruos; Aizu reconoce que Bell derrotó al Silverback y quiere disculparse con él. En el aftermath, Seal ayuda a Bell y Hestia en La Señora de la Abundancia; se informa que no hubo muertos y que Bell fue el herido más grave. El autor del incidente no es identificado porque quienes sufrieron el Encanto no recuerdan al responsable. Hestia explica que se agotó tras permanecer unas treinta horas en dogeza ante Hefesto para conseguir el arma. Bell se emociona al descubrir que la daga fue hecha para él y abraza a Hestia; ella interpreta que el sentimiento es mutuo, pero el narrador indica que vuelve a equivocarse.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch06-s01",
+        label: "Los monstruos escapan y el Gremio organiza la respuesta",
+        lineStart: 5578,
+        lineEnd: 5711,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Una integrante de Ganesha Familia informa que los establos están vacíos y que nueve monstruos capturados escaparon. Ganesha organiza la búsqueda y solicita ayuda de otras Familias sin detener el Festival ni alertar al público para evitar el pánico. En el Gremio, Eina coordina al personal de apoyo y recibe información sobre los monstruos fugados. Aizu y Loki llegan al lugar; Eina enumera entre los fugitivos un Sword Deer, un Troll y un Silverback. Al enterarse de que Bell está en la Calle Principal del Este, Eina teme que se encuentre con el Silverback.",
+        evidenceRefs: [
+          v01Chapter06Ref(5580, 5628, "Segmento 1 · aviso de los establos vacíos y nueve monstruos fugados"),
+          v01Chapter06Ref(5630, 5668, "Segmento 1 · Ganesha organiza la respuesta y evita el pánico"),
+          v01Chapter06Ref(5670, 5694, "Segmento 1 · Eina y el Gremio organizan apoyo"),
+          v01Chapter06Ref(5696, 5711, "Segmento 1 · Aizu y Loki reciben información sobre los fugitivos")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s02",
+        label: "El Silverback persigue a Bell y Hestia",
+        lineStart: 5712,
+        lineEnd: 6601,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Silverback persigue a Bell y Hestia por las calles de Orario. Bell intenta protegerla y mantener distancia, pero la fuerza y velocidad del monstruo superan sus capacidades. Hestia comprende que Bell no puede continuar así y decide actualizar su Estado y entregarle la Daga de Hestia. Bell inicialmente duda porque considera la daga un objeto precioso, pero Hestia insiste en que la use. El pasaje conserva la presión del enfrentamiento y la transición desde la huida hacia la posibilidad de contraatacar.",
+        evidenceRefs: [
+          v01Chapter06Ref(5714, 5814, "Segmento 2 · el Silverback persigue a Bell y Hestia"),
+          v01Chapter06Ref(5816, 5950, "Segmento 2 · Bell intenta proteger a Hestia y queda en desventaja"),
+          v01Chapter06Ref(5952, 6120, "Segmento 2 · Hestia decide actualizar el Estado de Bell"),
+          v01Chapter06Ref(6122, 6380, "Segmento 2 · entrega de la Daga de Hestia y dudas de Bell"),
+          v01Chapter06Ref(6382, 6601, "Segmento 2 · Bell acepta el arma y se prepara para contraatacar")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s03",
+        label: "El nuevo Estado de Bell y las propiedades de la daga",
+        lineStart: 6602,
+        lineEnd: 6683,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Estado actualizado de Bell presenta nivel 1, Fuerza E403, Resistencia H199, Destreza E412, Agilidad D512 y Magia I0. La Daga de Hestia tiene su propio Estado y se describe como un arma de crecimiento que acumula experiencia con el uso y progresa con el portador. La explicación vincula su uso a un miembro de la Familia Hestia. Hestia considera que Deseo Inquebrantable puede contribuir al crecimiento de Bell, aunque el resultado dependerá también de él.",
+        evidenceRefs: [
+          v01Chapter06Ref(6604, 6630, "Segmento 3 · Estado actualizado de Bell"),
+          v01Chapter06Ref(6632, 6660, "Segmento 3 · Estado propio y crecimiento de la Daga de Hestia"),
+          v01Chapter06Ref(6662, 6681, "Segmento 3 · vínculo con la Familia Hestia y reflexión sobre Deseo Inquebrantable")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s04",
+        label: "Bell derrota al Silverback y Hestia se desploma",
+        lineStart: 6684,
+        lineEnd: 6795,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell decide luchar. Recuerda la explicación de Eina sobre las Piedras Mágicas y apunta al núcleo del Silverback. La Daga de Hestia adquiere un brillo rojo-violeta y atraviesa el pecho del monstruo; la Piedra Mágica se rompe y el Silverback cae y desaparece. Los habitantes celebran la victoria. Hestia sonríe y después se desploma; Bell la sostiene, recoge la daga y se aleja con ella entre los aplausos.",
+        evidenceRefs: [
+          v01Chapter06Ref(6686, 6724, "Segmento 4 · Bell decide atacar y apunta a la Piedra Mágica"),
+          v01Chapter06Ref(6726, 6760, "Segmento 4 · la daga atraviesa el núcleo y el Silverback es derrotado"),
+          v01Chapter06Ref(6762, 6793, "Segmento 4 · celebración, colapso de Hestia y retirada de Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s05",
+        label: "Freya observa la victoria desde un tejado",
+        lineStart: 6796,
+        lineEnd: 6815,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Freya observa a Bell y Hestia desde un tejado. Reconoce que la situación que provocó fue dañina para Hestia, pero también siente celos y felicita a Bell por haber derrotado al monstruo. Después se retira.",
+        evidenceRefs: [
+          v01Chapter06Ref(6798, 6813, "Segmento 5 · Freya observa a Bell y Hestia y se retira")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s06",
+        label: "Aizu y Loki intervienen y Aizu quiere disculparse con Bell",
+        lineStart: 6816,
+        lineEnd: 6913,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Aizu y Loki participan en la búsqueda de los monstruos fugados; derrotan a un Troll y comprueban que el Silverback era el último de los monstruos que buscaban. Al oír a los residentes hablar de un joven de cabello blanco que derrotó al Silverback, Aizu reconoce que se trata de Bell. Se arrepiente de la forma en que lo trató antes y quiere encontrarlo para disculparse; Loki también se dirige hacia la multitud.",
+        evidenceRefs: [
+          v01Chapter06Ref(6818, 6850, "Segmento 6 · Aizu y Loki combaten contra un Troll"),
+          v01Chapter06Ref(6852, 6884, "Segmento 6 · residentes informan de la victoria de Bell"),
+          v01Chapter06Ref(6886, 6911, "Segmento 6 · Aizu reconoce a Bell y quiere disculparse")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s07",
+        label: "El aftermath y la explicación de Hestia",
+        lineStart: 6914,
+        lineEnd: 7105,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell lleva a Hestia a La Señora de la Abundancia, donde Seal regresa del Festival y ayuda a atenderlos. Se informa que no hubo víctimas mortales y que Bell fue quien sufrió las lesiones más graves. El responsable de liberar a los monstruos no fue identificado; Ganesha, el Gremio y los trabajadores afectados no recuerdan al autor debido al Encanto. Seal elogia a Bell, aunque él dice que en realidad estaba huyendo. Hestia cae de la cama y no puede moverse; explica que permaneció unas treinta horas en dogeza ante Hefesto para conseguir la daga, y que su agotamiento se debe a ese esfuerzo. Bell descubre que la daga fue hecha para él, se emociona y abraza a Hestia. Ella expresa su afecto y piensa que el amor es mutuo, pero el narrador indica que se equivoca de nuevo.",
+        evidenceRefs: [
+          v01Chapter06Ref(6916, 6968, "Segmento 7 · Bell lleva a Hestia a La Señora de la Abundancia"),
+          v01Chapter06Ref(6970, 7008, "Segmento 7 · balance del incidente y falta de memoria del responsable"),
+          v01Chapter06Ref(7010, 7040, "Segmento 7 · Seal elogia a Bell y él minimiza su acción"),
+          v01Chapter06Ref(7042, 7068, "Segmento 7 · Hestia explica su agotamiento y la dogeza de treinta horas"),
+          v01Chapter06Ref(7070, 7103, "Segmento 7 · Bell reconoce la daga como regalo y abraza a Hestia")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch06-entity-ganesha", name: "Ganesha", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(5584, 5628, "Ganesha recibe el informe de la fuga") },
+      { id: "v01-ch06-entity-ganesha-familia", name: "Familia Ganesha", category: "organization-candidate", sourceRef: v01Chapter06Ref(5588, 5598, "Integrante de la Familia reporta la emergencia") },
+      { id: "v01-ch06-entity-monster-festival", name: "Festival de Monstruos", category: "event-candidate-existing-record-check", sourceRef: v01Chapter06Ref(5578, 5586, "Festival en curso durante la fuga") },
+      { id: "v01-ch06-entity-sword-deer", name: "Sword Deer", category: "monster-candidate", sourceRef: v01Chapter06Ref(5696, 5704, "Lista de monstruos fugados") },
+      { id: "v01-ch06-entity-troll", name: "Troll", category: "monster-candidate", sourceRef: v01Chapter06Ref(5696, 5704, "Lista de monstruos fugados") },
+      { id: "v01-ch06-entity-silverback", name: "Silverback", category: "monster-candidate", sourceRef: v01Chapter06Ref(5696, 5704, "Lista de monstruos fugados") },
+      { id: "v01-ch06-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter06Ref(5670, 5694, "Eina coordina al personal del Gremio") },
+      { id: "v01-ch06-entity-misha", name: "Misha", category: "character-candidate", sourceRef: v01Chapter06Ref(5688, 5704, "Misha comparte información sobre los monstruos") },
+      { id: "v01-ch06-entity-ais", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter06Ref(5696, 5711, "Aizu llega para ayudar") },
+      { id: "v01-ch06-entity-loki", name: "Loki", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(5696, 5711, "Loki acompaña a Aizu") },
+      { id: "v01-ch06-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter06Ref(6818, 6850, "Aizu y Loki en la búsqueda") },
+      { id: "v01-ch06-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter06Ref(5670, 5694, "El personal del Gremio responde a la emergencia") },
+      { id: "v01-ch06-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter06Ref(5714, 5814, "Bell y Hestia perseguidos") },
+      { id: "v01-ch06-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(5714, 5814, "Hestia huye con Bell") },
+      { id: "v01-ch06-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter06Ref(6686, 6702, "Bell recuerda la explicación sobre las Piedras Mágicas") },
+      { id: "v01-ch06-entity-daedalus-street", name: "Calle Daedalus", category: "location-candidate", sourceRef: v01Chapter06Ref(5816, 5950, "Persecución del Silverback") },
+      { id: "v01-ch06-entity-status", name: "Estado", category: "progression-system-candidate", sourceRef: v01Chapter06Ref(6604, 6630, "Estado actualizado de Bell") },
+      { id: "v01-ch06-entity-dagger", name: "Daga de Hestia", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter06Ref(6122, 6380, "Bell recibe la daga") },
+      { id: "v01-ch06-entity-dagger-status", name: "Estado de la Daga de Hestia", category: "weapon-progression-system-candidate", sourceRef: v01Chapter06Ref(6632, 6660, "El arma tiene su propio Estado") },
+      { id: "v01-ch06-entity-magic-stone", name: "Piedra Mágica", category: "resource-candidate", sourceRef: v01Chapter06Ref(6726, 6760, "Piedra Mágica del Silverback") },
+      { id: "v01-ch06-entity-unbreakable-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: v01Chapter06Ref(6662, 6681, "Hestia considera la habilidad") },
+      { id: "v01-ch06-entity-freya", name: "Freya", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(6798, 6813, "Freya observa desde un tejado") },
+      { id: "v01-ch06-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter06Ref(6916, 6968, "Seal ayuda a Bell y Hestia") },
+      { id: "v01-ch06-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter06Ref(6916, 6968, "Seal atiende a Bell y Hestia") },
+      { id: "v01-ch06-entity-hephaestus", name: "Hefesto", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(7042, 7068, "Hestia explica la dogeza") },
+      { id: "v01-ch06-entity-encanto", name: "Encanto", category: "power-concept-candidate", sourceRef: v01Chapter06Ref(6970, 7008, "Los afectados no recuerdan al responsable") },
+      { id: "v01-ch06-entity-excelia", name: "Excelia", category: "progression-system-candidate", sourceRef: v01Chapter06Ref(6632, 6660, "La daga progresa con experiencia") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch06-f01",
+        category: "monster-escape",
+        statement: "Durante el Festival de Monstruos, una integrante de la Familia Ganesha informa a Ganesha de que los establos han quedado vacíos y nueve monstruos capturados han escapado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5588, 5628, "Informe de la fuga a Ganesha")]
+      },
+      {
+        id: "v01-ch06-f02",
+        category: "ganesha-response",
+        statement: "Ganesha organiza la búsqueda de los monstruos fugados, solicita ayuda a otras Familias y ordena evitar que el público entre en pánico. Prioriza contener la emergencia y proteger a las personas antes que preservar la reputación del Festival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5630, 5668, "Respuesta de Ganesha a la fuga")]
+      },
+      {
+        id: "v01-ch06-f03",
+        category: "guild-coordination",
+        statement: "Eina coordina al personal del Gremio para pedir ayuda a las Familias y aventureros cercanos, mientras intenta identificar las criaturas que escaparon y reducir el riesgo para los asistentes.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5670, 5694, "Eina organiza la respuesta del Gremio")]
+      },
+      {
+        id: "v01-ch06-f04",
+        category: "escaped-monster-types",
+        statement: "Eina identifica entre los monstruos escapados un Sword Deer, un Troll y un Silverback. La lista recoge las criaturas que se nombran en esta conversación, no la identidad de los nueve fugitivos completos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5696, 5704, "Eina enumera parte de los monstruos fugados")]
+      },
+      {
+        id: "v01-ch06-f05",
+        category: "eina-fears-for-bell",
+        statement: "Al saber que Bell está en la Calle Principal del Este, Eina teme que se encuentre con el Silverback. La preocupación se atribuye a Eina y a su conocimiento del nivel de peligro del monstruo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5704, 5711, "Eina piensa en la seguridad de Bell")]
+      },
+      {
+        id: "v01-ch06-f06",
+        category: "silverback-pursuit",
+        statement: "El Silverback persigue a Bell y Hestia por las calles de Orario, acercándose a ellos pese a los intentos de Bell de escapar y proteger a Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5714, 5814, "Comienza la persecución")]
+      },
+      {
+        id: "v01-ch06-f07",
+        category: "bell-protects-hestia",
+        statement: "Durante la persecución Bell prioriza mantener a Hestia a salvo y evita que ella quede expuesta al Silverback, aun cuando él mismo no puede igualar la fuerza del monstruo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5816, 5950, "Bell intenta proteger a Hestia")]
+      },
+      {
+        id: "v01-ch06-f08",
+        category: "hestia-updates-bell-status",
+        statement: "Hestia decide actualizar el Estado de Bell en medio de la persecución porque comprende que la situación exige aumentar sus posibilidades de sobrevivir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5952, 6120, "Hestia decide actualizar el Estado")]
+      },
+      {
+        id: "v01-ch06-f09",
+        category: "dagger-handover",
+        statement: "Hestia entrega a Bell la Daga de Hestia y le pide que la utilice contra el Silverback. Bell duda inicialmente porque considera que el arma es demasiado valiosa para aceptarla, pero Hestia insiste.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6122, 6380, "Hestia entrega la daga y Bell duda")]
+      },
+      {
+        id: "v01-ch06-f10",
+        category: "bell-status-values",
+        statement: "El Estado actualizado de Bell permanece en nivel 1 y muestra Fuerza E403, Resistencia H199, Destreza E412, Agilidad D512 y Magia I0. Estos valores pertenecen a este snapshot y no reemplazan los registros anteriores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6604, 6630, "Valores del nuevo Estado de Bell")]
+      },
+      {
+        id: "v01-ch06-f11",
+        category: "dagger-own-status",
+        statement: "La Daga de Hestia tiene su propio Estado y se describe como un arma de crecimiento: acumula experiencia con el uso y puede evolucionar a medida que progresa su portador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6632, 6660, "Estado propio y crecimiento de la daga")]
+      },
+      {
+        id: "v01-ch06-f12",
+        category: "dagger-familia-restriction",
+        statement: "La explicación de la Daga de Hestia vincula su uso a un miembro de la Familia Hestia. Se conserva como regla atribuida a la descripción de esta arma, no como una restricción general de todas las armas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6632, 6660, "Condición de uso de la Daga de Hestia")]
+      },
+      {
+        id: "v01-ch06-f13",
+        category: "unbreakable-desire-and-weapon-growth",
+        statement: "Hestia considera que Deseo Inquebrantable puede contribuir al crecimiento de Bell y de la daga, pero el pasaje no afirma que la habilidad por sí sola determine el resultado del combate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6662, 6681, "Hestia reflexiona sobre la habilidad y el crecimiento")]
+      },
+      {
+        id: "v01-ch06-f14",
+        category: "silverback-core-attack",
+        statement: "Bell decide contraatacar y recuerda que la Piedra Mágica es el núcleo del monstruo. Apunta al pecho del Silverback y utiliza la Daga de Hestia para atravesarlo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6686, 6724, "Bell ataca al núcleo del Silverback")]
+      },
+      {
+        id: "v01-ch06-f15",
+        category: "silverback-defeat",
+        statement: "La daga atraviesa la Piedra Mágica del Silverback, que se rompe; el monstruo cae y desaparece. Los residentes celebran la victoria de Bell.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6726, 6760, "Derrota del Silverback y reacción de los residentes")]
+      },
+      {
+        id: "v01-ch06-f16",
+        category: "hestia-collapse",
+        statement: "Después de la derrota del Silverback, Hestia se desploma. Bell la sostiene y se retira con ella, mientras recoge la Daga de Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6762, 6793, "Hestia se desploma y Bell la sostiene")]
+      },
+      {
+        id: "v01-ch06-f17",
+        category: "freya-observes-aftermath",
+        statement: "Freya observa desde un tejado la victoria de Bell y la caída de Hestia. Reconoce que la situación que provocó dañó a Hestia, pero también expresa celos y felicita a Bell antes de retirarse.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6798, 6813, "Freya observa la escena")]
+      },
+      {
+        id: "v01-ch06-f18",
+        category: "ais-and-loki-hunt",
+        statement: "Aizu y Loki participan en la búsqueda de monstruos fugados y derrotan a un Troll. Comprueban que el Silverback era el último de los monstruos que buscaban.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6818, 6850, "Aizu y Loki en la búsqueda y combate contra un Troll")]
+      },
+      {
+        id: "v01-ch06-f19",
+        category: "ais-wants-to-apologize",
+        statement: "Al oír que un joven de cabello blanco derrotó al Silverback, Aizu reconoce que se trata de Bell y expresa que quiere encontrarlo para disculparse por la forma en que lo trató anteriormente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6852, 6911, "Aizu reconoce a Bell y quiere disculparse")]
+      },
+      {
+        id: "v01-ch06-f20",
+        category: "festival-casualty-outcome",
+        statement: "Después del incidente se informa que no hubo víctimas mortales y que Bell fue la persona que sufrió las lesiones más graves entre quienes participaron en el episodio narrado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6970, 7008, "Balance del incidente del Festival")]
+      },
+      {
+        id: "v01-ch06-f21",
+        category: "perpetrator-memory-gap",
+        statement: "El responsable de liberar a los monstruos no es identificado. Las personas afectadas por el Encanto, incluidos trabajadores y miembros de las organizaciones implicadas, no recuerdan quién provocó el incidente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6970, 7008, "Falta de recuerdo del responsable")]
+      },
+      {
+        id: "v01-ch06-f22",
+        category: "seal-aids-bell",
+        statement: "Bell lleva a Hestia herida a La Señora de la Abundancia, donde Seal los ayuda a atenderse después de regresar del Festival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6916, 6968, "Bell lleva a Hestia al establecimiento y Seal los atiende")]
+      },
+      {
+        id: "v01-ch06-f23",
+        category: "bell-minimizes-his-heroism",
+        statement: "Seal elogia a Bell por haber derrotado al Silverback, pero Bell minimiza su acción y afirma que en realidad estaba huyendo. La diferencia entre la lectura de Seal y la explicación de Bell queda preservada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7010, 7040, "Seal elogia a Bell y él responde")]
+      },
+      {
+        id: "v01-ch06-f24",
+        category: "hestia-fatigue-explained",
+        statement: "Hestia explica que permaneció alrededor de treinta horas en dogeza ante Hefesto para conseguir la Daga de Hestia. Atribuye su agotamiento a ese esfuerzo prolongado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7042, 7068, "Hestia explica la dogeza y el agotamiento")]
+      },
+      {
+        id: "v01-ch06-f25",
+        category: "dagger-made-for-bell",
+        statement: "Bell reconoce que la Daga de Hestia fue fabricada para él y se emociona al comprender el esfuerzo que Hestia hizo para conseguirla. El arma se vincula con el trabajo personal de Hefesto y la insistencia de Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7042, 7103, "Bell reconoce que la daga fue hecha para él")]
+      },
+      {
+        id: "v01-ch06-f26",
+        category: "bell-and-hestia-embrace",
+        statement: "Bell abraza a Hestia conmovido y ella corresponde al abrazo y expresa su afecto por él. La escena muestra cercanía y cariño, pero la interpretación posterior de Hestia sobre la reciprocidad no debe elevarse a una relación romántica confirmada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7070, 7103, "Bell abraza a Hestia y ella responde")]
+      },
+      {
+        id: "v01-ch06-f27",
+        category: "hestia-misreads-mutual-love",
+        statement: "Hestia interpreta internamente que el amor entre ambos es mutuo, pero la voz narrativa indica que vuelve a equivocarse. La creencia pertenece a Hestia y no constituye confirmación objetiva de reciprocidad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7090, 7105, "Pensamiento final de Hestia y corrección del narrador")]
+      }
+    ],
+    interpretationLimits: [
+      "El aviso inicial cuantifica nueve monstruos escapados, pero Eina solo enumera algunos tipos; no se inventa una lista completa de los nueve.",
+      "Las medidas de Ganesha y del Gremio se atribuyen a quienes organizan la respuesta; no se presentan como un cierre completo de la investigación.",
+      "El Silverback supera inicialmente a Bell; la victoria solo ocurre después de la actualización del Estado y de la entrega de la Daga de Hestia.",
+      "Los valores de Estado son un snapshot de este capítulo. No reemplazan las cifras de actualizaciones anteriores.",
+      "La Daga de Hestia tiene un Estado propio y propiedades de crecimiento según la explicación del capítulo; no se extrapolan estas propiedades a todas las armas.",
+      "La condición de uso de la daga se conserva como descripción atribuida al arma y a la Familia Hestia, no como regla universal.",
+      "Hestia cree que Deseo Inquebrantable puede contribuir al crecimiento, pero el pasaje también reconoce la capacidad y decisión de Bell.",
+      "La caída de Hestia después del combate y la explicación posterior de su agotamiento se mantienen como momentos separados; no se atribuye una causa médica no indicada.",
+      "Freya observa el resultado desde fuera; sus pensamientos no se convierten en conocimiento de Bell o Hestia.",
+      "Aizu desea disculparse con Bell; no se afirma que la disculpa ya haya ocurrido.",
+      "El balance del Festival no informa víctimas mortales; no se generaliza a incidentes ajenos a este episodio.",
+      "El responsable de la fuga no queda identificado porque las personas afectadas no recuerdan quién actuó; no se infiere su identidad.",
+      "El abrazo y las expresiones de afecto no confirman por sí mismos una relación romántica recíproca; el narrador contradice expresamente la suposición final de Hestia."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
     ["v01:1", CHAPTER_01_V01],
@@ -11577,6 +11982,7 @@
     ["v01:3", CHAPTER_03_V01],
     ["v01:4", CHAPTER_04_V01],
     ["v01:5", CHAPTER_05_V01],
+    ["v01:6", CHAPTER_06_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
