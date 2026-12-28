@@ -7,10 +7,10 @@
 - El primer parser omitía tres títulos porque estaban en negrita y no en encabezados Markdown. El extractor ahora reconoce encabezados convencionales y títulos de capítulo en negrita.
 - Inventario: ocho unidades narrativas (prólogo, capítulos 01–06 y epílogo), 36 segmentos narrativos; además, un bloque inicial de portada/material editorial. 16 imágenes Base64 preservadas.
 - 190 menciones candidatas detectadas heurísticamente; no son fichas definitivas ni canon.
-- Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas. Prólogo y Capítulo 01 revisados desde el Markdown: 2/8 unidades, 4/36 segmentos, 23 hallazgos respaldados y 27 entradas de candidatos por unidad (no necesariamente únicos). Los 23 hallazgos siguen pendientes de aprobación humana.
+- Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas. Prólogo y capítulos 01–02 revisados desde el Markdown: 3/8 unidades, 9/36 segmentos, 45 hallazgos respaldados y 50 entradas de candidatos por unidad (no necesariamente únicos). Los 45 hallazgos siguen pendientes de aprobación humana.
 - No se crean personajes, eventos, relaciones ni afirmaciones de continuidad a partir de estas revisiones. La integración al canon permanece en cero.
 - El expediente histórico DMR-061 sigue intacto. Sus localizadores PDF y auditorías previas no se presentan como una nueva verificación MD-only.
-- Siguiente: continuar con el Capítulo 02, líneas 826–2055 (5 segmentos), con el mismo estándar MD-only; después completar las seis unidades restantes y sus 32 segmentos narrativos. Solicitar aprobación humana de los 23 hallazgos ya registrados por separado. No modificar el Markdown fuente.
+- Siguiente: continuar con el Capítulo 03, líneas 2056–2511 (3 segmentos), con el mismo estándar MD-only; después completar las cinco unidades restantes y sus 27 segmentos narrativos. Solicitar aprobación humana de los 45 hallazgos ya registrados por separado. No modificar el Markdown fuente.
 
 ---
 
