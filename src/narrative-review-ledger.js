@@ -11309,7 +11309,7 @@
       { id: "v01-ch05-entity-babel", name: "Babel", category: "landmark-candidate", sourceRef: v01Chapter05Ref(4310, 4320, "Torre de Orario visible desde la calle") },
       { id: "v01-ch05-entity-monster-stables", name: "Establos de Monstruos", category: "facility-candidate", sourceRef: v01Chapter05Ref(5242, 5264, "Área de custodia de monstruos") },
       { id: "v01-ch05-entity-silverback", name: "Silverback", category: "monster-candidate", sourceRef: v01Chapter05Ref(5350, 5388, "Freya elige el monstruo") },
-      { id: "v01-ch05-entity-mia", name: "Mia", category: "character-candidate", sourceRef: v01Chapter05Ref(3920, 3944, "Dueña de La Señora de la Abundancia en el recuerdo de Bell") },
+      { id: "v01-ch05-entity-dungeon-lizard", name: "Dungeon Lizard", category: "monster-candidate", sourceRef: v01Chapter05Ref(3760, 3844, "Monstruo derrotado por Bell") },
       { id: "v01-ch05-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter05Ref(4082, 4090, "Anya y Ryuu trabajan en el establecimiento") },
       { id: "v01-ch05-entity-taxi", name: "Carruaje de transporte", category: "transport-candidate", sourceRef: v01Chapter05Ref(4828, 4848, "Hestia toma un carruaje hacia el Festival") },
       { id: "v01-ch05-entity-philia", name: "Philia", category: "festival-event-candidate", sourceRef: v01Chapter05Ref(4798, 4808, "Hestia identifica el Festival anual de Philia") },
