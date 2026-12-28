@@ -10746,11 +10746,344 @@
     canonAssertions: []
   });
 
+  const V01_CHAPTER_04_TITLE = "Capitulo 04 - Asi que quería convertirme en su fuerza.";
+  function v01Chapter04Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_04_TITLE,
+      sectionPath: [V01_CHAPTER_04_TITLE, section]
+    };
+  }
+
+  const CHAPTER_04_V01 = Object.freeze({
+    id: "dmr-066-v01-ch04",
+    volumeId: "v01",
+    chapterNumber: 4,
+    unitType: "chapter",
+    title: V01_CHAPTER_04_TITLE,
+    lineStart: 2512,
+    lineEnd: 3673,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter04Ref(2512, 3673, "Capítulo completo"),
+    summary: "Hestia pasa la noche buscando a Bell, que no vuelve después de entrar al Calabozo para perseguir su objetivo. Cuando regresa herido y exhausto, Hestia deja de regañarlo, lo ayuda y le pide que prometa no volver a sobreexigirse ni dejarla sola. Bell admite que quiere ser más fuerte. Al actualizar el Estado, Hestia observa los grandes aumentos de atributos y vuelve a ver Deseo Inquebrantable; por celos y temor a que otros dioses intenten apropiarse de Bell, decide no revelarle esa habilidad. Hestia le comunica solo que su crecimiento es anormalmente rápido, confía en él y luego asiste al Banquete de Ganesha. Bell vuelve a La Señora de la Abundancia, se disculpa con Seal por haberse marchado sin pagar y acepta una canasta de comida para el Calabozo. Mia le aconseja priorizar sobrevivir y regresar antes que intentar parecer heroico. En el banquete, Hestia se reúne con Hefesto, Freya y Loki, pregunta si Aizu tiene pareja y recibe de Loki una respuesta posesiva; tras una disputa cómica con Loki, Hestia pide a Hefesto que fabrique un arma para Bell.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch04-s01",
+        label: "Hestia busca a Bell y él regresa herido",
+        lineStart: 2512,
+        lineEnd: 2695,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia no encuentra a Bell al regresar a la sede, lo espera durante la noche y recorre las calles para buscarlo. Al volver a casa se encuentra con Bell cubierto de barro, sangre y heridas en la rodilla; él admite que estuvo toda la noche en el Calabozo. Hestia deja de regañarlo, le pide que se bañe y lo ayuda a caminar. Le cede la cama, bromea con dormir junto a él y se sonroja cuando Bell acepta sin entender del todo la insinuación por su agotamiento. Al final, Bell le dice que quiere ser más fuerte.",
+        evidenceRefs: [
+          v01Chapter04Ref(2518, 2550, "Segmento 1 · Hestia espera y busca a Bell durante la noche"),
+          v01Chapter04Ref(2552, 2612, "Segmento 1 · Bell regresa herido y admite que entró al Calabozo"),
+          v01Chapter04Ref(2614, 2668, "Segmento 1 · Hestia cuida a Bell y le cede la cama"),
+          v01Chapter04Ref(2678, 2695, "Segmento 1 · Bell expresa que quiere ser más fuerte")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch04-s02",
+        label: "La actualización de Estado y la decisión de Hestia",
+        lineStart: 2696,
+        lineEnd: 2957,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "A la mañana siguiente Hestia actualiza el Estado de Bell: Fuerza H123→G221, Resistencia I42→H101, Destreza H139→G232, Agilidad G225→F313 y Magia I0. También observa la habilidad Deseo Inquebrantable y sus tres efectos. Hestia siente celos de Aizu y teme que otros dioses descubran una habilidad rara y busquen reclutar a Bell; por ello decide no revelarle ese detalle. En cambio, le comunica que su crecimiento es anormalmente rápido y reconoce el talento y las decisiones de combate que Bell ha demostrado por sí mismo. Le pide prometer que no volverá a sobreesforzarse y que no la dejará sola; Bell acepta. Hestia se prepara para asistir al Banquete de Ganesha y le permite a Bell volver al Calabozo con la condición de que considere regresar.",
+        evidenceRefs: [
+          v01Chapter04Ref(2698, 2732, "Segmento 2 · actualización de atributos y habilidad visible a Hestia"),
+          v01Chapter04Ref(2734, 2818, "Segmento 2 · valoración de Hestia sobre el crecimiento y decisión de ocultar la habilidad"),
+          v01Chapter04Ref(2820, 2860, "Segmento 2 · Hestia sopesa confianza y protección"),
+          v01Chapter04Ref(2862, 2908, "Segmento 2 · promesa de Bell y respuesta de Hestia"),
+          v01Chapter04Ref(2910, 2956, "Segmento 2 · invitación al Banquete y salida de Hestia")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch04-s03",
+        label: "Bell se disculpa con Seal y recibe el consejo de Mia",
+        lineStart: 2958,
+        lineEnd: 3149,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell sale hacia el Calabozo, pero antes visita La Señora de la Abundancia para disculparse con Seal por haberse marchado sin pagar. Le devuelve el dinero y Seal le dice que solo con verlo volver ya está feliz. Le entrega una canasta con comida preparada para que la lleve al Calabozo. Mia explica que Seal intentó buscarlo y que Ryu estuvo a punto de tomar medidas. Mia le aconseja que no intente hacerse el héroe: luchar desesperadamente por su propia vida y regresar es lo importante. Bell acepta la comida y decide fortalecerse sin forzarse, priorizando sobrevivir.",
+        evidenceRefs: [
+          v01Chapter04Ref(2962, 2998, "Segmento 3 · Bell visita el local antes de entrar al Calabozo"),
+          v01Chapter04Ref(3000, 3040, "Segmento 3 · disculpa, devolución del dinero y respuesta de Seal"),
+          v01Chapter04Ref(3042, 3072, "Segmento 3 · Seal entrega comida para la expedición"),
+          v01Chapter04Ref(3074, 3112, "Segmento 3 · Mia explica la preocupación de Seal y la reacción de Ryu"),
+          v01Chapter04Ref(3114, 3148, "Segmento 3 · consejo de Mia y nueva determinación de Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch04-s04",
+        label: "El Banquete de Ganesha y la petición a Hefesto",
+        lineStart: 3150,
+        lineEnd: 3673,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La narración describe Orario, Babel y el Banquete de Ganesha, una reunión de dioses a la que se invita según la capacidad de la Familia organizadora; Ganesha anuncia que Philia se celebrará en tres días. Hestia asiste, come para ahorrar dinero y se reúne con Hefesto, quien la había cuidado antes de que conociera a Bell y le proporcionó la iglesia y el trabajo que tiene. Más tarde llegan Freya y Loki. Hestia pregunta a Loki por la relación de Aizu; Loki responde que Aizu es su favorita y que ha rechazado a quienes intentaron acercarse. Hestia se pone celosa y discute con Loki, y los dioses alrededor convierten la disputa en entretenimiento. Freya escucha parte de la conversación y se retira tras decir que ya confirmó lo que quería saber. Hestia finalmente pide a Hefesto que fabrique un arma para Bell; el capítulo termina con la petición, no con la entrega del arma.",
+        evidenceRefs: [
+          v01Chapter04Ref(3152, 3190, "Segmento 4 · Orario, Babel y contexto de la ciudad"),
+          v01Chapter04Ref(3192, 3256, "Segmento 4 · Banquete de Ganesha y anuncio de Philia"),
+          v01Chapter04Ref(3258, 3288, "Segmento 4 · Hestia en el banquete y comentarios de otros dioses"),
+          v01Chapter04Ref(3290, 3344, "Segmento 4 · reencuentro de Hestia y Hefesto y antecedentes"),
+          v01Chapter04Ref(3346, 3388, "Segmento 4 · llegada de Freya y reacción de Hestia"),
+          v01Chapter04Ref(3390, 3458, "Segmento 4 · llegada de Loki y pregunta de Hestia por Aizu"),
+          v01Chapter04Ref(3460, 3554, "Segmento 4 · disputa entre Hestia y Loki"),
+          v01Chapter04Ref(3556, 3612, "Segmento 4 · reacción de Freya y conversación sobre Bell"),
+          v01Chapter04Ref(3616, 3670, "Segmento 4 · Hestia pide un arma para Bell")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch04-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(2518, 2550, "Hestia busca a Bell") },
+      { id: "v01-ch04-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter04Ref(2552, 2612, "Bell regresa de la expedición") },
+      { id: "v01-ch04-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter04Ref(2592, 2594, "Bell relata su entrada al Calabozo") },
+      { id: "v01-ch04-entity-status", name: "Estado", category: "progression-system-candidate", sourceRef: v01Chapter04Ref(2698, 2732, "Actualización del Estado") },
+      { id: "v01-ch04-entity-unbreakable-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: v01Chapter04Ref(2706, 2722, "Hestia observa la habilidad") },
+      { id: "v01-ch04-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter04Ref(2816, 2818, "Celos de Hestia por Aizu") },
+      { id: "v01-ch04-entity-gods", name: "Dioses", category: "group-candidate", sourceRef: v01Chapter04Ref(2818, 2828, "Posible interés de otros Dioses en la habilidad") },
+      { id: "v01-ch04-entity-ganesha-banquet", name: "Banquete de Ganesha", category: "event-candidate", sourceRef: v01Chapter04Ref(2914, 2918, "Invitación al Banquete") },
+      { id: "v01-ch04-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter04Ref(3000, 3040, "Disculpa a Seal") },
+      { id: "v01-ch04-entity-mia", name: "Mia", category: "character-candidate", sourceRef: v01Chapter04Ref(3074, 3112, "Mia aconseja a Bell") },
+      { id: "v01-ch04-entity-ryu", name: "Ryu", category: "character-candidate-source-variant", sourceRef: v01Chapter04Ref(3098, 3108, "Mia menciona a Ryu") },
+      { id: "v01-ch04-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter04Ref(2968, 2982, "Bell vuelve al establecimiento") },
+      { id: "v01-ch04-entity-orario", name: "Orario", category: "location-candidate", sourceRef: v01Chapter04Ref(3160, 3184, "Descripción de la ciudad") },
+      { id: "v01-ch04-entity-babel", name: "Babel", category: "landmark-candidate", sourceRef: v01Chapter04Ref(3178, 3184, "Torre central de Orario") },
+      { id: "v01-ch04-entity-ganesha", name: "Ganesha", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3224, 3248, "Organizador del Banquete") },
+      { id: "v01-ch04-entity-ganesha-familia", name: "Familia Ganesha", category: "organization-candidate", sourceRef: v01Chapter04Ref(3226, 3254, "Familia organizadora del Banquete") },
+      { id: "v01-ch04-entity-hephaestus", name: "Hefesto", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3290, 3326, "Reencuentro y antecedentes de Hefesto") },
+      { id: "v01-ch04-entity-hephaestus-familia", name: "Familia Hefesto", category: "organization-candidate", sourceRef: v01Chapter04Ref(3318, 3326, "Familia de Hefesto") },
+      { id: "v01-ch04-entity-freya", name: "Freya", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3344, 3388, "Freya llega al Banquete") },
+      { id: "v01-ch04-entity-loki", name: "Loki", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3390, 3418, "Loki llega al Banquete") },
+      { id: "v01-ch04-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter04Ref(3430, 3458, "Familia y protección de Aizu") },
+      { id: "v01-ch04-entity-philia", name: "Philia", category: "festival-event-candidate", sourceRef: v01Chapter04Ref(3242, 3246, "Festival anunciado para dentro de tres días") },
+      { id: "v01-ch04-entity-hephaestus-weapon-request", name: "Arma solicitada para Bell", category: "weapon-request-candidate", sourceRef: v01Chapter04Ref(3666, 3670, "Petición de Hestia a Hefesto") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch04-f01",
+        category: "hestia-searches-for-bell",
+        statement: "Después de regresar a la sede y no encontrar a Bell, Hestia espera hasta la medianoche y recorre las calles de Orario durante la noche para buscarlo. Se siente culpable por haberle dicho que comiera solo y teme que haya sufrido un incidente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2518, 2552, "Hestia espera y busca a Bell")]
+      },
+      {
+        id: "v01-ch04-f02",
+        category: "bell-returns-injured",
+        statement: "Bell regresa por la mañana con ropa y cuerpo cubiertos de barro y sangre, cicatrices de garras y una lesión importante en la rodilla derecha. Admite a Hestia que pasó la noche en el Calabozo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2554, 2612, "Bell vuelve herido y admite su expedición")]
+      },
+      {
+        id: "v01-ch04-f03",
+        category: "hestia-cares-for-bell",
+        statement: "Hestia deja de regañar a Bell, le pide que se bañe para limpiar la sangre y le dice que luego curarán las heridas. Lo ayuda a caminar y le cede su cama para que descanse.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2614, 2668, "Hestia atiende a Bell y le cede la cama")]
+      },
+      {
+        id: "v01-ch04-f04",
+        category: "bell-wants-to-be-stronger",
+        statement: "Cuando Bell expresa que quiere ser más fuerte, Hestia comprende que su objetivo nace de lo sucedido con Aizu y de su deseo de alcanzar a alguien que está muy lejos de su nivel.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2678, 2695, "Bell expresa su deseo de ser más fuerte")]
+      },
+      {
+        id: "v01-ch04-f05",
+        category: "status-update",
+        statement: "Hestia actualiza el Estado de Bell: Fuerza H123→G221, Resistencia I42→H101, Destreza H139→G232, Agilidad G225→F313 y Magia I0. Los valores corresponden a este momento y no reemplazan otros snapshots.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2698, 2722, "Estado actualizado de Bell")]
+      },
+      {
+        id: "v01-ch04-f06",
+        category: "rare-skill-observed-by-hestia",
+        statement: "Hestia vuelve a ver la habilidad Deseo Inquebrantable en el Estado de Bell y reconoce que acelera el crecimiento, que sus efectos duran mientras los sentimientos de Bell no cambien y que su intensidad depende de la fuerza de esos sentimientos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2706, 2722, "Efectos de Deseo Inquebrantable")]
+      },
+      {
+        id: "v01-ch04-f07",
+        category: "hestia-keeps-skill-secret",
+        statement: "Hestia decide no revelar a Bell la existencia de Deseo Inquebrantable. Reconoce que sus celos por Aizu influyen en su decisión, pero también teme que otros dioses se interesen por la habilidad y traten de atraer a Bell a otras Familias.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2800, 2828, "Hestia decide ocultar la habilidad")]
+      },
+      {
+        id: "v01-ch04-f08",
+        category: "hestia-explains-growth-period",
+        statement: "Hestia comunica a Bell que su tasa de crecimiento es anormalmente rápida y la denomina un período de crecimiento. No le revela la habilidad oculta ni la causa específica que ella sospecha.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2828, 2858, "Hestia comunica el crecimiento sin revelar la habilidad")]
+      },
+      {
+        id: "v01-ch04-f09",
+        category: "hestia-acknowledges-bell-skill",
+        statement: "Hestia reconoce que la habilidad no explica por sí sola el rendimiento de Bell: sus decisiones al atacar, defenderse y esquivar, además de su experiencia y condición física, también son parte de su propia fuerza.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2846, 2862, "Hestia reconoce la habilidad propia de Bell")]
+      },
+      {
+        id: "v01-ch04-f10",
+        category: "promise-not-to-overexert",
+        statement: "Hestia pide a Bell que prometa no volver a sobreesforzarse de la manera en que lo hizo y que no la deje sola. Bell responde que se esforzará por ser fuerte, pero que no permitirá que Hestia quede sola ni tenga que preocuparse por él.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2868, 2908, "Hestia pide una promesa y Bell responde")]
+      },
+      {
+        id: "v01-ch04-f11",
+        category: "hestia-attends-ganesha-banquet",
+        statement: "Hestia encuentra una invitación para el Banquete de Ganesha y decide asistir para reunirse con sus amigos, entre ellos Hefesto. Le informa a Bell que podría ausentarse una o dos noches y acepta que vaya al Calabozo, siempre que considere regresar y recuerde que todavía está herido.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2910, 2956, "Invitación, salida de Hestia y permiso condicionado")]
+      },
+      {
+        id: "v01-ch04-f12",
+        category: "bell-apologizes-to-seal",
+        statement: "Antes de volver al Calabozo, Bell visita La Señora de la Abundancia y se disculpa con Seal por haberse marchado la noche anterior sin pagar. Le devuelve el dinero y Seal responde que ya está feliz con que haya regresado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2962, 3040, "Bell se disculpa con Seal y devuelve el dinero")]
+      },
+      {
+        id: "v01-ch04-f13",
+        category: "seal-gives-food",
+        statement: "Seal prepara una canasta con comida para Bell y le pide que la lleve al Calabozo. Explica que quiere animarlo y compartir los platos que ella ayudó a preparar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3042, 3072, "Seal entrega una canasta de comida")]
+      },
+      {
+        id: "v01-ch04-f14",
+        category: "mia-and-ryu-reaction",
+        statement: "Mia explica a Bell que Seal intentó buscarlo después de que se marchó sin pagar y que una elfa llamada Ryu estuvo a punto de tomar medidas. Mia dice que tuvo que intervenir para evitarlo; el texto conserva la grafía «Ryu» como aparece en esta traducción.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3074, 3112, "Mia habla sobre Seal y Ryu")]
+      },
+      {
+        id: "v01-ch04-f15",
+        category: "mia-advice-survive",
+        statement: "Mia aconseja a Bell que no intente hacerse el héroe: lo importante es luchar por su propia vida y regresar, porque la persona que sigue en pie es la que gana. Bell toma el consejo como una motivación para volverse más fuerte sin forzarse y sobrevivir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3114, 3148, "Consejo de Mia y reacción de Bell")]
+      },
+      {
+        id: "v01-ch04-f16",
+        category: "orario-and-babel-setting",
+        statement: "La narración describe Orario como una ciudad circular amurallada, con Lámparas de Piedra Mágica y Babel en el centro cubriendo el Calabozo. Presenta la existencia del Calabozo como razón central de la fama, los aventureros y la riqueza de la ciudad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3152, 3190, "Descripción de Orario y Babel")]
+      },
+      {
+        id: "v01-ch04-f17",
+        category: "ganesha-banquet-and-philia",
+        statement: "Ganesha organiza un Banquete de Dioses, una reunión a la que pueden asistir los dioses invitados; la cantidad de invitaciones depende de la capacidad de la Familia organizadora. Durante el discurso, Ganesha anuncia que Philia se celebrará dentro de tres días.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3224, 3256, "Banquete de Ganesha y anuncio de Philia")]
+      },
+      {
+        id: "v01-ch04-f18",
+        category: "hestia-and-hephaestus-history",
+        statement: "Hestia se reúne con Hefesto, quien la cuidó antes de que conociera a Bell. La narración explica que Hefesto le proporcionó una casa oculta dentro de una iglesia y organizó su trabajo después de que Hestia fue expulsada del hogar de la Familia por no formar una Familia propia ni trabajar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3290, 3344, "Hestia y Hefesto: antecedentes y ayuda recibida")]
+      },
+      {
+        id: "v01-ch04-f19",
+        category: "freya-and-loki-arrive",
+        statement: "Freya y Loki llegan al Banquete. Hestia expresa incomodidad con Freya y hostilidad hacia Loki, mientras ambas diosas conversan con Hefesto. La narración presenta sus tensiones previas desde la perspectiva de Hestia y de los comentarios de las diosas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3346, 3418, "Llegada de Freya y Loki al Banquete")]
+      },
+      {
+        id: "v01-ch04-f20",
+        category: "loki-answers-about-aizu",
+        statement: "Hestia pregunta a Loki si Aizu Wallenstein tiene pareja. Loki responde que Aizu es su favorita, que no permitirá que se case y que las personas que han intentado acercarse a ella han sido rechazadas. Hestia reacciona con celos; la respuesta se conserva como declaración posesiva de Loki, no como un dato independiente sobre la voluntad de Aizu.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3436, 3458, "Hestia pregunta a Loki sobre Aizu")]
+      },
+      {
+        id: "v01-ch04-f21",
+        category: "hestia-and-loki-dispute",
+        statement: "Hestia y Loki se provocan con bromas sobre su apariencia física y terminan forcejeando; los dioses que las rodean observan y hacen apuestas. La escena se presenta como una disputa cómica, no como una pelea formal ni como un cambio confirmado de relación entre ambas Familias.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3460, 3554, "Disputa entre Hestia y Loki")]
+      },
+      {
+        id: "v01-ch04-f22",
+        category: "freya-leaves-after-listening",
+        statement: "Freya escucha parte de la conversación sobre Bell y se retira diciendo que ya confirmó lo que quería saber. Hefesto sospecha que pudo haber estado escuchando conversaciones ajenas; el texto no revela por completo qué información buscaba Freya.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3556, 3612, "Freya escucha y se retira")]
+      },
+      {
+        id: "v01-ch04-f23",
+        category: "hestia-requests-weapon",
+        statement: "Hestia le pide a Hefesto que fabrique un arma para Bell. El capítulo registra la solicitud, pero no describe la aceptación final, la fabricación ni la entrega de esa arma.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3616, 3670, "Petición de Hestia a Hefesto")]
+      }
+    ],
+    interpretationLimits: [
+      "Los valores de Estado se transcriben como aparecen en el bloque del Volumen 01; el valor de Fuerza se muestra con la notación «H123 → 221 G» en esta traducción y se conserva como G221 solo como lectura de esa notación.",
+      "Deseo Inquebrantable permanece oculta para Bell en esta escena; Hestia decide no revelar su existencia ni sus efectos.",
+      "Hestia atribuye parte del crecimiento a la habilidad y a sus sentimientos por Aizu, pero también reconoce el talento, las decisiones y la experiencia de Bell. No se afirma que la habilidad sea la única causa.",
+      "Hestia pide a Bell una promesa, y Bell promete no dejarla sola; no se convierte en un evento de abandono o separación.",
+      "La salida de Hestia al Banquete puede durar una o dos noches, según lo que ella comunica; no se fija un intervalo exacto de regreso.",
+      "La identidad de «Ryu» se conserva tal como se escribe en la traducción de este pasaje. No se crea una entidad separada de Ryuu Lion sin reconciliación de identidad.",
+      "El Banquete de Ganesha es una reunión social de dioses; el texto anuncia Philia para tres días después, no afirma que el festival ya haya comenzado.",
+      "Los comentarios de otros dioses sobre Hestia son burlas reportadas dentro del Banquete; no se convierten en hechos neutrales sobre su carácter o situación.",
+      "La explicación sobre la expulsión de Hestia del hogar de Hefesto y la ayuda posterior se toma del relato narrativo de esta unidad; no se añade una razón no mencionada.",
+      "La declaración de Loki sobre Aizu es posesiva y atribuida a Loki. No demuestra el consentimiento, preferencia o estado sentimental de Aizu.",
+      "La disputa física entre Hestia y Loki se describe en el tono cómico del pasaje; no se convierte en conflicto bélico ni en cambio de relación entre las Familias.",
+      "Freya abandona el Banquete tras decir que escuchó lo que quería. El motivo concreto no queda resuelto.",
+      "La petición de fabricar un arma no significa que el arma ya exista ni que se haya entregado a Bell."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
     ["v01:1", CHAPTER_01_V01],
     ["v01:2", CHAPTER_02_V01],
     ["v01:3", CHAPTER_03_V01],
+    ["v01:4", CHAPTER_04_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
