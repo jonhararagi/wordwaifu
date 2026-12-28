@@ -50,6 +50,25 @@ async function main() {
   assert.deepEqual(realChapterOne.segments.map(segment => [segment.lineStart, segment.lineEnd]), [
     [237, 618], [619, 770], [771, 1056], [1057, 1114]
   ]);
-  console.log("PASS DMR-065 extraction inventory: synthetic SHA gate plus real Volume 03 source, chapter 01 scene segments and Base64 image metrics.");
+  assert.equal(realReport.sourceLineCount, 7267);
+
+  const v1Source = index.getSources().find(item => item.volumeId === "v01");
+  const v1Markdown = fs.readFileSync(path.join(__dirname, "..", v1Source.path), "utf8");
+  const v1Report = await extraction.analyzeDocument(v1Markdown, v1Source, { library, index });
+  assert.equal(v1Report.verified, true);
+  assert.equal(v1Report.sourceLineCount, 7250);
+  assert.equal(v1Report.unitCount, 9, "eight narrative units plus the initial image/front-matter block");
+  assert.deepEqual(v1Report.units.map(unit => unit.kind),
+    ["front-matter","prologue","chapter","chapter","chapter","chapter","chapter","chapter","epilogue"]);
+  const v1NarrativeUnits = v1Report.units.filter(unit => unit.kind !== "front-matter");
+  assert.deepEqual(v1NarrativeUnits.map(unit => [unit.lineStart,unit.lineEnd]), [
+    [15,177],[178,825],[826,2055],[2056,2511],[2512,3673],[3674,5577],[5578,7105],[7106,7250]
+  ]);
+  assert.deepEqual(v1Report.units.map(unit => unit.segmentCount), [1,1,3,5,3,4,12,7,1]);
+  assert.equal(v1Report.totals.images, 16);
+  assert.equal(v1Report.totals.candidates, 190);
+  assert.ok(v1NarrativeUnits.every(unit => unit.reviewStatus === "inventory-generated-not-canon"));
+  assert.ok(v1NarrativeUnits.every(unit => unit.sourceRef.expectedBlobSha === v1Source.expectedBlobSha));
+  console.log("PASS DMR-066 inventory: exact V01 source SHA, bold chapter markers, eight narrative units, 36 narrative segments, Base64 assets and provisional candidate gate.");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
