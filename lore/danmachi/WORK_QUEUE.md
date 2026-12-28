@@ -1,3 +1,18 @@
+## DMR-066 · Volumen 01 · Inventario Markdown inicial — 2026-12-28
+
+**Rama:** `work/dmr-066-volume01-markdown-audit-2026-12-28` · **Base:** PR #240, HEAD `1629eae0cbf470a10581f2f511e18779bbd10bff`.
+
+- Fuente exclusiva: `lore/danmachi/volumes/main/Volumen [01] • DanMachi.md`.
+- Git Blob SHA verificado: `d2b3306b1661584d9a42d651f57dca8a6814b20b`; 4.025.426 bytes y 7.250 líneas numeradas.
+- El primer parser omitía tres títulos porque estaban en negrita y no en encabezados Markdown. El extractor ahora reconoce encabezados convencionales y títulos de capítulo en negrita.
+- Inventario: ocho unidades narrativas (prólogo, capítulos 01–06 y epílogo), 36 segmentos narrativos; además, un bloque inicial de portada/material editorial. 16 imágenes Base64 preservadas.
+- 190 menciones candidatas detectadas heurísticamente; no son fichas definitivas ni canon.
+- Estado: `INVENTORY_GENERATED` / revisión de fuente y extracción narrativa detallada pendientes. No se crean personajes, eventos, relaciones ni afirmaciones de continuidad a partir de este inventario estructural.
+- El expediente histórico DMR-061 sigue intacto. Sus localizadores PDF y auditorías previas no se presentan como una nueva verificación MD-only.
+- Siguiente: leer y reconstruir por segmentos empezando por el prólogo y capítulo 01, generar hallazgos con citas de línea, reconciliar IDs existentes y solo después solicitar aprobación humana. No modificar el Markdown fuente.
+
+---
+
 ## DMR-063 · Parte 10 · Auditoría final de integración — 2026-12-04
 
 **PR #236:** abierta, no fusionada, `draft=false`, `mergeable=true`. Rama `work/dmr-063-volume2-markdown-part4-2026-11-22`. HEAD de implementación auditado antes de este addendum: `79da540764833309b0528936ab1e6f99c8bfc83f`. `main`: `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
