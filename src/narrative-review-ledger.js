@@ -10512,10 +10512,245 @@
     canonAssertions: []
   });
 
+  const V01_CHAPTER_03_TITLE = "Capítulo 03 - La Noche Antes del Despertar.";
+  function v01Chapter03Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_03_TITLE,
+      sectionPath: [V01_CHAPTER_03_TITLE, section]
+    };
+  }
+
+  const CHAPTER_03_V01 = Object.freeze({
+    id: "dmr-066-v01-ch03",
+    volumeId: "v01",
+    chapterNumber: 3,
+    unitType: "chapter",
+    title: V01_CHAPTER_03_TITLE,
+    lineStart: 2056,
+    lineEnd: 2511,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter03Ref(2056, 2511, "Capítulo completo"),
+    summary: "Eina trabaja horas extra en el Gremio durante la preparación del festival y revisa la ficha de Bell, donde consta que alcanzó el quinto piso en aproximadamente medio mes. Explica a su colega Misha que Bell avanzó imprudentemente y casi murió ante el Minotauro que la Familia Loki dejó escapar; Eina considera que no está preparado para explorar ese piso solo. Después, Bell continúa su descenso, agotado y sin armadura, derrota a un Frog Shooter y llega al sexto piso sin advertir plenamente cuánto ha avanzado. Allí aparecen War Shadows desde las paredes. Bell es superado inicialmente por dos criaturas, pierde su daga y queda herido; recuerda la sonrisa de Hestia, destruye el rostro espejado de una War Shadow con un golpe y luego utiliza su daga para derrotar a la segunda. Al intentar escapar encuentra cuatro War Shadows más y otros monstruos del quinto piso que cierran la salida. Recoge un dedo de War Shadow como botín y se prepara para continuar el combate, pero el capítulo termina sin narrar el desenlace de esa nueva situación.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch03-s01",
+        label: "Eina revisa el expediente de Bell y se preocupa por su seguridad",
+        lineStart: 2056,
+        lineEnd: 2149,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Eina trabaja horas extra durante la preparación del festival y Misha descubre el expediente de Bell. La ficha indica que Bell llegó al quinto piso en aproximadamente medio mes. Eina aclara que no avanzó con cautela, sino que se lanzó imprudentemente y casi murió ante un Minotauro que la Familia Loki había dejado escapar. Considera que el equipo, la falta de compañeros y la poca experiencia de Bell lo hacen incapaz de explorar el quinto piso sin riesgo. Misha la provoca diciendo que se preocupa por él; Eina recuerda que Bell le dijo «te amo» dos días antes, se sonroja, pero concluye para sí que es un chico lindo como un hermano.",
+        evidenceRefs: [
+          v01Chapter03Ref(2060, 2088, "Segmento 1 · Eina, Misha y el expediente de Bell"),
+          v01Chapter03Ref(2092, 2108, "Segmento 1 · identificación de Bell y Minotauro dejado escapar"),
+          v01Chapter03Ref(2110, 2118, "Segmento 1 · riesgo del quinto piso y evaluación de Eina"),
+          v01Chapter03Ref(2120, 2142, "Segmento 1 · Misha bromea y Eina reflexiona sobre Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch03-s02",
+        label: "Bell llega al sexto piso y aparecen las War Shadows",
+        lineStart: 2150,
+        lineEnd: 2313,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell continúa luchando después de abandonar el bar y entra al Calabozo sin armadura, con la ropa destrozada y su única daga. Derrota a un Frog Shooter y sigue avanzando en un estado de concentración obsesiva, sin pensar en regresar. Cuando recupera la conciencia de su ubicación, calcula que se encuentra en el sexto piso. En una sala sin salida observa cómo las criaturas nacen de una pared del Calabozo: War Shadows, humanoides negros con una cara en forma de espejo. Aparece una segunda War Shadow y Bell se encuentra en una situación desfavorable; el segmento termina con él preparándose para luchar contra ambas.",
+        evidenceRefs: [
+          v01Chapter03Ref(2152, 2174, "Segmento 2 · Bell derrota al Frog Shooter y continúa avanzando"),
+          v01Chapter03Ref(2176, 2226, "Segmento 2 · equipo deteriorado y descenso hasta el sexto piso"),
+          v01Chapter03Ref(2230, 2264, "Segmento 2 · sala sin salida y nacimiento de un monstruo"),
+          v01Chapter03Ref(2266, 2312, "Segmento 2 · primera y segunda War Shadow")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch03-s03",
+        label: "Bell lucha contra las War Shadows y queda rodeado",
+        lineStart: 2314,
+        lineEnd: 2511,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El texto explica que las War Shadows tienen tres dedos afilados y que son adversarios especialmente peligrosos para un Aventurero novato. Bell es herido por los ataques coordinados, pierde la daga y llega a pensar que debería haber muerto. El recuerdo de Aizu y, sobre todo, la sonrisa de Hestia lo impulsan a reaccionar: rompe el rostro espejado de una War Shadow con un golpe y derrota a la segunda con la daga, aunque rompe la Piedra Mágica. Exhausto, intenta escapar, pero cuatro War Shadows nacen de las paredes y otros monstruos del quinto piso se acercan a la habitación. Bell recoge un dedo de War Shadow como botín, sujeta la daga sin empuñadura y se prepara para continuar. No se cuenta el resultado de la batalla.",
+        evidenceRefs: [
+          v01Chapter03Ref(2318, 2342, "Segmento 3 · dedos afilados, velocidad y ataques de War Shadow"),
+          v01Chapter03Ref(2350, 2392, "Segmento 3 · Bell es herido, pierde la daga y recupera la conciencia de peligro"),
+          v01Chapter03Ref(2396, 2446, "Segmento 3 · recuerda a Hestia y derrota a dos War Shadows"),
+          v01Chapter03Ref(2448, 2474, "Segmento 3 · agotamiento y explicación de la frecuencia de aparición"),
+          v01Chapter03Ref(2476, 2511, "Segmento 3 · aparecen más monstruos, Bell recoge un dedo y se prepara")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch03-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter03Ref(2060, 2118, "Eina revisa el expediente de Bell") },
+      { id: "v01-ch03-entity-misha", name: "Misha", category: "character-candidate", sourceRef: v01Chapter03Ref(2072, 2080, "Colega de Eina") },
+      { id: "v01-ch03-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter03Ref(2092, 2098, "Ficha de Bell") },
+      { id: "v01-ch03-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter03Ref(2066, 2074, "Oficina del Gremio") },
+      { id: "v01-ch03-entity-festival", name: "Festival de Orario", category: "event-or-period-candidate", sourceRef: v01Chapter03Ref(2076, 2088, "Trabajo extraordinario durante la preparación del festival") },
+      { id: "v01-ch03-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01Chapter03Ref(2104, 2108, "Minotauro dejado escapar por la Familia Loki") },
+      { id: "v01-ch03-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter03Ref(2104, 2106, "Responsabilidad atribuida por Misha") },
+      { id: "v01-ch03-entity-frog-shooter", name: "Frog Shooter", category: "monster-candidate", sourceRef: v01Chapter03Ref(2156, 2166, "Monstruo derrotado al comienzo del descenso") },
+      { id: "v01-ch03-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter03Ref(2168, 2174, "Exploración de Bell") },
+      { id: "v01-ch03-entity-war-shadow", name: "War Shadow", category: "monster-candidate", sourceRef: v01Chapter03Ref(2282, 2288, "Monstruo que aparece en el sexto piso") },
+      { id: "v01-ch03-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter03Ref(2410, 2416, "Recuerdo de Bell durante el combate") },
+      { id: "v01-ch03-entity-ais", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter03Ref(2398, 2412, "Recuerdo de la persona que Bell anhela alcanzar") },
+      { id: "v01-ch03-entity-magic-stone", name: "Piedra Mágica", category: "resource-candidate", sourceRef: v01Chapter03Ref(2438, 2444, "Piedra Mágica de War Shadow destruida") },
+      { id: "v01-ch03-entity-war-shadow-finger", name: "Dedo de War Shadow", category: "loot-item-candidate", sourceRef: v01Chapter03Ref(2490, 2496, "Parte del cuerpo que queda como botín") },
+      { id: "v01-ch03-entity-dagger", name: "Daga de Bell", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter03Ref(2304, 2308, "Daga usada durante el combate") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch03-f01",
+        category: "guild-record-and-adventurer-experience",
+        statement: "Eina revisa una ficha del Gremio que identifica a Bell Cranel y que recoge información básica como raza, lugar de nacimiento, experiencia y Familia. Misha resume que Bell llegó al quinto piso en aproximadamente medio mes; Eina aclara que lo hizo de forma imprudente y casi murió.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2084, 2100, "Expediente de Bell y corrección de Eina")]
+      },
+      {
+        id: "v01-ch03-f02",
+        category: "minotaur-release-attribution",
+        statement: "Misha atribuye el encuentro de Bell con el Minotauro al monstruo que la Familia Loki dejó escapar. Eina admite que el Minotauro fue anormalmente peligroso, pero mantiene que el quinto piso seguía siendo demasiado para Bell.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2102, 2108, "Conversación entre Eina y Misha sobre el Minotauro")]
+      },
+      {
+        id: "v01-ch03-f03",
+        category: "eina-risk-assessment",
+        statement: "Eina considera que Bell no está preparado para explorar el quinto piso: tiene poco equipo, no cuenta con compañeros y solo lleva alrededor de medio mes como Aventurero. Afirma que, si intenta avanzar más, probablemente morirá.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2110, 2118, "Evaluación de Eina sobre la preparación de Bell")]
+      },
+      {
+        id: "v01-ch03-f04",
+        category: "eina-personal-reaction",
+        statement: "Misha sugiere que Eina se preocupa por Bell y recuerda que él le dijo «te amo» dos días antes. Eina se sonroja, pero en su reflexión concluye que Bell es un chico lindo como un hermano; la escena no establece una relación romántica entre ambos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2120, 2142, "Broma de Misha y reflexión de Eina")]
+      },
+      {
+        id: "v01-ch03-f05",
+        category: "frog-shooter-defeat",
+        statement: "Bell derrota a un Frog Shooter, descrito como un monstruo parecido a una rana de un solo ojo que utiliza una lengua larga para atacar a los Aventureros.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2156, 2166, "Bell derrota a un Frog Shooter")]
+      },
+      {
+        id: "v01-ch03-f06",
+        category: "bell-descends-exhausted",
+        statement: "Después de salir del bar y entrar al Calabozo, Bell sigue luchando sin armadura personal, con la ropa destrozada y su daga. Continúa descendiendo impulsado por la humillación del episodio anterior y pierde la noción del tiempo y de la distancia recorrida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2176, 2226, "Descenso agotado y equipo deteriorado")]
+      },
+      {
+        id: "v01-ch03-f07",
+        category: "floor-six-arrival",
+        statement: "Bell calcula que ha llegado al sexto piso, un nivel que todavía no había alcanzado antes. Reconoce que su conciencia estaba embotada y que no contempló regresar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2214, 2226, "Bell identifica el sexto piso")]
+      },
+      {
+        id: "v01-ch03-f08",
+        category: "war-shadow-emergence",
+        statement: "En una habitación sin salida Bell observa cómo una criatura nace de una pared del Calabozo. La identifica como una War Shadow, un monstruo humanoide negro de aproximadamente 160 centímetros, con una cara en forma de espejo; aparece una segunda criatura poco después.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2238, 2296, "Nacimiento de War Shadows desde las paredes")]
+      },
+      {
+        id: "v01-ch03-f09",
+        category: "war-shadow-combat-profile",
+        statement: "El texto describe a las War Shadows con tres dedos largos y afilados, gran velocidad y capacidad de atacar con brazos extensibles. Se las presenta como un enemigo de gran dificultad para un Aventurero novato en los pisos superiores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2318, 2324, "Descripción y peligrosidad de War Shadow")]
+      },
+      {
+        id: "v01-ch03-f10",
+        category: "bell-initially-overwhelmed",
+        statement: "Bell es herido por los ataques combinados de las dos War Shadows, pierde su daga y considera que no debería poder sobrevivir en el sexto piso con su experiencia de medio mes. Recuerda la advertencia de Eina sobre el peligro de avanzar tan profundo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2326, 2392, "Bell resulta herido y pierde la daga")]
+      },
+      {
+        id: "v01-ch03-f11",
+        category: "bell-motivation-under-pressure",
+        statement: "Cuando Bell está a punto de recibir otro ataque, recuerda a Aizu y la sonrisa de Hestia. El recuerdo de Hestia le impulsa a reaccionar y recuperar la iniciativa del combate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2396, 2416, "Recuerdos de Bell antes de reaccionar")]
+      },
+      {
+        id: "v01-ch03-f12",
+        category: "war-shadow-defeat",
+        statement: "Bell rompe con un golpe el rostro en forma de espejo de una War Shadow, la deja sin fuerzas y la derrota. Luego recupera la daga caída y ataca a la segunda, cuyo cuerpo se convierte en cenizas después de que Bell rompe su Piedra Mágica.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2418, 2446, "Bell derrota a dos War Shadows")]
+      },
+      {
+        id: "v01-ch03-f13",
+        category: "state-growth-and-combat-result",
+        statement: "Después de derrotar a las dos War Shadows, Bell se pregunta si pudo vencer a monstruos de nivel superior porque su Estado aumentó de forma extraordinaria. La fuente presenta esa explicación como una pregunta de Bell, no como una causalidad demostrada por otra voz.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2448, 2456, "Bell reflexiona sobre el aumento de su Estado")]
+      },
+      {
+        id: "v01-ch03-f14",
+        category: "war-shadow-reinforcements",
+        statement: "Cuando Bell intenta escapar, cuatro War Shadows adicionales nacen de las paredes y otros monstruos del quinto piso se acercan a la habitación, cerrando la única salida. Bell queda rodeado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2468, 2488, "Aparición de más War Shadows y llegada de monstruos")]
+      },
+      {
+        id: "v01-ch03-f15",
+        category: "war-shadow-loot-and-last-stand",
+        statement: "Bell recoge un Dedo de War Shadow como botín y lo añade a su equipo junto con la daga dañada, que ya no tiene empuñadura. Sus manos se cortan y sangran; decide continuar el combate en lugar de rendirse. El capítulo termina sin revelar el resultado de esa nueva lucha.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2490, 2511, "Dedo de War Shadow y preparación para seguir luchando")]
+      }
+    ],
+    interpretationLimits: [
+      "Eina distingue explícitamente que Bell alcanzó el quinto piso por imprudencia y no mediante una exploración segura; no se trata como un logro de avance limpio.",
+      "La responsabilidad de la Familia Loki por dejar escapar el Minotauro se presenta en el diálogo de Misha y se acepta parcialmente por Eina; se conserva la atribución de escena.",
+      "La reacción de Eina ante la broma de Misha no establece una relación romántica con Bell; Eina se dice a sí misma que es como un hermano.",
+      "El descenso de Bell al sexto piso se produce en un estado de agotamiento y atención reducida; no se afirma que elija conscientemente ese destino al salir del bar.",
+      "Las características y clasificación de War Shadow se limitan a lo que la narración describe en el capítulo.",
+      "La derrota de dos War Shadows no equivale a una victoria completa del encuentro: aparecen cuatro más y otros monstruos cierran la salida.",
+      "Bell se pregunta si su crecimiento de Estado explica la victoria; la relación causal no se convierte en hecho confirmado.",
+      "El dedo de War Shadow es un botín y no una habilidad o parte permanente del cuerpo de Bell.",
+      "El capítulo termina con Bell preparándose para luchar contra los monstruos que lo rodean; no se inventa el resultado de esa batalla."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
     ["v01:1", CHAPTER_01_V01],
     ["v01:2", CHAPTER_02_V01],
+    ["v01:3", CHAPTER_03_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
