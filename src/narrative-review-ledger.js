@@ -13,6 +13,11 @@
   });
 
   const SOURCES = Object.freeze({
+    v01: Object.freeze({
+      volumeId: "v01",
+      path: "lore/danmachi/volumes/main/Volumen [01] • DanMachi.md",
+      expectedBlobSha: "d2b3306b1661584d9a42d651f57dca8a6814b20b"
+    }),
     v03: SOURCE,
     v04: Object.freeze({
       volumeId: "v04",
@@ -9790,7 +9795,148 @@
     canonAssertions: []
   });
 
+  const V01_PROLOGUE_TITLE = "Prologo - ¿Esta mal esperar un encuentro en el Calabozo?";
+  function v01PrologueRef(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_PROLOGUE_TITLE,
+      sectionPath: [V01_PROLOGUE_TITLE, section]
+    };
+  }
+
+  const PROLOGUE_V01 = Object.freeze({
+    id: "dmr-066-v01-prologue",
+    volumeId: "v01",
+    chapterNumber: 0,
+    unitType: "prologue",
+    title: V01_PROLOGUE_TITLE,
+    lineStart: 15,
+    lineEnd: 177,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01PrologueRef(15, 177, "Prólogo completo"),
+    summary: "La voz en primera persona expone su fantasía juvenil de convertirse en aventurero y vivir encuentros heroicos con chicas que necesiten ayuda. Después de preguntar si es incorrecto desear un encuentro y un harén, concluye que estaba equivocado cuando se ve perseguido por un Minotauro y queda acorralado. Una línea atraviesa al monstruo, que termina despedazado; el narrador queda cubierto de sangre y ve a una espadachina rubia, de ojos dorados y armadura azul. El propio relato la identifica como Aizu Wallenstein, Princesa Espada, aventurera de Loki Familia y nivel 5. El prólogo cierra con la reacción emocional del narrador, que describe haberse enamorado de ella.",
+    segments: [
+      {
+        id: "dmr-066-v01-prologue-s01",
+        label: "La fantasía heroica, el peligro del Minotauro y el encuentro con Aizu",
+        lineStart: 15,
+        lineEnd: 177,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El texto pasa de la fantasía juvenil del narrador sobre encuentros heroicos a la persecución de un Minotauro. El narrador dice que sus ataques no tienen efecto, que está acorralado y que teme morir. Una línea atraviesa al monstruo y lo despedaza; a continuación aparece una joven espadachina. El narrador describe su armadura azul, cabello rubio y ojos dorados, la identifica como Aizu Wallenstein de Loki Familia, nivel 5 y Princesa Espada, y expresa una atracción amorosa desde su propia perspectiva.",
+        evidenceRefs: [
+          v01PrologueRef(17, 43, "Prólogo · fantasía y aspiraciones del narrador"),
+          v01PrologueRef(45, 49, "Prólogo · pregunta y conclusión del narrador"),
+          v01PrologueRef(55, 107, "Prólogo · persecución, acorralamiento y peligro"),
+          v01PrologueRef(109, 127, "Prólogo · línea plateada y derrota del Minotauro"),
+          v01PrologueRef(129, 149, "Prólogo · aparición y descripción de la espadachina"),
+          v01PrologueRef(151, 157, "Prólogo · identificación, Familia y nivel"),
+          v01PrologueRef(159, 171, "Prólogo · reacción emocional del narrador")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-prologue-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01PrologueRef(17, 17, "Escenario general descrito en la apertura") },
+      { id: "v01-prologue-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01PrologueRef(37, 37, "Registro imaginado del narrador como Aventurero") },
+      { id: "v01-prologue-entity-adventurer", name: "Aventureros", category: "profession-group-candidate", sourceRef: v01PrologueRef(19, 19, "Aventureros que buscan fama y fortuna") },
+      { id: "v01-prologue-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01PrologueRef(57, 61, "Monstruo que persigue al narrador") },
+      { id: "v01-prologue-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01PrologueRef(151, 157, "Identificación textual de la Princesa Espada") },
+      { id: "v01-prologue-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: v01PrologueRef(153, 153, "Afiliación de la espadachina") },
+      { id: "v01-prologue-entity-sword-princess", name: "Princesa Espada", category: "title-or-epithet-candidate", sourceRef: v01PrologueRef(157, 157, "Título atribuido a Aizu Wallenstein; no es otra entidad") },
+      { id: "v01-prologue-entity-elves", name: "Elfos", category: "race-group-mention-candidate", sourceRef: v01PrologueRef(33, 33, "Raza mencionada dentro de la fantasía del narrador") },
+      { id: "v01-prologue-entity-amazons", name: "Guerreras amazonas", category: "group-mention-candidate", sourceRef: v01PrologueRef(35, 35, "Grupo mencionado dentro de la fantasía del narrador") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-prologue-f01",
+        category: "narrator-aspiration",
+        statement: "La voz en primera persona imagina una vida de aventuras en la que destaca rápidamente, rescata a chicas en peligro y forma vínculos con mujeres de distintas razas. El prólogo presenta estas escenas como fantasías y expectativas juveniles, no como acontecimientos ya ocurridos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(17, 43, "Fantasías heroicas y expectativas juveniles")]
+      },
+      {
+        id: "v01-prologue-f02",
+        category: "narrator-self-assessment",
+        statement: "El narrador pregunta si está mal desear un encuentro en el Calabozo y un harén, y acto seguido concluye que estaba completamente equivocado. La valoración corresponde a su reflexión en primera persona en ese momento.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(45, 49, "Pregunta y conclusión del narrador")]
+      },
+      {
+        id: "v01-prologue-f03",
+        category: "minotaur-encounter",
+        statement: "El narrador dice que lo persigue un monstruo con cuerpo humano y cabeza de toro al que identifica como Minotauro. Afirma que sus ataques no tienen efecto y que está a punto de ser devorado. La formulación de la frase sobre nivel 1 es ambigua en esta traducción y no se utiliza aquí para asignar nivel al monstruo ni al narrador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(55, 61, "Identificación del Minotauro y amenaza")]
+      },
+      {
+        id: "v01-prologue-f04",
+        category: "combat-and-danger",
+        statement: "El Minotauro acorrala al narrador en un espacio sin salida; los impactos de sus pasos lo obligan a rodar por el suelo y el narrador termina con la espalda contra una pared, convencido de que va a morir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(63, 107, "Persecución, callejón sin salida y desesperación")]
+      },
+      {
+        id: "v01-prologue-f05",
+        category: "minotaur-defeat",
+        statement: "Una línea atraviesa el cuerpo del Minotauro y el narrador describe una luz plateada; el cuerpo del monstruo cae en partes y muere. El pasaje no nombra una técnica, habilidad o hechizo responsable del corte, por lo que no se le asigna uno.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(109, 127, "Línea plateada y cuerpo del Minotauro despedazado")]
+      },
+      {
+        id: "v01-prologue-f06",
+        category: "rescuer-description",
+        statement: "Después de la caída del Minotauro, el narrador ve a una joven espadachina con armadura ligera azul, cabello rubio, ojos dorados y una espada con sangre en la punta. La descripción procede de la percepción del narrador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(129, 149, "Aparición y descripción física de la espadachina")]
+      },
+      {
+        id: "v01-prologue-f07",
+        category: "rescuer-identity",
+        statement: "El narrador identifica a la espadachina como Aizu Wallenstein, llamada Princesa Espada; la describe como aventurera destacada de la Familia Loki y nivel 5. Se conserva la grafía «Aizu» como forma de esta traducción, sin crear una identidad distinta de Ais.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(151, 157, "Identificación como Aizu Wallenstein, Princesa Espada")]
+      },
+      {
+        id: "v01-prologue-f08",
+        category: "narrator-emotional-reaction",
+        statement: "El narrador describe que queda profundamente impactado y que un sentimiento amoroso despierta en él después de conocer a la espadachina. Es una reacción unilateral expresada desde su punto de vista y no demuestra reciprocidad por parte de Ais.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(159, 171, "Reacción emocional del narrador")]
+      }
+    ],
+    interpretationLimits: [
+      "El prólogo está narrado en primera persona, pero no nombra al narrador dentro de estas líneas. No añadir el nombre Bell a una afirmación cuya evidencia no lo nombra.",
+      "La frase sobre nivel 1 en las líneas 59–61 tiene una construcción ambigua en esta traducción. No se asigna ese nivel al Minotauro ni se usa como nuevo snapshot del narrador.",
+      "La secuencia presenta el corte y, a continuación, la aparición de la espadachina; no se inventa el nombre de una skill, técnica o hechizo.",
+      "La grafía «Aizu» se conserva como variante escrita en la traducción privada; no se crea una ficha separada de Ais Wallenstein.",
+      "La fantasía inicial de encuentros y harén queda superada por la reflexión del narrador; no se fija como motivación permanente.",
+      "La atracción amorosa pertenece al narrador. No se interpreta como reciprocidad romántica de Ais.",
+      "El prólogo no proporciona un piso exacto del Dungeon para el encuentro."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
+    ["v01:0", PROLOGUE_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
