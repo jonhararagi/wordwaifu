@@ -9935,8 +9935,249 @@
     canonAssertions: []
   });
 
+  const V01_CHAPTER_01_TITLE = "Capitulo 01 – El Mundo, Realidad y Aspiraciones.";
+  function v01Chapter01Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_01_TITLE,
+      sectionPath: [V01_CHAPTER_01_TITLE, section]
+    };
+  }
+
+  const CHAPTER_01_V01 = Object.freeze({
+    id: "dmr-066-v01-ch01",
+    volumeId: "v01",
+    chapterNumber: 1,
+    unitType: "chapter",
+    title: V01_CHAPTER_01_TITLE,
+    lineStart: 178,
+    lineEnd: 825,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter01Ref(178, 825, "Capítulo completo"),
+    summary: "Eina Tulle recuerda que Bell Cranel era un menor de 14 años cuando se registró en el Gremio y se alarma al verlo volver cubierto de sangre. Bell le cuenta que bajó del segundo al quinto piso, se encontró con un Minotauro y fue rescatado por Aizu Wallenstein; Eina le reprende por correr riesgos y le explica lo que conoce sobre el monstruo y la Princesa Espada. Bell reconoce su atracción por Aizu, pero también comprende que necesita sobrevivir y volverse más fuerte. Después regresa a la iglesia en ruinas donde vive con Hestia, recuerda la muerte de su abuelo y las fantasías que lo llevaron a Orario, y reafirma su compromiso de ayudar a la diosa que lo acogió. Hestia actualiza su Estado: los atributos aumentan y ella puede ver la habilidad oculta Deseo Inquebrantable, cuyos efectos dependen de la fuerza y estabilidad de sus sentimientos.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch01-s01",
+        label: "Eina reconoce a Bell y escucha su petición sobre Aizu",
+        lineStart: 178,
+        lineEnd: 211,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Eina Tulle, asesora del Gremio, reconoce la voz de Bell y recuerda que se registró como Aventurero cuando tenía 14 años, casi dos semanas antes. Al comprobar que sigue vivo siente alivio; cuando lo ve cubierto de sangre negra, Bell le pide información sobre Aizu Wallenstein.",
+        evidenceRefs: [
+          v01Chapter01Ref(184, 200, "Segmento 1 · Eina, recuerdo del registro y edad de Bell"),
+          v01Chapter01Ref(204, 210, "Segmento 1 · Bell llega cubierto de sangre y pregunta por Aizu")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch01-s02",
+        label: "El relato del Minotauro, la información de Aizu y la vida de Bell con Hestia",
+        lineStart: 212,
+        lineEnd: 785,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell relata a Eina que descendió del segundo al quinto piso, encontró un Minotauro y fue salvado por Aizu; no pudo agradecerle porque se avergonzó al verla tenderle la mano. Eina le advierte que debe priorizar la preparación y la seguridad, explica que encontrar un Minotauro de nivel 2 en el quinto piso es inusual y le ofrece información que considera pública sobre Aizu. Bell admite su atracción, recibe una explicación atribuida a Eina sobre las dificultades entre Familias y cobra 1200 Varisu por las Piedras Mágicas de Goblins y Dríadas. Más tarde vuelve a la iglesia en ruinas, conversa con Hestia sobre la Familia y la Gracia, recuerda a su abuelo y su llegada a Orario, y reafirma la promesa de ayudar a Hestia. El segmento termina después de que Hestia actualiza el Estado de Bell y él se prepara para cocinar.",
+        evidenceRefs: [
+          v01Chapter01Ref(214, 246, "Segmento 2 · relato de Bell sobre el rescate"),
+          v01Chapter01Ref(248, 263, "Segmento 2 · advertencia de Eina y Minotauro en el quinto piso"),
+          v01Chapter01Ref(268, 314, "Segmento 2 · motivación de Bell e información atribuida a Eina sobre Aizu"),
+          v01Chapter01Ref(352, 388, "Segmento 2 · intercambio de oro, gastos y consejo de Eina"),
+          v01Chapter01Ref(402, 432, "Segmento 2 · pasado de Bell, su abuelo y cambio de objetivo"),
+          v01Chapter01Ref(472, 486, "Segmento 2 · conversación de Bell y Hestia"),
+          v01Chapter01Ref(530, 556, "Segmento 2 · explicación de Familias y Gracia"),
+          v01Chapter01Ref(580, 606, "Segmento 2 · pasado de Hestia y promesa de Bell"),
+          v01Chapter01Ref(710, 726, "Segmento 2 · actualización del Estado de Bell"),
+          v01Chapter01Ref(760, 780, "Segmento 2 · sección de habilidades en blanco para Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch01-s03",
+        label: "Hestia observa la habilidad oculta de Bell",
+        lineStart: 786,
+        lineEnd: 825,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La perspectiva cambia a Hestia. Al comparar el Estado escrito con el de la espalda de Bell, observa la habilidad Deseo Inquebrantable y sus tres efectos descritos: acelera el crecimiento, dura mientras los sentimientos de Bell no cambien y su intensidad depende de la fuerza de esos sentimientos. El texto muestra esta lectura desde la perspectiva de Hestia; Bell había recibido una sección de Habilidades en blanco en la copia que consultó.",
+        evidenceRefs: [
+          v01Chapter01Ref(786, 810, "Segmento 3 · perspectiva de Hestia y observación del Estado"),
+          v01Chapter01Ref(811, 824, "Segmento 3 · Deseo Inquebrantable y reflexión de Hestia")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch01-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter01Ref(184, 200, "Eina Tulle en el Gremio") },
+      { id: "v01-ch01-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter01Ref(198, 200, "Identificación de Bell por Eina") },
+      { id: "v01-ch01-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter01Ref(240, 246, "Referencia al rescate y a Aizu") },
+      { id: "v01-ch01-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter01Ref(286, 286, "Afiliación de Aizu según Eina") },
+      { id: "v01-ch01-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01Chapter01Ref(240, 263, "Encuentro y explicación de Eina") },
+      { id: "v01-ch01-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter01Ref(184, 188, "Lugar de trabajo y asesoría de Eina") },
+      { id: "v01-ch01-entity-orario", name: "Orario", category: "location-candidate", sourceRef: v01Chapter01Ref(398, 402, "Ciudad a la que llega Bell") },
+      { id: "v01-ch01-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter01Ref(472, 486, "Conversación y relación de Bell con Hestia") },
+      { id: "v01-ch01-entity-hestia-familia", name: "Familia Hestia", category: "organization-candidate", sourceRef: v01Chapter01Ref(530, 540, "Explicación del concepto de Familia") },
+      { id: "v01-ch01-entity-goblins", name: "Goblins", category: "monster-group-candidate", sourceRef: v01Chapter01Ref(358, 360, "Monstruos derrotados por Bell") },
+      { id: "v01-ch01-entity-dryads", name: "Dríadas", category: "monster-group-candidate", sourceRef: v01Chapter01Ref(358, 360, "Monstruos derrotados por Bell") },
+      { id: "v01-ch01-entity-magic-stone", name: "Piedras Mágicas", category: "resource-candidate", sourceRef: v01Chapter01Ref(358, 360, "Recompensa del intercambio de oro") },
+      { id: "v01-ch01-entity-varisu", name: "Varisu", category: "currency-concept-candidate", sourceRef: v01Chapter01Ref(360, 362, "Ingreso obtenido por Bell") },
+      { id: "v01-ch01-entity-grandfather", name: "Abuelo de Bell", category: "character-candidate-unidentified", sourceRef: v01Chapter01Ref(402, 408, "Pariente que crió a Bell y le contó historias") },
+      { id: "v01-ch01-entity-unearthly-world", name: "Mundo Inferior", category: "world-concept-candidate", sourceRef: v01Chapter01Ref(516, 540, "Explicación atribuida a Hestia sobre la llegada de los Dioses") },
+      { id: "v01-ch01-entity-grace", name: "Gracia", category: "power-system-concept-candidate", sourceRef: v01Chapter01Ref(540, 556, "Explicación de la Gracia de los Dioses") },
+      { id: "v01-ch01-entity-state", name: "Estado", category: "character-progression-system-candidate", sourceRef: v01Chapter01Ref(710, 726, "Actualización del Estado de Bell") },
+      { id: "v01-ch01-entity-unbreakable-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: v01Chapter01Ref(811, 824, "Habilidad visible desde la perspectiva de Hestia") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch01-f01",
+        category: "character-and-guild-registration",
+        statement: "Eina Tulle trabaja como asesora del Gremio y recuerda que Bell Cranel se registró como Aventurero cuando tenía 14 años, casi dos semanas antes del momento en que lo ve regresar cubierto de sangre negra.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(184, 200, "Eina, el registro y la edad de Bell")]
+      },
+      {
+        id: "v01-ch01-f02",
+        category: "minotaur-rescue-recount",
+        statement: "Bell cuenta a Eina que bajó del segundo al quinto piso, encontró un Minotauro y fue salvado por Aizu Wallenstein. Cuando ella le tendió la mano, Bell se avergonzó y salió corriendo antes de poder agradecerle.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(234, 246, "Relato de Bell sobre el descenso y el rescate")]
+      },
+      {
+        id: "v01-ch01-f03",
+        category: "adventurer-safety",
+        statement: "Eina reprende a Bell por entrar solo y avanzar a pisos inferiores sin preparación; resume su consejo como que los Aventureros no deben lanzarse a la aventura y explica que deben tener cuidado, prepararse y priorizar la seguridad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(248, 258, "Advertencia de Eina y sentido de su consejo")]
+      },
+      {
+        id: "v01-ch01-f04",
+        category: "monster-appearance-and-attribution",
+        statement: "Eina considera extraordinario encontrar un Minotauro de nivel 2 en el quinto piso y dice que, según el conocimiento común, solo debería aparecer en el decimoquinto piso «o por debajo». La dirección exacta de esa última expresión se conserva ambigua en la traducción y la afirmación se mantiene atribuida a Eina.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(260, 263, "Explicación de Eina sobre la aparición del Minotauro")]
+      },
+      {
+        id: "v01-ch01-f05",
+        category: "character-motivation",
+        statement: "Bell admite que originalmente quería convertirse en Aventurero para vivir un encuentro predestinado con chicas hermosas; después del rescate, dice que su objetivo ha cambiado e incluye volver a encontrarse con Aizu Wallenstein.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(268, 280, "Motivación inicial y deseo de conocer a Wallenstein"), v01Chapter01Ref(428, 432, "Cambio de objetivo de Bell")]
+      },
+      {
+        id: "v01-ch01-f06",
+        category: "attributed-public-information",
+        statement: "Eina dice que solo puede compartir información conocida públicamente sobre Aizu: la nombra como espadachina y miembro principal de la Familia Loki, destaca su manejo de la espada y señala que derrotó sola a un grupo de monstruos de nivel 5; atribuye a ello el título de Princesa de la Espada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(282, 290, "Información pública que Eina comparte sobre Aizu")]
+      },
+      {
+        id: "v01-ch01-f07",
+        category: "attributed-reputation",
+        statement: "Eina añade que el nombre de Aizu se ha extendido entre los Dioses y le atribuye el elogio «Aizu no tiene paralelo en el mundo». La frase queda como alabanza reportada, no como un rango oficial independiente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(288, 292, "Elogio atribuido a los Dioses y reputación de Aizu")]
+      },
+      {
+        id: "v01-ch01-f08",
+        category: "attributed-relationship-status",
+        statement: "Eina dice a Bell que Aizu Wallenstein actualmente no está saliendo con nadie. La afirmación queda atribuida a lo que Eina comunica en esta conversación y no se convierte en un estado sentimental permanente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(310, 318, "Respuesta de Eina sobre la situación actual de Aizu")]
+      },
+      {
+        id: "v01-ch01-f09",
+        category: "economy-and-experience",
+        statement: "Bell entrega Piedras Mágicas obtenidas principalmente de Goblins y Dríadas y recibe 1200 Varisu. Explica que el ingreso fue bajo porque pasó menos tiempo en el Calabozo al huir de Aizu y porque debe cubrir reparaciones de su arma y comida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(352, 362, "Intercambio de oro e ingresos de Bell")]
+      },
+      {
+        id: "v01-ch01-f10",
+        category: "family-background-and-memory",
+        statement: "Bell cuenta que creció en una aldea rural cerca de Orario, que su abuelo lo crió y que, tras la muerte de este, tomó la riqueza restante y dejó la aldea. Recuerda que su abuelo le decía que un hombre no podía evitar desear un harén y que le contaba historias de héroes.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(402, 408, "Origen de Bell, muerte de su abuelo y consejo recordado"), v01Chapter01Ref(410, 422, "Historias de héroes y fantasía de Bell")]
+      },
+      {
+        id: "v01-ch01-f11",
+        category: "relationship-and-promise",
+        statement: "Cuando Hestia pregunta por su regreso y expresa preocupación, Bell le asegura que no permitirá que termine viviendo en la calle. Más adelante recuerda que esa promesa hecha al conocerla quedó profundamente grabada en su corazón.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(472, 486, "Preocupación de Hestia y respuesta de Bell"), v01Chapter01Ref(600, 608, "Promesa de Bell a Hestia")]
+      },
+      {
+        id: "v01-ch01-f12",
+        category: "familia-and-grace-explanation",
+        statement: "La narración explica que una Familia es la facción de un Dios y presenta la Gracia como un poder concedido a los miembros a cambio de que ayuden a sostener a la Familia. Bell resume la explicación de Hestia como un «Intercambio Equivalente»; la explicación se conserva atribuida a ella y a esta conversación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(530, 556, "Explicación de Familias y Gracia atribuida a Hestia")]
+      },
+      {
+        id: "v01-ch01-f13",
+        category: "hestia-background",
+        statement: "Bell cuenta que, según lo que Hestia le explicó, ella había descendido recientemente del Cielo y antes de conocerlo vivía en la Familia de una amiga, quien le facilitó la habitación situada bajo la iglesia. Estos datos quedan atribuidos a lo que Bell recuerda de la explicación de Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(580, 586, "Pasado de Hestia según lo que cuenta a Bell")]
+      },
+      {
+        id: "v01-ch01-f14",
+        category: "status-update",
+        statement: "Hestia actualiza el Estado de Bell, que permanece en nivel 1: Fuerza pasa de I77 a I82, Resistencia figura como I13, Destreza pasa de I93 a I96, Agilidad de H148 a H172 y Magia permanece en I0.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(706, 726, "Estado de Bell antes y después de la actualización")]
+      },
+      {
+        id: "v01-ch01-f15",
+        category: "hidden-skill-and-character-knowledge",
+        statement: "Desde la perspectiva de Hestia aparece en el Estado de Bell la habilidad Deseo Inquebrantable, descrita como aceleradora del crecimiento, activa mientras los sentimientos de Bell no cambien y con efectos determinados por la fuerza de esos sentimientos. La copia que Bell consulta muestra la sección de Habilidades en blanco; no se afirma que él conozca el nombre o los efectos en ese momento.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(760, 780, "Copia del Estado consultada por Bell"), v01Chapter01Ref(786, 824, "Perspectiva de Hestia y habilidad oculta")]
+      }
+    ],
+    interpretationLimits: [
+      "La frase de Eina sobre el piso 15 «o por debajo» se conserva sin normalizar la dirección de los pisos; esta unidad registra su explicación atribuida, no una regla de aparición independiente.",
+      "El número de 1000 cortejos fallidos se formula como una impresión o récord aparente dentro de la conversación, no como estadística verificable.",
+      "La frase de Eina sobre que Aizu no está saliendo con nadie se limita al momento de la conversación y a la información que ella dice conocer.",
+      "El elogio «Aizu no tiene paralelo en el mundo» se atribuye a lo que se ha extendido entre los Dioses; no se convierte en título oficial adicional.",
+      "La traducción escribe «Aizu»; no se crea una identidad distinta de Ais Wallenstein.",
+      "La frase recordada del abuelo sobre desear un harén y las historias heroicas se atribuyen al recuerdo de Bell y no se elevan a regla cultural universal.",
+      "Las explicaciones de Hestia sobre Familias, Gracia, mundo inferior y su pasado se conservan como información de esta conversación y no como una verificación externa independiente.",
+      "Los valores de Estado son el snapshot de esta actualización de Bell; no reemplazan estados de otros momentos.",
+      "Hestia puede ver la habilidad Deseo Inquebrantable en el Estado; la copia que Bell consulta muestra el bloque de Habilidades vacío. No se atribuye conocimiento de esos detalles a Bell.",
+      "El prólogo y el capítulo narran el rescate del mismo Minotauro; el registro existente EVT-DM-BELL-AIS-MINOTAUR-001 debe reutilizarse y ampliarse, nunca duplicarse.",
+      "La atracción de Bell por Aizu es unilateral en estas escenas; ni la información de Eina ni la conversación confirma reciprocidad."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
+    ["v01:1", CHAPTER_01_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
