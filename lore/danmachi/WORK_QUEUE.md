@@ -10,7 +10,7 @@
 - Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas. Prólogo y Capítulo 01 revisados desde el Markdown: 2/8 unidades, 4/36 segmentos, 23 hallazgos respaldados y 27 entradas de candidatos por unidad (no necesariamente únicos). Los 23 hallazgos siguen pendientes de aprobación humana.
 - No se crean personajes, eventos, relaciones ni afirmaciones de continuidad a partir de estas revisiones. La integración al canon permanece en cero.
 - El expediente histórico DMR-061 sigue intacto. Sus localizadores PDF y auditorías previas no se presentan como una nueva verificación MD-only.
-- Siguiente: continuar con el Capítulo 02, líneas 826–2055 (5 segmentos), con el mismo estándar MD-only; después seguir por el resto de las 32 unidades/segmentos narrativos pendientes. Solicitar aprobación humana de los 23 hallazgos ya registrados por separado. No modificar el Markdown fuente.
+- Siguiente: continuar con el Capítulo 02, líneas 826–2055 (5 segmentos), con el mismo estándar MD-only; después completar las seis unidades restantes y sus 32 segmentos narrativos. Solicitar aprobación humana de los 23 hallazgos ya registrados por separado. No modificar el Markdown fuente.
 
 ---
 
