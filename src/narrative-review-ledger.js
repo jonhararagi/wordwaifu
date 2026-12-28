@@ -11078,12 +11078,505 @@
     canonAssertions: []
   });
 
+  const V01_CHAPTER_05_TITLE = "Capítulo 05 · La Broma de la Diosa";
+  function v01Chapter05Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_05_TITLE,
+      sectionPath: [V01_CHAPTER_05_TITLE, section]
+    };
+  }
+
+  const CHAPTER_05_V01 = Object.freeze({
+    id: "dmr-066-v01-ch05",
+    volumeId: "v01",
+    chapterNumber: 5,
+    unitType: "chapter",
+    title: V01_CHAPTER_05_TITLE,
+    lineStart: 3674,
+    lineEnd: 5577,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter05Ref(3674, 5577, "Capítulo completo"),
+    summary: "Bell continúa explorando el Calabozo y derrota Goblins y un Dungeon Lizard con la fuerza ganada, mientras Eina organiza el Festival de Monstruos en la superficie. Hestia pasa dos días insistiendo ante Hefesto para que fabrique un arma para Bell; le explica que quiere ser su fuerza y Hefesto acepta crear personalmente una daga de Mithril, con la condición de que Hestia pague la deuda. Bell sale a explorar y, tras devolver el monedero olvidado de Seal con la ayuda de Anya y Ryuu, conoce detalles del Festival de Monstruos. Freya y Loki se reúnen con Aizu y hablan sobre la persona en la que Freya se ha fijado; Freya reconoce que Bell es débil pero puro y atractivo, y lo ve dirigirse al coliseo. Hefesto entrega a Hestia una daga negra terminada, llamada Daga de Hestia, que ella desea mostrarle a Bell. Durante el Festival, Hestia y Bell se encuentran y pasan un rato juntos como una cita mientras buscan a Seal. En paralelo, Freya utiliza su Encanto para neutralizar a trabajadores y guardias, toma las llaves de los establos y libera un Silverback, al que envía tras una pequeña diosa. El capítulo termina cuando Bell y Hestia ven al Silverback correr hacia ellos; Bell reconoce la amenaza y retrocede para protegerla, sin que se narre el resultado del encuentro.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch05-s01",
+        label: "Bell avanza por el Calabozo y derrota nuevos monstruos",
+        lineStart: 3674,
+        lineEnd: 3915,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell sigue avanzando por el Calabozo después del encuentro con Bete y vence monstruos usando el aumento de fuerza de su Estado. Derrota Goblins y un Dungeon Lizard, y aprovecha su mochila y el entorno para superar una situación difícil. El texto muestra que aún está aprendiendo a manejar el nuevo poder y que sigue explorando sin contar con armadura completa ni un Ayudante.",
+        evidenceRefs: [
+          v01Chapter05Ref(3676, 3758, "Segmento 1 · Bell continúa la exploración y combate"),
+          v01Chapter05Ref(3760, 3844, "Segmento 1 · uso de fuerza y equipo contra monstruos"),
+          v01Chapter05Ref(3846, 3913, "Segmento 1 · avance, botín y regreso a la superficie")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s02",
+        label: "Hestia insiste ante Hefesto para conseguir un arma",
+        lineStart: 3916,
+        lineEnd: 4073,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia permanece dos días en dogeza ante Hefesto después de que esta rechaza fabricar un arma sin pago apropiado. Hestia explica que quiere convertirse en la fuerza de Bell y darle un arma que le abra camino, porque él la ha sostenido y ella odia no poder hacer nada por él. Hefesto acepta hacerla personalmente, pero deja claro que será una deuda que Hestia deberá pagar. Elige Mithril y prepara su martillo, aunque considera el dilema de fabricar un arma poderosa para un Aventurero de 14 años que acaba de recibir la Gracia.",
+        evidenceRefs: [
+          v01Chapter05Ref(3924, 3974, "Segmento 2 · negativa inicial y petición persistente de Hestia"),
+          v01Chapter05Ref(3976, 4016, "Segmento 2 · dogeza y explicación de la voluntad de Hestia"),
+          v01Chapter05Ref(4018, 4054, "Segmento 2 · Hefesto acepta y fija la deuda"),
+          v01Chapter05Ref(4056, 4073, "Segmento 2 · Hefesto selecciona Mithril y evalúa el arma")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s03",
+        label: "Bell devuelve el monedero de Seal y conoce el Festival de Monstruos",
+        lineStart: 4074,
+        lineEnd: 4287,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell sale hacia el Calabozo el tercer día, pero Anya lo llama desde La Señora de la Abundancia y le pide que lleve a Seal su monedero olvidado. Ryuu aclara que Seal usó un día libre para visitar el Festival de Monstruos. Anya explica que el festival se celebra una vez al año, lo organiza la Familia Ganesha y consiste en domar monstruos capturados del Calabozo en el coliseo. Bell queda sorprendido por la idea de domar monstruos y decide entregar el monedero y conocer el evento.",
+        evidenceRefs: [
+          v01Chapter05Ref(4080, 4154, "Segmento 3 · Anya entrega el monedero para Seal"),
+          v01Chapter05Ref(4156, 4218, "Segmento 3 · Ryuu explica la ausencia de Seal"),
+          v01Chapter05Ref(4220, 4285, "Segmento 3 · Anya explica el Festival de Monstruos")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s04",
+        label: "Freya y Loki conversan antes del Festival",
+        lineStart: 4288,
+        lineEnd: 4433,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La Calle Principal del Este se llena de puestos y banderas por el Festival de Monstruos. Freya observa la multitud desde una cafetería y se reúne con Loki, quien llega acompañada por Aizu. Loki bromea con que quiere una cita con Aizu durante el festival y señala que esta debería descansar después de la expedición. Freya reconoce que la Princesa Espada es una integrante destacada de Loki Familia.",
+        evidenceRefs: [
+          v01Chapter05Ref(4292, 4342, "Segmento 4 · ambiente festivo de la Calle Principal del Este"),
+          v01Chapter05Ref(4344, 4386, "Segmento 4 · Freya observa a la multitud y recibe a Loki"),
+          v01Chapter05Ref(4388, 4431, "Segmento 4 · Aizu acompaña a Loki y conversación sobre el descanso")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s05",
+        label: "Freya revela su interés por un joven aventurero",
+        lineStart: 4434,
+        lineEnd: 4697,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Freya y Loki hablan en privado sobre la actividad reciente de Freya y la razón por la que asistió al Banquete. Loki sospecha que Freya está interesada en un miembro de alguna Familia. Freya describe al joven como poco fuerte y poco fiable comparado con las Familias de ambas, pero también como encantador y puro, y dice que vio en él un brillo que nunca había visto. Al mirar hacia la calle reconoce a Bell, que se dirige al coliseo, y se marcha para seguirlo. Aizu también mira hacia la calle después de que Freya se retira.",
+        evidenceRefs: [
+          v01Chapter05Ref(4440, 4498, "Segmento 5 · Loki pregunta a Freya por su actividad"),
+          v01Chapter05Ref(4500, 4582, "Segmento 5 · Freya habla del joven que le interesa"),
+          v01Chapter05Ref(4584, 4658, "Segmento 5 · Freya recuerda su encuentro con el chico"),
+          v01Chapter05Ref(4660, 4695, "Segmento 5 · Freya ve a Bell y se retira")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s06",
+        label: "Hefesto entrega la Daga de Hestia",
+        lineStart: 4698,
+        lineEnd: 4869,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hefesto entrega a Hestia una caja con una daga negra, incluida su vaina y empuñadura. Hestia propone llamarla Daga del Amor, pero Hefesto sugiere el nombre Daga de Hestia. La fabricación se presenta como una obra personal de Hefesto destinada a Bell. Hestia mantiene la deuda y sale emocionada para mostrársela. En el camino ve un folleto del Festival de Monstruos y decide ir al coliseo para encontrar a Bell.",
+        evidenceRefs: [
+          v01Chapter05Ref(4704, 4760, "Segmento 6 · entrega de la daga y propuesta de nombre"),
+          v01Chapter05Ref(4762, 4814, "Segmento 6 · deuda y reacción de Hestia"),
+          v01Chapter05Ref(4816, 4867, "Segmento 6 · Hestia sale y decide ir al Festival")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s07",
+        label: "Hestia encuentra a Bell y lo invita a una cita",
+        lineStart: 4870,
+        lineEnd: 5077,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia alcanza a Bell en la multitud y le propone una cita. Bell se sorprende, pues había ido al Festival para buscar a Seal y devolver su monedero, pero Hestia convierte ambas actividades en una salida conjunta. Caminan tomados de la mano, comparten crepes y se alimentan mutuamente; Bell se siente avergonzado, pero reconoce que disfruta verla feliz y comprende que rara vez habían podido pasar tiempo juntos fuera del trabajo y el Calabozo.",
+        evidenceRefs: [
+          v01Chapter05Ref(4874, 4922, "Segmento 7 · Hestia aparece y propone una cita"),
+          v01Chapter05Ref(4924, 4988, "Segmento 7 · Bell intenta explicar su tarea y Hestia propone hacer ambas cosas"),
+          v01Chapter05Ref(4990, 5036, "Segmento 7 · crepes y alimentación mutua"),
+          v01Chapter05Ref(5038, 5075, "Segmento 7 · Bell reflexiona sobre pasar tiempo juntos")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s08",
+        label: "El Festival de Monstruos comienza y Eina teme un incidente",
+        lineStart: 5078,
+        lineEnd: 5233,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En el coliseo comienza el evento principal del Festival de Monstruos con una Battle Jabalí y una domadora de la Familia Ganesha. Eina y el personal del Gremio trabajan en la orientación y seguridad del público. Eina cuestiona el riesgo de trasladar monstruos desde el Calabozo a la superficie para un espectáculo. Bell y Hestia llegan buscando a Seal; Eina los encuentra, se presenta ante Hestia y esta la advierte de forma celosa para que mantenga sus asuntos personales separados de su trabajo. El personal informa que varios vigilantes de la entrada oeste han colapsado tras aparentes efectos de embriaguez, lo que aumenta la inquietud de Eina.",
+        evidenceRefs: [
+          v01Chapter05Ref(5082, 5138, "Segmento 8 · inicio del espectáculo y domadora de Ganesha Familia"),
+          v01Chapter05Ref(5140, 5188, "Segmento 8 · trabajo del Gremio y preocupación de Eina por el riesgo"),
+          v01Chapter05Ref(5190, 5218, "Segmento 8 · Bell y Hestia se encuentran con Eina"),
+          v01Chapter05Ref(5220, 5231, "Segmento 8 · personal de la entrada oeste colapsado")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s09",
+        label: "Freya invade los establos y libera un Silverback",
+        lineStart: 5234,
+        lineEnd: 5431,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En el área de establos bajo el coliseo, una trabajadora de la Familia Ganesha encuentra a los empleados y guardias incapacitados. Freya aparece detrás de ella, usa su Encanto para dominar su voluntad y obtener el llavero de los establos. Tras neutralizarla, entra en el lugar, selecciona un Silverback y lo libera. Freya sabe que Bell se encuentra en el festival y desea observar su reacción heroica; le ordena al monstruo que persiga a una pequeña diosa. En su pensamiento reconoce que el chico podría morir, pero no abandona su decisión.",
+        evidenceRefs: [
+          v01Chapter05Ref(5240, 5298, "Segmento 9 · establos y empleados incapacitados"),
+          v01Chapter05Ref(5300, 5348, "Segmento 9 · Freya usa Encanto y obtiene las llaves"),
+          v01Chapter05Ref(5350, 5388, "Segmento 9 · Freya selecciona y libera al Silverback"),
+          v01Chapter05Ref(5390, 5429, "Segmento 9 · Freya envía al Silverback tras una pequeña diosa")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s10",
+        label: "El Silverback irrumpe en la calle",
+        lineStart: 5432,
+        lineEnd: 5491,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell y Hestia recorren el exterior del coliseo buscando a Seal. Hestia se molesta porque Bell ha hablado con Eina y el intercambio parece una reprimenda celosa. Bell percibe un sonido urgente distinto del ruido del festival; inmediatamente se oye el rugido del monstruo y el Silverback irrumpe por el camino que conduce desde el coliseo.",
+        evidenceRefs: [
+          v01Chapter05Ref(5436, 5470, "Segmento 10 · Bell y Hestia buscan a Seal"),
+          v01Chapter05Ref(5472, 5491, "Segmento 10 · Hestia se molesta y aparece el rugido del Silverback")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s11",
+        label: "El Silverback busca a la pequeña diosa",
+        lineStart: 5492,
+        lineEnd: 5545,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Silverback avanza con excitación, siguiendo el impulso que Freya le ha dejado: perseguir a una pequeña diosa. Derriba un carruaje y altera a la multitud. Cuando localiza a Hestia entre las personas reunidas, la identifica como el objetivo y se acerca a ella.",
+        evidenceRefs: [
+          v01Chapter05Ref(5494, 5528, "Segmento 11 · Silverback recorre la calle y causa daños"),
+          v01Chapter05Ref(5530, 5543, "Segmento 11 · el monstruo identifica a Hestia y se acerca")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s12",
+        label: "Bell reconoce el peligro y protege a Hestia",
+        lineStart: 5546,
+        lineEnd: 5577,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Al ver al Silverback frente a ellos, Bell toma las manos de Hestia y retrocede. Reconoce la sensación de impotencia que experimentó ante el Minotauro; el capítulo cierra con Bell y Hestia frente al monstruo, sin contar todavía el desenlace del encuentro.",
+        evidenceRefs: [
+          v01Chapter05Ref(5548, 5577, "Segmento 12 · Bell percibe el peligro y retrocede con Hestia")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch05-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter05Ref(3676, 3700, "Bell explora el Calabozo") },
+      { id: "v01-ch05-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(3950, 4016, "Hestia suplica a Hefesto") },
+      { id: "v01-ch05-entity-hephaestus", name: "Hefesto", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(3928, 3948, "Hefesto rechaza fabricar el arma") },
+      { id: "v01-ch05-entity-hephaestus-familia", name: "Familia Hefesto", category: "organization-candidate", sourceRef: v01Chapter05Ref(3940, 3960, "Política de fabricación y venta de armas") },
+      { id: "v01-ch05-entity-mithril", name: "Mithril", category: "material-candidate", sourceRef: v01Chapter05Ref(4056, 4066, "Material elegido por Hefesto") },
+      { id: "v01-ch05-entity-hephaestus-hammer", name: "Martillo de Hefesto", category: "tool-candidate", sourceRef: v01Chapter05Ref(4056, 4060, "Herramienta que Hefesto prepara") },
+      { id: "v01-ch05-entity-hephaestus-dagger", name: "Daga de Hestia", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter05Ref(4704, 4736, "Entrega y propuesta de nombre") },
+      { id: "v01-ch05-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter05Ref(4084, 4154, "Monedero que Bell debe entregar a Seal") },
+      { id: "v01-ch05-entity-anya", name: "Anya", category: "character-candidate", sourceRef: v01Chapter05Ref(4084, 4154, "Empleada que entrega el monedero") },
+      { id: "v01-ch05-entity-ryuu", name: "Ryuu", category: "character-candidate-source-variant", sourceRef: v01Chapter05Ref(4156, 4184, "Empleada elfa que explica la ausencia de Seal") },
+      { id: "v01-ch05-entity-monster-festival", name: "Festival de Monstruos", category: "festival-event-candidate", sourceRef: v01Chapter05Ref(4220, 4258, "Festival anual organizado por Ganesha Familia") },
+      { id: "v01-ch05-entity-ganesha-family", name: "Familia Ganesha", category: "organization-candidate", sourceRef: v01Chapter05Ref(4232, 4258, "Familia que organiza el festival") },
+      { id: "v01-ch05-entity-coliseum", name: "Coliseo", category: "location-candidate", sourceRef: v01Chapter05Ref(4244, 4254, "Lugar del Festival de Monstruos") },
+      { id: "v01-ch05-entity-freya", name: "Freya", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(4344, 4380, "Freya observa el Festival") },
+      { id: "v01-ch05-entity-loki", name: "Loki", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(4358, 4386, "Loki se reúne con Freya") },
+      { id: "v01-ch05-entity-ais", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter05Ref(4388, 4428, "Aizu acompaña a Loki") },
+      { id: "v01-ch05-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter05Ref(5144, 5188, "Personal del Gremio trabaja en el festival") },
+      { id: "v01-ch05-entity-battle-jabali", name: "Battle Jabalí", category: "monster-candidate", sourceRef: v01Chapter05Ref(5084, 5114, "Monstruo del espectáculo inicial") },
+      { id: "v01-ch05-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter05Ref(5148, 5218, "Eina en el coliseo") },
+      { id: "v01-ch05-entity-orario", name: "Orario", category: "location-candidate", sourceRef: v01Chapter05Ref(4292, 4308, "Calle Principal del Este") },
+      { id: "v01-ch05-entity-babel", name: "Babel", category: "landmark-candidate", sourceRef: v01Chapter05Ref(4310, 4320, "Torre de Orario visible desde la calle") },
+      { id: "v01-ch05-entity-monster-stables", name: "Establos de Monstruos", category: "facility-candidate", sourceRef: v01Chapter05Ref(5242, 5264, "Área de custodia de monstruos") },
+      { id: "v01-ch05-entity-silverback", name: "Silverback", category: "monster-candidate", sourceRef: v01Chapter05Ref(5350, 5388, "Freya elige el monstruo") },
+      { id: "v01-ch05-entity-mia", name: "Mia", category: "character-candidate", sourceRef: v01Chapter05Ref(3920, 3944, "Dueña de La Señora de la Abundancia en el recuerdo de Bell") },
+      { id: "v01-ch05-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter05Ref(4082, 4090, "Anya y Ryuu trabajan en el establecimiento") },
+      { id: "v01-ch05-entity-taxi", name: "Carruaje de transporte", category: "transport-candidate", sourceRef: v01Chapter05Ref(4828, 4848, "Hestia toma un carruaje hacia el Festival") },
+      { id: "v01-ch05-entity-philia", name: "Philia", category: "festival-event-candidate", sourceRef: v01Chapter05Ref(4798, 4808, "Hestia identifica el Festival anual de Philia") },
+      { id: "v01-ch05-entity-encanto", name: "Encanto", category: "power-concept-candidate", sourceRef: v01Chapter05Ref(5300, 5348, "Freya domina a los trabajadores con Encanto") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch05-f01",
+        category: "bell-continues-dungeon-exploration",
+        statement: "Bell continúa explorando el Calabozo después del encuentro con Bete y utiliza el aumento de fuerza de su Estado para enfrentar monstruos en los pisos superiores. El texto muestra que sigue aprendiendo a manejar ese nuevo poder mientras lucha sin apoyo de un Ayudante.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3676, 3758, "Bell continúa explorando y combatiendo")]
+      },
+      {
+        id: "v01-ch05-f02",
+        category: "monster-combat-and-equipment",
+        statement: "Bell derrota Goblins y un Dungeon Lizard; en una de las situaciones aprovecha su mochila y el entorno como parte de su estrategia. No se presenta el resultado como prueba de que ya domina por completo su nueva fuerza.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3760, 3844, "Combates y uso del equipo")]
+      },
+      {
+        id: "v01-ch05-f03",
+        category: "hephaestus-initial-refusal",
+        statement: "Hefesto rechaza inicialmente fabricar un arma para Bell sin una compensación apropiada. Explica que los productos de su Familia requieren un precio justo y que no puede devaluar el trabajo de sus herreros principales solo por su amistad con Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3928, 3974, "Hefesto explica su negativa")]
+      },
+      {
+        id: "v01-ch05-f04",
+        category: "hestia-asks-to-be-bells-strength",
+        statement: "Hestia insiste ante Hefesto durante dos días y explica que quiere ser la fuerza de Bell: desea darle un arma que le abra camino porque él la ha ayudado y ella odia no poder hacer nada por él.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3976, 4016, "Dogeza y confesión de Hestia")]
+      },
+      {
+        id: "v01-ch05-f05",
+        category: "hephaestus-accepts-with-debt",
+        statement: "Hefesto acepta fabricar personalmente el arma para Bell, pero aclara que el costo seguirá siendo una deuda que Hestia deberá pagar, incluso si le toma décadas o cientos de años.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4018, 4054, "Hefesto acepta y fija la deuda")]
+      },
+      {
+        id: "v01-ch05-f06",
+        category: "mithril-weapon-design",
+        statement: "Hefesto selecciona Mithril como material y prepara su martillo de herrería para fabricar el arma. La escena presenta una elección de material y preparación del trabajo, no una ficha técnica completa del arma.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4056, 4073, "Mithril y preparación de la forja")]
+      },
+      {
+        id: "v01-ch05-f07",
+        category: "seal-wallet-delivery",
+        statement: "Anya llama a Bell y le entrega un monedero que Seal olvidó en La Señora de la Abundancia, pidiéndole que se lo devuelva porque Bell es amigo de Seal.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4084, 4154, "Anya pide a Bell llevar el monedero")]
+      },
+      {
+        id: "v01-ch05-f08",
+        category: "seal-attends-festival",
+        statement: "Ryuu explica que Seal utilizó un día libre para visitar el Festival de Monstruos. La ausencia no se presenta como abandono del trabajo ni como un conflicto con Mia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4156, 4218, "Ryuu explica el día libre de Seal")]
+      },
+      {
+        id: "v01-ch05-f09",
+        category: "monster-festival-description",
+        statement: "Anya describe el Festival de Monstruos como un evento anual organizado por la Familia Ganesha en el coliseo, donde domadores exhiben monstruos capturados del Calabozo y buscan volverlos dóciles ante el público.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4220, 4285, "Anya explica el Festival de Monstruos")]
+      },
+      {
+        id: "v01-ch05-f10",
+        category: "festival-crowd-and-freya",
+        statement: "La Calle Principal del Este se llena de puestos, banderas y visitantes por el Festival. Freya observa la multitud desde una cafetería y se reúne allí con Loki.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4292, 4386, "Ambiente festivo y reunión de Freya con Loki")]
+      },
+      {
+        id: "v01-ch05-f11",
+        category: "loki-and-ais-at-festival",
+        statement: "Loki llega acompañada de Aizu Wallenstein y comenta que quiere pasar una cita con ella durante el Festival, mientras considera que Aizu debería descansar después de una expedición. Freya identifica a Aizu como la Princesa de la Espada, integrante destacada de Loki Familia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4388, 4431, "Aizu acompaña a Loki y conversación sobre el descanso")]
+      },
+      {
+        id: "v01-ch05-f12",
+        category: "freya-interest-in-a-young-adventurer",
+        statement: "Freya describe a Loki a un joven aventurero que le interesa: admite que no es fuerte ni fiable comparado con las Familias de ambas, pero lo considera puro, encantador y portador de un brillo que nunca había visto. La identidad del joven todavía no se nombra en esa parte de la conversación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4500, 4582, "Freya describe al joven que le interesa")]
+      },
+      {
+        id: "v01-ch05-f13",
+        category: "freya-recognizes-bell",
+        statement: "Freya ve a Bell entre la multitud mientras se dirige al coliseo y se marcha de la cafetería para seguirlo. Aizu también mira hacia la calle después de la partida de Freya.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4584, 4695, "Freya ve a Bell y se retira")]
+      },
+      {
+        id: "v01-ch05-f14",
+        category: "hestia-dagger-delivery",
+        statement: "Hefesto entrega a Hestia una daga negra terminada, con vaina y empuñadura negras. Hefesto propone el nombre Daga de Hestia después de que Hestia sugiera en broma Daga del Amor; la entrega de la obra se presenta como producto de su trabajo personal.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4704, 4760, "Hefesto entrega y propone el nombre del arma")]
+      },
+      {
+        id: "v01-ch05-f15",
+        category: "hestia-weapon-debt",
+        statement: "Hestia reconoce que la daga se le presta y que debe pagarla; no se cancela la deuda por la amistad con Hefesto.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4762, 4788, "Hefesto recuerda que el arma es una deuda")]
+      },
+      {
+        id: "v01-ch05-f16",
+        category: "hestia-goes-to-monster-festival",
+        statement: "Hestia descubre un folleto del Festival de Monstruos, supone que Bell podría haber ido al coliseo y toma un carruaje hacia la Calle Principal del Este. Paga 90 Varisu por el viaje y deja el cambio como propina, aunque el conductor le indica que solo había entregado el importe exacto.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4790, 4867, "Hestia decide ir al Festival y toma un carruaje")]
+      },
+      {
+        id: "v01-ch05-f17",
+        category: "freya-misdirects-hestia",
+        statement: "En un callejón Hestia se encuentra con Freya, le pregunta si ha visto a Bell y describe su cabello blanco y ojos rojos. Freya le indica una ruta hacia la Calle Principal del Este diciendo que lo vio dirigirse al coliseo; Hestia acepta esa indicación y se marcha.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4850, 4869, "Encuentro de Hestia y Freya") , v01Chapter05Ref(4870, 4888, "Hestia alcanza a Bell en la Calle Principal")]
+      },
+      {
+        id: "v01-ch05-f18",
+        category: "hestia-and-bell-date",
+        statement: "Hestia encuentra a Bell entre la multitud, le toma la mano y le propone que disfruten juntos del Festival como una cita. Bell intenta explicar que buscaba a Seal para devolverle su monedero, pero Hestia convierte ambas tareas en una salida compartida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4874, 4988, "Hestia propone una cita y Bell explica su tarea")]
+      },
+      {
+        id: "v01-ch05-f19",
+        category: "shared-festival-outing",
+        statement: "Bell y Hestia recorren los puestos, comparten crepes y se alimentan mutuamente. Bell se siente avergonzado, pero reconoce que disfruta ver a Hestia feliz y piensa que rara vez habían podido hacer algo juntos fuera del trabajo y el Calabozo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4990, 5075, "Comida compartida y reflexión de Bell")]
+      },
+      {
+        id: "v01-ch05-f20",
+        category: "battle-jabali-performance",
+        statement: "El evento principal del Festival de Monstruos comienza con una Battle Jabalí y una domadora de la Familia Ganesha, que evita los ataques del monstruo y busca domarlo en lugar de derrotarlo ante aproximadamente cincuenta mil espectadores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5082, 5138, "Inicio del espectáculo de domadura en el coliseo")]
+      },
+      {
+        id: "v01-ch05-f21",
+        category: "guild-safety-concern",
+        statement: "Eina y otros empleados del Gremio trabajan en la orientación y gestión del público del Festival. Eina cuestiona el riesgo de transportar monstruos desde el Calabozo a la superficie para un espectáculo y teme que ocurra un incidente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5140, 5188, "Eina evalúa el riesgo del festival")]
+      },
+      {
+        id: "v01-ch05-f22",
+        category: "bell-hestia-meet-eina",
+        statement: "Bell y Hestia encuentran a Eina mientras buscan a Seal. Eina se presenta a Hestia como la asesora de Bell en el Gremio; Hestia le pregunta si ha utilizado su cargo para mirar a Bell por motivos personales y Eina responde que separa sus asuntos privados y oficiales.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5190, 5218, "Encuentro de Bell, Hestia y Eina")]
+      },
+      {
+        id: "v01-ch05-f23",
+        category: "festival-guards-incapacitated",
+        statement: "El personal informa que varios vigilantes de la entrada oeste han colapsado y parecen intoxicados o debilitados, aunque no tienen lesiones visibles. Eina siente inquietud y teme que ocurra algo anormal durante el Festival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5220, 5231, "Aviso sobre trabajadores de la entrada oeste")]
+      },
+      {
+        id: "v01-ch05-f24",
+        category: "monster-stables-breach",
+        statement: "Una trabajadora de la Familia Ganesha entra en el área subterránea de establos de monstruos y encuentra incapacitados a los cuatro porteros del lugar. El espacio contiene monstruos capturados y es una zona de control para trasladarlos al coliseo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5240, 5298, "Establos de monstruos y guardias incapacitados")]
+      },
+      {
+        id: "v01-ch05-f25",
+        category: "freya-uses-charm-and-takes-keys",
+        statement: "Freya aparece detrás de la trabajadora, usa su Encanto para privarla de voluntad y consigue que le entregue las llaves de los establos. La trabajadora queda incapacitada después de que Freya se aleja.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5300, 5348, "Freya domina a la trabajadora y obtiene las llaves")]
+      },
+      {
+        id: "v01-ch05-f26",
+        category: "freya-releases-silverback",
+        statement: "Freya utiliza las llaves para liberar un Silverback y le ordena perseguir a una pequeña diosa. En sus pensamientos relaciona el acto con su deseo de provocar una reacción de Bell durante el Festival y reconoce que la situación podría ponerlo en peligro.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5350, 5429, "Freya elige al Silverback y lo envía tras una pequeña diosa")]
+      },
+      {
+        id: "v01-ch05-f27",
+        category: "silverback-enters-festival-street",
+        statement: "Mientras Bell y Hestia buscan a Seal, escuchan un rugido urgente distinto del ruido del Festival y el Silverback irrumpe por el camino que conduce desde el coliseo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5436, 5491, "Bell y Hestia oyen el rugido y aparece el Silverback")]
+      },
+      {
+        id: "v01-ch05-f28",
+        category: "silverback-targets-hestia",
+        statement: "El Silverback sigue el impulso que Freya le dejó de perseguir a una pequeña diosa, derriba un carruaje y termina identificando a Hestia entre la multitud como el objetivo al que debe acercarse.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5494, 5543, "El Silverback busca y encuentra a Hestia")]
+      },
+      {
+        id: "v01-ch05-f29",
+        category: "bell-protects-hestia-from-silverback",
+        statement: "Al ver al Silverback frente a ellos, Bell toma las manos de Hestia y retrocede para protegerla. Reconoce la sensación de impotencia que experimentó ante el Minotauro; el capítulo termina con ambos frente al monstruo, sin narrar el resultado del encuentro.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5548, 5577, "Bell reconoce el peligro y retrocede con Hestia")]
+      }
+    ],
+    interpretationLimits: [
+      "La negativa inicial de Hefesto se refiere al precio y al trabajo de los herreros de su Familia; su aceptación posterior incluye una deuda que Hestia debe pagar.",
+      "La solicitud de Hestia y la aceptación inicial de Hefesto aparecen antes de la entrega de la daga; la fabricación y entrega se documentan después en el mismo capítulo.",
+      "La grafía «Daga de Hestia» se registra como nombre propuesto por Hefesto y entregado a Hestia en la escena; debe reconciliarse con el objeto existente sin crear un duplicado.",
+      "Bell no compra la daga blanca de la tienda durante la escena anterior; la nueva Daga de Hestia es un objeto fabricado por Hefesto y entregado a Hestia.",
+      "La salida de Bell a buscar a Seal y la propuesta de cita de Hestia ocurren en paralelo con el movimiento de Freya; no se atribuye a Bell conocimiento del plan de Freya.",
+      "La información sobre el Festival y la domesticación de monstruos se conserva atribuida a Anya y Ryuu donde corresponde; la evaluación de riesgo se atribuye a Eina.",
+      "Las variantes de escritura «Anya», «Ryu» y «Ryuu» se conservan como formas de la traducción; no se crean identidades duplicadas por diferencia ortográfica sin reconciliación.",
+      "La conversación entre Freya y Loki sobre Aizu y el joven que interesa a Freya se conserva desde sus perspectivas; no se infiere relación romántica de Aizu con nadie.",
+      "Freya usa Encanto para dominar al personal y liberar al Silverback; su motivación de provocar a Bell se conserva como pensamiento atribuido, no como conocimiento de Bell.",
+      "El capítulo termina cuando el Silverback se acerca a Hestia y Bell retrocede con ella; no se añade un combate, rescate o resultado que el capítulo no narra."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
     ["v01:1", CHAPTER_01_V01],
     ["v01:2", CHAPTER_02_V01],
     ["v01:3", CHAPTER_03_V01],
     ["v01:4", CHAPTER_04_V01],
+    ["v01:5", CHAPTER_05_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
