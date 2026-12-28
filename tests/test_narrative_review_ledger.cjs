@@ -845,3 +845,71 @@ assert.deepEqual(ledger.inspectAllChapters("v04").map(a=>a.sourceReviewComplete)
 assert.deepEqual(ledger.inspectAllChapters("v04").map(a=>a.narrativeReviewComplete),[false,false,false,false,false,false,false]);
 assert.equal(ledger.getChapterReview("v04",7),null);
 console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguous segments, 24 source-backed findings, 33 provisional candidates, Base64 and translator-note exclusion, human/canon gates.");
+
+
+ // DMR-066 · Volume 01 prologue, Markdown-only source review.
+ const sourceV01=ledger.getSource("v01");
+ const sourceV01InManifest=library.getVolumes().find(v=>v.id==="v01");
+ assert.ok(sourceV01InManifest);
+ assert.equal(sourceV01.path,sourceV01InManifest.path);
+ assert.equal(sourceV01.expectedBlobSha,sourceV01InManifest.sha);
+ const v01Prologue=ledger.getChapterReview("v01",0);
+ assert.ok(v01Prologue);
+ assert.equal(v01Prologue.unitType,"prologue");
+ assert.equal(v01Prologue.title,"Prologo - ¿Esta mal esperar un encuentro en el Calabozo?");
+ assert.equal(v01Prologue.lineStart,15);
+ assert.equal(v01Prologue.lineEnd,177);
+ assert.equal(v01Prologue.segments.length,1);
+ const v01PrologueAudit=ledger.inspectChapter(v01Prologue);
+ assert.equal(v01PrologueAudit.valid,true,v01PrologueAudit.issues.join(", "));
+ assert.equal(v01PrologueAudit.segmentCount,1);
+ assert.equal(v01PrologueAudit.mappedSegments,1);
+ assert.equal(v01PrologueAudit.sourceReviewedSegments,1);
+ assert.equal(v01PrologueAudit.humanReviewedSegments,0);
+ assert.equal(v01PrologueAudit.sourceBackedFindings,8);
+ assert.equal(v01PrologueAudit.sourceReviewComplete,true);
+ assert.equal(v01PrologueAudit.narrativeReviewComplete,false);
+ assert.equal(v01PrologueAudit.pendingNarrativeFindings,8);
+ assert.equal(v01PrologueAudit.entityCandidates,9);
+ assert.equal(v01PrologueAudit.integratedAssertions,0);
+ assert.equal(v01PrologueAudit.integrationComplete,false);
+ assert.equal(v01Prologue.canonAssertions.length,0);
+ assert.equal(v01Prologue.integration.characterRecordsCreated,0);
+ assert.equal(v01Prologue.integration.eventRecordsCreated,0);
+ assert.ok(v01Prologue.segments.every(s=>s.humanReviewStatus==="PENDING_HUMAN_VALIDATION"));
+ let v01Cursor=15;
+ for(const segment of v01Prologue.segments){
+  assert.equal(segment.lineStart,v01Cursor);
+  assert.ok(segment.evidenceRefs.length>0);
+  v01Cursor=segment.lineEnd+1;
+ }
+ assert.equal(v01Cursor,178);
+ const v01CandidateIds=new Set();
+ for(const entity of v01Prologue.entityCandidates){
+  assert.ok(!v01CandidateIds.has(entity.id));
+  v01CandidateIds.add(entity.id);
+  assert.equal(entity.sourceRef.volumeId,"v01");
+  assert.equal(entity.sourceRef.expectedBlobSha,sourceV01.expectedBlobSha);
+  assert.equal(entity.sourceRef.chapter,v01Prologue.title);
+  assert.ok(entity.sourceRef.lineStart>=15&&entity.sourceRef.lineEnd<=177);
+ }
+ for(const finding of v01Prologue.narrativeFindings){
+  assert.equal(finding.status,"PENDING_HUMAN_VALIDATION");
+  assert.equal(finding.sourceReviewStatus,"SOURCE_BACKED");
+  assert.ok(finding.sourceRefs.length>0);
+  for(const ref of finding.sourceRefs){
+   assert.equal(ref.volumeId,"v01");
+   assert.equal(ref.path,sourceV01.path);
+   assert.equal(ref.expectedBlobSha,sourceV01.expectedBlobSha);
+   assert.equal(ref.chapter,v01Prologue.title);
+   assert.ok(ref.lineStart>=15&&ref.lineEnd<=177);
+  }
+ }
+ assert.match(v01Prologue.narrativeFindings.find(f=>f.id==="v01-prologue-f03").statement,/ambigua/);
+ assert.match(v01Prologue.narrativeFindings.find(f=>f.id==="v01-prologue-f05").statement,/no nombra una técnica/);
+ assert.match(v01Prologue.narrativeFindings.find(f=>f.id==="v01-prologue-f08").statement,/no demuestra reciprocidad/);
+ const brokenV01=ledger.getChapterReview("v01",0);
+ brokenV01.segments[0].lineEnd-=1;
+ assert.equal(ledger.inspectChapter(brokenV01).valid,false);
+ assert.equal(ledger.getChapterReviews("v01").length,1);
+ console.log("PASS DMR-066 V01 prologue: source identity, line coverage, 8 source-backed findings, 9 provisional candidates and no premature canon integration.");
