@@ -911,7 +911,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  const brokenV01=ledger.getChapterReview("v01",0);
  brokenV01.segments[0].lineEnd-=1;
  assert.equal(ledger.inspectChapter(brokenV01).valid,false);
- assert.equal(ledger.getChapterReviews("v01").length,6);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
  console.log("PASS DMR-066 V01 prologue: source identity, line coverage, 8 source-backed findings, 9 provisional candidates and no premature canon integration.");
 
 
@@ -967,7 +967,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter01.narrativeFindings.find(f=>f.id==="v01-ch01-f08").statement,/no está saliendo con nadie/);
  assert.match(v01Chapter01.narrativeFindings.find(f=>f.id==="v01-ch01-f14").statement,/H172/);
  assert.match(v01Chapter01.narrativeFindings.find(f=>f.id==="v01-ch01-f15").statement,/no se afirma que él conozca/);
- assert.equal(ledger.getChapterReviews("v01").length,6);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
  console.log("PASS DMR-066 V01 Chapter 01: 3 contiguous source-reviewed segments, 15 source-backed findings, 18 provisional candidates and no canon integration.");
 
 
@@ -1024,7 +1024,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter02.narrativeFindings.find(f=>f.id==="v01-ch02-f12").statement,/G225/);
  assert.match(v01Chapter02.narrativeFindings.find(f=>f.id==="v01-ch02-f18").statement,/quinto piso/);
  assert.match(v01Chapter02.narrativeFindings.find(f=>f.id==="v01-ch02-f20").statement,/no se define una relación romántica/);
- assert.equal(ledger.getChapterReviews("v01").length,6);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
  console.log("PASS DMR-066 V01 Chapter 02: 5 contiguous source-reviewed segments, 22 source-backed findings, 23 provisional candidates and no canon integration.");
 
 
@@ -1080,7 +1080,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter03.narrativeFindings.find(f=>f.id==="v01-ch03-f07").statement,/sexto piso/);
  assert.match(v01Chapter03.narrativeFindings.find(f=>f.id==="v01-ch03-f14").statement,/cuatro War Shadows/);
  assert.match(v01Chapter03.narrativeFindings.find(f=>f.id==="v01-ch03-f15").statement,/sin revelar el resultado/);
- assert.equal(ledger.getChapterReviews("v01").length,6);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
  console.log("PASS DMR-066 V01 Chapter 03: 3 contiguous source-reviewed segments, 15 source-backed findings, 15 provisional candidates and no canon integration.");
 
 
@@ -1136,7 +1136,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f10").statement,/no me dejes sola/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f20").statement,/declaración posesiva de Loki/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f23").statement,/no describe la aceptación final/);
- assert.equal(ledger.getChapterReviews("v01").length,6);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
  console.log("PASS DMR-066 V01 Chapter 04: 4 contiguous source-reviewed segments, 23 source-backed findings, 23 provisional candidates and no canon integration.");
 
 
@@ -1195,5 +1195,63 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter05.narrativeFindings.find(f=>f.id==="v01-ch05-f25").statement,/privarla de voluntad/);
  assert.match(v01Chapter05.narrativeFindings.find(f=>f.id==="v01-ch05-f26").statement,/pequeña diosa/);
  assert.match(v01Chapter05.narrativeFindings.find(f=>f.id==="v01-ch05-f29").statement,/sin narrar el resultado/);
- assert.equal(ledger.getChapterReviews("v01").length,6);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
  console.log("PASS DMR-066 V01 Chapter 05: 12 contiguous source-reviewed segments, 29 source-backed findings, 28 provisional candidates and no canon integration.");
+
+
+ // DMR-066 · Volume 01 Chapter 06, seven Markdown segments.
+ const v01Chapter06=ledger.getChapterReview("v01",6);
+ assert.ok(v01Chapter06);
+ assert.equal(v01Chapter06.title,"Capitulo 06 - ¡Golpe de Pollo!");
+ assert.equal(v01Chapter06.lineStart,5578);
+ assert.equal(v01Chapter06.lineEnd,7105);
+ assert.equal(v01Chapter06.segments.length,7);
+ assert.deepEqual(v01Chapter06.segments.map(s=>[s.lineStart,s.lineEnd]),
+  [[5578,5711],[5712,6601],[6602,6683],[6684,6795],[6796,6815],[6816,6913],[6914,7105]]);
+ const v01Chapter06Audit=ledger.inspectChapter(v01Chapter06);
+ assert.equal(v01Chapter06Audit.valid,true,v01Chapter06Audit.issues.join(", "));
+ assert.equal(v01Chapter06Audit.segmentCount,7);
+ assert.equal(v01Chapter06Audit.mappedSegments,7);
+ assert.equal(v01Chapter06Audit.sourceReviewedSegments,7);
+ assert.equal(v01Chapter06Audit.humanReviewedSegments,0);
+ assert.equal(v01Chapter06Audit.sourceBackedFindings,27);
+ assert.equal(v01Chapter06Audit.sourceReviewComplete,true);
+ assert.equal(v01Chapter06Audit.narrativeReviewComplete,false);
+ assert.equal(v01Chapter06Audit.pendingNarrativeFindings,27);
+ assert.equal(v01Chapter06Audit.entityCandidates,27);
+ assert.equal(v01Chapter06Audit.integratedAssertions,0);
+ assert.equal(v01Chapter06Audit.integrationComplete,false);
+ assert.equal(v01Chapter06.canonAssertions.length,0);
+ assert.ok(v01Chapter06.segments.every(s=>s.humanReviewStatus==="PENDING_HUMAN_VALIDATION"));
+ let v01Chapter06Cursor=5578;
+ for(const segment of v01Chapter06.segments){
+  assert.equal(segment.lineStart,v01Chapter06Cursor);
+  assert.ok(segment.evidenceRefs.length>0);
+  v01Chapter06Cursor=segment.lineEnd+1;
+ }
+ assert.equal(v01Chapter06Cursor,7106);
+ for(const entity of v01Chapter06.entityCandidates){
+  assert.equal(entity.sourceRef.volumeId,"v01");
+  assert.equal(entity.sourceRef.expectedBlobSha,sourceV01.expectedBlobSha);
+  assert.equal(entity.sourceRef.chapter,v01Chapter06.title);
+  assert.ok(entity.sourceRef.lineStart>=5578&&entity.sourceRef.lineEnd<=7105);
+ }
+ for(const finding of v01Chapter06.narrativeFindings){
+  assert.equal(finding.status,"PENDING_HUMAN_VALIDATION");
+  assert.equal(finding.sourceReviewStatus,"SOURCE_BACKED");
+  assert.ok(finding.sourceRefs.length>0);
+  for(const ref of finding.sourceRefs){
+   assert.equal(ref.volumeId,"v01");
+   assert.equal(ref.path,sourceV01.path);
+   assert.equal(ref.expectedBlobSha,sourceV01.expectedBlobSha);
+   assert.equal(ref.chapter,v01Chapter06.title);
+   assert.ok(ref.lineStart>=5578&&ref.lineEnd<=7105);
+  }
+ }
+ assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f01").statement,/nueve monstruos/);
+ assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f10").statement,/E403/);
+ assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f11").statement,/propio Estado/);
+ assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f24").statement,/treinta horas/);
+ assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f27").statement,/no constituye confirmación objetiva/);
+ assert.equal(ledger.getChapterReviews("v01").length,7);
+ console.log("PASS DMR-066 V01 Chapter 06: 7 contiguous source-reviewed segments, 27 source-backed findings, 27 provisional candidates and no canon integration.");
