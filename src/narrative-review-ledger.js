@@ -10175,9 +10175,347 @@
     canonAssertions: []
   });
 
+  const V01_CHAPTER_02_TITLE = "Capitulo 02 – Y Entonces Corrí.";
+  function v01Chapter02Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_02_TITLE,
+      sectionPath: [V01_CHAPTER_02_TITLE, section]
+    };
+  }
+
+  const CHAPTER_02_V01 = Object.freeze({
+    id: "dmr-066-v01-ch02",
+    volumeId: "v01",
+    chapterNumber: 2,
+    unitType: "chapter",
+    title: V01_CHAPTER_02_TITLE,
+    lineStart: 826,
+    lineEnd: 2055,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter02Ref(826, 2055, "Capítulo completo"),
+    summary: "Bell despierta en la sede subterránea de la Familia Hestia y encuentra a Hestia dormida sobre él; sale temprano y, tras notar que tiene hambre, se encuentra con Seal Flover, quien le devuelve una Piedra Mágica que perdió y le ofrece pan y queso a cambio de que cene en el local donde trabaja. En el Calabozo, Bell recuerda que este existía antes del descenso de los Dioses, lucha solo contra una manada de Kobolds en el primer piso, recoge fragmentos de Piedra Mágica y una garra como botín, y continúa derrotando monstruos mientras carga el equipo sin un Ayudante. Su Estado muestra un aumento considerable de atributos. Hestia se marcha a una fiesta de su trabajo, por lo que Bell va a La Señora de la Abundancia, donde Seal trabaja para Mia. Allí coincide con un grupo de la Familia Loki; Bete ridiculiza el rescate del Minotauro y cuestiona si Bell merece ser Aventurero o estar cerca de Aizu. Riveria lo reprende, Aizu considera normal la reacción de Bell dadas las circunstancias y después observa su partida. Bell se aleja humillado y corre de regreso al Calabozo decidido a esforzarse para ser digno de estar frente a ella.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch02-s01",
+        label: "La mañana en la sede y el encuentro con Seal",
+        lineStart: 826,
+        lineEnd: 1077,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell despierta alrededor de las cinco en la sede subterránea de la Familia Hestia y descubre que Hestia duerme apoyada sobre su pecho. Se separa de ella sin despertarla y sale temprano. En la calle siente que alguien podría estar observándolo, pero no confirma que sea una amenaza. Seal Flover, una empleada de una cafetería, le devuelve una Piedra Mágica que se le había caído. Al notar que Bell no desayunó, le entrega pan y queso y le propone que cene en el local donde trabaja a cambio de aceptar la comida. Ambos intercambian sus nombres.",
+        evidenceRefs: [
+          v01Chapter02Ref(830, 885, "Segmento 1 · Hestia duerme en el sofá y Bell sale de la sede"),
+          v01Chapter02Ref(888, 924, "Segmento 1 · Bell sale temprano y percibe miradas"),
+          v01Chapter02Ref(928, 974, "Segmento 1 · encuentro con Seal y devolución de la Piedra Mágica"),
+          v01Chapter02Ref(976, 1074, "Segmento 1 · comida, invitación a cenar e intercambio de nombres")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s02",
+        label: "La manada de Kobolds, los recursos del Calabozo y la expedición",
+        lineStart: 1078,
+        lineEnd: 1383,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell recuerda que el Calabozo existía antes de que los Dioses descendieran y que, según el relato histórico que conoce, hubo personas que luchaban contra sus monstruos sin Gracia. En el primer piso lo persiguen seis Kobolds de un grupo inicial de ocho; ya había derrotado a dos antes de quedar rodeado. Usa su única daga de 20 centímetros, el terreno y una emboscada para derrotar a los perseguidores. Reflexiona que la Familia Hestia solo tiene un miembro y que no posee maestro ni compañeros que le enseñen a luchar. Extrae fragmentos de Piedra Mágica, recoge una garra como botín y recuerda las explicaciones de Eina sobre el núcleo del monstruo. También describe conocimientos y rumores sobre el Calabozo, derrota un Goblin y obtiene un diente como botín; cuando vuelve a aparecer un peligro, decide regresar a la superficie y aumentar sus ingresos.",
+        evidenceRefs: [
+          v01Chapter02Ref(1080, 1092, "Segmento 2 · Calabozo anterior a los Dioses y combatientes sin Gracia"),
+          v01Chapter02Ref(1118, 1134, "Segmento 2 · seis Kobolds persiguen a Bell en el primer piso"),
+          v01Chapter02Ref(1140, 1218, "Segmento 2 · emboscada, combate y derrota de los Kobolds"),
+          v01Chapter02Ref(1220, 1224, "Segmento 2 · falta de maestro, compañeros y entrenamiento"),
+          v01Chapter02Ref(1236, 1284, "Segmento 2 · extracción de piedras, garra como botín y falta de Ayudante"),
+          v01Chapter02Ref(1294, 1324, "Segmento 2 · explicación y conocimientos de Bell sobre el Calabozo"),
+          v01Chapter02Ref(1334, 1378, "Segmento 2 · Goblin, diente como botín y regreso a la superficie")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s03",
+        label: "La cena en La Señora de la Abundancia y la llegada de la Familia Loki",
+        lineStart: 1384,
+        lineEnd: 1939,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Después de actualizarse el Estado, Bell cuestiona el aumento de sus atributos y Hestia se enfada antes de salir a una fiesta de su lugar de trabajo. Bell va a La Señora de la Abundancia, donde Seal lo recibe y Mia, la dueña, bromea con servirle una gran cantidad de comida. Bell calcula sus gastos y su ingreso, mientras Seal le explica el ambiente del local y la política de Mia de emplear solo mujeres y dar la bienvenida a personas con diversas circunstancias. Más tarde entra un grupo de diez personas de la Familia Loki. Bell reconoce a Aizu y observa la celebración. Bete relata que el grupo había dejado escapar Minotauros durante el regreso desde el piso 17 y que Aizu mató al último en el quinto piso, donde encontró a Bell. Bete ridiculiza la reacción de Bell y lo llama débil y no apto; Riveria lo reprende y Aizu dice que, dadas las circunstancias, la reacción de Bell era normal. Bete continúa humillándolo y Bell abandona la tienda.",
+        evidenceRefs: [
+          v01Chapter02Ref(1386, 1428, "Segmento 3 · Estado actualizado y sorpresa de Bell"),
+          v01Chapter02Ref(1458, 1480, "Segmento 3 · Hestia se marcha a la fiesta de su trabajo"),
+          v01Chapter02Ref(1490, 1538, "Segmento 3 · llegada de Bell y bienvenida a La Señora de la Abundancia"),
+          v01Chapter02Ref(1540, 1632, "Segmento 3 · comida, gastos, deuda y conversación con Seal"),
+          v01Chapter02Ref(1668, 1708, "Segmento 3 · Mia, su política de contratación y Seal sobre el ambiente del local"),
+          v01Chapter02Ref(1706, 1768, "Segmento 3 · llegada de la Familia Loki y reacción de Bell al ver a Aizu"),
+          v01Chapter02Ref(1798, 1858, "Segmento 3 · relato del Minotauro y burla de Bete"),
+          v01Chapter02Ref(1860, 1938, "Segmento 3 · reproche de Riveria, respuesta de Aizu y humillación de Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s04",
+        label: "Aizu observa la partida de Bell",
+        lineStart: 1940,
+        lineEnd: 2013,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La escena cambia a la perspectiva de Aizu. Oye a Seal llamar a Bell y ve que él se aleja; intenta seguir con la mirada su figura, pero la pierde al final de la calle. Pronuncia su nombre y siente que le resuena de manera distinta a los nombres de sus compañeros. Loki se acerca físicamente y Aizu le retira las manos y la abofetea por tocarla de forma extraña; luego vuelve a mirar la calle, pero Bell ya no está.",
+        evidenceRefs: [
+          v01Chapter02Ref(1942, 1968, "Segmento 4 · Aizu observa salir a Bell y recuerda su nombre"),
+          v01Chapter02Ref(1970, 2004, "Segmento 4 · interacción física entre Loki y Aizu y reacción de Aizu"),
+          v01Chapter02Ref(2006, 2013, "Segmento 4 · Aizu vuelve a mirar la calle")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s05",
+        label: "La vergüenza de Bell y su determinación",
+        lineStart: 2014,
+        lineEnd: 2055,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell corre por la calle llorando y se reprocha haber sido débil y haber quedado como objeto de burla. Su frustración se dirige principalmente contra sí mismo por desear una recompensa sin haber hecho nada para merecerla. Concluye que debe esforzarse por completo para poder estar frente a una chica y corre hacia la entrada del Calabozo.",
+        evidenceRefs: [
+          v01Chapter02Ref(2016, 2040, "Segmento 5 · vergüenza, llanto y reproche hacia sí mismo"),
+          v01Chapter02Ref(2042, 2055, "Segmento 5 · decisión de esforzarse y regreso al Calabozo")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch02-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter02Ref(828, 830, "Bell despierta en la sede") },
+      { id: "v01-ch02-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter02Ref(846, 885, "Hestia en la sede de la Familia") },
+      { id: "v01-ch02-entity-hestia-familia", name: "Familia Hestia", category: "organization-candidate", sourceRef: v01Chapter02Ref(830, 830, "Base de la Familia Hestia") },
+      { id: "v01-ch02-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter02Ref(1072, 1074, "Presentación de Seal") },
+      { id: "v01-ch02-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter02Ref(1512, 1512, "Nombre del establecimiento") },
+      { id: "v01-ch02-entity-mia", name: "Mia", category: "character-candidate", sourceRef: v01Chapter02Ref(1600, 1600, "Dueña del establecimiento mencionada por Seal") },
+      { id: "v01-ch02-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter02Ref(1118, 1126, "Exploración del primer piso") },
+      { id: "v01-ch02-entity-kobold", name: "Kobold", category: "monster-candidate", sourceRef: v01Chapter02Ref(1126, 1130, "Manada de Kobolds") },
+      { id: "v01-ch02-entity-goblin", name: "Goblin", category: "monster-candidate", sourceRef: v01Chapter02Ref(1334, 1348, "Goblin y diente como botín") },
+      { id: "v01-ch02-entity-magic-stone", name: "Piedra Mágica", category: "resource-candidate", sourceRef: v01Chapter02Ref(956, 968, "Piedra Mágica devuelta por Seal") },
+      { id: "v01-ch02-entity-magic-lamp", name: "Lámpara de Piedra Mágica", category: "equipment-candidate", sourceRef: v01Chapter02Ref(840, 842, "Lámpara en la sede") },
+      { id: "v01-ch02-entity-varisu", name: "Varisu", category: "currency-concept-candidate", sourceRef: v01Chapter02Ref(1626, 1630, "Ingresos y gastos de Bell") },
+      { id: "v01-ch02-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter02Ref(966, 968, "Intercambio de Piedras Mágicas") },
+      { id: "v01-ch02-entity-dagger", name: "Daga de Bell", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter02Ref(1158, 1160, "Daga de veinte centímetros") },
+      { id: "v01-ch02-entity-kobold-claw", name: "Garra de Kobold", category: "loot-item-candidate", sourceRef: v01Chapter02Ref(1262, 1276, "Garra que queda tras retirar la Piedra Mágica") },
+      { id: "v01-ch02-entity-goblin-tooth", name: "Diente de Goblin", category: "loot-item-candidate", sourceRef: v01Chapter02Ref(1346, 1348, "Diente obtenido del Goblin") },
+      { id: "v01-ch02-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter02Ref(1726, 1726, "Bell reconoce a Aizu en la tienda") },
+      { id: "v01-ch02-entity-loki", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter02Ref(1736, 1736, "Identificación del grupo que entra al bar") },
+      { id: "v01-ch02-entity-bete", name: "Bete", category: "character-candidate", sourceRef: v01Chapter02Ref(1798, 1802, "Bete inicia el relato sobre el Minotauro") },
+      { id: "v01-ch02-entity-riveria", name: "Riveria", category: "character-candidate", sourceRef: v01Chapter02Ref(1894, 1894, "Riveria reprende a Bete") },
+      { id: "v01-ch02-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01Chapter02Ref(1802, 1822, "Relato de la persecución desde el piso 17 hasta el quinto") },
+      { id: "v01-ch02-entity-magic-fragment", name: "Fragmento de Piedra Mágica", category: "resource-candidate-distinct-size", sourceRef: v01Chapter02Ref(1248, 1250, "Fragmento de Kobold") },
+      { id: "v01-ch02-entity-helper", name: "Ayudante", category: "profession-candidate", sourceRef: v01Chapter02Ref(1282, 1284, "Función de recuperación y transporte de botín") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch02-f01",
+        category: "morning-at-hestia-familia",
+        statement: "Bell despierta temprano en la sede subterránea de la Familia Hestia y encuentra a Hestia dormida apoyada sobre su pecho. Se separa de ella sin despertarla y sale de la habitación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(830, 885, "Bell encuentra a Hestia dormida y sale de la sede")]
+      },
+      {
+        id: "v01-ch02-f02",
+        category: "seal-returns-magic-stone",
+        statement: "Seal Flover encuentra a Bell en la calle y le devuelve una Piedra Mágica que se le había caído de la riñonera; Bell reconoce que pudo haberla dejado suelta.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(956, 968, "Seal devuelve la Piedra Mágica")]
+      },
+      {
+        id: "v01-ch02-f03",
+        category: "seal-invites-bell-to-dinner",
+        statement: "Al notar que Bell no desayunó, Seal le ofrece pan y queso y le pide que cene esa noche en el establecimiento donde trabaja. Bell acepta la invitación y ambos intercambian sus nombres.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(994, 1060, "Comida, intercambio y acuerdo para cenar"), v01Chapter02Ref(1072, 1074, "Presentación de Bell y Seal")]
+      },
+      {
+        id: "v01-ch02-f04",
+        category: "dungeon-pre-divine-history",
+        statement: "Bell recuerda que el Calabozo existía antes del descenso de los Dioses y que, según la historia que conoce, personas del pasado combatieron a sus monstruos sin recibir la Gracia divina. Esta información se mantiene como relato histórico dentro de la narración, no como verificación independiente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1080, 1092, "Historia del Calabozo y combatientes sin Gracia")]
+      },
+      {
+        id: "v01-ch02-f05",
+        category: "kobold-pack-and-first-floor",
+        statement: "En el primer piso, Bell queda perseguido por seis Kobolds de un grupo inicial de ocho; había derrotado a dos antes de quedar rodeado. La narración considera inusual que los Kobolds formen un grupo de ese tamaño.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1118, 1134, "Número de Kobolds y persecución en el primer piso")]
+      },
+      {
+        id: "v01-ch02-f06",
+        category: "solo-combat-and-dagger",
+        statement: "Bell lucha solo con su única daga, de unos veinte centímetros, y utiliza una emboscada en una esquina, el cuerpo de un Kobold como escudo y el terreno para evitar quedar rodeado y derrotar a los perseguidores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1140, 1218, "Emboscada y combate contra Kobolds")]
+      },
+      {
+        id: "v01-ch02-f07",
+        category: "lack-of-training-support",
+        statement: "Bell explica que, al ser el único miembro de la Familia Hestia, no tiene compañeros ni un aventurero veterano que le enseñe a luchar. Considera que pedir entrenamiento a otras Familias podría complicar la relación entre facciones.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1218, 1224, "Bell habla de la falta de compañeros y entrenamiento")]
+      },
+      {
+        id: "v01-ch02-f08",
+        category: "magic-stone-and-monster-remains",
+        statement: "Bell extrae fragmentos de Piedra Mágica de los Kobolds y explica que, al retirar el núcleo, el cuerpo del monstruo se convierte en cenizas. Atribuye a Eina la explicación de que la Piedra Mágica es el núcleo y fuente de vida del monstruo, y que golpearla resulta eficaz, aunque romperla la inutiliza.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1236, 1258, "Extracción de las piedras y explicación atribuida a Eina")]
+      },
+      {
+        id: "v01-ch02-f09",
+        category: "kobold-claw-loot",
+        statement: "Al retirar la Piedra Mágica de un Kobold queda una garra que no se convierte en cenizas. Bell la identifica como botín y la guarda en la mochila; el relato dice que este tipo de partes pueden valer más que una Piedra Mágica si sirven como material para armas o armaduras.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1262, 1276, "Garra de Kobold como botín")]
+      },
+      {
+        id: "v01-ch02-f10",
+        category: "dungeon-knowledge-and-hearsay",
+        statement: "Bell describe lo que sabe o ha oído sobre el Calabozo: se repara a sí mismo, genera monstruos en sus paredes, produce cantidades limitadas por piso y los monstruos suelen permanecer en el nivel donde aparecen, aunque puede haber desplazamientos. También recuerda que la estructura y su material no han sido comprendidos por los estudiosos. Estos detalles se conservan como conocimiento narrado por Bell, no como conclusiones nuevas del programa.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1294, 1324, "Descripción del Calabozo y conocimiento atribuido a Bell")]
+      },
+      {
+        id: "v01-ch02-f11",
+        category: "goblin-and-loot",
+        statement: "Bell derrota a un Goblin en el primer piso y obtiene un diente como botín. Poco después otro peligro lo sorprende mientras carga la mochila y considera regresar a la superficie para intercambiar sus recompensas y seguir ahorrando dinero.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1334, 1378, "Goblin, diente y decisión de volver a la superficie")]
+      },
+      {
+        id: "v01-ch02-f12",
+        category: "status-growth-after-expedition",
+        statement: "Después de la expedición, el Estado de Bell continúa en nivel 1 y muestra: Fuerza I82→H120, Resistencia I13→I42, Destreza I96→H139, Agilidad H172→G225 y Magia I0. Bell se sorprende por la magnitud del aumento y cuestiona si la copia está equivocada; los valores se limitan a esta actualización.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1384, 1448, "Estado actualizado y reacción de Bell")]
+      },
+      {
+        id: "v01-ch02-f13",
+        category: "hestia-work-and-leaves",
+        statement: "Hestia se enfada por la reacción de Bell ante el Estado actualizado y le dice que salga a relajarse y coma una comida de lujo solo, porque su lugar de trabajo organiza una fiesta. Sale de la sede sin mirarlo a la cara.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1458, 1480, "Hestia abandona la sede para asistir a una fiesta")]
+      },
+      {
+        id: "v01-ch02-f14",
+        category: "hostess-and-mia",
+        statement: "Bell llega a La Señora de la Abundancia, donde Seal trabaja. La dueña es Mia, una enana que dirige el establecimiento y bromea con que Bell debe pagar por toda la comida que le sirvan; Seal admite que pidió a Mia que lo invitara para recibirlo con hospitalidad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1490, 1538, "Llegada de Bell al establecimiento y bienvenida"), v01Chapter02Ref(1590, 1604, "Seal explica el arreglo con Mia")]
+      },
+      {
+        id: "v01-ch02-f15",
+        category: "bell-expenses-and-seal-workplace",
+        statement: "Bell informa que obtuvo 4400 Varisu ese día, frente a unos 2000 habituales; una pasta cuesta 300 Varisu, una poción de recuperación al menos 500 y su daga costó 3600, comprada con préstamo del Gremio que ya terminó de pagar. Seal explica que el local emplea solo mujeres y que Mia recibe a trabajadoras con diversas circunstancias.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1618, 1632, "Ingresos, precios y deuda de Bell"), v01Chapter02Ref(1668, 1680, "Política de contratación de Mia")]
+      },
+      {
+        id: "v01-ch02-f16",
+        category: "seal-personality-and-interest",
+        statement: "Seal dice que disfruta estar en contacto con personas desconocidas y que ese contacto se convirtió poco a poco en su interés. Bell relaciona ese sentimiento con su propia experiencia de llegar a Orario y descubrir cosas nuevas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1682, 1702, "Seal explica su interés por conocer personas")]
+      },
+      {
+        id: "v01-ch02-f17",
+        category: "loki-familia-arrives",
+        statement: "Un grupo de diez personas entra en La Señora de la Abundancia y Bell reconoce a Aizu Wallenstein. Los clientes identifican al grupo como miembros de la Familia Loki y reaccionan con respeto y atención.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1706, 1768, "Llegada de la Familia Loki y reconocimiento de Aizu")]
+      },
+      {
+        id: "v01-ch02-f18",
+        category: "minotaur-rescue-ridicule",
+        statement: "Bete cuenta que, durante el regreso de una expedición desde el piso 17, varios Minotauros escaparon hacia los pisos superiores y el último fue derrotado por Aizu en el quinto piso, donde había encontrado a Bell. Bete se burla de Bell llamándolo «chico tomate» por la sangre del Minotauro y ridiculiza que huyera después del rescate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1798, 1860, "Relato de Bete sobre los Minotauros y la burla a Bell")]
+      },
+      {
+        id: "v01-ch02-f19",
+        category: "loki-familia-rebukes-bete",
+        statement: "Riveria reprende a Bete porque la Familia Loki fue responsable de dejar escapar al Minotauro y no tiene derecho a convertir al joven rescatado en tema de burla. Aizu dice que, dadas las circunstancias, la reacción de Bell fue normal; Bete insiste en que Bell no es digno de estar a su lado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1860, 1938, "Intervención de Riveria, respuesta de Aizu y provocación de Bete")]
+      },
+      {
+        id: "v01-ch02-f20",
+        category: "aizu-notices-bell",
+        statement: "La perspectiva cambia a Aizu, que ve a Bell alejarse cuando Seal lo llama y sigue su figura con la mirada. Aizu pronuncia su nombre y el narrador dice que ese nombre resuena en su corazón de manera distinta a los nombres de sus compañeros; no se define una relación romántica.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1942, 1968, "Aizu observa la partida y recuerda el nombre Bell")]
+      },
+      {
+        id: "v01-ch02-f21",
+        category: "loki-and-aizu-interaction",
+        statement: "Loki se acerca físicamente a Aizu y la toca de una manera que ella considera extraña; Aizu le retira las manos y la abofetea. Después vuelve a mirar hacia la calle, pero Bell ya ha desaparecido.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1970, 2013, "Interacción entre Loki y Aizu y búsqueda visual de Bell")]
+      },
+      {
+        id: "v01-ch02-f22",
+        category: "bell-humiliation-and-determination",
+        statement: "Bell corre llorando y se reprocha haber sido débil y haber quedado como objeto de burla. Su frustración se dirige principalmente contra sí mismo por desear una recompensa sin haber hecho nada para merecerla; decide esforzarse para poder estar frente a una chica y corre hacia la entrada del Calabozo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(2016, 2055, "Vergüenza, reproche interno y decisión de Bell")]
+      }
+    ],
+    interpretationLimits: [
+      "La mirada que Bell siente en la calle al inicio no identifica una persona ni una amenaza; no se añade un perseguidor.",
+      "El sueño de Hestia junto a Bell se describe como una escena de madrugada; no se infiere intención consciente ni una nueva relación.",
+      "El relato sobre personas que combatían sin Gracia y el origen del Calabozo se mantiene como conocimiento histórico narrado por Bell, no como verificación independiente.",
+      "El grupo inicial de ocho Kobolds y los seis perseguidores se conservan como cifras de esa escena; no se generaliza el comportamiento de toda la especie a partir de un combate.",
+      "Bell solo tiene una daga de veinte centímetros en esta escena; la garra y el diente son botines distintos.",
+      "La explicación sobre la Piedra Mágica como núcleo y fuente de vida se atribuye a Eina según lo que Bell recuerda.",
+      "Las descripciones de reparación, creación de monstruos, cantidad por piso y movimiento entre pisos se conservan como conocimiento o rumor que Bell relata; no se convierten en reglas nuevas del motor.",
+      "El valor de Bell de 4400 Varisu, el ingreso habitual cercano a 2000, el precio de 300 de la pasta, al menos 500 por una poción y los 3600 de la daga corresponden a momentos/precios distintos y no se combinan.",
+      "La invitación de Seal a cenar y la broma de Mia sobre servir comida no se convierten en deuda contractual ni en un evento laboral permanente.",
+      "La historia de la persecución de los Minotauros desde el piso 17 hasta el quinto es información compartida por Bete durante la cena; se atribuye a su relato y no se usa para reescribir la escena original.",
+      "La burla de Bete y la respuesta de Aizu son escenas distintas: Aizu dice que la reacción de Bell era normal dadas las circunstancias y no expresa reciprocidad romántica.",
+      "La frase de Aizu al pronunciar «Bell» queda como atención o resonancia narrativa; no se convierte en confirmación de enamoramiento.",
+      "La reacción de Bell al final se dirige contra sí mismo; no se registra como odio o intención de dañar a Bete u otro personaje."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
     ["v01:1", CHAPTER_01_V01],
+    ["v01:2", CHAPTER_02_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
