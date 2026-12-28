@@ -933,7 +933,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.equal(v01Chapter01Audit.sourceReviewComplete,true);
  assert.equal(v01Chapter01Audit.narrativeReviewComplete,false);
  assert.equal(v01Chapter01Audit.pendingNarrativeFindings,15);
- assert.equal(v01Chapter01Audit.entityCandidates,17);
+ assert.equal(v01Chapter01Audit.entityCandidates,18);
  assert.equal(v01Chapter01Audit.integratedAssertions,0);
  assert.equal(v01Chapter01Audit.integrationComplete,false);
  assert.equal(v01Chapter01.canonAssertions.length,0);
