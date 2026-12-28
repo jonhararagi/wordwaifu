@@ -23,7 +23,7 @@
       if (kind) markers.set(heading.line, { ...heading, kind, markerType: "markdown-heading" });
     }
     (document.lines || []).forEach((line, index) => {
-      const match = String(line || "").match(/^\\s*\\*\\*((?:Cap[ií]tulo|Chapter|Pr[oó]logo|Ep[ií]logo)\\b.*?)\\*\\*\\s*$/i);
+      const match = String(line || "").match(/^\s*\*\*((?:Cap[ií]tulo|Chapter|Pr[oó]logo|Ep[ií]logo)\b.*?)\*\*\s*$/i);
       if (!match) return;
       const title = match[1].trim();
       const kind = classifyUnit(title);
