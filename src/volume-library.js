@@ -41,7 +41,7 @@ function mount(options){
  function search(){if(!doc)return;const report=findMatches(doc,query.value,80);count.textContent=String(report.total);results.replaceChildren();if(!report.total){results.textContent="Sin coincidencias.";return;}report.matches.forEach(m=>{const b=document.createElement("button");b.type="button";b.className="volume-search-result";b.dataset.line=String(m.line);b.textContent="Línea "+m.line+" · "+m.text;results.appendChild(b);});}
  const extractButton=root.querySelector('[data-role="extract-audit"]'),extractStatus=root.querySelector('[data-role="extract-status"]'),extractResults=root.querySelector('[data-role="extract-results"]');const chapterReviewStatus=root.querySelector('[data-role="chapter-review-status"]'),chapterReviewResults=root.querySelector('[data-role="chapter-review-results"]');if(global.WordWaifuNarrativeReviewLedger&&chapterReviewStatus&&chapterReviewResults){
   const reviewApi=global.WordWaifuNarrativeReviewLedger;
-  const reviewVolumes=["v03","v04"];
+  const reviewVolumes=["v01","v03","v04"];
   const chapters=typeof reviewApi.getChapterReviews==="function"
     ? reviewVolumes.flatMap(volumeId=>reviewApi.getChapterReviews(volumeId))
     : reviewVolumes.flatMap(volumeId=>[reviewApi.getChapterReview(volumeId,1)].filter(Boolean));
