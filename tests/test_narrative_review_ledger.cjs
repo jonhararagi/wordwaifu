@@ -1272,7 +1272,8 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.equal(v01EpilogueAudit.sourceReviewedSegments,1);
  assert.equal(v01EpilogueAudit.humanReviewedSegments,0);
  assert.equal(v01EpilogueAudit.sourceBackedFindings,10);
- assert.equal(v01EpilogueAudit.pendingNarrativeFindings,10);
+ assert.equal(v01EpilogueAudit.approvedNarrativeFindings,1);
+ assert.equal(v01EpilogueAudit.pendingNarrativeFindings,9);
  assert.equal(v01EpilogueAudit.entityCandidates,7);
  assert.equal(v01EpilogueAudit.integratedAssertions,0);
  assert.equal(v01EpilogueAudit.narrativeReviewComplete,false);
@@ -1287,6 +1288,11 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  for(const finding of v01Epilogue.narrativeFindings){
   assert.equal(finding.status,"PENDING_HUMAN_VALIDATION");
   assert.equal(finding.sourceReviewStatus,"SOURCE_BACKED");
+  if(finding.id==="v01-epilogue-f01"){
+   assert.equal(finding.humanReviewStatus,"APPROVED");
+   assert.equal(finding.humanReview.decision,"APPROVED");
+   assert.equal(finding.humanReview.reviewer,"user");
+  }else assert.equal(finding.humanReviewStatus,"PENDING_HUMAN_VALIDATION");
   assert.ok(finding.sourceRefs.length>0);
   for(const ref of finding.sourceRefs){
    assert.equal(ref.volumeId,"v01");
