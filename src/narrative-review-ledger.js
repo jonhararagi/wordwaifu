@@ -11975,6 +11975,79 @@
     canonAssertions: []
   });
 
+
+  const V01_EPILOGUE_TITLE = "Epílogo – El Mito de la Familia";
+  function v01EpilogueRef(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_EPILOGUE_TITLE,
+      sectionPath: [V01_EPILOGUE_TITLE, section]
+    };
+  }
+  const EPILOGUE_V01 = Object.freeze({
+    id: "dmr-066-v01-epilogue",
+    volumeId: "v01",
+    chapterNumber: 7,
+    unitType: "epilogue",
+    unitNumber: 1,
+    title: V01_EPILOGUE_TITLE,
+    lineStart: 7106,
+    lineEnd: 7234,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01EpilogueRef(7106, 7234, "Epílogo completo"),
+    summary: "El epílogo vuelve al primer encuentro entre Hestia y Bell. Hestia, después de fracasar en reclutar a alguien para su Familia, observa a Bell, que ha sido rechazado por varias Familias y busca un lugar al que pertenecer. Tras conversar, ambos aceptan formar una Familia. Hestia lleva a Bell a una librería cuya biblioteca le presta el propietario y allí le concede la Gracia. La ceremonia registra el Estado de Bell y marca el comienzo de la historia compartida de la Familia Hestia.",
+    segments: [{
+      id: "dmr-066-v01-epilogue-s01",
+      label: "El encuentro de Hestia y Bell y la fundación de la Familia",
+      lineStart: 7106,
+      lineEnd: 7234,
+      mappingStatus: "VERIFIED_UNIT_START",
+      reviewStatus: "SOURCE_REVIEW_COMPLETE",
+      humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+      summary: "Hestia sigue a Bell, que busca ingresar en una Familia tras varios rechazos. Ambos se presentan, acuerdan formar la Familia Hestia y se dirigen a una librería. Con permiso del propietario, Hestia utiliza la biblioteca para concederle la Gracia a Bell y registrar su Estado. El cierre presenta el comienzo de la historia de ambos.",
+      evidenceRefs: [
+        v01EpilogueRef(7108, 7120, "Encuentro y situación de Bell"),
+        v01EpilogueRef(7122, 7156, "Conversación y decisión de formar la Familia"),
+        v01EpilogueRef(7162, 7176, "Librería y biblioteca prestada"),
+        v01EpilogueRef(7178, 7206, "Ceremonia de concesión de la Gracia"),
+        v01EpilogueRef(7208, 7234, "Estado y comienzo de la historia de la Familia")
+      ]
+    }],
+    entityCandidates: [
+      { id: "v01-epilogue-c01", name: "Hestia", category: "character", sourceRef: v01EpilogueRef(7108, 7158, "Hestia encuentra a Bell") },
+      { id: "v01-epilogue-c02", name: "Bell Cranel", category: "character", sourceRef: v01EpilogueRef(7110, 7156, "Bell es rechazado y acepta la invitación") },
+      { id: "v01-epilogue-c03", name: "Familia Hestia", category: "organization", sourceRef: v01EpilogueRef(7152, 7158, "Fundación de la Familia") },
+      { id: "v01-epilogue-c04", name: "Gracia de Dios", category: "system", sourceRef: v01EpilogueRef(7182, 7206, "Ceremonia de concesión") },
+      { id: "v01-epilogue-c05", name: "Estado", category: "system", sourceRef: v01EpilogueRef(7202, 7212, "Registro del Estado") },
+      { id: "v01-epilogue-c06", name: "librería y biblioteca", category: "location", sourceRef: v01EpilogueRef(7162, 7176, "Biblioteca prestada") },
+      { id: "v01-epilogue-c07", name: "Familias que rechazaron a Bell", category: "organization-group", sourceRef: v01EpilogueRef(7118, 7136, "Rechazos anteriores") }
+    ],
+    narrativeFindings: [
+      { id: "v01-epilogue-f01", category: "character-situation", statement: "Hestia encuentra a Bell después de que él haya sido rechazado por varias Familias mientras busca un lugar al que pertenecer.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7108, 7120, "Encuentro y soledad de Bell"), v01EpilogueRef(7118, 7136, "Rechazos de Bell")] },
+      { id: "v01-epilogue-f02", category: "character-action", statement: "Hestia sigue a Bell a cierta distancia, procurando no ser descubierta, porque se interesa por su situación.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7112, 7118, "Hestia sigue a Bell")] },
+      { id: "v01-epilogue-f03", category: "character-description", statement: "Bell es descrito como un chico humano de cabello blanco que parece deprimido y busca ingresar en una Familia.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7110, 7118, "Descripción y objetivo de Bell")] },
+      { id: "v01-epilogue-f04", category: "character-interaction", statement: "Hestia advierte a Bell que el callejón es peligroso; ambos conversan y Bell se disculpa después de descubrir que ella es una diosa.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7122, 7132, "Primer diálogo")] },
+      { id: "v01-epilogue-f05", category: "organization-foundation", statement: "Bell acepta ingresar en la Familia de Hestia y ambos fundan la Familia Hestia, que hasta ese momento no contaba con otro miembro.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7144, 7156, "Invitación y fundación")] },
+      { id: "v01-epilogue-f06", category: "location", statement: "Hestia lleva a Bell a una librería y solicita al propietario permiso para utilizar la biblioteca del segundo piso; el propietario se lo concede.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7162, 7176, "Acceso a la biblioteca")] },
+      { id: "v01-epilogue-f07", category: "grace-ceremony", statement: "En la biblioteca, Hestia pide a Bell que se quite la parte superior de la ropa y le concede la Gracia de Dios, grabando su Estado en su espalda.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7178, 7206, "Ceremonia y Estado")] },
+      { id: "v01-epilogue-f08", category: "character-motivation", statement: "Bell explica que desea ser aventurero por su anhelo de vivir un encuentro predestinado; atribuye a su abuelo la frase de que un harén es lo mejor.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7192, 7200, "Motivación de Bell y recuerdo del abuelo")] },
+      { id: "v01-epilogue-f09", category: "narrative-theme", statement: "Hestia contempla el Estado como el registro de la historia de Bell y expresa que continuará escribiéndola mientras él recorre su camino.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7204, 7212, "Estado como registro")] },
+      { id: "v01-epilogue-f10", category: "narrative-event", statement: "El epílogo presenta el inicio de la historia compartida de la Familia Hestia y deja el desarrollo posterior en manos de Bell y de los demás integrantes.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7214, 7234, "Comienzo de la historia")] }
+    ],
+    openQuestions: [
+      "Confirmar si la cifra de rechazos de Bell se refiere a diez Familias o a diez reuniones según la redacción de la traducción; no normalizarla sin revisión.",
+      "Mantener la descripción de la soledad de Bell como pensamiento de Hestia, no como diagnóstico ni hecho objetivo.",
+      "No atribuir al propietario de la librería una identidad nominal que el pasaje no proporciona.",
+      "No convertir la metáfora narrativa del Estado como libro o historia en una mecánica adicional del sistema."
+    ],
+    integration: { characterRecordsCreated: 0, eventRecordsCreated: 0, atlasLinksCreated: 0, continuityAssertionsCreated: 0 },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
     ["v01:0", PROLOGUE_V01],
     ["v01:1", CHAPTER_01_V01],
@@ -11983,6 +12056,7 @@
     ["v01:4", CHAPTER_04_V01],
     ["v01:5", CHAPTER_05_V01],
     ["v01:6", CHAPTER_06_V01],
+    ["v01:7", EPILOGUE_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
