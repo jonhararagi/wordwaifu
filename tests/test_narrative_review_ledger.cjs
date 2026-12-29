@@ -1255,3 +1255,46 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f27").statement,/no constituye confirmación objetiva/);
  assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 06: 7 contiguous source-reviewed segments, 27 source-backed findings, 27 provisional candidates and no canon integration.");
+
+
+ // DMR-066 · Volume 01 Epilogue, final narrative unit.
+ const v01Epilogue=ledger.getChapterReview("v01",7);
+ assert.ok(v01Epilogue);
+ assert.equal(v01Epilogue.unitType,"epilogue");
+ assert.equal(v01Epilogue.title,"Epílogo – El Mito de la Familia");
+ assert.equal(v01Epilogue.lineStart,7106);
+ assert.equal(v01Epilogue.lineEnd,7234);
+ assert.equal(v01Epilogue.segments.length,1);
+ assert.deepEqual(v01Epilogue.segments.map(s=>[s.lineStart,s.lineEnd]),[[7106,7234]]);
+ const v01EpilogueAudit=ledger.inspectChapter(v01Epilogue);
+ assert.equal(v01EpilogueAudit.valid,true,v01EpilogueAudit.issues.join(", "));
+ assert.equal(v01EpilogueAudit.segmentCount,1);
+ assert.equal(v01EpilogueAudit.sourceReviewedSegments,1);
+ assert.equal(v01EpilogueAudit.humanReviewedSegments,0);
+ assert.equal(v01EpilogueAudit.sourceBackedFindings,10);
+ assert.equal(v01EpilogueAudit.pendingNarrativeFindings,10);
+ assert.equal(v01EpilogueAudit.entityCandidates,7);
+ assert.equal(v01EpilogueAudit.integratedAssertions,0);
+ assert.equal(v01EpilogueAudit.narrativeReviewComplete,false);
+ assert.equal(v01Epilogue.canonAssertions.length,0);
+ assert.ok(v01Epilogue.segments.every(s=>s.humanReviewStatus==="PENDING_HUMAN_VALIDATION"));
+ for(const entity of v01Epilogue.entityCandidates){
+  assert.equal(entity.sourceRef.volumeId,"v01");
+  assert.equal(entity.sourceRef.expectedBlobSha,sourceV01.expectedBlobSha);
+  assert.equal(entity.sourceRef.chapter,v01Epilogue.title);
+  assert.ok(entity.sourceRef.lineStart>=7106&&entity.sourceRef.lineEnd<=7234);
+ }
+ for(const finding of v01Epilogue.narrativeFindings){
+  assert.equal(finding.status,"PENDING_HUMAN_VALIDATION");
+  assert.equal(finding.sourceReviewStatus,"SOURCE_BACKED");
+  assert.ok(finding.sourceRefs.length>0);
+  for(const ref of finding.sourceRefs){
+   assert.equal(ref.volumeId,"v01");
+   assert.equal(ref.path,sourceV01.path);
+   assert.equal(ref.expectedBlobSha,sourceV01.expectedBlobSha);
+   assert.equal(ref.chapter,v01Epilogue.title);
+   assert.ok(ref.lineStart>=7106&&ref.lineEnd<=7234);
+  }
+ }
+ assert.equal(ledger.getChapterReviews("v01").length,8);
+ console.log("PASS DMR-066 V01 Epilogue: 1 contiguous source-reviewed segment, 10 source-backed findings, 7 provisional candidates and no canon integration.");
