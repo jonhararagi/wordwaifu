@@ -1132,7 +1132,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
    assert.ok(ref.lineStart>=2512&&ref.lineEnd<=3673);
   }
  }
- assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f07").statement,/no revelarle/);
+ assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f07").statement,/no revelar a Bell/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f10").statement,/no me dejes sola/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f20").statement,/declaración posesiva de Loki/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f23").statement,/no describe la aceptación final/);
