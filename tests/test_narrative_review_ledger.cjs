@@ -911,7 +911,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  const brokenV01=ledger.getChapterReview("v01",0);
  brokenV01.segments[0].lineEnd-=1;
  assert.equal(ledger.inspectChapter(brokenV01).valid,false);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 prologue: source identity, line coverage, 8 source-backed findings, 9 provisional candidates and no premature canon integration.");
 
 
@@ -967,7 +967,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter01.narrativeFindings.find(f=>f.id==="v01-ch01-f08").statement,/no está saliendo con nadie/);
  assert.match(v01Chapter01.narrativeFindings.find(f=>f.id==="v01-ch01-f14").statement,/H172/);
  assert.match(v01Chapter01.narrativeFindings.find(f=>f.id==="v01-ch01-f15").statement,/no se afirma que él conozca/);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 01: 3 contiguous source-reviewed segments, 15 source-backed findings, 18 provisional candidates and no canon integration.");
 
 
@@ -1024,7 +1024,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter02.narrativeFindings.find(f=>f.id==="v01-ch02-f12").statement,/G225/);
  assert.match(v01Chapter02.narrativeFindings.find(f=>f.id==="v01-ch02-f18").statement,/quinto piso/);
  assert.match(v01Chapter02.narrativeFindings.find(f=>f.id==="v01-ch02-f20").statement,/no se define una relación romántica/);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 02: 5 contiguous source-reviewed segments, 22 source-backed findings, 23 provisional candidates and no canon integration.");
 
 
@@ -1080,7 +1080,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter03.narrativeFindings.find(f=>f.id==="v01-ch03-f07").statement,/sexto piso/);
  assert.match(v01Chapter03.narrativeFindings.find(f=>f.id==="v01-ch03-f14").statement,/cuatro War Shadows/);
  assert.match(v01Chapter03.narrativeFindings.find(f=>f.id==="v01-ch03-f15").statement,/sin revelar el resultado/);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 03: 3 contiguous source-reviewed segments, 15 source-backed findings, 15 provisional candidates and no canon integration.");
 
 
@@ -1136,7 +1136,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f10").statement,/no me dejes sola/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f20").statement,/declaración posesiva de Loki/);
  assert.match(v01Chapter04.narrativeFindings.find(f=>f.id==="v01-ch04-f23").statement,/no describe la aceptación final/);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 04: 4 contiguous source-reviewed segments, 23 source-backed findings, 23 provisional candidates and no canon integration.");
 
 
@@ -1195,7 +1195,7 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter05.narrativeFindings.find(f=>f.id==="v01-ch05-f25").statement,/privarla de voluntad/);
  assert.match(v01Chapter05.narrativeFindings.find(f=>f.id==="v01-ch05-f26").statement,/pequeña diosa/);
  assert.match(v01Chapter05.narrativeFindings.find(f=>f.id==="v01-ch05-f29").statement,/sin narrar el resultado/);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 05: 12 contiguous source-reviewed segments, 29 source-backed findings, 28 provisional candidates and no canon integration.");
 
 
@@ -1253,5 +1253,5 @@ console.log("PASS DMR-065 Volume 04 Short Story 02: source identity, 5 contiguou
  assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f11").statement,/propio Estado/);
  assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f24").statement,/treinta horas/);
  assert.match(v01Chapter06.narrativeFindings.find(f=>f.id==="v01-ch06-f27").statement,/no constituye confirmación objetiva/);
- assert.equal(ledger.getChapterReviews("v01").length,7);
+ assert.equal(ledger.getChapterReviews("v01").length,8);
  console.log("PASS DMR-066 V01 Chapter 06: 7 contiguous source-reviewed segments, 27 source-backed findings, 27 provisional candidates and no canon integration.");
