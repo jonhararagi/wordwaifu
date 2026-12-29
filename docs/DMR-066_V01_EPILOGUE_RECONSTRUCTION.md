@@ -12,7 +12,7 @@
 - Segmentos revisados: 1/1.
 - Hallazgos respaldados: 10/10.
 - Candidatos provisionales: 7 registros para deduplicación.
-- Aprobaciones humanas: 1/10 (`v01-epilogue-f01`, aprobado sin correcciones el 2026-12-29).
+- Aprobaciones humanas: 2/10 (`v01-epilogue-f01` y `v01-epilogue-f02`, aprobados sin correcciones el 2026-12-29).
 - Integración canónica: 0.
 - Las imágenes Base64 y las notas al pie posteriores al cierre narrativo no se utilizaron como evidencia.
 - El Markdown original permanece intacto.
@@ -29,12 +29,12 @@ El epílogo vuelve al primer encuentro entre Hestia y Bell. Hestia, después de 
 
 ## Hallazgos respaldados por el Markdown
 
-El hallazgo `v01-epilogue-f01` está aprobado por el usuario; los otros nueve permanecen `PENDING_HUMAN_VALIDATION`.
+Los hallazgos `v01-epilogue-f01` y `v01-epilogue-f02` están aprobados por el usuario; los otros ocho permanecen `PENDING_HUMAN_VALIDATION`.
 
 | ID | Afirmación propuesta | Evidencia | Validación humana |
 |---|---|---|
 | `v01-epilogue-f01` | Hestia encuentra a Bell después de que él haya sido rechazado por varias Familias mientras busca un lugar al que pertenecer. | 7108–7120, 7118–7136 | **APROBADO** |
-| `v01-epilogue-f02` | Hestia sigue a Bell a cierta distancia, procurando no ser descubierta, porque se interesa por su situación. | 7112–7118 |
+| `v01-epilogue-f02` | Hestia sigue a Bell a cierta distancia, procurando no ser descubierta, porque se interesa por su situación. | 7112–7118 | **APROBADO** |
 | `v01-epilogue-f03` | Bell es descrito como un chico humano de cabello blanco que parece deprimido y busca ingresar en una Familia. | 7110–7118 |
 | `v01-epilogue-f04` | Hestia advierte a Bell que el callejón es peligroso; ambos conversan y Bell se disculpa después de descubrir que ella es una diosa. | 7122–7132 |
 | `v01-epilogue-f05` | Bell acepta ingresar en la Familia de Hestia y ambos fundan la Familia Hestia, que hasta ese momento no contaba con otro miembro. | 7144–7156 |
@@ -64,6 +64,6 @@ Los siete registros no implican siete entidades nuevas. Deben deduplicarse contr
 - Eventos nuevos: 0.
 - Enlaces Atlas: 0.
 - Afirmaciones Continuity Guard: 0.
-- Aprobaciones humanas: 1/10 (`v01-epilogue-f01`); 9 pendientes.
+- Aprobaciones humanas: 2/10 (`v01-epilogue-f01`, `v01-epilogue-f02`); 8 pendientes.
 
 El epílogo queda reconstruido desde la fuente y disponible para validación humana. Ningún dato se convierte en canon sin aprobación expresa.
