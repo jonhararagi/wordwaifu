@@ -1,16 +1,18 @@
-## DMR-066 · Volumen 01 · Inventario Markdown inicial — 2026-12-28
+## DMR-066 · Volumen 01 · Reconstrucción narrativa desde Markdown — 2026-12-29
 
-**Rama:** `work/dmr-066-volume01-markdown-audit-2026-12-28` · **Base:** PR #240, HEAD `1629eae0cbf470a10581f2f511e18779bbd10bff`.
+**Rama:** `work/dmr-066-volume01-markdown-audit-2026-12-28` · **PR:** [#242](https://github.com/jonhararagi/wordwaifu/pull/242) · **Base:** PR #240.
 
 - Fuente exclusiva: `lore/danmachi/volumes/main/Volumen [01] • DanMachi.md`.
 - Git Blob SHA verificado: `d2b3306b1661584d9a42d651f57dca8a6814b20b`; 4.025.426 bytes y 7.250 líneas numeradas.
-- El primer parser omitía tres títulos porque estaban en negrita y no en encabezados Markdown. El extractor ahora reconoce encabezados convencionales y títulos de capítulo en negrita.
-- Inventario: ocho unidades narrativas (prólogo, capítulos 01–06 y epílogo), 36 segmentos narrativos; además, un bloque inicial de portada/material editorial. 16 imágenes Base64 preservadas.
-- 190 menciones candidatas detectadas heurísticamente; no son fichas definitivas ni canon.
-- Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas. Prólogo y capítulos 01–06 revisados desde el Markdown: 7/8 unidades, 35/36 segmentos, 139 hallazgos respaldados y 143 entradas de candidatos por unidad (no necesariamente únicos). Los 139 hallazgos siguen pendientes de aprobación humana.
-- No se crean personajes, eventos, relaciones ni afirmaciones de continuidad a partir de estas revisiones. La integración al canon permanece en cero.
-- El expediente histórico DMR-061 sigue intacto. Sus localizadores PDF y auditorías previas no se presentan como una nueva verificación MD-only.
-- Siguiente: continuar con el Epílogo, líneas 7106–7250 (1 segmento), con el mismo estándar MD-only. Después quedará finalizada la revisión estructural/narrativa de fuente del Volumen 01 y solo faltará validación humana de los 139 hallazgos y deduplicación de entidades. No modificar el Markdown fuente.
+- Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas; 16 imágenes Base64 preservadas.
+- Reconstrucción de fuente completada: prólogo + capítulos 01–06 + epílogo, **8/8 unidades y 36/36 segmentos**.
+- Hallazgos respaldados: **149** (8 prólogo + 15 + 22 + 15 + 23 + 29 + 27 + 10). Entradas de candidatos por unidad: **150** antes de deduplicar (9 + 18 + 23 + 15 + 23 + 28 + 27 + 7).
+- Aprobaciones humanas: **0/149**. Integraciones canónicas: **0**. Los hallazgos y candidatos siguen provisionales; no crear fichas, eventos ni relaciones sin aprobación humana.
+- Epílogo: líneas 7106–7234, 1 segmento, 10 hallazgos y 7 candidatos provisionales. Informe: `docs/DMR-066_V01_EPILOGUE_RECONSTRUCTION.md`.
+- El Markdown original no se modificó. La revisión de fuente no equivale a validación narrativa humana.
+- Siguiente etapa: comenzar validación humana de los 149 hallazgos, uno por uno, conservando las atribuciones y ambigüedades de la traducción. Deduplicar candidatos contra el canon existente sin integrarlos automáticamente.
+- CI del último HEAD: pendiente de comprobar. No extrapolar ejecuciones de commits anteriores.
+- `main` no se modificó; PR #242 permanece abierta y sin fusionar.
 
 ---
 
