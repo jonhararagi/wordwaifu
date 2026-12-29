@@ -7,10 +7,10 @@
 - Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas; 16 imágenes Base64 preservadas.
 - Reconstrucción de fuente completada: prólogo + capítulos 01–06 + epílogo, **8/8 unidades y 36/36 segmentos**.
 - Hallazgos respaldados: **149** (8 prólogo + 15 + 22 + 15 + 23 + 29 + 27 + 10). Entradas de candidatos por unidad: **150** antes de deduplicar (9 + 18 + 23 + 15 + 23 + 28 + 27 + 7).
-- Aprobaciones humanas: **1/149** (`v01-epilogue-f01`, aprobado sin correcciones el 2026-12-29). Integraciones canónicas: **0**. Los demás hallazgos y candidatos siguen provisionales; no crear fichas, eventos ni relaciones sin aprobación humana.
+- Aprobaciones humanas: **2/149** (`v01-epilogue-f01` y `v01-epilogue-f02`, aprobados sin correcciones el 2026-12-29). Integraciones canónicas: **0**. Los demás hallazgos y candidatos siguen provisionales; no crear fichas, eventos ni relaciones sin aprobación humana.
 - Epílogo: líneas 7106–7234, 1 segmento, 10 hallazgos y 7 candidatos provisionales. Informe: `docs/DMR-066_V01_EPILOGUE_RECONSTRUCTION.md`.
 - El Markdown original no se modificó. La revisión de fuente no equivale a validación narrativa humana.
-- Siguiente etapa: continuar la validación humana desde `v01-epilogue-f02`, uno por uno, conservando las atribuciones y ambigüedades de la traducción. Deduplicar candidatos contra el canon existente sin integrarlos automáticamente.
+- Siguiente etapa: continuar la validación humana desde `v01-epilogue-f03`, uno por uno, conservando las atribuciones y ambigüedades de la traducción. Deduplicar candidatos contra el canon existente sin integrarlos automáticamente.
 - CI del último HEAD: pendiente de comprobar. No extrapolar ejecuciones de commits anteriores.
 - `main` no se modificó; PR #242 permanece abierta y sin fusionar.
 
