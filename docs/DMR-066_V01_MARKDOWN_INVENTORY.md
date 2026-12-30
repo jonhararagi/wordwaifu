@@ -93,7 +93,7 @@ El prólogo y los capítulos 01–06 ya pasaron de inventario estructural a revi
 | Capítulo 04 · líneas 2512–3673 | 4/4 | 23/23 | 23 | 0/23 |
 | Capítulo 05 · líneas 3674–5577 | 12/12 | 29/29 | 28 | 0/29 |
 | Capítulo 06 · líneas 5578–7105 | 7/7 | 27/27 | 27 | 0/27 |
-| Epílogo · líneas 7106–7234 | 1/1 | 10/10 | 7 | 2/10 |
+| Epílogo · líneas 7106–7234 | 1/1 | 10/10 | 7 | 3/10 |
 | **Total revisado** | **36/36** | **149/149** | **150 registros por unidad** | **3/149** |
 
 Los 150 candidatos son entradas provisionales por unidad, no necesariamente entidades únicas. El ledger de WordWaifu ofrece las ocho unidades para revisión individual y enlaza cada segmento a su rango de líneas del Markdown.
