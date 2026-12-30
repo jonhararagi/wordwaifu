@@ -2461,3 +2461,11 @@ No reabrir ni repetir las Partes 1–8. La siguiente prioridad es desbloquear el
 
 **Estado de extracción:** integrado y cerrado. **Estado del Volumen 2:** `PARTIAL / IN_PROGRESS`.
 
+## DMR-066 · Validación humana del epílogo V01 · 2026-12-30
+
+- [x] Registrar aprobación expresa sin cambios de `v01-epilogue-f03`.
+- [x] Mantener la afirmación y sus referencias originales 7110–7118; la aprobación humana no altera el estado de procedencia `SOURCE_BACKED` ni el estado general técnico `PENDING_HUMAN_VALIDATION` usado para revisión/integración.
+- [x] Actualizar ledger, prueba automatizada, expediente del epílogo e inventario: 3/10 hallazgos del epílogo y 3/149 hallazgos globales aprobados.
+- [x] Conservar cero integraciones canónicas, cero fichas/eventos nuevos, cero enlaces Atlas y cero afirmaciones Continuity Guard.
+- [ ] Continuar con `v01-epilogue-f04`; obtener decisión humana antes de registrar una nueva aprobación.
+- **Rama:** `work/dmr-066-volume01-markdown-audit-2026-12-28`. PR #242 permanece como vía de revisión; no modificar `main`, fusionar ni cerrar la PR.
