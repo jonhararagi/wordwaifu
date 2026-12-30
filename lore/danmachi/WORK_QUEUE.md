@@ -1,3 +1,21 @@
+## DMR-066 · Volumen 01 · Reconstrucción narrativa desde Markdown — 2026-12-29
+
+**Rama:** `work/dmr-066-volume01-markdown-audit-2026-12-28` · **PR:** [#242](https://github.com/jonhararagi/wordwaifu/pull/242) · **Base:** PR #240.
+
+- Fuente exclusiva: `lore/danmachi/volumes/main/Volumen [01] • DanMachi.md`.
+- Git Blob SHA verificado: `d2b3306b1661584d9a42d651f57dca8a6814b20b`; 4.025.426 bytes y 7.250 líneas numeradas.
+- Inventario: ocho unidades narrativas, 36 segmentos y 190 menciones candidatas heurísticas; 16 imágenes Base64 preservadas.
+- Reconstrucción de fuente completada: prólogo + capítulos 01–06 + epílogo, **8/8 unidades y 36/36 segmentos**.
+- Hallazgos respaldados: **149** (8 prólogo + 15 + 22 + 15 + 23 + 29 + 27 + 10). Entradas de candidatos por unidad: **150** antes de deduplicar (9 + 18 + 23 + 15 + 23 + 28 + 27 + 7).
+- Aprobaciones humanas: **2/149** (`v01-epilogue-f01` y `v01-epilogue-f02`, aprobados sin correcciones el 2026-12-29). Integraciones canónicas: **0**. Los demás hallazgos y candidatos siguen provisionales; no crear fichas, eventos ni relaciones sin aprobación humana.
+- Epílogo: líneas 7106–7234, 1 segmento, 10 hallazgos y 7 candidatos provisionales. Informe: `docs/DMR-066_V01_EPILOGUE_RECONSTRUCTION.md`.
+- El Markdown original no se modificó. La revisión de fuente no equivale a validación narrativa humana.
+- Siguiente etapa: continuar la validación humana desde `v01-epilogue-f03`, uno por uno, conservando las atribuciones y ambigüedades de la traducción. Deduplicar candidatos contra el canon existente sin integrarlos automáticamente.
+- CI del último HEAD: pendiente de comprobar. No extrapolar ejecuciones de commits anteriores.
+- `main` no se modificó; PR #242 permanece abierta y sin fusionar.
+
+---
+
 ## DMR-063 · Parte 10 · Auditoría final de integración — 2026-12-04
 
 **PR #236:** abierta, no fusionada, `draft=false`, `mergeable=true`. Rama `work/dmr-063-volume2-markdown-part4-2026-11-22`. HEAD de implementación auditado antes de este addendum: `79da540764833309b0528936ab1e6f99c8bfc83f`. `main`: `ffd989c39ed9d9c076223bcb24c42f3a41b931ce`.
@@ -2443,3 +2461,11 @@ No reabrir ni repetir las Partes 1–8. La siguiente prioridad es desbloquear el
 
 **Estado de extracción:** integrado y cerrado. **Estado del Volumen 2:** `PARTIAL / IN_PROGRESS`.
 
+## DMR-066 · Validación humana del epílogo V01 · 2026-12-30
+
+- [x] Registrar aprobación expresa sin cambios de `v01-epilogue-f03`.
+- [x] Mantener la afirmación y sus referencias originales 7110–7118; la aprobación humana no altera el estado de procedencia `SOURCE_BACKED` ni el estado general técnico `PENDING_HUMAN_VALIDATION` usado para revisión/integración.
+- [x] Actualizar ledger, prueba automatizada, expediente del epílogo e inventario: 3/10 hallazgos del epílogo y 3/149 hallazgos globales aprobados.
+- [x] Conservar cero integraciones canónicas, cero fichas/eventos nuevos, cero enlaces Atlas y cero afirmaciones Continuity Guard.
+- [ ] Continuar con `v01-epilogue-f04`; obtener decisión humana antes de registrar una nueva aprobación.
+- **Rama:** `work/dmr-066-volume01-markdown-audit-2026-12-28`. PR #242 permanece como vía de revisión; no modificar `main`, fusionar ni cerrar la PR.

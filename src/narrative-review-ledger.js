@@ -13,6 +13,11 @@
   });
 
   const SOURCES = Object.freeze({
+    v01: Object.freeze({
+      volumeId: "v01",
+      path: "lore/danmachi/volumes/main/Volumen [01] • DanMachi.md",
+      expectedBlobSha: "d2b3306b1661584d9a42d651f57dca8a6814b20b"
+    }),
     v03: SOURCE,
     v04: Object.freeze({
       volumeId: "v04",
@@ -9790,7 +9795,2268 @@
     canonAssertions: []
   });
 
+  const V01_PROLOGUE_TITLE = "Prologo - ¿Esta mal esperar un encuentro en el Calabozo?";
+  function v01PrologueRef(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_PROLOGUE_TITLE,
+      sectionPath: [V01_PROLOGUE_TITLE, section]
+    };
+  }
+
+  const PROLOGUE_V01 = Object.freeze({
+    id: "dmr-066-v01-prologue",
+    volumeId: "v01",
+    chapterNumber: 0,
+    unitType: "prologue",
+    title: V01_PROLOGUE_TITLE,
+    lineStart: 15,
+    lineEnd: 177,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01PrologueRef(15, 177, "Prólogo completo"),
+    summary: "La voz en primera persona expone su fantasía juvenil de convertirse en aventurero y vivir encuentros heroicos con chicas que necesiten ayuda. Después de preguntar si es incorrecto desear un encuentro y un harén, concluye que estaba equivocado cuando se ve perseguido por un Minotauro y queda acorralado. Una línea atraviesa al monstruo, que termina despedazado; el narrador queda cubierto de sangre y ve a una espadachina rubia, de ojos dorados y armadura azul. El propio relato la identifica como Aizu Wallenstein, Princesa Espada, aventurera de Loki Familia y nivel 5. El prólogo cierra con la reacción emocional del narrador, que describe haberse enamorado de ella.",
+    segments: [
+      {
+        id: "dmr-066-v01-prologue-s01",
+        label: "La fantasía heroica, el peligro del Minotauro y el encuentro con Aizu",
+        lineStart: 15,
+        lineEnd: 177,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El texto pasa de la fantasía juvenil del narrador sobre encuentros heroicos a la persecución de un Minotauro. El narrador dice que sus ataques no tienen efecto, que está acorralado y que teme morir. Una línea atraviesa al monstruo y lo despedaza; a continuación aparece una joven espadachina. El narrador describe su armadura azul, cabello rubio y ojos dorados, la identifica como Aizu Wallenstein de Loki Familia, nivel 5 y Princesa Espada, y expresa una atracción amorosa desde su propia perspectiva.",
+        evidenceRefs: [
+          v01PrologueRef(17, 43, "Prólogo · fantasía y aspiraciones del narrador"),
+          v01PrologueRef(45, 49, "Prólogo · pregunta y conclusión del narrador"),
+          v01PrologueRef(55, 107, "Prólogo · persecución, acorralamiento y peligro"),
+          v01PrologueRef(109, 127, "Prólogo · línea plateada y derrota del Minotauro"),
+          v01PrologueRef(129, 149, "Prólogo · aparición y descripción de la espadachina"),
+          v01PrologueRef(151, 157, "Prólogo · identificación, Familia y nivel"),
+          v01PrologueRef(159, 171, "Prólogo · reacción emocional del narrador")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-prologue-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01PrologueRef(17, 17, "Escenario general descrito en la apertura") },
+      { id: "v01-prologue-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01PrologueRef(37, 37, "Registro imaginado del narrador como Aventurero") },
+      { id: "v01-prologue-entity-adventurer", name: "Aventureros", category: "profession-group-candidate", sourceRef: v01PrologueRef(19, 19, "Aventureros que buscan fama y fortuna") },
+      { id: "v01-prologue-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01PrologueRef(57, 61, "Monstruo que persigue al narrador") },
+      { id: "v01-prologue-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01PrologueRef(151, 157, "Identificación textual de la Princesa Espada") },
+      { id: "v01-prologue-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: v01PrologueRef(153, 153, "Afiliación de la espadachina") },
+      { id: "v01-prologue-entity-sword-princess", name: "Princesa Espada", category: "title-or-epithet-candidate", sourceRef: v01PrologueRef(157, 157, "Título atribuido a Aizu Wallenstein; no es otra entidad") },
+      { id: "v01-prologue-entity-elves", name: "Elfos", category: "race-group-mention-candidate", sourceRef: v01PrologueRef(33, 33, "Raza mencionada dentro de la fantasía del narrador") },
+      { id: "v01-prologue-entity-amazons", name: "Guerreras amazonas", category: "group-mention-candidate", sourceRef: v01PrologueRef(35, 35, "Grupo mencionado dentro de la fantasía del narrador") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-prologue-f01",
+        category: "narrator-aspiration",
+        statement: "La voz en primera persona imagina una vida de aventuras en la que destaca rápidamente, rescata a chicas en peligro y forma vínculos con mujeres de distintas razas. El prólogo presenta estas escenas como fantasías y expectativas juveniles, no como acontecimientos ya ocurridos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(17, 43, "Fantasías heroicas y expectativas juveniles")]
+      },
+      {
+        id: "v01-prologue-f02",
+        category: "narrator-self-assessment",
+        statement: "El narrador pregunta si está mal desear un encuentro en el Calabozo y un harén, y acto seguido concluye que estaba completamente equivocado. La valoración corresponde a su reflexión en primera persona en ese momento.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(45, 49, "Pregunta y conclusión del narrador")]
+      },
+      {
+        id: "v01-prologue-f03",
+        category: "minotaur-encounter",
+        statement: "El narrador dice que lo persigue un monstruo con cuerpo humano y cabeza de toro al que identifica como Minotauro. Afirma que sus ataques no tienen efecto y que está a punto de ser devorado. La formulación de la frase sobre nivel 1 es ambigua en esta traducción y no se utiliza aquí para asignar nivel al monstruo ni al narrador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(55, 61, "Identificación del Minotauro y amenaza")]
+      },
+      {
+        id: "v01-prologue-f04",
+        category: "combat-and-danger",
+        statement: "El Minotauro acorrala al narrador en un espacio sin salida; los impactos de sus pasos lo obligan a rodar por el suelo y el narrador termina con la espalda contra una pared, convencido de que va a morir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(63, 107, "Persecución, callejón sin salida y desesperación")]
+      },
+      {
+        id: "v01-prologue-f05",
+        category: "minotaur-defeat",
+        statement: "Una línea atraviesa el cuerpo del Minotauro y el narrador describe una luz plateada; el cuerpo del monstruo cae en partes y muere. El pasaje no nombra una técnica, habilidad o hechizo responsable del corte, por lo que no se le asigna uno.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(109, 127, "Línea plateada y cuerpo del Minotauro despedazado")]
+      },
+      {
+        id: "v01-prologue-f06",
+        category: "rescuer-description",
+        statement: "Después de la caída del Minotauro, el narrador ve a una joven espadachina con armadura ligera azul, cabello rubio, ojos dorados y una espada con sangre en la punta. La descripción procede de la percepción del narrador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(129, 149, "Aparición y descripción física de la espadachina")]
+      },
+      {
+        id: "v01-prologue-f07",
+        category: "rescuer-identity",
+        statement: "El narrador identifica a la espadachina como Aizu Wallenstein, llamada Princesa Espada; la describe como aventurera destacada de la Familia Loki y nivel 5. Se conserva la grafía «Aizu» como forma de esta traducción, sin crear una identidad distinta de Ais.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(151, 157, "Identificación como Aizu Wallenstein, Princesa Espada")]
+      },
+      {
+        id: "v01-prologue-f08",
+        category: "narrator-emotional-reaction",
+        statement: "El narrador describe que queda profundamente impactado y que un sentimiento amoroso despierta en él después de conocer a la espadachina. Es una reacción unilateral expresada desde su punto de vista y no demuestra reciprocidad por parte de Ais.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01PrologueRef(159, 171, "Reacción emocional del narrador")]
+      }
+    ],
+    interpretationLimits: [
+      "El prólogo está narrado en primera persona, pero no nombra al narrador dentro de estas líneas. No añadir el nombre Bell a una afirmación cuya evidencia no lo nombra.",
+      "La frase sobre nivel 1 en las líneas 59–61 tiene una construcción ambigua en esta traducción. No se asigna ese nivel al Minotauro ni se usa como nuevo snapshot del narrador.",
+      "La secuencia presenta el corte y, a continuación, la aparición de la espadachina; no se inventa el nombre de una skill, técnica o hechizo.",
+      "La grafía «Aizu» se conserva como variante escrita en la traducción privada; no se crea una ficha separada de Ais Wallenstein.",
+      "La fantasía inicial de encuentros y harén queda superada por la reflexión del narrador; no se fija como motivación permanente.",
+      "La atracción amorosa pertenece al narrador. No se interpreta como reciprocidad romántica de Ais.",
+      "El prólogo no proporciona un piso exacto del Dungeon para el encuentro."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const V01_CHAPTER_01_TITLE = "Capitulo 01 – El Mundo, Realidad y Aspiraciones.";
+  function v01Chapter01Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_01_TITLE,
+      sectionPath: [V01_CHAPTER_01_TITLE, section]
+    };
+  }
+
+  const CHAPTER_01_V01 = Object.freeze({
+    id: "dmr-066-v01-ch01",
+    volumeId: "v01",
+    chapterNumber: 1,
+    unitType: "chapter",
+    title: V01_CHAPTER_01_TITLE,
+    lineStart: 178,
+    lineEnd: 825,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter01Ref(178, 825, "Capítulo completo"),
+    summary: "Eina Tulle recuerda que Bell Cranel era un menor de 14 años cuando se registró en el Gremio y se alarma al verlo volver cubierto de sangre. Bell le cuenta que bajó del segundo al quinto piso, se encontró con un Minotauro y fue rescatado por Aizu Wallenstein; Eina le reprende por correr riesgos y le explica lo que conoce sobre el monstruo y la Princesa Espada. Bell reconoce su atracción por Aizu, pero también comprende que necesita sobrevivir y volverse más fuerte. Después regresa a la iglesia en ruinas donde vive con Hestia, recuerda la muerte de su abuelo y las fantasías que lo llevaron a Orario, y reafirma su compromiso de ayudar a la diosa que lo acogió. Hestia actualiza su Estado: los atributos aumentan y ella puede ver la habilidad oculta Deseo Inquebrantable, cuyos efectos dependen de la fuerza y estabilidad de sus sentimientos.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch01-s01",
+        label: "Eina reconoce a Bell y escucha su petición sobre Aizu",
+        lineStart: 178,
+        lineEnd: 211,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Eina Tulle, asesora del Gremio, reconoce la voz de Bell y recuerda que se registró como Aventurero cuando tenía 14 años, casi dos semanas antes. Al comprobar que sigue vivo siente alivio; cuando lo ve cubierto de sangre negra, Bell le pide información sobre Aizu Wallenstein.",
+        evidenceRefs: [
+          v01Chapter01Ref(184, 200, "Segmento 1 · Eina, recuerdo del registro y edad de Bell"),
+          v01Chapter01Ref(204, 210, "Segmento 1 · Bell llega cubierto de sangre y pregunta por Aizu")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch01-s02",
+        label: "El relato del Minotauro, la información de Aizu y la vida de Bell con Hestia",
+        lineStart: 212,
+        lineEnd: 785,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell relata a Eina que descendió del segundo al quinto piso, encontró un Minotauro y fue salvado por Aizu; no pudo agradecerle porque se avergonzó al verla tenderle la mano. Eina le advierte que debe priorizar la preparación y la seguridad, explica que encontrar un Minotauro de nivel 2 en el quinto piso es inusual y le ofrece información que considera pública sobre Aizu. Bell admite su atracción, recibe una explicación atribuida a Eina sobre las dificultades entre Familias y cobra 1200 Varisu por las Piedras Mágicas de Goblins y Dríadas. Más tarde vuelve a la iglesia en ruinas, conversa con Hestia sobre la Familia y la Gracia, recuerda a su abuelo y su llegada a Orario, y reafirma la promesa de ayudar a Hestia. El segmento termina después de que Hestia actualiza el Estado de Bell y él se prepara para cocinar.",
+        evidenceRefs: [
+          v01Chapter01Ref(214, 246, "Segmento 2 · relato de Bell sobre el rescate"),
+          v01Chapter01Ref(248, 263, "Segmento 2 · advertencia de Eina y Minotauro en el quinto piso"),
+          v01Chapter01Ref(268, 314, "Segmento 2 · motivación de Bell e información atribuida a Eina sobre Aizu"),
+          v01Chapter01Ref(352, 388, "Segmento 2 · intercambio de oro, gastos y consejo de Eina"),
+          v01Chapter01Ref(402, 432, "Segmento 2 · pasado de Bell, su abuelo y cambio de objetivo"),
+          v01Chapter01Ref(472, 486, "Segmento 2 · conversación de Bell y Hestia"),
+          v01Chapter01Ref(530, 556, "Segmento 2 · explicación de Familias y Gracia"),
+          v01Chapter01Ref(580, 606, "Segmento 2 · pasado de Hestia y promesa de Bell"),
+          v01Chapter01Ref(710, 726, "Segmento 2 · actualización del Estado de Bell"),
+          v01Chapter01Ref(760, 780, "Segmento 2 · sección de habilidades en blanco para Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch01-s03",
+        label: "Hestia observa la habilidad oculta de Bell",
+        lineStart: 786,
+        lineEnd: 825,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La perspectiva cambia a Hestia. Al comparar el Estado escrito con el de la espalda de Bell, observa la habilidad Deseo Inquebrantable y sus tres efectos descritos: acelera el crecimiento, dura mientras los sentimientos de Bell no cambien y su intensidad depende de la fuerza de esos sentimientos. El texto muestra esta lectura desde la perspectiva de Hestia; Bell había recibido una sección de Habilidades en blanco en la copia que consultó.",
+        evidenceRefs: [
+          v01Chapter01Ref(786, 810, "Segmento 3 · perspectiva de Hestia y observación del Estado"),
+          v01Chapter01Ref(811, 824, "Segmento 3 · Deseo Inquebrantable y reflexión de Hestia")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch01-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter01Ref(184, 200, "Eina Tulle en el Gremio") },
+      { id: "v01-ch01-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter01Ref(198, 200, "Identificación de Bell por Eina") },
+      { id: "v01-ch01-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter01Ref(240, 246, "Referencia al rescate y a Aizu") },
+      { id: "v01-ch01-entity-loki-family", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter01Ref(286, 286, "Afiliación de Aizu según Eina") },
+      { id: "v01-ch01-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01Chapter01Ref(240, 263, "Encuentro y explicación de Eina") },
+      { id: "v01-ch01-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter01Ref(184, 188, "Lugar de trabajo y asesoría de Eina") },
+      { id: "v01-ch01-entity-orario", name: "Orario", category: "location-candidate", sourceRef: v01Chapter01Ref(398, 402, "Ciudad a la que llega Bell") },
+      { id: "v01-ch01-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter01Ref(472, 486, "Conversación y relación de Bell con Hestia") },
+      { id: "v01-ch01-entity-hestia-familia", name: "Familia Hestia", category: "organization-candidate", sourceRef: v01Chapter01Ref(530, 540, "Explicación del concepto de Familia") },
+      { id: "v01-ch01-entity-goblins", name: "Goblins", category: "monster-group-candidate", sourceRef: v01Chapter01Ref(358, 360, "Monstruos derrotados por Bell") },
+      { id: "v01-ch01-entity-dryads", name: "Dríadas", category: "monster-group-candidate", sourceRef: v01Chapter01Ref(358, 360, "Monstruos derrotados por Bell") },
+      { id: "v01-ch01-entity-magic-stone", name: "Piedras Mágicas", category: "resource-candidate", sourceRef: v01Chapter01Ref(358, 360, "Recompensa del intercambio de oro") },
+      { id: "v01-ch01-entity-varisu", name: "Varisu", category: "currency-concept-candidate", sourceRef: v01Chapter01Ref(360, 362, "Ingreso obtenido por Bell") },
+      { id: "v01-ch01-entity-grandfather", name: "Abuelo de Bell", category: "character-candidate-unidentified", sourceRef: v01Chapter01Ref(402, 408, "Pariente que crió a Bell y le contó historias") },
+      { id: "v01-ch01-entity-unearthly-world", name: "Mundo Inferior", category: "world-concept-candidate", sourceRef: v01Chapter01Ref(516, 540, "Explicación atribuida a Hestia sobre la llegada de los Dioses") },
+      { id: "v01-ch01-entity-grace", name: "Gracia", category: "power-system-concept-candidate", sourceRef: v01Chapter01Ref(540, 556, "Explicación de la Gracia de los Dioses") },
+      { id: "v01-ch01-entity-state", name: "Estado", category: "character-progression-system-candidate", sourceRef: v01Chapter01Ref(710, 726, "Actualización del Estado de Bell") },
+      { id: "v01-ch01-entity-unbreakable-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: v01Chapter01Ref(811, 824, "Habilidad visible desde la perspectiva de Hestia") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch01-f01",
+        category: "character-and-guild-registration",
+        statement: "Eina Tulle trabaja como asesora del Gremio y recuerda que Bell Cranel se registró como Aventurero cuando tenía 14 años, casi dos semanas antes del momento en que lo ve regresar cubierto de sangre negra.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(184, 200, "Eina, el registro y la edad de Bell")]
+      },
+      {
+        id: "v01-ch01-f02",
+        category: "minotaur-rescue-recount",
+        statement: "Bell cuenta a Eina que bajó del segundo al quinto piso, encontró un Minotauro y fue salvado por Aizu Wallenstein. Cuando ella le tendió la mano, Bell se avergonzó y salió corriendo antes de poder agradecerle.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(234, 246, "Relato de Bell sobre el descenso y el rescate")]
+      },
+      {
+        id: "v01-ch01-f03",
+        category: "adventurer-safety",
+        statement: "Eina reprende a Bell por entrar solo y avanzar a pisos inferiores sin preparación; resume su consejo como que los Aventureros no deben lanzarse a la aventura y explica que deben tener cuidado, prepararse y priorizar la seguridad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(248, 258, "Advertencia de Eina y sentido de su consejo")]
+      },
+      {
+        id: "v01-ch01-f04",
+        category: "monster-appearance-and-attribution",
+        statement: "Eina considera extraordinario encontrar un Minotauro de nivel 2 en el quinto piso y dice que, según el conocimiento común, solo debería aparecer en el decimoquinto piso «o por debajo». La dirección exacta de esa última expresión se conserva ambigua en la traducción y la afirmación se mantiene atribuida a Eina.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(260, 263, "Explicación de Eina sobre la aparición del Minotauro")]
+      },
+      {
+        id: "v01-ch01-f05",
+        category: "character-motivation",
+        statement: "Bell admite que originalmente quería convertirse en Aventurero para vivir un encuentro predestinado con chicas hermosas; después del rescate, dice que su objetivo ha cambiado e incluye volver a encontrarse con Aizu Wallenstein.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(268, 280, "Motivación inicial y deseo de conocer a Wallenstein"), v01Chapter01Ref(428, 432, "Cambio de objetivo de Bell")]
+      },
+      {
+        id: "v01-ch01-f06",
+        category: "attributed-public-information",
+        statement: "Eina dice que solo puede compartir información conocida públicamente sobre Aizu: la nombra como espadachina y miembro principal de la Familia Loki, destaca su manejo de la espada y señala que derrotó sola a un grupo de monstruos de nivel 5; atribuye a ello el título de Princesa de la Espada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(282, 290, "Información pública que Eina comparte sobre Aizu")]
+      },
+      {
+        id: "v01-ch01-f07",
+        category: "attributed-reputation",
+        statement: "Eina añade que el nombre de Aizu se ha extendido entre los Dioses y le atribuye el elogio «Aizu no tiene paralelo en el mundo». La frase queda como alabanza reportada, no como un rango oficial independiente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(288, 292, "Elogio atribuido a los Dioses y reputación de Aizu")]
+      },
+      {
+        id: "v01-ch01-f08",
+        category: "attributed-relationship-status",
+        statement: "Eina dice a Bell que Aizu Wallenstein actualmente no está saliendo con nadie. La afirmación queda atribuida a lo que Eina comunica en esta conversación y no se convierte en un estado sentimental permanente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(310, 318, "Respuesta de Eina sobre la situación actual de Aizu")]
+      },
+      {
+        id: "v01-ch01-f09",
+        category: "economy-and-experience",
+        statement: "Bell entrega Piedras Mágicas obtenidas principalmente de Goblins y Dríadas y recibe 1200 Varisu. Explica que el ingreso fue bajo porque pasó menos tiempo en el Calabozo al huir de Aizu y porque debe cubrir reparaciones de su arma y comida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(352, 362, "Intercambio de oro e ingresos de Bell")]
+      },
+      {
+        id: "v01-ch01-f10",
+        category: "family-background-and-memory",
+        statement: "Bell cuenta que creció en una aldea rural cerca de Orario, que su abuelo lo crió y que, tras la muerte de este, tomó la riqueza restante y dejó la aldea. Recuerda que su abuelo le decía que un hombre no podía evitar desear un harén y que le contaba historias de héroes.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(402, 408, "Origen de Bell, muerte de su abuelo y consejo recordado"), v01Chapter01Ref(410, 422, "Historias de héroes y fantasía de Bell")]
+      },
+      {
+        id: "v01-ch01-f11",
+        category: "relationship-and-promise",
+        statement: "Cuando Hestia pregunta por su regreso y expresa preocupación, Bell le asegura que no permitirá que termine viviendo en la calle. Más adelante recuerda que esa promesa hecha al conocerla quedó profundamente grabada en su corazón.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(472, 486, "Preocupación de Hestia y respuesta de Bell"), v01Chapter01Ref(600, 608, "Promesa de Bell a Hestia")]
+      },
+      {
+        id: "v01-ch01-f12",
+        category: "familia-and-grace-explanation",
+        statement: "La narración explica que una Familia es la facción de un Dios y presenta la Gracia como un poder concedido a los miembros a cambio de que ayuden a sostener a la Familia. Bell resume la explicación de Hestia como un «Intercambio Equivalente»; la explicación se conserva atribuida a ella y a esta conversación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(530, 556, "Explicación de Familias y Gracia atribuida a Hestia")]
+      },
+      {
+        id: "v01-ch01-f13",
+        category: "hestia-background",
+        statement: "Bell cuenta que, según lo que Hestia le explicó, ella había descendido recientemente del Cielo y antes de conocerlo vivía en la Familia de una amiga, quien le facilitó la habitación situada bajo la iglesia. Estos datos quedan atribuidos a lo que Bell recuerda de la explicación de Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(580, 586, "Pasado de Hestia según lo que cuenta a Bell")]
+      },
+      {
+        id: "v01-ch01-f14",
+        category: "status-update",
+        statement: "Hestia actualiza el Estado de Bell, que permanece en nivel 1: Fuerza pasa de I77 a I82, Resistencia figura como I13, Destreza pasa de I93 a I96, Agilidad de H148 a H172 y Magia permanece en I0.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(706, 726, "Estado de Bell antes y después de la actualización")]
+      },
+      {
+        id: "v01-ch01-f15",
+        category: "hidden-skill-and-character-knowledge",
+        statement: "Desde la perspectiva de Hestia aparece en el Estado de Bell la habilidad Deseo Inquebrantable, descrita como aceleradora del crecimiento, activa mientras los sentimientos de Bell no cambien y con efectos determinados por la fuerza de esos sentimientos. La copia que Bell consulta muestra la sección de Habilidades en blanco; no se afirma que él conozca el nombre o los efectos en ese momento.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter01Ref(760, 780, "Copia del Estado consultada por Bell"), v01Chapter01Ref(786, 824, "Perspectiva de Hestia y habilidad oculta")]
+      }
+    ],
+    interpretationLimits: [
+      "La frase de Eina sobre el piso 15 «o por debajo» se conserva sin normalizar la dirección de los pisos; esta unidad registra su explicación atribuida, no una regla de aparición independiente.",
+      "El número de 1000 cortejos fallidos se formula como una impresión o récord aparente dentro de la conversación, no como estadística verificable.",
+      "La frase de Eina sobre que Aizu no está saliendo con nadie se limita al momento de la conversación y a la información que ella dice conocer.",
+      "El elogio «Aizu no tiene paralelo en el mundo» se atribuye a lo que se ha extendido entre los Dioses; no se convierte en título oficial adicional.",
+      "La traducción escribe «Aizu»; no se crea una identidad distinta de Ais Wallenstein.",
+      "La frase recordada del abuelo sobre desear un harén y las historias heroicas se atribuyen al recuerdo de Bell y no se elevan a regla cultural universal.",
+      "Las explicaciones de Hestia sobre Familias, Gracia, mundo inferior y su pasado se conservan como información de esta conversación y no como una verificación externa independiente.",
+      "Los valores de Estado son el snapshot de esta actualización de Bell; no reemplazan estados de otros momentos.",
+      "Hestia puede ver la habilidad Deseo Inquebrantable en el Estado; la copia que Bell consulta muestra el bloque de Habilidades vacío. No se atribuye conocimiento de esos detalles a Bell.",
+      "El prólogo y el capítulo narran el rescate del mismo Minotauro; el registro existente EVT-DM-BELL-AIS-MINOTAUR-001 debe reutilizarse y ampliarse, nunca duplicarse.",
+      "La atracción de Bell por Aizu es unilateral en estas escenas; ni la información de Eina ni la conversación confirma reciprocidad."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const V01_CHAPTER_02_TITLE = "Capitulo 02 – Y Entonces Corrí.";
+  function v01Chapter02Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_02_TITLE,
+      sectionPath: [V01_CHAPTER_02_TITLE, section]
+    };
+  }
+
+  const CHAPTER_02_V01 = Object.freeze({
+    id: "dmr-066-v01-ch02",
+    volumeId: "v01",
+    chapterNumber: 2,
+    unitType: "chapter",
+    title: V01_CHAPTER_02_TITLE,
+    lineStart: 826,
+    lineEnd: 2055,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter02Ref(826, 2055, "Capítulo completo"),
+    summary: "Bell despierta en la sede subterránea de la Familia Hestia y encuentra a Hestia dormida sobre él; sale temprano y, tras notar que tiene hambre, se encuentra con Seal Flover, quien le devuelve una Piedra Mágica que perdió y le ofrece pan y queso a cambio de que cene en el local donde trabaja. En el Calabozo, Bell recuerda que este existía antes del descenso de los Dioses, lucha solo contra una manada de Kobolds en el primer piso, recoge fragmentos de Piedra Mágica y una garra como botín, y continúa derrotando monstruos mientras carga el equipo sin un Ayudante. Su Estado muestra un aumento considerable de atributos. Hestia se marcha a una fiesta de su trabajo, por lo que Bell va a La Señora de la Abundancia, donde Seal trabaja para Mia. Allí coincide con un grupo de la Familia Loki; Bete ridiculiza el rescate del Minotauro y cuestiona si Bell merece ser Aventurero o estar cerca de Aizu. Riveria lo reprende, Aizu considera normal la reacción de Bell dadas las circunstancias y después observa su partida. Bell se aleja humillado y corre de regreso al Calabozo decidido a esforzarse para ser digno de estar frente a ella.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch02-s01",
+        label: "La mañana en la sede y el encuentro con Seal",
+        lineStart: 826,
+        lineEnd: 1077,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell despierta alrededor de las cinco en la sede subterránea de la Familia Hestia y descubre que Hestia duerme apoyada sobre su pecho. Se separa de ella sin despertarla y sale temprano. En la calle siente que alguien podría estar observándolo, pero no confirma que sea una amenaza. Seal Flover, una empleada de una cafetería, le devuelve una Piedra Mágica que se le había caído. Al notar que Bell no desayunó, le entrega pan y queso y le propone que cene en el local donde trabaja a cambio de aceptar la comida. Ambos intercambian sus nombres.",
+        evidenceRefs: [
+          v01Chapter02Ref(830, 885, "Segmento 1 · Hestia duerme en el sofá y Bell sale de la sede"),
+          v01Chapter02Ref(888, 924, "Segmento 1 · Bell sale temprano y percibe miradas"),
+          v01Chapter02Ref(928, 974, "Segmento 1 · encuentro con Seal y devolución de la Piedra Mágica"),
+          v01Chapter02Ref(976, 1074, "Segmento 1 · comida, invitación a cenar e intercambio de nombres")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s02",
+        label: "La manada de Kobolds, los recursos del Calabozo y la expedición",
+        lineStart: 1078,
+        lineEnd: 1383,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell recuerda que el Calabozo existía antes de que los Dioses descendieran y que, según el relato histórico que conoce, hubo personas que luchaban contra sus monstruos sin Gracia. En el primer piso lo persiguen seis Kobolds de un grupo inicial de ocho; ya había derrotado a dos antes de quedar rodeado. Usa su única daga de 20 centímetros, el terreno y una emboscada para derrotar a los perseguidores. Reflexiona que la Familia Hestia solo tiene un miembro y que no posee maestro ni compañeros que le enseñen a luchar. Extrae fragmentos de Piedra Mágica, recoge una garra como botín y recuerda las explicaciones de Eina sobre el núcleo del monstruo. También describe conocimientos y rumores sobre el Calabozo, derrota un Goblin y obtiene un diente como botín; cuando vuelve a aparecer un peligro, decide regresar a la superficie y aumentar sus ingresos.",
+        evidenceRefs: [
+          v01Chapter02Ref(1080, 1092, "Segmento 2 · Calabozo anterior a los Dioses y combatientes sin Gracia"),
+          v01Chapter02Ref(1118, 1134, "Segmento 2 · seis Kobolds persiguen a Bell en el primer piso"),
+          v01Chapter02Ref(1140, 1218, "Segmento 2 · emboscada, combate y derrota de los Kobolds"),
+          v01Chapter02Ref(1220, 1224, "Segmento 2 · falta de maestro, compañeros y entrenamiento"),
+          v01Chapter02Ref(1236, 1284, "Segmento 2 · extracción de piedras, garra como botín y falta de Ayudante"),
+          v01Chapter02Ref(1294, 1324, "Segmento 2 · explicación y conocimientos de Bell sobre el Calabozo"),
+          v01Chapter02Ref(1334, 1378, "Segmento 2 · Goblin, diente como botín y regreso a la superficie")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s03",
+        label: "La cena en La Señora de la Abundancia y la llegada de la Familia Loki",
+        lineStart: 1384,
+        lineEnd: 1939,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Después de actualizarse el Estado, Bell cuestiona el aumento de sus atributos y Hestia se enfada antes de salir a una fiesta de su lugar de trabajo. Bell va a La Señora de la Abundancia, donde Seal lo recibe y Mia, la dueña, bromea con servirle una gran cantidad de comida. Bell calcula sus gastos y su ingreso, mientras Seal le explica el ambiente del local y la política de Mia de emplear solo mujeres y dar la bienvenida a personas con diversas circunstancias. Más tarde entra un grupo de diez personas de la Familia Loki. Bell reconoce a Aizu y observa la celebración. Bete relata que el grupo había dejado escapar Minotauros durante el regreso desde el piso 17 y que Aizu mató al último en el quinto piso, donde encontró a Bell. Bete ridiculiza la reacción de Bell y lo llama débil y no apto; Riveria lo reprende y Aizu dice que, dadas las circunstancias, la reacción de Bell era normal. Bete continúa humillándolo y Bell abandona la tienda.",
+        evidenceRefs: [
+          v01Chapter02Ref(1386, 1428, "Segmento 3 · Estado actualizado y sorpresa de Bell"),
+          v01Chapter02Ref(1458, 1480, "Segmento 3 · Hestia se marcha a la fiesta de su trabajo"),
+          v01Chapter02Ref(1490, 1538, "Segmento 3 · llegada de Bell y bienvenida a La Señora de la Abundancia"),
+          v01Chapter02Ref(1540, 1632, "Segmento 3 · comida, gastos, deuda y conversación con Seal"),
+          v01Chapter02Ref(1668, 1708, "Segmento 3 · Mia, su política de contratación y Seal sobre el ambiente del local"),
+          v01Chapter02Ref(1706, 1768, "Segmento 3 · llegada de la Familia Loki y reacción de Bell al ver a Aizu"),
+          v01Chapter02Ref(1798, 1858, "Segmento 3 · relato del Minotauro y burla de Bete"),
+          v01Chapter02Ref(1860, 1938, "Segmento 3 · reproche de Riveria, respuesta de Aizu y humillación de Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s04",
+        label: "Aizu observa la partida de Bell",
+        lineStart: 1940,
+        lineEnd: 2013,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La escena cambia a la perspectiva de Aizu. Oye a Seal llamar a Bell y ve que él se aleja; intenta seguir con la mirada su figura, pero la pierde al final de la calle. Pronuncia su nombre y siente que le resuena de manera distinta a los nombres de sus compañeros. Loki se acerca físicamente y Aizu le retira las manos y la abofetea por tocarla de forma extraña; luego vuelve a mirar la calle, pero Bell ya no está.",
+        evidenceRefs: [
+          v01Chapter02Ref(1942, 1968, "Segmento 4 · Aizu observa salir a Bell y recuerda su nombre"),
+          v01Chapter02Ref(1970, 2004, "Segmento 4 · interacción física entre Loki y Aizu y reacción de Aizu"),
+          v01Chapter02Ref(2006, 2013, "Segmento 4 · Aizu vuelve a mirar la calle")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch02-s05",
+        label: "La vergüenza de Bell y su determinación",
+        lineStart: 2014,
+        lineEnd: 2055,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell corre por la calle llorando y se reprocha haber sido débil y haber quedado como objeto de burla. Su frustración se dirige principalmente contra sí mismo por desear una recompensa sin haber hecho nada para merecerla. Concluye que debe esforzarse por completo para poder estar frente a una chica y corre hacia la entrada del Calabozo.",
+        evidenceRefs: [
+          v01Chapter02Ref(2016, 2040, "Segmento 5 · vergüenza, llanto y reproche hacia sí mismo"),
+          v01Chapter02Ref(2042, 2055, "Segmento 5 · decisión de esforzarse y regreso al Calabozo")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch02-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter02Ref(828, 830, "Bell despierta en la sede") },
+      { id: "v01-ch02-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter02Ref(846, 885, "Hestia en la sede de la Familia") },
+      { id: "v01-ch02-entity-hestia-familia", name: "Familia Hestia", category: "organization-candidate", sourceRef: v01Chapter02Ref(830, 830, "Base de la Familia Hestia") },
+      { id: "v01-ch02-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter02Ref(1072, 1074, "Presentación de Seal") },
+      { id: "v01-ch02-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter02Ref(1512, 1512, "Nombre del establecimiento") },
+      { id: "v01-ch02-entity-mia", name: "Mia", category: "character-candidate", sourceRef: v01Chapter02Ref(1600, 1600, "Dueña del establecimiento mencionada por Seal") },
+      { id: "v01-ch02-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter02Ref(1118, 1126, "Exploración del primer piso") },
+      { id: "v01-ch02-entity-kobold", name: "Kobold", category: "monster-candidate", sourceRef: v01Chapter02Ref(1126, 1130, "Manada de Kobolds") },
+      { id: "v01-ch02-entity-goblin", name: "Goblin", category: "monster-candidate", sourceRef: v01Chapter02Ref(1334, 1348, "Goblin y diente como botín") },
+      { id: "v01-ch02-entity-magic-stone", name: "Piedra Mágica", category: "resource-candidate", sourceRef: v01Chapter02Ref(956, 968, "Piedra Mágica devuelta por Seal") },
+      { id: "v01-ch02-entity-magic-lamp", name: "Lámpara de Piedra Mágica", category: "equipment-candidate", sourceRef: v01Chapter02Ref(840, 842, "Lámpara en la sede") },
+      { id: "v01-ch02-entity-varisu", name: "Varisu", category: "currency-concept-candidate", sourceRef: v01Chapter02Ref(1626, 1630, "Ingresos y gastos de Bell") },
+      { id: "v01-ch02-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter02Ref(966, 968, "Intercambio de Piedras Mágicas") },
+      { id: "v01-ch02-entity-dagger", name: "Daga de Bell", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter02Ref(1158, 1160, "Daga de veinte centímetros") },
+      { id: "v01-ch02-entity-kobold-claw", name: "Garra de Kobold", category: "loot-item-candidate", sourceRef: v01Chapter02Ref(1262, 1276, "Garra que queda tras retirar la Piedra Mágica") },
+      { id: "v01-ch02-entity-goblin-tooth", name: "Diente de Goblin", category: "loot-item-candidate", sourceRef: v01Chapter02Ref(1346, 1348, "Diente obtenido del Goblin") },
+      { id: "v01-ch02-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter02Ref(1726, 1726, "Bell reconoce a Aizu en la tienda") },
+      { id: "v01-ch02-entity-loki", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter02Ref(1736, 1736, "Identificación del grupo que entra al bar") },
+      { id: "v01-ch02-entity-bete", name: "Bete", category: "character-candidate", sourceRef: v01Chapter02Ref(1798, 1802, "Bete inicia el relato sobre el Minotauro") },
+      { id: "v01-ch02-entity-riveria", name: "Riveria", category: "character-candidate", sourceRef: v01Chapter02Ref(1894, 1894, "Riveria reprende a Bete") },
+      { id: "v01-ch02-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01Chapter02Ref(1802, 1822, "Relato de la persecución desde el piso 17 hasta el quinto") },
+      { id: "v01-ch02-entity-magic-fragment", name: "Fragmento de Piedra Mágica", category: "resource-candidate-distinct-size", sourceRef: v01Chapter02Ref(1248, 1250, "Fragmento de Kobold") },
+      { id: "v01-ch02-entity-helper", name: "Ayudante", category: "profession-candidate", sourceRef: v01Chapter02Ref(1282, 1284, "Función de recuperación y transporte de botín") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch02-f01",
+        category: "morning-at-hestia-familia",
+        statement: "Bell despierta temprano en la sede subterránea de la Familia Hestia y encuentra a Hestia dormida apoyada sobre su pecho. Se separa de ella sin despertarla y sale de la habitación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(830, 885, "Bell encuentra a Hestia dormida y sale de la sede")]
+      },
+      {
+        id: "v01-ch02-f02",
+        category: "seal-returns-magic-stone",
+        statement: "Seal Flover encuentra a Bell en la calle y le devuelve una Piedra Mágica que se le había caído de la riñonera; Bell reconoce que pudo haberla dejado suelta.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(956, 968, "Seal devuelve la Piedra Mágica")]
+      },
+      {
+        id: "v01-ch02-f03",
+        category: "seal-invites-bell-to-dinner",
+        statement: "Al notar que Bell no desayunó, Seal le ofrece pan y queso y le pide que cene esa noche en el establecimiento donde trabaja. Bell acepta la invitación y ambos intercambian sus nombres.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(994, 1060, "Comida, intercambio y acuerdo para cenar"), v01Chapter02Ref(1072, 1074, "Presentación de Bell y Seal")]
+      },
+      {
+        id: "v01-ch02-f04",
+        category: "dungeon-pre-divine-history",
+        statement: "Bell recuerda que el Calabozo existía antes del descenso de los Dioses y que, según la historia que conoce, personas del pasado combatieron a sus monstruos sin recibir la Gracia divina. Esta información se mantiene como relato histórico dentro de la narración, no como verificación independiente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1080, 1092, "Historia del Calabozo y combatientes sin Gracia")]
+      },
+      {
+        id: "v01-ch02-f05",
+        category: "kobold-pack-and-first-floor",
+        statement: "En el primer piso, Bell queda perseguido por seis Kobolds de un grupo inicial de ocho; había derrotado a dos antes de quedar rodeado. La narración considera inusual que los Kobolds formen un grupo de ese tamaño.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1118, 1134, "Número de Kobolds y persecución en el primer piso")]
+      },
+      {
+        id: "v01-ch02-f06",
+        category: "solo-combat-and-dagger",
+        statement: "Bell lucha solo con su única daga, de unos veinte centímetros, y utiliza una emboscada en una esquina, el cuerpo de un Kobold como escudo y el terreno para evitar quedar rodeado y derrotar a los perseguidores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1140, 1218, "Emboscada y combate contra Kobolds")]
+      },
+      {
+        id: "v01-ch02-f07",
+        category: "lack-of-training-support",
+        statement: "Bell explica que, al ser el único miembro de la Familia Hestia, no tiene compañeros ni un aventurero veterano que le enseñe a luchar. Considera que pedir entrenamiento a otras Familias podría complicar la relación entre facciones.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1218, 1224, "Bell habla de la falta de compañeros y entrenamiento")]
+      },
+      {
+        id: "v01-ch02-f08",
+        category: "magic-stone-and-monster-remains",
+        statement: "Bell extrae fragmentos de Piedra Mágica de los Kobolds y explica que, al retirar el núcleo, el cuerpo del monstruo se convierte en cenizas. Atribuye a Eina la explicación de que la Piedra Mágica es el núcleo y fuente de vida del monstruo, y que golpearla resulta eficaz, aunque romperla la inutiliza.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1236, 1258, "Extracción de las piedras y explicación atribuida a Eina")]
+      },
+      {
+        id: "v01-ch02-f09",
+        category: "kobold-claw-loot",
+        statement: "Al retirar la Piedra Mágica de un Kobold queda una garra que no se convierte en cenizas. Bell la identifica como botín y la guarda en la mochila; el relato dice que este tipo de partes pueden valer más que una Piedra Mágica si sirven como material para armas o armaduras.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1262, 1276, "Garra de Kobold como botín")]
+      },
+      {
+        id: "v01-ch02-f10",
+        category: "dungeon-knowledge-and-hearsay",
+        statement: "Bell describe lo que sabe o ha oído sobre el Calabozo: se repara a sí mismo, genera monstruos en sus paredes, produce cantidades limitadas por piso y los monstruos suelen permanecer en el nivel donde aparecen, aunque puede haber desplazamientos. También recuerda que la estructura y su material no han sido comprendidos por los estudiosos. Estos detalles se conservan como conocimiento narrado por Bell, no como conclusiones nuevas del programa.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1294, 1324, "Descripción del Calabozo y conocimiento atribuido a Bell")]
+      },
+      {
+        id: "v01-ch02-f11",
+        category: "goblin-and-loot",
+        statement: "Bell derrota a un Goblin en el primer piso y obtiene un diente como botín. Poco después otro peligro lo sorprende mientras carga la mochila y considera regresar a la superficie para intercambiar sus recompensas y seguir ahorrando dinero.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1334, 1378, "Goblin, diente y decisión de volver a la superficie")]
+      },
+      {
+        id: "v01-ch02-f12",
+        category: "status-growth-after-expedition",
+        statement: "Después de la expedición, el Estado de Bell continúa en nivel 1 y muestra: Fuerza I82→H120, Resistencia I13→I42, Destreza I96→H139, Agilidad H172→G225 y Magia I0. Bell se sorprende por la magnitud del aumento y cuestiona si la copia está equivocada; los valores se limitan a esta actualización.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1384, 1448, "Estado actualizado y reacción de Bell")]
+      },
+      {
+        id: "v01-ch02-f13",
+        category: "hestia-work-and-leaves",
+        statement: "Hestia se enfada por la reacción de Bell ante el Estado actualizado y le dice que salga a relajarse y coma una comida de lujo solo, porque su lugar de trabajo organiza una fiesta. Sale de la sede sin mirarlo a la cara.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1458, 1480, "Hestia abandona la sede para asistir a una fiesta")]
+      },
+      {
+        id: "v01-ch02-f14",
+        category: "hostess-and-mia",
+        statement: "Bell llega a La Señora de la Abundancia, donde Seal trabaja. La dueña es Mia, una enana que dirige el establecimiento y bromea con que Bell debe pagar por toda la comida que le sirvan; Seal admite que pidió a Mia que lo invitara para recibirlo con hospitalidad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1490, 1538, "Llegada de Bell al establecimiento y bienvenida"), v01Chapter02Ref(1590, 1604, "Seal explica el arreglo con Mia")]
+      },
+      {
+        id: "v01-ch02-f15",
+        category: "bell-expenses-and-seal-workplace",
+        statement: "Bell informa que obtuvo 4400 Varisu ese día, frente a unos 2000 habituales; una pasta cuesta 300 Varisu, una poción de recuperación al menos 500 y su daga costó 3600, comprada con préstamo del Gremio que ya terminó de pagar. Seal explica que el local emplea solo mujeres y que Mia recibe a trabajadoras con diversas circunstancias.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1618, 1632, "Ingresos, precios y deuda de Bell"), v01Chapter02Ref(1668, 1680, "Política de contratación de Mia")]
+      },
+      {
+        id: "v01-ch02-f16",
+        category: "seal-personality-and-interest",
+        statement: "Seal dice que disfruta estar en contacto con personas desconocidas y que ese contacto se convirtió poco a poco en su interés. Bell relaciona ese sentimiento con su propia experiencia de llegar a Orario y descubrir cosas nuevas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1682, 1702, "Seal explica su interés por conocer personas")]
+      },
+      {
+        id: "v01-ch02-f17",
+        category: "loki-familia-arrives",
+        statement: "Un grupo de diez personas entra en La Señora de la Abundancia y Bell reconoce a Aizu Wallenstein. Los clientes identifican al grupo como miembros de la Familia Loki y reaccionan con respeto y atención.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1706, 1768, "Llegada de la Familia Loki y reconocimiento de Aizu")]
+      },
+      {
+        id: "v01-ch02-f18",
+        category: "minotaur-rescue-ridicule",
+        statement: "Bete cuenta que, durante el regreso de una expedición desde el piso 17, varios Minotauros escaparon hacia los pisos superiores y el último fue derrotado por Aizu en el quinto piso, donde había encontrado a Bell. Bete se burla de Bell llamándolo «chico tomate» por la sangre del Minotauro y ridiculiza que huyera después del rescate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1798, 1860, "Relato de Bete sobre los Minotauros y la burla a Bell")]
+      },
+      {
+        id: "v01-ch02-f19",
+        category: "loki-familia-rebukes-bete",
+        statement: "Riveria reprende a Bete porque la Familia Loki fue responsable de dejar escapar al Minotauro y no tiene derecho a convertir al joven rescatado en tema de burla. Aizu dice que, dadas las circunstancias, la reacción de Bell fue normal; Bete insiste en que Bell no es digno de estar a su lado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1860, 1938, "Intervención de Riveria, respuesta de Aizu y provocación de Bete")]
+      },
+      {
+        id: "v01-ch02-f20",
+        category: "aizu-notices-bell",
+        statement: "La perspectiva cambia a Aizu, que ve a Bell alejarse cuando Seal lo llama y sigue su figura con la mirada. Aizu pronuncia su nombre y el narrador dice que ese nombre resuena en su corazón de manera distinta a los nombres de sus compañeros; no se define una relación romántica.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1942, 1968, "Aizu observa la partida y recuerda el nombre Bell")]
+      },
+      {
+        id: "v01-ch02-f21",
+        category: "loki-and-aizu-interaction",
+        statement: "Loki se acerca físicamente a Aizu y la toca de una manera que ella considera extraña; Aizu le retira las manos y la abofetea. Después vuelve a mirar hacia la calle, pero Bell ya ha desaparecido.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(1970, 2013, "Interacción entre Loki y Aizu y búsqueda visual de Bell")]
+      },
+      {
+        id: "v01-ch02-f22",
+        category: "bell-humiliation-and-determination",
+        statement: "Bell corre llorando y se reprocha haber sido débil y haber quedado como objeto de burla. Su frustración se dirige principalmente contra sí mismo por desear una recompensa sin haber hecho nada para merecerla; decide esforzarse para poder estar frente a una chica y corre hacia la entrada del Calabozo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter02Ref(2016, 2055, "Vergüenza, reproche interno y decisión de Bell")]
+      }
+    ],
+    interpretationLimits: [
+      "La mirada que Bell siente en la calle al inicio no identifica una persona ni una amenaza; no se añade un perseguidor.",
+      "El sueño de Hestia junto a Bell se describe como una escena de madrugada; no se infiere intención consciente ni una nueva relación.",
+      "El relato sobre personas que combatían sin Gracia y el origen del Calabozo se mantiene como conocimiento histórico narrado por Bell, no como verificación independiente.",
+      "El grupo inicial de ocho Kobolds y los seis perseguidores se conservan como cifras de esa escena; no se generaliza el comportamiento de toda la especie a partir de un combate.",
+      "Bell solo tiene una daga de veinte centímetros en esta escena; la garra y el diente son botines distintos.",
+      "La explicación sobre la Piedra Mágica como núcleo y fuente de vida se atribuye a Eina según lo que Bell recuerda.",
+      "Las descripciones de reparación, creación de monstruos, cantidad por piso y movimiento entre pisos se conservan como conocimiento o rumor que Bell relata; no se convierten en reglas nuevas del motor.",
+      "El valor de Bell de 4400 Varisu, el ingreso habitual cercano a 2000, el precio de 300 de la pasta, al menos 500 por una poción y los 3600 de la daga corresponden a momentos/precios distintos y no se combinan.",
+      "La invitación de Seal a cenar y la broma de Mia sobre servir comida no se convierten en deuda contractual ni en un evento laboral permanente.",
+      "La historia de la persecución de los Minotauros desde el piso 17 hasta el quinto es información compartida por Bete durante la cena; se atribuye a su relato y no se usa para reescribir la escena original.",
+      "La burla de Bete y la respuesta de Aizu son escenas distintas: Aizu dice que la reacción de Bell era normal dadas las circunstancias y no expresa reciprocidad romántica.",
+      "La frase de Aizu al pronunciar «Bell» queda como atención o resonancia narrativa; no se convierte en confirmación de enamoramiento.",
+      "La reacción de Bell al final se dirige contra sí mismo; no se registra como odio o intención de dañar a Bete u otro personaje."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const V01_CHAPTER_03_TITLE = "Capítulo 03 - La Noche Antes del Despertar.";
+  function v01Chapter03Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_03_TITLE,
+      sectionPath: [V01_CHAPTER_03_TITLE, section]
+    };
+  }
+
+  const CHAPTER_03_V01 = Object.freeze({
+    id: "dmr-066-v01-ch03",
+    volumeId: "v01",
+    chapterNumber: 3,
+    unitType: "chapter",
+    title: V01_CHAPTER_03_TITLE,
+    lineStart: 2056,
+    lineEnd: 2511,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter03Ref(2056, 2511, "Capítulo completo"),
+    summary: "Eina trabaja horas extra en el Gremio durante la preparación del festival y revisa la ficha de Bell, donde consta que alcanzó el quinto piso en aproximadamente medio mes. Explica a su colega Misha que Bell avanzó imprudentemente y casi murió ante el Minotauro que la Familia Loki dejó escapar; Eina considera que no está preparado para explorar ese piso solo. Después, Bell continúa su descenso, agotado y sin armadura, derrota a un Frog Shooter y llega al sexto piso sin advertir plenamente cuánto ha avanzado. Allí aparecen War Shadows desde las paredes. Bell es superado inicialmente por dos criaturas, pierde su daga y queda herido; recuerda la sonrisa de Hestia, destruye el rostro espejado de una War Shadow con un golpe y luego utiliza su daga para derrotar a la segunda. Al intentar escapar encuentra cuatro War Shadows más y otros monstruos del quinto piso que cierran la salida. Recoge un dedo de War Shadow como botín y se prepara para continuar el combate, pero el capítulo termina sin narrar el desenlace de esa nueva situación.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch03-s01",
+        label: "Eina revisa el expediente de Bell y se preocupa por su seguridad",
+        lineStart: 2056,
+        lineEnd: 2149,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Eina trabaja horas extra durante la preparación del festival y Misha descubre el expediente de Bell. La ficha indica que Bell llegó al quinto piso en aproximadamente medio mes. Eina aclara que no avanzó con cautela, sino que se lanzó imprudentemente y casi murió ante un Minotauro que la Familia Loki había dejado escapar. Considera que el equipo, la falta de compañeros y la poca experiencia de Bell lo hacen incapaz de explorar el quinto piso sin riesgo. Misha la provoca diciendo que se preocupa por él; Eina recuerda que Bell le dijo «te amo» dos días antes, se sonroja, pero concluye para sí que es un chico lindo como un hermano.",
+        evidenceRefs: [
+          v01Chapter03Ref(2060, 2088, "Segmento 1 · Eina, Misha y el expediente de Bell"),
+          v01Chapter03Ref(2092, 2108, "Segmento 1 · identificación de Bell y Minotauro dejado escapar"),
+          v01Chapter03Ref(2110, 2118, "Segmento 1 · riesgo del quinto piso y evaluación de Eina"),
+          v01Chapter03Ref(2120, 2142, "Segmento 1 · Misha bromea y Eina reflexiona sobre Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch03-s02",
+        label: "Bell llega al sexto piso y aparecen las War Shadows",
+        lineStart: 2150,
+        lineEnd: 2313,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell continúa luchando después de abandonar el bar y entra al Calabozo sin armadura, con la ropa destrozada y su única daga. Derrota a un Frog Shooter y sigue avanzando en un estado de concentración obsesiva, sin pensar en regresar. Cuando recupera la conciencia de su ubicación, calcula que se encuentra en el sexto piso. En una sala sin salida observa cómo las criaturas nacen de una pared del Calabozo: War Shadows, humanoides negros con una cara en forma de espejo. Aparece una segunda War Shadow y Bell se encuentra en una situación desfavorable; el segmento termina con él preparándose para luchar contra ambas.",
+        evidenceRefs: [
+          v01Chapter03Ref(2152, 2174, "Segmento 2 · Bell derrota al Frog Shooter y continúa avanzando"),
+          v01Chapter03Ref(2176, 2226, "Segmento 2 · equipo deteriorado y descenso hasta el sexto piso"),
+          v01Chapter03Ref(2230, 2264, "Segmento 2 · sala sin salida y nacimiento de un monstruo"),
+          v01Chapter03Ref(2266, 2312, "Segmento 2 · primera y segunda War Shadow")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch03-s03",
+        label: "Bell lucha contra las War Shadows y queda rodeado",
+        lineStart: 2314,
+        lineEnd: 2511,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El texto explica que las War Shadows tienen tres dedos afilados y que son adversarios especialmente peligrosos para un Aventurero novato. Bell es herido por los ataques coordinados, pierde la daga y llega a pensar que debería haber muerto. El recuerdo de Aizu y, sobre todo, la sonrisa de Hestia lo impulsan a reaccionar: rompe el rostro espejado de una War Shadow con un golpe y derrota a la segunda con la daga, aunque rompe la Piedra Mágica. Exhausto, intenta escapar, pero cuatro War Shadows nacen de las paredes y otros monstruos del quinto piso se acercan a la habitación. Bell recoge un dedo de War Shadow como botín, sujeta la daga sin empuñadura y se prepara para continuar. No se cuenta el resultado de la batalla.",
+        evidenceRefs: [
+          v01Chapter03Ref(2318, 2342, "Segmento 3 · dedos afilados, velocidad y ataques de War Shadow"),
+          v01Chapter03Ref(2350, 2392, "Segmento 3 · Bell es herido, pierde la daga y recupera la conciencia de peligro"),
+          v01Chapter03Ref(2396, 2446, "Segmento 3 · recuerda a Hestia y derrota a dos War Shadows"),
+          v01Chapter03Ref(2448, 2474, "Segmento 3 · agotamiento y explicación de la frecuencia de aparición"),
+          v01Chapter03Ref(2476, 2511, "Segmento 3 · aparecen más monstruos, Bell recoge un dedo y se prepara")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch03-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter03Ref(2060, 2118, "Eina revisa el expediente de Bell") },
+      { id: "v01-ch03-entity-misha", name: "Misha", category: "character-candidate", sourceRef: v01Chapter03Ref(2072, 2080, "Colega de Eina") },
+      { id: "v01-ch03-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter03Ref(2092, 2098, "Ficha de Bell") },
+      { id: "v01-ch03-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter03Ref(2066, 2074, "Oficina del Gremio") },
+      { id: "v01-ch03-entity-festival", name: "Festival de Orario", category: "event-or-period-candidate", sourceRef: v01Chapter03Ref(2076, 2088, "Trabajo extraordinario durante la preparación del festival") },
+      { id: "v01-ch03-entity-minotaur", name: "Minotauro", category: "monster-candidate", sourceRef: v01Chapter03Ref(2104, 2108, "Minotauro dejado escapar por la Familia Loki") },
+      { id: "v01-ch03-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter03Ref(2104, 2106, "Responsabilidad atribuida por Misha") },
+      { id: "v01-ch03-entity-frog-shooter", name: "Frog Shooter", category: "monster-candidate", sourceRef: v01Chapter03Ref(2156, 2166, "Monstruo derrotado al comienzo del descenso") },
+      { id: "v01-ch03-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter03Ref(2168, 2174, "Exploración de Bell") },
+      { id: "v01-ch03-entity-war-shadow", name: "War Shadow", category: "monster-candidate", sourceRef: v01Chapter03Ref(2282, 2288, "Monstruo que aparece en el sexto piso") },
+      { id: "v01-ch03-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter03Ref(2410, 2416, "Recuerdo de Bell durante el combate") },
+      { id: "v01-ch03-entity-ais", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter03Ref(2398, 2412, "Recuerdo de la persona que Bell anhela alcanzar") },
+      { id: "v01-ch03-entity-magic-stone", name: "Piedra Mágica", category: "resource-candidate", sourceRef: v01Chapter03Ref(2438, 2444, "Piedra Mágica de War Shadow destruida") },
+      { id: "v01-ch03-entity-war-shadow-finger", name: "Dedo de War Shadow", category: "loot-item-candidate", sourceRef: v01Chapter03Ref(2490, 2496, "Parte del cuerpo que queda como botín") },
+      { id: "v01-ch03-entity-dagger", name: "Daga de Bell", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter03Ref(2304, 2308, "Daga usada durante el combate") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch03-f01",
+        category: "guild-record-and-adventurer-experience",
+        statement: "Eina revisa una ficha del Gremio que identifica a Bell Cranel y que recoge información básica como raza, lugar de nacimiento, experiencia y Familia. Misha resume que Bell llegó al quinto piso en aproximadamente medio mes; Eina aclara que lo hizo de forma imprudente y casi murió.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2084, 2100, "Expediente de Bell y corrección de Eina")]
+      },
+      {
+        id: "v01-ch03-f02",
+        category: "minotaur-release-attribution",
+        statement: "Misha atribuye el encuentro de Bell con el Minotauro al monstruo que la Familia Loki dejó escapar. Eina admite que el Minotauro fue anormalmente peligroso, pero mantiene que el quinto piso seguía siendo demasiado para Bell.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2102, 2108, "Conversación entre Eina y Misha sobre el Minotauro")]
+      },
+      {
+        id: "v01-ch03-f03",
+        category: "eina-risk-assessment",
+        statement: "Eina considera que Bell no está preparado para explorar el quinto piso: tiene poco equipo, no cuenta con compañeros y solo lleva alrededor de medio mes como Aventurero. Afirma que, si intenta avanzar más, probablemente morirá.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2110, 2118, "Evaluación de Eina sobre la preparación de Bell")]
+      },
+      {
+        id: "v01-ch03-f04",
+        category: "eina-personal-reaction",
+        statement: "Misha sugiere que Eina se preocupa por Bell y recuerda que él le dijo «te amo» dos días antes. Eina se sonroja, pero en su reflexión concluye que Bell es un chico lindo como un hermano; la escena no establece una relación romántica entre ambos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2120, 2142, "Broma de Misha y reflexión de Eina")]
+      },
+      {
+        id: "v01-ch03-f05",
+        category: "frog-shooter-defeat",
+        statement: "Bell derrota a un Frog Shooter, descrito como un monstruo parecido a una rana de un solo ojo que utiliza una lengua larga para atacar a los Aventureros.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2156, 2166, "Bell derrota a un Frog Shooter")]
+      },
+      {
+        id: "v01-ch03-f06",
+        category: "bell-descends-exhausted",
+        statement: "Después de salir del bar y entrar al Calabozo, Bell sigue luchando sin armadura personal, con la ropa destrozada y su daga. Continúa descendiendo impulsado por la humillación del episodio anterior y pierde la noción del tiempo y de la distancia recorrida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2176, 2226, "Descenso agotado y equipo deteriorado")]
+      },
+      {
+        id: "v01-ch03-f07",
+        category: "floor-six-arrival",
+        statement: "Bell calcula que ha llegado al sexto piso, un nivel que todavía no había alcanzado antes. Reconoce que su conciencia estaba embotada y que no contempló regresar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2214, 2226, "Bell identifica el sexto piso")]
+      },
+      {
+        id: "v01-ch03-f08",
+        category: "war-shadow-emergence",
+        statement: "En una habitación sin salida Bell observa cómo una criatura nace de una pared del Calabozo. La identifica como una War Shadow, un monstruo humanoide negro de aproximadamente 160 centímetros, con una cara en forma de espejo; aparece una segunda criatura poco después.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2238, 2296, "Nacimiento de War Shadows desde las paredes")]
+      },
+      {
+        id: "v01-ch03-f09",
+        category: "war-shadow-combat-profile",
+        statement: "El texto describe a las War Shadows con tres dedos largos y afilados, gran velocidad y capacidad de atacar con brazos extensibles. Se las presenta como un enemigo de gran dificultad para un Aventurero novato en los pisos superiores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2318, 2324, "Descripción y peligrosidad de War Shadow")]
+      },
+      {
+        id: "v01-ch03-f10",
+        category: "bell-initially-overwhelmed",
+        statement: "Bell es herido por los ataques combinados de las dos War Shadows, pierde su daga y considera que no debería poder sobrevivir en el sexto piso con su experiencia de medio mes. Recuerda la advertencia de Eina sobre el peligro de avanzar tan profundo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2326, 2392, "Bell resulta herido y pierde la daga")]
+      },
+      {
+        id: "v01-ch03-f11",
+        category: "bell-motivation-under-pressure",
+        statement: "Cuando Bell está a punto de recibir otro ataque, recuerda a Aizu y la sonrisa de Hestia. El recuerdo de Hestia le impulsa a reaccionar y recuperar la iniciativa del combate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2396, 2416, "Recuerdos de Bell antes de reaccionar")]
+      },
+      {
+        id: "v01-ch03-f12",
+        category: "war-shadow-defeat",
+        statement: "Bell rompe con un golpe el rostro en forma de espejo de una War Shadow, la deja sin fuerzas y la derrota. Luego recupera la daga caída y ataca a la segunda, cuyo cuerpo se convierte en cenizas después de que Bell rompe su Piedra Mágica.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2418, 2446, "Bell derrota a dos War Shadows")]
+      },
+      {
+        id: "v01-ch03-f13",
+        category: "state-growth-and-combat-result",
+        statement: "Después de derrotar a las dos War Shadows, Bell se pregunta si pudo vencer a monstruos de nivel superior porque su Estado aumentó de forma extraordinaria. La fuente presenta esa explicación como una pregunta de Bell, no como una causalidad demostrada por otra voz.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2448, 2456, "Bell reflexiona sobre el aumento de su Estado")]
+      },
+      {
+        id: "v01-ch03-f14",
+        category: "war-shadow-reinforcements",
+        statement: "Cuando Bell intenta escapar, cuatro War Shadows adicionales nacen de las paredes y otros monstruos del quinto piso se acercan a la habitación, cerrando la única salida. Bell queda rodeado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2468, 2488, "Aparición de más War Shadows y llegada de monstruos")]
+      },
+      {
+        id: "v01-ch03-f15",
+        category: "war-shadow-loot-and-last-stand",
+        statement: "Bell recoge un Dedo de War Shadow como botín y lo añade a su equipo junto con la daga dañada, que ya no tiene empuñadura. Sus manos se cortan y sangran; decide continuar el combate en lugar de rendirse. El capítulo termina sin revelar el resultado de esa nueva lucha.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter03Ref(2490, 2511, "Dedo de War Shadow y preparación para seguir luchando")]
+      }
+    ],
+    interpretationLimits: [
+      "Eina distingue explícitamente que Bell alcanzó el quinto piso por imprudencia y no mediante una exploración segura; no se trata como un logro de avance limpio.",
+      "La responsabilidad de la Familia Loki por dejar escapar el Minotauro se presenta en el diálogo de Misha y se acepta parcialmente por Eina; se conserva la atribución de escena.",
+      "La reacción de Eina ante la broma de Misha no establece una relación romántica con Bell; Eina se dice a sí misma que es como un hermano.",
+      "El descenso de Bell al sexto piso se produce en un estado de agotamiento y atención reducida; no se afirma que elija conscientemente ese destino al salir del bar.",
+      "Las características y clasificación de War Shadow se limitan a lo que la narración describe en el capítulo.",
+      "La derrota de dos War Shadows no equivale a una victoria completa del encuentro: aparecen cuatro más y otros monstruos cierran la salida.",
+      "Bell se pregunta si su crecimiento de Estado explica la victoria; la relación causal no se convierte en hecho confirmado.",
+      "El dedo de War Shadow es un botín y no una habilidad o parte permanente del cuerpo de Bell.",
+      "El capítulo termina con Bell preparándose para luchar contra los monstruos que lo rodean; no se inventa el resultado de esa batalla."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const V01_CHAPTER_04_TITLE = "Capitulo 04 - Asi que quería convertirme en su fuerza.";
+  function v01Chapter04Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_04_TITLE,
+      sectionPath: [V01_CHAPTER_04_TITLE, section]
+    };
+  }
+
+  const CHAPTER_04_V01 = Object.freeze({
+    id: "dmr-066-v01-ch04",
+    volumeId: "v01",
+    chapterNumber: 4,
+    unitType: "chapter",
+    title: V01_CHAPTER_04_TITLE,
+    lineStart: 2512,
+    lineEnd: 3673,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter04Ref(2512, 3673, "Capítulo completo"),
+    summary: "Hestia pasa la noche buscando a Bell, que no vuelve después de entrar al Calabozo para perseguir su objetivo. Cuando regresa herido y exhausto, Hestia deja de regañarlo, lo ayuda y le pide que prometa no volver a sobreexigirse ni dejarla sola. Bell admite que quiere ser más fuerte. Al actualizar el Estado, Hestia observa los grandes aumentos de atributos y vuelve a ver Deseo Inquebrantable; por celos y temor a que otros dioses intenten apropiarse de Bell, decide no revelarle esa habilidad. Hestia le comunica solo que su crecimiento es anormalmente rápido, confía en él y luego asiste al Banquete de Ganesha. Bell vuelve a La Señora de la Abundancia, se disculpa con Seal por haberse marchado sin pagar y acepta una canasta de comida para el Calabozo. Mia le aconseja priorizar sobrevivir y regresar antes que intentar parecer heroico. En el banquete, Hestia se reúne con Hefesto, Freya y Loki, pregunta si Aizu tiene pareja y recibe de Loki una respuesta posesiva; tras una disputa cómica con Loki, Hestia pide a Hefesto que fabrique un arma para Bell.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch04-s01",
+        label: "Hestia busca a Bell y él regresa herido",
+        lineStart: 2512,
+        lineEnd: 2695,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia no encuentra a Bell al regresar a la sede, lo espera durante la noche y recorre las calles para buscarlo. Al volver a casa se encuentra con Bell cubierto de barro, sangre y heridas en la rodilla; él admite que estuvo toda la noche en el Calabozo. Hestia deja de regañarlo, le pide que se bañe y lo ayuda a caminar. Le cede la cama, bromea con dormir junto a él y se sonroja cuando Bell acepta sin entender del todo la insinuación por su agotamiento. Al final, Bell le dice que quiere ser más fuerte.",
+        evidenceRefs: [
+          v01Chapter04Ref(2518, 2550, "Segmento 1 · Hestia espera y busca a Bell durante la noche"),
+          v01Chapter04Ref(2552, 2612, "Segmento 1 · Bell regresa herido y admite que entró al Calabozo"),
+          v01Chapter04Ref(2614, 2668, "Segmento 1 · Hestia cuida a Bell y le cede la cama"),
+          v01Chapter04Ref(2678, 2695, "Segmento 1 · Bell expresa que quiere ser más fuerte")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch04-s02",
+        label: "La actualización de Estado y la decisión de Hestia",
+        lineStart: 2696,
+        lineEnd: 2957,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "A la mañana siguiente Hestia actualiza el Estado de Bell: Fuerza H123→G221, Resistencia I42→H101, Destreza H139→G232, Agilidad G225→F313 y Magia I0. También observa la habilidad Deseo Inquebrantable y sus tres efectos. Hestia siente celos de Aizu y teme que otros dioses descubran una habilidad rara y busquen reclutar a Bell; por ello decide no revelarle ese detalle. En cambio, le comunica que su crecimiento es anormalmente rápido y reconoce el talento y las decisiones de combate que Bell ha demostrado por sí mismo. Le pide prometer que no volverá a sobreesforzarse y que no la dejará sola; Bell acepta. Hestia se prepara para asistir al Banquete de Ganesha y le permite a Bell volver al Calabozo con la condición de que considere regresar.",
+        evidenceRefs: [
+          v01Chapter04Ref(2698, 2732, "Segmento 2 · actualización de atributos y habilidad visible a Hestia"),
+          v01Chapter04Ref(2734, 2818, "Segmento 2 · valoración de Hestia sobre el crecimiento y decisión de ocultar la habilidad"),
+          v01Chapter04Ref(2820, 2860, "Segmento 2 · Hestia sopesa confianza y protección"),
+          v01Chapter04Ref(2862, 2908, "Segmento 2 · promesa de Bell y respuesta de Hestia"),
+          v01Chapter04Ref(2910, 2956, "Segmento 2 · invitación al Banquete y salida de Hestia")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch04-s03",
+        label: "Bell se disculpa con Seal y recibe el consejo de Mia",
+        lineStart: 2958,
+        lineEnd: 3149,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell sale hacia el Calabozo, pero antes visita La Señora de la Abundancia para disculparse con Seal por haberse marchado sin pagar. Le devuelve el dinero y Seal le dice que solo con verlo volver ya está feliz. Le entrega una canasta con comida preparada para que la lleve al Calabozo. Mia explica que Seal intentó buscarlo y que Ryu estuvo a punto de tomar medidas. Mia le aconseja que no intente hacerse el héroe: luchar desesperadamente por su propia vida y regresar es lo importante. Bell acepta la comida y decide fortalecerse sin forzarse, priorizando sobrevivir.",
+        evidenceRefs: [
+          v01Chapter04Ref(2962, 2998, "Segmento 3 · Bell visita el local antes de entrar al Calabozo"),
+          v01Chapter04Ref(3000, 3040, "Segmento 3 · disculpa, devolución del dinero y respuesta de Seal"),
+          v01Chapter04Ref(3042, 3072, "Segmento 3 · Seal entrega comida para la expedición"),
+          v01Chapter04Ref(3074, 3112, "Segmento 3 · Mia explica la preocupación de Seal y la reacción de Ryu"),
+          v01Chapter04Ref(3114, 3148, "Segmento 3 · consejo de Mia y nueva determinación de Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch04-s04",
+        label: "El Banquete de Ganesha y la petición a Hefesto",
+        lineStart: 3150,
+        lineEnd: 3673,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La narración describe Orario, Babel y el Banquete de Ganesha, una reunión de dioses a la que se invita según la capacidad de la Familia organizadora; Ganesha anuncia que Philia se celebrará en tres días. Hestia asiste, come para ahorrar dinero y se reúne con Hefesto, quien la había cuidado antes de que conociera a Bell y le proporcionó la iglesia y el trabajo que tiene. Más tarde llegan Freya y Loki. Hestia pregunta a Loki por la relación de Aizu; Loki responde que Aizu es su favorita y que ha rechazado a quienes intentaron acercarse. Hestia se pone celosa y discute con Loki, y los dioses alrededor convierten la disputa en entretenimiento. Freya escucha parte de la conversación y se retira tras decir que ya confirmó lo que quería saber. Hestia finalmente pide a Hefesto que fabrique un arma para Bell; el capítulo termina con la petición, no con la entrega del arma.",
+        evidenceRefs: [
+          v01Chapter04Ref(3152, 3190, "Segmento 4 · Orario, Babel y contexto de la ciudad"),
+          v01Chapter04Ref(3192, 3256, "Segmento 4 · Banquete de Ganesha y anuncio de Philia"),
+          v01Chapter04Ref(3258, 3288, "Segmento 4 · Hestia en el banquete y comentarios de otros dioses"),
+          v01Chapter04Ref(3290, 3344, "Segmento 4 · reencuentro de Hestia y Hefesto y antecedentes"),
+          v01Chapter04Ref(3346, 3388, "Segmento 4 · llegada de Freya y reacción de Hestia"),
+          v01Chapter04Ref(3390, 3458, "Segmento 4 · llegada de Loki y pregunta de Hestia por Aizu"),
+          v01Chapter04Ref(3460, 3554, "Segmento 4 · disputa entre Hestia y Loki"),
+          v01Chapter04Ref(3556, 3612, "Segmento 4 · reacción de Freya y conversación sobre Bell"),
+          v01Chapter04Ref(3616, 3670, "Segmento 4 · Hestia pide un arma para Bell")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch04-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(2518, 2550, "Hestia busca a Bell") },
+      { id: "v01-ch04-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter04Ref(2552, 2612, "Bell regresa de la expedición") },
+      { id: "v01-ch04-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter04Ref(2592, 2594, "Bell relata su entrada al Calabozo") },
+      { id: "v01-ch04-entity-status", name: "Estado", category: "progression-system-candidate", sourceRef: v01Chapter04Ref(2698, 2732, "Actualización del Estado") },
+      { id: "v01-ch04-entity-unbreakable-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: v01Chapter04Ref(2706, 2722, "Hestia observa la habilidad") },
+      { id: "v01-ch04-entity-aizu", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter04Ref(2816, 2818, "Celos de Hestia por Aizu") },
+      { id: "v01-ch04-entity-gods", name: "Dioses", category: "group-candidate", sourceRef: v01Chapter04Ref(2818, 2828, "Posible interés de otros Dioses en la habilidad") },
+      { id: "v01-ch04-entity-ganesha-banquet", name: "Banquete de Ganesha", category: "event-candidate", sourceRef: v01Chapter04Ref(2914, 2918, "Invitación al Banquete") },
+      { id: "v01-ch04-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter04Ref(3000, 3040, "Disculpa a Seal") },
+      { id: "v01-ch04-entity-mia", name: "Mia", category: "character-candidate", sourceRef: v01Chapter04Ref(3074, 3112, "Mia aconseja a Bell") },
+      { id: "v01-ch04-entity-ryu", name: "Ryu", category: "character-candidate-source-variant", sourceRef: v01Chapter04Ref(3098, 3108, "Mia menciona a Ryu") },
+      { id: "v01-ch04-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter04Ref(2968, 2982, "Bell vuelve al establecimiento") },
+      { id: "v01-ch04-entity-orario", name: "Orario", category: "location-candidate", sourceRef: v01Chapter04Ref(3160, 3184, "Descripción de la ciudad") },
+      { id: "v01-ch04-entity-babel", name: "Babel", category: "landmark-candidate", sourceRef: v01Chapter04Ref(3178, 3184, "Torre central de Orario") },
+      { id: "v01-ch04-entity-ganesha", name: "Ganesha", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3224, 3248, "Organizador del Banquete") },
+      { id: "v01-ch04-entity-ganesha-familia", name: "Familia Ganesha", category: "organization-candidate", sourceRef: v01Chapter04Ref(3226, 3254, "Familia organizadora del Banquete") },
+      { id: "v01-ch04-entity-hephaestus", name: "Hefesto", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3290, 3326, "Reencuentro y antecedentes de Hefesto") },
+      { id: "v01-ch04-entity-hephaestus-familia", name: "Familia Hefesto", category: "organization-candidate", sourceRef: v01Chapter04Ref(3318, 3326, "Familia de Hefesto") },
+      { id: "v01-ch04-entity-freya", name: "Freya", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3344, 3388, "Freya llega al Banquete") },
+      { id: "v01-ch04-entity-loki", name: "Loki", category: "deity-character-candidate", sourceRef: v01Chapter04Ref(3390, 3418, "Loki llega al Banquete") },
+      { id: "v01-ch04-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter04Ref(3430, 3458, "Familia y protección de Aizu") },
+      { id: "v01-ch04-entity-philia", name: "Philia", category: "festival-event-candidate", sourceRef: v01Chapter04Ref(3242, 3246, "Festival anunciado para dentro de tres días") },
+      { id: "v01-ch04-entity-hephaestus-weapon-request", name: "Arma solicitada para Bell", category: "weapon-request-candidate", sourceRef: v01Chapter04Ref(3666, 3670, "Petición de Hestia a Hefesto") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch04-f01",
+        category: "hestia-searches-for-bell",
+        statement: "Después de regresar a la sede y no encontrar a Bell, Hestia espera hasta la medianoche y recorre las calles de Orario durante la noche para buscarlo. Se siente culpable por haberle dicho que comiera solo y teme que haya sufrido un incidente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2518, 2552, "Hestia espera y busca a Bell")]
+      },
+      {
+        id: "v01-ch04-f02",
+        category: "bell-returns-injured",
+        statement: "Bell regresa por la mañana con ropa y cuerpo cubiertos de barro y sangre, cicatrices de garras y una lesión importante en la rodilla derecha. Admite a Hestia que pasó la noche en el Calabozo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2554, 2612, "Bell vuelve herido y admite su expedición")]
+      },
+      {
+        id: "v01-ch04-f03",
+        category: "hestia-cares-for-bell",
+        statement: "Hestia deja de regañar a Bell, le pide que se bañe para limpiar la sangre y le dice que luego curarán las heridas. Lo ayuda a caminar y le cede su cama para que descanse.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2614, 2668, "Hestia atiende a Bell y le cede la cama")]
+      },
+      {
+        id: "v01-ch04-f04",
+        category: "bell-wants-to-be-stronger",
+        statement: "Cuando Bell expresa que quiere ser más fuerte, Hestia comprende que su objetivo nace de lo sucedido con Aizu y de su deseo de alcanzar a alguien que está muy lejos de su nivel.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2678, 2695, "Bell expresa su deseo de ser más fuerte")]
+      },
+      {
+        id: "v01-ch04-f05",
+        category: "status-update",
+        statement: "Hestia actualiza el Estado de Bell: Fuerza H123→G221, Resistencia I42→H101, Destreza H139→G232, Agilidad G225→F313 y Magia I0. Los valores corresponden a este momento y no reemplazan otros snapshots.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2698, 2722, "Estado actualizado de Bell")]
+      },
+      {
+        id: "v01-ch04-f06",
+        category: "rare-skill-observed-by-hestia",
+        statement: "Hestia vuelve a ver la habilidad Deseo Inquebrantable en el Estado de Bell y reconoce que acelera el crecimiento, que sus efectos duran mientras los sentimientos de Bell no cambien y que su intensidad depende de la fuerza de esos sentimientos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2706, 2722, "Efectos de Deseo Inquebrantable")]
+      },
+      {
+        id: "v01-ch04-f07",
+        category: "hestia-keeps-skill-secret",
+        statement: "Hestia decide no revelar a Bell la existencia de Deseo Inquebrantable. Reconoce que sus celos por Aizu influyen en su decisión, pero también teme que otros dioses se interesen por la habilidad y traten de atraer a Bell a otras Familias.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2800, 2828, "Hestia decide ocultar la habilidad")]
+      },
+      {
+        id: "v01-ch04-f08",
+        category: "hestia-explains-growth-period",
+        statement: "Hestia comunica a Bell que su tasa de crecimiento es anormalmente rápida y la denomina un período de crecimiento. No le revela la habilidad oculta ni la causa específica que ella sospecha.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2828, 2858, "Hestia comunica el crecimiento sin revelar la habilidad")]
+      },
+      {
+        id: "v01-ch04-f09",
+        category: "hestia-acknowledges-bell-skill",
+        statement: "Hestia reconoce que la habilidad no explica por sí sola el rendimiento de Bell: sus decisiones al atacar, defenderse y esquivar, además de su experiencia y condición física, también son parte de su propia fuerza.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2846, 2862, "Hestia reconoce la habilidad propia de Bell")]
+      },
+      {
+        id: "v01-ch04-f10",
+        category: "promise-not-to-overexert",
+        statement: "Hestia pide a Bell que prometa no volver a sobreesforzarse de la manera en que lo hizo y que no la deje sola. Bell responde que se esforzará por ser fuerte, pero que no permitirá que Hestia quede sola ni tenga que preocuparse por él.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2868, 2908, "Hestia pide una promesa y Bell responde")]
+      },
+      {
+        id: "v01-ch04-f11",
+        category: "hestia-attends-ganesha-banquet",
+        statement: "Hestia encuentra una invitación para el Banquete de Ganesha y decide asistir para reunirse con sus amigos, entre ellos Hefesto. Le informa a Bell que podría ausentarse una o dos noches y acepta que vaya al Calabozo, siempre que considere regresar y recuerde que todavía está herido.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2910, 2956, "Invitación, salida de Hestia y permiso condicionado")]
+      },
+      {
+        id: "v01-ch04-f12",
+        category: "bell-apologizes-to-seal",
+        statement: "Antes de volver al Calabozo, Bell visita La Señora de la Abundancia y se disculpa con Seal por haberse marchado la noche anterior sin pagar. Le devuelve el dinero y Seal responde que ya está feliz con que haya regresado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(2962, 3040, "Bell se disculpa con Seal y devuelve el dinero")]
+      },
+      {
+        id: "v01-ch04-f13",
+        category: "seal-gives-food",
+        statement: "Seal prepara una canasta con comida para Bell y le pide que la lleve al Calabozo. Explica que quiere animarlo y compartir los platos que ella ayudó a preparar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3042, 3072, "Seal entrega una canasta de comida")]
+      },
+      {
+        id: "v01-ch04-f14",
+        category: "mia-and-ryu-reaction",
+        statement: "Mia explica a Bell que Seal intentó buscarlo después de que se marchó sin pagar y que una elfa llamada Ryu estuvo a punto de tomar medidas. Mia dice que tuvo que intervenir para evitarlo; el texto conserva la grafía «Ryu» como aparece en esta traducción.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3074, 3112, "Mia habla sobre Seal y Ryu")]
+      },
+      {
+        id: "v01-ch04-f15",
+        category: "mia-advice-survive",
+        statement: "Mia aconseja a Bell que no intente hacerse el héroe: lo importante es luchar por su propia vida y regresar, porque la persona que sigue en pie es la que gana. Bell toma el consejo como una motivación para volverse más fuerte sin forzarse y sobrevivir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3114, 3148, "Consejo de Mia y reacción de Bell")]
+      },
+      {
+        id: "v01-ch04-f16",
+        category: "orario-and-babel-setting",
+        statement: "La narración describe Orario como una ciudad circular amurallada, con Lámparas de Piedra Mágica y Babel en el centro cubriendo el Calabozo. Presenta la existencia del Calabozo como razón central de la fama, los aventureros y la riqueza de la ciudad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3152, 3190, "Descripción de Orario y Babel")]
+      },
+      {
+        id: "v01-ch04-f17",
+        category: "ganesha-banquet-and-philia",
+        statement: "Ganesha organiza un Banquete de Dioses, una reunión a la que pueden asistir los dioses invitados; la cantidad de invitaciones depende de la capacidad de la Familia organizadora. Durante el discurso, Ganesha anuncia que Philia se celebrará dentro de tres días.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3224, 3256, "Banquete de Ganesha y anuncio de Philia")]
+      },
+      {
+        id: "v01-ch04-f18",
+        category: "hestia-and-hephaestus-history",
+        statement: "Hestia se reúne con Hefesto, quien la cuidó antes de que conociera a Bell. La narración explica que Hefesto le proporcionó una casa oculta dentro de una iglesia y organizó su trabajo después de que Hestia fue expulsada del hogar de la Familia por no formar una Familia propia ni trabajar.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3290, 3344, "Hestia y Hefesto: antecedentes y ayuda recibida")]
+      },
+      {
+        id: "v01-ch04-f19",
+        category: "freya-and-loki-arrive",
+        statement: "Freya y Loki llegan al Banquete. Hestia expresa incomodidad con Freya y hostilidad hacia Loki, mientras ambas diosas conversan con Hefesto. La narración presenta sus tensiones previas desde la perspectiva de Hestia y de los comentarios de las diosas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3346, 3418, "Llegada de Freya y Loki al Banquete")]
+      },
+      {
+        id: "v01-ch04-f20",
+        category: "loki-answers-about-aizu",
+        statement: "Hestia pregunta a Loki si Aizu Wallenstein tiene pareja. Loki responde que Aizu es su favorita, que no permitirá que se case y que las personas que han intentado acercarse a ella han sido rechazadas. Hestia reacciona con celos; la respuesta se conserva como declaración posesiva de Loki, no como un dato independiente sobre la voluntad de Aizu.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3436, 3458, "Hestia pregunta a Loki sobre Aizu")]
+      },
+      {
+        id: "v01-ch04-f21",
+        category: "hestia-and-loki-dispute",
+        statement: "Hestia y Loki se provocan con bromas sobre su apariencia física y terminan forcejeando; los dioses que las rodean observan y hacen apuestas. La escena se presenta como una disputa cómica, no como una pelea formal ni como un cambio confirmado de relación entre ambas Familias.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3460, 3554, "Disputa entre Hestia y Loki")]
+      },
+      {
+        id: "v01-ch04-f22",
+        category: "freya-leaves-after-listening",
+        statement: "Freya escucha parte de la conversación sobre Bell y se retira diciendo que ya confirmó lo que quería saber. Hefesto sospecha que pudo haber estado escuchando conversaciones ajenas; el texto no revela por completo qué información buscaba Freya.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3556, 3612, "Freya escucha y se retira")]
+      },
+      {
+        id: "v01-ch04-f23",
+        category: "hestia-requests-weapon",
+        statement: "Hestia le pide a Hefesto que fabrique un arma para Bell. El capítulo registra la solicitud, pero no describe la aceptación final, la fabricación ni la entrega de esa arma.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter04Ref(3616, 3670, "Petición de Hestia a Hefesto")]
+      }
+    ],
+    interpretationLimits: [
+      "Los valores de Estado se transcriben como aparecen en el bloque del Volumen 01; el valor de Fuerza se muestra con la notación «H123 → 221 G» en esta traducción y se conserva como G221 solo como lectura de esa notación.",
+      "Deseo Inquebrantable permanece oculta para Bell en esta escena; Hestia decide no revelar su existencia ni sus efectos.",
+      "Hestia atribuye parte del crecimiento a la habilidad y a sus sentimientos por Aizu, pero también reconoce el talento, las decisiones y la experiencia de Bell. No se afirma que la habilidad sea la única causa.",
+      "Hestia pide a Bell una promesa, y Bell promete no dejarla sola; no se convierte en un evento de abandono o separación.",
+      "La salida de Hestia al Banquete puede durar una o dos noches, según lo que ella comunica; no se fija un intervalo exacto de regreso.",
+      "La identidad de «Ryu» se conserva tal como se escribe en la traducción de este pasaje. No se crea una entidad separada de Ryuu Lion sin reconciliación de identidad.",
+      "El Banquete de Ganesha es una reunión social de dioses; el texto anuncia Philia para tres días después, no afirma que el festival ya haya comenzado.",
+      "Los comentarios de otros dioses sobre Hestia son burlas reportadas dentro del Banquete; no se convierten en hechos neutrales sobre su carácter o situación.",
+      "La explicación sobre la expulsión de Hestia del hogar de Hefesto y la ayuda posterior se toma del relato narrativo de esta unidad; no se añade una razón no mencionada.",
+      "La declaración de Loki sobre Aizu es posesiva y atribuida a Loki. No demuestra el consentimiento, preferencia o estado sentimental de Aizu.",
+      "La disputa física entre Hestia y Loki se describe en el tono cómico del pasaje; no se convierte en conflicto bélico ni en cambio de relación entre las Familias.",
+      "Freya abandona el Banquete tras decir que escuchó lo que quería. El motivo concreto no queda resuelto.",
+      "La petición de fabricar un arma no significa que el arma ya exista ni que se haya entregado a Bell."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const V01_CHAPTER_05_TITLE = "Capítulo 05 · La Broma de la Diosa";
+  function v01Chapter05Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_05_TITLE,
+      sectionPath: [V01_CHAPTER_05_TITLE, section]
+    };
+  }
+
+  const CHAPTER_05_V01 = Object.freeze({
+    id: "dmr-066-v01-ch05",
+    volumeId: "v01",
+    chapterNumber: 5,
+    unitType: "chapter",
+    title: V01_CHAPTER_05_TITLE,
+    lineStart: 3674,
+    lineEnd: 5577,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter05Ref(3674, 5577, "Capítulo completo"),
+    summary: "Bell continúa explorando el Calabozo y derrota Goblins y un Dungeon Lizard con la fuerza ganada, mientras Eina organiza el Festival de Monstruos en la superficie. Hestia pasa dos días insistiendo ante Hefesto para que fabrique un arma para Bell; le explica que quiere ser su fuerza y Hefesto acepta crear personalmente una daga de Mithril, con la condición de que Hestia pague la deuda. Bell sale a explorar y, tras devolver el monedero olvidado de Seal con la ayuda de Anya y Ryuu, conoce detalles del Festival de Monstruos. Freya y Loki se reúnen con Aizu y hablan sobre la persona en la que Freya se ha fijado; Freya reconoce que Bell es débil pero puro y atractivo, y lo ve dirigirse al coliseo. Hefesto entrega a Hestia una daga negra terminada, llamada Daga de Hestia, que ella desea mostrarle a Bell. Durante el Festival, Hestia y Bell se encuentran y pasan un rato juntos como una cita mientras buscan a Seal. En paralelo, Freya utiliza su Encanto para neutralizar a trabajadores y guardias, toma las llaves de los establos y libera un Silverback, al que envía tras una pequeña diosa. El capítulo termina cuando Bell y Hestia ven al Silverback correr hacia ellos; Bell reconoce la amenaza y retrocede para protegerla, sin que se narre el resultado del encuentro.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch05-s01",
+        label: "Bell avanza por el Calabozo y derrota nuevos monstruos",
+        lineStart: 3674,
+        lineEnd: 3915,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell sigue avanzando por el Calabozo después del encuentro con Bete y vence monstruos usando el aumento de fuerza de su Estado. Derrota Goblins y un Dungeon Lizard, y aprovecha su mochila y el entorno para superar una situación difícil. El texto muestra que aún está aprendiendo a manejar el nuevo poder y que sigue explorando sin contar con armadura completa ni un Ayudante.",
+        evidenceRefs: [
+          v01Chapter05Ref(3676, 3758, "Segmento 1 · Bell continúa la exploración y combate"),
+          v01Chapter05Ref(3760, 3844, "Segmento 1 · uso de fuerza y equipo contra monstruos"),
+          v01Chapter05Ref(3846, 3913, "Segmento 1 · avance, botín y regreso a la superficie")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s02",
+        label: "Hestia insiste ante Hefesto para conseguir un arma",
+        lineStart: 3916,
+        lineEnd: 4073,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia permanece dos días en dogeza ante Hefesto después de que esta rechaza fabricar un arma sin pago apropiado. Hestia explica que quiere convertirse en la fuerza de Bell y darle un arma que le abra camino, porque él la ha sostenido y ella odia no poder hacer nada por él. Hefesto acepta hacerla personalmente, pero deja claro que será una deuda que Hestia deberá pagar. Elige Mithril y prepara su martillo, aunque considera el dilema de fabricar un arma poderosa para un Aventurero de 14 años que acaba de recibir la Gracia.",
+        evidenceRefs: [
+          v01Chapter05Ref(3924, 3974, "Segmento 2 · negativa inicial y petición persistente de Hestia"),
+          v01Chapter05Ref(3976, 4016, "Segmento 2 · dogeza y explicación de la voluntad de Hestia"),
+          v01Chapter05Ref(4018, 4054, "Segmento 2 · Hefesto acepta y fija la deuda"),
+          v01Chapter05Ref(4056, 4073, "Segmento 2 · Hefesto selecciona Mithril y evalúa el arma")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s03",
+        label: "Bell devuelve el monedero de Seal y conoce el Festival de Monstruos",
+        lineStart: 4074,
+        lineEnd: 4287,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell sale hacia el Calabozo el tercer día, pero Anya lo llama desde La Señora de la Abundancia y le pide que lleve a Seal su monedero olvidado. Ryuu aclara que Seal usó un día libre para visitar el Festival de Monstruos. Anya explica que el festival se celebra una vez al año, lo organiza la Familia Ganesha y consiste en domar monstruos capturados del Calabozo en el coliseo. Bell queda sorprendido por la idea de domar monstruos y decide entregar el monedero y conocer el evento.",
+        evidenceRefs: [
+          v01Chapter05Ref(4080, 4154, "Segmento 3 · Anya entrega el monedero para Seal"),
+          v01Chapter05Ref(4156, 4218, "Segmento 3 · Ryuu explica la ausencia de Seal"),
+          v01Chapter05Ref(4220, 4285, "Segmento 3 · Anya explica el Festival de Monstruos")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s04",
+        label: "Freya y Loki conversan antes del Festival",
+        lineStart: 4288,
+        lineEnd: 4433,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "La Calle Principal del Este se llena de puestos y banderas por el Festival de Monstruos. Freya observa la multitud desde una cafetería y se reúne con Loki, quien llega acompañada por Aizu. Loki bromea con que quiere una cita con Aizu durante el festival y señala que esta debería descansar después de la expedición. Freya reconoce que la Princesa Espada es una integrante destacada de Loki Familia.",
+        evidenceRefs: [
+          v01Chapter05Ref(4292, 4342, "Segmento 4 · ambiente festivo de la Calle Principal del Este"),
+          v01Chapter05Ref(4344, 4386, "Segmento 4 · Freya observa a la multitud y recibe a Loki"),
+          v01Chapter05Ref(4388, 4431, "Segmento 4 · Aizu acompaña a Loki y conversación sobre el descanso")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s05",
+        label: "Freya revela su interés por un joven aventurero",
+        lineStart: 4434,
+        lineEnd: 4697,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Freya y Loki hablan en privado sobre la actividad reciente de Freya y la razón por la que asistió al Banquete. Loki sospecha que Freya está interesada en un miembro de alguna Familia. Freya describe al joven como poco fuerte y poco fiable comparado con las Familias de ambas, pero también como encantador y puro, y dice que vio en él un brillo que nunca había visto. Al mirar hacia la calle reconoce a Bell, que se dirige al coliseo, y se marcha para seguirlo. Aizu también mira hacia la calle después de que Freya se retira.",
+        evidenceRefs: [
+          v01Chapter05Ref(4440, 4498, "Segmento 5 · Loki pregunta a Freya por su actividad"),
+          v01Chapter05Ref(4500, 4582, "Segmento 5 · Freya habla del joven que le interesa"),
+          v01Chapter05Ref(4584, 4658, "Segmento 5 · Freya recuerda su encuentro con el chico"),
+          v01Chapter05Ref(4660, 4695, "Segmento 5 · Freya ve a Bell y se retira")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s06",
+        label: "Hefesto entrega la Daga de Hestia",
+        lineStart: 4698,
+        lineEnd: 4869,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hefesto entrega a Hestia una caja con una daga negra, incluida su vaina y empuñadura. Hestia propone llamarla Daga del Amor, pero Hefesto sugiere el nombre Daga de Hestia. La fabricación se presenta como una obra personal de Hefesto destinada a Bell. Hestia mantiene la deuda y sale emocionada para mostrársela. En el camino ve un folleto del Festival de Monstruos y decide ir al coliseo para encontrar a Bell.",
+        evidenceRefs: [
+          v01Chapter05Ref(4704, 4760, "Segmento 6 · entrega de la daga y propuesta de nombre"),
+          v01Chapter05Ref(4762, 4814, "Segmento 6 · deuda y reacción de Hestia"),
+          v01Chapter05Ref(4816, 4867, "Segmento 6 · Hestia sale y decide ir al Festival")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s07",
+        label: "Hestia encuentra a Bell y lo invita a una cita",
+        lineStart: 4870,
+        lineEnd: 5077,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Hestia alcanza a Bell en la multitud y le propone una cita. Bell se sorprende, pues había ido al Festival para buscar a Seal y devolver su monedero, pero Hestia convierte ambas actividades en una salida conjunta. Caminan tomados de la mano, comparten crepes y se alimentan mutuamente; Bell se siente avergonzado, pero reconoce que disfruta verla feliz y comprende que rara vez habían podido pasar tiempo juntos fuera del trabajo y el Calabozo.",
+        evidenceRefs: [
+          v01Chapter05Ref(4874, 4922, "Segmento 7 · Hestia aparece y propone una cita"),
+          v01Chapter05Ref(4924, 4988, "Segmento 7 · Bell intenta explicar su tarea y Hestia propone hacer ambas cosas"),
+          v01Chapter05Ref(4990, 5036, "Segmento 7 · crepes y alimentación mutua"),
+          v01Chapter05Ref(5038, 5075, "Segmento 7 · Bell reflexiona sobre pasar tiempo juntos")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s08",
+        label: "El Festival de Monstruos comienza y Eina teme un incidente",
+        lineStart: 5078,
+        lineEnd: 5233,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En el coliseo comienza el evento principal del Festival de Monstruos con una Battle Jabalí y una domadora de la Familia Ganesha. Eina y el personal del Gremio trabajan en la orientación y seguridad del público. Eina cuestiona el riesgo de trasladar monstruos desde el Calabozo a la superficie para un espectáculo. Bell y Hestia llegan buscando a Seal; Eina los encuentra, se presenta ante Hestia y esta la advierte de forma celosa para que mantenga sus asuntos personales separados de su trabajo. El personal informa que varios vigilantes de la entrada oeste han colapsado tras aparentes efectos de embriaguez, lo que aumenta la inquietud de Eina.",
+        evidenceRefs: [
+          v01Chapter05Ref(5082, 5138, "Segmento 8 · inicio del espectáculo y domadora de Ganesha Familia"),
+          v01Chapter05Ref(5140, 5188, "Segmento 8 · trabajo del Gremio y preocupación de Eina por el riesgo"),
+          v01Chapter05Ref(5190, 5218, "Segmento 8 · Bell y Hestia se encuentran con Eina"),
+          v01Chapter05Ref(5220, 5231, "Segmento 8 · personal de la entrada oeste colapsado")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s09",
+        label: "Freya invade los establos y libera un Silverback",
+        lineStart: 5234,
+        lineEnd: 5431,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "En el área de establos bajo el coliseo, una trabajadora de la Familia Ganesha encuentra a los empleados y guardias incapacitados. Freya aparece detrás de ella, usa su Encanto para dominar su voluntad y obtener el llavero de los establos. Tras neutralizarla, entra en el lugar, selecciona un Silverback y lo libera. Freya sabe que Bell se encuentra en el festival y desea observar su reacción heroica; le ordena al monstruo que persiga a una pequeña diosa. En su pensamiento reconoce que el chico podría morir, pero no abandona su decisión.",
+        evidenceRefs: [
+          v01Chapter05Ref(5240, 5298, "Segmento 9 · establos y empleados incapacitados"),
+          v01Chapter05Ref(5300, 5348, "Segmento 9 · Freya usa Encanto y obtiene las llaves"),
+          v01Chapter05Ref(5350, 5388, "Segmento 9 · Freya selecciona y libera al Silverback"),
+          v01Chapter05Ref(5390, 5429, "Segmento 9 · Freya envía al Silverback tras una pequeña diosa")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s10",
+        label: "El Silverback irrumpe en la calle",
+        lineStart: 5432,
+        lineEnd: 5491,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell y Hestia recorren el exterior del coliseo buscando a Seal. Hestia se molesta porque Bell ha hablado con Eina y el intercambio parece una reprimenda celosa. Bell percibe un sonido urgente distinto del ruido del festival; inmediatamente se oye el rugido del monstruo y el Silverback irrumpe por el camino que conduce desde el coliseo.",
+        evidenceRefs: [
+          v01Chapter05Ref(5436, 5470, "Segmento 10 · Bell y Hestia buscan a Seal"),
+          v01Chapter05Ref(5472, 5491, "Segmento 10 · Hestia se molesta y aparece el rugido del Silverback")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s11",
+        label: "El Silverback busca a la pequeña diosa",
+        lineStart: 5492,
+        lineEnd: 5545,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Silverback avanza con excitación, siguiendo el impulso que Freya le ha dejado: perseguir a una pequeña diosa. Derriba un carruaje y altera a la multitud. Cuando localiza a Hestia entre las personas reunidas, la identifica como el objetivo y se acerca a ella.",
+        evidenceRefs: [
+          v01Chapter05Ref(5494, 5528, "Segmento 11 · Silverback recorre la calle y causa daños"),
+          v01Chapter05Ref(5530, 5543, "Segmento 11 · el monstruo identifica a Hestia y se acerca")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch05-s12",
+        label: "Bell reconoce el peligro y protege a Hestia",
+        lineStart: 5546,
+        lineEnd: 5577,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Al ver al Silverback frente a ellos, Bell toma las manos de Hestia y retrocede. Reconoce la sensación de impotencia que experimentó ante el Minotauro; el capítulo cierra con Bell y Hestia frente al monstruo, sin contar todavía el desenlace del encuentro.",
+        evidenceRefs: [
+          v01Chapter05Ref(5548, 5577, "Segmento 12 · Bell percibe el peligro y retrocede con Hestia")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch05-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter05Ref(3676, 3700, "Bell explora el Calabozo") },
+      { id: "v01-ch05-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(3950, 4016, "Hestia suplica a Hefesto") },
+      { id: "v01-ch05-entity-hephaestus", name: "Hefesto", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(3928, 3948, "Hefesto rechaza fabricar el arma") },
+      { id: "v01-ch05-entity-hephaestus-familia", name: "Familia Hefesto", category: "organization-candidate", sourceRef: v01Chapter05Ref(3940, 3960, "Política de fabricación y venta de armas") },
+      { id: "v01-ch05-entity-mithril", name: "Mithril", category: "material-candidate", sourceRef: v01Chapter05Ref(4056, 4066, "Material elegido por Hefesto") },
+      { id: "v01-ch05-entity-hephaestus-hammer", name: "Martillo de Hefesto", category: "tool-candidate", sourceRef: v01Chapter05Ref(4056, 4060, "Herramienta que Hefesto prepara") },
+      { id: "v01-ch05-entity-hephaestus-dagger", name: "Daga de Hestia", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter05Ref(4704, 4736, "Entrega y propuesta de nombre") },
+      { id: "v01-ch05-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter05Ref(4084, 4154, "Monedero que Bell debe entregar a Seal") },
+      { id: "v01-ch05-entity-anya", name: "Anya", category: "character-candidate", sourceRef: v01Chapter05Ref(4084, 4154, "Empleada que entrega el monedero") },
+      { id: "v01-ch05-entity-ryuu", name: "Ryuu", category: "character-candidate-source-variant", sourceRef: v01Chapter05Ref(4156, 4184, "Empleada elfa que explica la ausencia de Seal") },
+      { id: "v01-ch05-entity-monster-festival", name: "Festival de Monstruos", category: "festival-event-candidate", sourceRef: v01Chapter05Ref(4220, 4258, "Festival anual organizado por Ganesha Familia") },
+      { id: "v01-ch05-entity-ganesha-family", name: "Familia Ganesha", category: "organization-candidate", sourceRef: v01Chapter05Ref(4232, 4258, "Familia que organiza el festival") },
+      { id: "v01-ch05-entity-coliseum", name: "Coliseo", category: "location-candidate", sourceRef: v01Chapter05Ref(4244, 4254, "Lugar del Festival de Monstruos") },
+      { id: "v01-ch05-entity-freya", name: "Freya", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(4344, 4380, "Freya observa el Festival") },
+      { id: "v01-ch05-entity-loki", name: "Loki", category: "deity-character-candidate", sourceRef: v01Chapter05Ref(4358, 4386, "Loki se reúne con Freya") },
+      { id: "v01-ch05-entity-ais", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter05Ref(4388, 4428, "Aizu acompaña a Loki") },
+      { id: "v01-ch05-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter05Ref(5144, 5188, "Personal del Gremio trabaja en el festival") },
+      { id: "v01-ch05-entity-battle-jabali", name: "Battle Jabalí", category: "monster-candidate", sourceRef: v01Chapter05Ref(5084, 5114, "Monstruo del espectáculo inicial") },
+      { id: "v01-ch05-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter05Ref(5148, 5218, "Eina en el coliseo") },
+      { id: "v01-ch05-entity-orario", name: "Orario", category: "location-candidate", sourceRef: v01Chapter05Ref(4292, 4308, "Calle Principal del Este") },
+      { id: "v01-ch05-entity-babel", name: "Babel", category: "landmark-candidate", sourceRef: v01Chapter05Ref(4310, 4320, "Torre de Orario visible desde la calle") },
+      { id: "v01-ch05-entity-monster-stables", name: "Establos de Monstruos", category: "facility-candidate", sourceRef: v01Chapter05Ref(5242, 5264, "Área de custodia de monstruos") },
+      { id: "v01-ch05-entity-silverback", name: "Silverback", category: "monster-candidate", sourceRef: v01Chapter05Ref(5350, 5388, "Freya elige el monstruo") },
+      { id: "v01-ch05-entity-dungeon-lizard", name: "Dungeon Lizard", category: "monster-candidate", sourceRef: v01Chapter05Ref(3760, 3844, "Monstruo derrotado por Bell") },
+      { id: "v01-ch05-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter05Ref(4082, 4090, "Anya y Ryuu trabajan en el establecimiento") },
+      { id: "v01-ch05-entity-taxi", name: "Carruaje de transporte", category: "transport-candidate", sourceRef: v01Chapter05Ref(4828, 4848, "Hestia toma un carruaje hacia el Festival") },
+      { id: "v01-ch05-entity-philia", name: "Philia", category: "festival-event-candidate", sourceRef: v01Chapter05Ref(4798, 4808, "Hestia identifica el Festival anual de Philia") },
+      { id: "v01-ch05-entity-encanto", name: "Encanto", category: "power-concept-candidate", sourceRef: v01Chapter05Ref(5300, 5348, "Freya domina a los trabajadores con Encanto") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch05-f01",
+        category: "bell-continues-dungeon-exploration",
+        statement: "Bell continúa explorando el Calabozo después del encuentro con Bete y utiliza el aumento de fuerza de su Estado para enfrentar monstruos en los pisos superiores. El texto muestra que sigue aprendiendo a manejar ese nuevo poder mientras lucha sin apoyo de un Ayudante.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3676, 3758, "Bell continúa explorando y combatiendo")]
+      },
+      {
+        id: "v01-ch05-f02",
+        category: "monster-combat-and-equipment",
+        statement: "Bell derrota Goblins y un Dungeon Lizard; en una de las situaciones aprovecha su mochila y el entorno como parte de su estrategia. No se presenta el resultado como prueba de que ya domina por completo su nueva fuerza.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3760, 3844, "Combates y uso del equipo")]
+      },
+      {
+        id: "v01-ch05-f03",
+        category: "hephaestus-initial-refusal",
+        statement: "Hefesto rechaza inicialmente fabricar un arma para Bell sin una compensación apropiada. Explica que los productos de su Familia requieren un precio justo y que no puede devaluar el trabajo de sus herreros principales solo por su amistad con Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3928, 3974, "Hefesto explica su negativa")]
+      },
+      {
+        id: "v01-ch05-f04",
+        category: "hestia-asks-to-be-bells-strength",
+        statement: "Hestia insiste ante Hefesto durante dos días y explica que quiere ser la fuerza de Bell: desea darle un arma que le abra camino porque él la ha ayudado y ella odia no poder hacer nada por él.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(3976, 4016, "Dogeza y confesión de Hestia")]
+      },
+      {
+        id: "v01-ch05-f05",
+        category: "hephaestus-accepts-with-debt",
+        statement: "Hefesto acepta fabricar personalmente el arma para Bell, pero aclara que el costo seguirá siendo una deuda que Hestia deberá pagar, incluso si le toma décadas o cientos de años.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4018, 4054, "Hefesto acepta y fija la deuda")]
+      },
+      {
+        id: "v01-ch05-f06",
+        category: "mithril-weapon-design",
+        statement: "Hefesto selecciona Mithril como material y prepara su martillo de herrería para fabricar el arma. La escena presenta una elección de material y preparación del trabajo, no una ficha técnica completa del arma.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4056, 4073, "Mithril y preparación de la forja")]
+      },
+      {
+        id: "v01-ch05-f07",
+        category: "seal-wallet-delivery",
+        statement: "Anya llama a Bell y le entrega un monedero que Seal olvidó en La Señora de la Abundancia, pidiéndole que se lo devuelva porque Bell es amigo de Seal.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4084, 4154, "Anya pide a Bell llevar el monedero")]
+      },
+      {
+        id: "v01-ch05-f08",
+        category: "seal-attends-festival",
+        statement: "Ryuu explica que Seal utilizó un día libre para visitar el Festival de Monstruos. La ausencia no se presenta como abandono del trabajo ni como un conflicto con Mia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4156, 4218, "Ryuu explica el día libre de Seal")]
+      },
+      {
+        id: "v01-ch05-f09",
+        category: "monster-festival-description",
+        statement: "Anya describe el Festival de Monstruos como un evento anual organizado por la Familia Ganesha en el coliseo, donde domadores exhiben monstruos capturados del Calabozo y buscan volverlos dóciles ante el público.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4220, 4285, "Anya explica el Festival de Monstruos")]
+      },
+      {
+        id: "v01-ch05-f10",
+        category: "festival-crowd-and-freya",
+        statement: "La Calle Principal del Este se llena de puestos, banderas y visitantes por el Festival. Freya observa la multitud desde una cafetería y se reúne allí con Loki.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4292, 4386, "Ambiente festivo y reunión de Freya con Loki")]
+      },
+      {
+        id: "v01-ch05-f11",
+        category: "loki-and-ais-at-festival",
+        statement: "Loki llega acompañada de Aizu Wallenstein y comenta que quiere pasar una cita con ella durante el Festival, mientras considera que Aizu debería descansar después de una expedición. Freya identifica a Aizu como la Princesa de la Espada, integrante destacada de Loki Familia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4388, 4431, "Aizu acompaña a Loki y conversación sobre el descanso")]
+      },
+      {
+        id: "v01-ch05-f12",
+        category: "freya-interest-in-a-young-adventurer",
+        statement: "Freya describe a Loki a un joven aventurero que le interesa: admite que no es fuerte ni fiable comparado con las Familias de ambas, pero lo considera puro, encantador y portador de un brillo que nunca había visto. La identidad del joven todavía no se nombra en esa parte de la conversación.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4500, 4582, "Freya describe al joven que le interesa")]
+      },
+      {
+        id: "v01-ch05-f13",
+        category: "freya-recognizes-bell",
+        statement: "Freya ve a Bell entre la multitud mientras se dirige al coliseo y se marcha de la cafetería para seguirlo. Aizu también mira hacia la calle después de la partida de Freya.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4584, 4695, "Freya ve a Bell y se retira")]
+      },
+      {
+        id: "v01-ch05-f14",
+        category: "hestia-dagger-delivery",
+        statement: "Hefesto entrega a Hestia una daga negra terminada, con vaina y empuñadura negras. Hefesto propone el nombre Daga de Hestia después de que Hestia sugiera en broma Daga del Amor; la entrega de la obra se presenta como producto de su trabajo personal.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4704, 4760, "Hefesto entrega y propone el nombre del arma")]
+      },
+      {
+        id: "v01-ch05-f15",
+        category: "hestia-weapon-debt",
+        statement: "Hestia reconoce que la daga se le presta y que debe pagarla; no se cancela la deuda por la amistad con Hefesto.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4762, 4788, "Hefesto recuerda que el arma es una deuda")]
+      },
+      {
+        id: "v01-ch05-f16",
+        category: "hestia-goes-to-monster-festival",
+        statement: "Hestia descubre un folleto del Festival de Monstruos, supone que Bell podría haber ido al coliseo y toma un carruaje hacia la Calle Principal del Este. Paga 90 Varisu por el viaje y deja el cambio como propina, aunque el conductor le indica que solo había entregado el importe exacto.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4790, 4867, "Hestia decide ir al Festival y toma un carruaje")]
+      },
+      {
+        id: "v01-ch05-f17",
+        category: "freya-misdirects-hestia",
+        statement: "En un callejón Hestia se encuentra con Freya, le pregunta si ha visto a Bell y describe su cabello blanco y ojos rojos. Freya le indica una ruta hacia la Calle Principal del Este diciendo que lo vio dirigirse al coliseo; Hestia acepta esa indicación y se marcha.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4850, 4869, "Encuentro de Hestia y Freya") , v01Chapter05Ref(4870, 4888, "Hestia alcanza a Bell en la Calle Principal")]
+      },
+      {
+        id: "v01-ch05-f18",
+        category: "hestia-and-bell-date",
+        statement: "Hestia encuentra a Bell entre la multitud, le toma la mano y le propone que disfruten juntos del Festival como una cita. Bell intenta explicar que buscaba a Seal para devolverle su monedero, pero Hestia convierte ambas tareas en una salida compartida.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4874, 4988, "Hestia propone una cita y Bell explica su tarea")]
+      },
+      {
+        id: "v01-ch05-f19",
+        category: "shared-festival-outing",
+        statement: "Bell y Hestia recorren los puestos, comparten crepes y se alimentan mutuamente. Bell se siente avergonzado, pero reconoce que disfruta ver a Hestia feliz y piensa que rara vez habían podido hacer algo juntos fuera del trabajo y el Calabozo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(4990, 5075, "Comida compartida y reflexión de Bell")]
+      },
+      {
+        id: "v01-ch05-f20",
+        category: "battle-jabali-performance",
+        statement: "El evento principal del Festival de Monstruos comienza con una Battle Jabalí y una domadora de la Familia Ganesha, que evita los ataques del monstruo y busca domarlo en lugar de derrotarlo ante aproximadamente cincuenta mil espectadores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5082, 5138, "Inicio del espectáculo de domadura en el coliseo")]
+      },
+      {
+        id: "v01-ch05-f21",
+        category: "guild-safety-concern",
+        statement: "Eina y otros empleados del Gremio trabajan en la orientación y gestión del público del Festival. Eina cuestiona el riesgo de transportar monstruos desde el Calabozo a la superficie para un espectáculo y teme que ocurra un incidente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5140, 5188, "Eina evalúa el riesgo del festival")]
+      },
+      {
+        id: "v01-ch05-f22",
+        category: "bell-hestia-meet-eina",
+        statement: "Bell y Hestia encuentran a Eina mientras buscan a Seal. Eina se presenta a Hestia como la asesora de Bell en el Gremio; Hestia le pregunta si ha utilizado su cargo para mirar a Bell por motivos personales y Eina responde que separa sus asuntos privados y oficiales.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5190, 5218, "Encuentro de Bell, Hestia y Eina")]
+      },
+      {
+        id: "v01-ch05-f23",
+        category: "festival-guards-incapacitated",
+        statement: "El personal informa que varios vigilantes de la entrada oeste han colapsado y parecen intoxicados o debilitados, aunque no tienen lesiones visibles. Eina siente inquietud y teme que ocurra algo anormal durante el Festival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5220, 5231, "Aviso sobre trabajadores de la entrada oeste")]
+      },
+      {
+        id: "v01-ch05-f24",
+        category: "monster-stables-breach",
+        statement: "Una trabajadora de la Familia Ganesha entra en el área subterránea de establos de monstruos y encuentra incapacitados a los cuatro porteros del lugar. El espacio contiene monstruos capturados y es una zona de control para trasladarlos al coliseo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5240, 5298, "Establos de monstruos y guardias incapacitados")]
+      },
+      {
+        id: "v01-ch05-f25",
+        category: "freya-uses-charm-and-takes-keys",
+        statement: "Freya aparece detrás de la trabajadora, usa su Encanto para privarla de voluntad y consigue que le entregue las llaves de los establos. La trabajadora queda incapacitada después de que Freya se aleja.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5300, 5348, "Freya domina a la trabajadora y obtiene las llaves")]
+      },
+      {
+        id: "v01-ch05-f26",
+        category: "freya-releases-silverback",
+        statement: "Freya utiliza las llaves para liberar un Silverback y le ordena perseguir a una pequeña diosa. En sus pensamientos relaciona el acto con su deseo de provocar una reacción de Bell durante el Festival y reconoce que la situación podría ponerlo en peligro.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5350, 5429, "Freya elige al Silverback y lo envía tras una pequeña diosa")]
+      },
+      {
+        id: "v01-ch05-f27",
+        category: "silverback-enters-festival-street",
+        statement: "Mientras Bell y Hestia buscan a Seal, escuchan un rugido urgente distinto del ruido del Festival y el Silverback irrumpe por el camino que conduce desde el coliseo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5436, 5491, "Bell y Hestia oyen el rugido y aparece el Silverback")]
+      },
+      {
+        id: "v01-ch05-f28",
+        category: "silverback-targets-hestia",
+        statement: "El Silverback sigue el impulso que Freya le dejó de perseguir a una pequeña diosa, derriba un carruaje y termina identificando a Hestia entre la multitud como el objetivo al que debe acercarse.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5494, 5543, "El Silverback busca y encuentra a Hestia")]
+      },
+      {
+        id: "v01-ch05-f29",
+        category: "bell-protects-hestia-from-silverback",
+        statement: "Al ver al Silverback frente a ellos, Bell toma las manos de Hestia y retrocede para protegerla. Reconoce la sensación de impotencia que experimentó ante el Minotauro; el capítulo termina con ambos frente al monstruo, sin narrar el resultado del encuentro.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter05Ref(5548, 5577, "Bell reconoce el peligro y retrocede con Hestia")]
+      }
+    ],
+    interpretationLimits: [
+      "La negativa inicial de Hefesto se refiere al precio y al trabajo de los herreros de su Familia; su aceptación posterior incluye una deuda que Hestia debe pagar.",
+      "La solicitud de Hestia y la aceptación inicial de Hefesto aparecen antes de la entrega de la daga; la fabricación y entrega se documentan después en el mismo capítulo.",
+      "La grafía «Daga de Hestia» se registra como nombre propuesto por Hefesto y entregado a Hestia en la escena; debe reconciliarse con el objeto existente sin crear un duplicado.",
+      "Bell no compra la daga blanca de la tienda durante la escena anterior; la nueva Daga de Hestia es un objeto fabricado por Hefesto y entregado a Hestia.",
+      "La salida de Bell a buscar a Seal y la propuesta de cita de Hestia ocurren en paralelo con el movimiento de Freya; no se atribuye a Bell conocimiento del plan de Freya.",
+      "La información sobre el Festival y la domesticación de monstruos se conserva atribuida a Anya y Ryuu donde corresponde; la evaluación de riesgo se atribuye a Eina.",
+      "Las variantes de escritura «Anya», «Ryu» y «Ryuu» se conservan como formas de la traducción; no se crean identidades duplicadas por diferencia ortográfica sin reconciliación.",
+      "La conversación entre Freya y Loki sobre Aizu y el joven que interesa a Freya se conserva desde sus perspectivas; no se infiere relación romántica de Aizu con nadie.",
+      "Freya usa Encanto para dominar al personal y liberar al Silverback; su motivación de provocar a Bell se conserva como pensamiento atribuido, no como conocimiento de Bell.",
+      "El capítulo termina cuando el Silverback se acerca a Hestia y Bell retrocede con ella; no se añade un combate, rescate o resultado que el capítulo no narra."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+  const V01_CHAPTER_06_TITLE = "Capitulo 06 - ¡Golpe de Pollo!";
+  function v01Chapter06Ref(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_CHAPTER_06_TITLE,
+      sectionPath: [V01_CHAPTER_06_TITLE, section]
+    };
+  }
+
+  const CHAPTER_06_V01 = Object.freeze({
+    id: "dmr-066-v01-ch06",
+    volumeId: "v01",
+    chapterNumber: 6,
+    unitType: "chapter",
+    title: V01_CHAPTER_06_TITLE,
+    lineStart: 5578,
+    lineEnd: 7105,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01Chapter06Ref(5578, 7105, "Capítulo completo"),
+    summary: "Durante el Festival de Monstruos, Ganesha recibe el aviso de que nueve monstruos escaparon de los establos y ordena responder sin provocar pánico entre el público. Eina identifica entre los fugitivos un Silverback, un Troll y un Sword Deer, y teme por Bell, que se encuentra en la Calle Principal del Este. El Silverback persigue a Bell y Hestia por Daedalus Street; Bell está en desventaja y Hestia decide actualizar su Estado y entregarle la Daga de Hestia. El Estado de Bell aumenta de forma extraordinaria: Fuerza E403, Resistencia H199, Destreza E412, Agilidad D512 y Magia I0. La daga tiene su propio Estado y crece con la experiencia del portador; el texto la vincula a la Familia Hestia. Bell atraviesa la Piedra Mágica del Silverback con la daga y lo derrota, pero Hestia se desploma después del esfuerzo. Freya observa la escena desde un tejado. Aizu y Loki intervienen en la búsqueda de los monstruos; Aizu reconoce que Bell derrotó al Silverback y quiere disculparse con él. En el aftermath, Seal ayuda a Bell y Hestia en La Señora de la Abundancia; se informa que no hubo muertos y que Bell fue el herido más grave. El autor del incidente no es identificado porque quienes sufrieron el Encanto no recuerdan al responsable. Hestia explica que se agotó tras permanecer unas treinta horas en dogeza ante Hefesto para conseguir el arma. Bell se emociona al descubrir que la daga fue hecha para él y abraza a Hestia; ella interpreta que el sentimiento es mutuo, pero el narrador indica que vuelve a equivocarse.",
+    segments: [
+      {
+        id: "dmr-066-v01-ch06-s01",
+        label: "Los monstruos escapan y el Gremio organiza la respuesta",
+        lineStart: 5578,
+        lineEnd: 5711,
+        mappingStatus: "VERIFIED_UNIT_START",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Una integrante de Ganesha Familia informa que los establos están vacíos y que nueve monstruos capturados escaparon. Ganesha organiza la búsqueda y solicita ayuda de otras Familias sin detener el Festival ni alertar al público para evitar el pánico. En el Gremio, Eina coordina al personal de apoyo y recibe información sobre los monstruos fugados. Aizu y Loki llegan al lugar; Eina enumera entre los fugitivos un Sword Deer, un Troll y un Silverback. Al enterarse de que Bell está en la Calle Principal del Este, Eina teme que se encuentre con el Silverback.",
+        evidenceRefs: [
+          v01Chapter06Ref(5580, 5628, "Segmento 1 · aviso de los establos vacíos y nueve monstruos fugados"),
+          v01Chapter06Ref(5630, 5668, "Segmento 1 · Ganesha organiza la respuesta y evita el pánico"),
+          v01Chapter06Ref(5670, 5694, "Segmento 1 · Eina y el Gremio organizan apoyo"),
+          v01Chapter06Ref(5696, 5711, "Segmento 1 · Aizu y Loki reciben información sobre los fugitivos")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s02",
+        label: "El Silverback persigue a Bell y Hestia",
+        lineStart: 5712,
+        lineEnd: 6601,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Silverback persigue a Bell y Hestia por las calles de Orario. Bell intenta protegerla y mantener distancia, pero la fuerza y velocidad del monstruo superan sus capacidades. Hestia comprende que Bell no puede continuar así y decide actualizar su Estado y entregarle la Daga de Hestia. Bell inicialmente duda porque considera la daga un objeto precioso, pero Hestia insiste en que la use. El pasaje conserva la presión del enfrentamiento y la transición desde la huida hacia la posibilidad de contraatacar.",
+        evidenceRefs: [
+          v01Chapter06Ref(5714, 5814, "Segmento 2 · el Silverback persigue a Bell y Hestia"),
+          v01Chapter06Ref(5816, 5950, "Segmento 2 · Bell intenta proteger a Hestia y queda en desventaja"),
+          v01Chapter06Ref(5952, 6120, "Segmento 2 · Hestia decide actualizar el Estado de Bell"),
+          v01Chapter06Ref(6122, 6380, "Segmento 2 · entrega de la Daga de Hestia y dudas de Bell"),
+          v01Chapter06Ref(6382, 6601, "Segmento 2 · Bell acepta el arma y se prepara para contraatacar")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s03",
+        label: "El nuevo Estado de Bell y las propiedades de la daga",
+        lineStart: 6602,
+        lineEnd: 6683,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "El Estado actualizado de Bell presenta nivel 1, Fuerza E403, Resistencia H199, Destreza E412, Agilidad D512 y Magia I0. La Daga de Hestia tiene su propio Estado y se describe como un arma de crecimiento que acumula experiencia con el uso y progresa con el portador. La explicación vincula su uso a un miembro de la Familia Hestia. Hestia considera que Deseo Inquebrantable puede contribuir al crecimiento de Bell, aunque el resultado dependerá también de él.",
+        evidenceRefs: [
+          v01Chapter06Ref(6604, 6630, "Segmento 3 · Estado actualizado de Bell"),
+          v01Chapter06Ref(6632, 6660, "Segmento 3 · Estado propio y crecimiento de la Daga de Hestia"),
+          v01Chapter06Ref(6662, 6681, "Segmento 3 · vínculo con la Familia Hestia y reflexión sobre Deseo Inquebrantable")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s04",
+        label: "Bell derrota al Silverback y Hestia se desploma",
+        lineStart: 6684,
+        lineEnd: 6795,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell decide luchar. Recuerda la explicación de Eina sobre las Piedras Mágicas y apunta al núcleo del Silverback. La Daga de Hestia adquiere un brillo rojo-violeta y atraviesa el pecho del monstruo; la Piedra Mágica se rompe y el Silverback cae y desaparece. Los habitantes celebran la victoria. Hestia sonríe y después se desploma; Bell la sostiene, recoge la daga y se aleja con ella entre los aplausos.",
+        evidenceRefs: [
+          v01Chapter06Ref(6686, 6724, "Segmento 4 · Bell decide atacar y apunta a la Piedra Mágica"),
+          v01Chapter06Ref(6726, 6760, "Segmento 4 · la daga atraviesa el núcleo y el Silverback es derrotado"),
+          v01Chapter06Ref(6762, 6793, "Segmento 4 · celebración, colapso de Hestia y retirada de Bell")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s05",
+        label: "Freya observa la victoria desde un tejado",
+        lineStart: 6796,
+        lineEnd: 6815,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Freya observa a Bell y Hestia desde un tejado. Reconoce que la situación que provocó fue dañina para Hestia, pero también siente celos y felicita a Bell por haber derrotado al monstruo. Después se retira.",
+        evidenceRefs: [
+          v01Chapter06Ref(6798, 6813, "Segmento 5 · Freya observa a Bell y Hestia y se retira")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s06",
+        label: "Aizu y Loki intervienen y Aizu quiere disculparse con Bell",
+        lineStart: 6816,
+        lineEnd: 6913,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Aizu y Loki participan en la búsqueda de los monstruos fugados; derrotan a un Troll y comprueban que el Silverback era el último de los monstruos que buscaban. Al oír a los residentes hablar de un joven de cabello blanco que derrotó al Silverback, Aizu reconoce que se trata de Bell. Se arrepiente de la forma en que lo trató antes y quiere encontrarlo para disculparse; Loki también se dirige hacia la multitud.",
+        evidenceRefs: [
+          v01Chapter06Ref(6818, 6850, "Segmento 6 · Aizu y Loki combaten contra un Troll"),
+          v01Chapter06Ref(6852, 6884, "Segmento 6 · residentes informan de la victoria de Bell"),
+          v01Chapter06Ref(6886, 6911, "Segmento 6 · Aizu reconoce a Bell y quiere disculparse")
+        ]
+      },
+      {
+        id: "dmr-066-v01-ch06-s07",
+        label: "El aftermath y la explicación de Hestia",
+        lineStart: 6914,
+        lineEnd: 7105,
+        mappingStatus: "VERIFIED_MARKDOWN_SEPARATOR",
+        reviewStatus: "SOURCE_REVIEW_COMPLETE",
+        humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+        summary: "Bell lleva a Hestia a La Señora de la Abundancia, donde Seal regresa del Festival y ayuda a atenderlos. Se informa que no hubo víctimas mortales y que Bell fue quien sufrió las lesiones más graves. El responsable de liberar a los monstruos no fue identificado; Ganesha, el Gremio y los trabajadores afectados no recuerdan al autor debido al Encanto. Seal elogia a Bell, aunque él dice que en realidad estaba huyendo. Hestia cae de la cama y no puede moverse; explica que permaneció unas treinta horas en dogeza ante Hefesto para conseguir la daga, y que su agotamiento se debe a ese esfuerzo. Bell descubre que la daga fue hecha para él, se emociona y abraza a Hestia. Ella expresa su afecto y piensa que el amor es mutuo, pero el narrador indica que se equivoca de nuevo.",
+        evidenceRefs: [
+          v01Chapter06Ref(6916, 6968, "Segmento 7 · Bell lleva a Hestia a La Señora de la Abundancia"),
+          v01Chapter06Ref(6970, 7008, "Segmento 7 · balance del incidente y falta de memoria del responsable"),
+          v01Chapter06Ref(7010, 7040, "Segmento 7 · Seal elogia a Bell y él minimiza su acción"),
+          v01Chapter06Ref(7042, 7068, "Segmento 7 · Hestia explica su agotamiento y la dogeza de treinta horas"),
+          v01Chapter06Ref(7070, 7103, "Segmento 7 · Bell reconoce la daga como regalo y abraza a Hestia")
+        ]
+      }
+    ],
+    entityCandidates: [
+      { id: "v01-ch06-entity-ganesha", name: "Ganesha", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(5584, 5628, "Ganesha recibe el informe de la fuga") },
+      { id: "v01-ch06-entity-ganesha-familia", name: "Familia Ganesha", category: "organization-candidate", sourceRef: v01Chapter06Ref(5588, 5598, "Integrante de la Familia reporta la emergencia") },
+      { id: "v01-ch06-entity-monster-festival", name: "Festival de Monstruos", category: "event-candidate-existing-record-check", sourceRef: v01Chapter06Ref(5578, 5586, "Festival en curso durante la fuga") },
+      { id: "v01-ch06-entity-sword-deer", name: "Sword Deer", category: "monster-candidate", sourceRef: v01Chapter06Ref(5696, 5704, "Lista de monstruos fugados") },
+      { id: "v01-ch06-entity-troll", name: "Troll", category: "monster-candidate", sourceRef: v01Chapter06Ref(5696, 5704, "Lista de monstruos fugados") },
+      { id: "v01-ch06-entity-silverback", name: "Silverback", category: "monster-candidate", sourceRef: v01Chapter06Ref(5696, 5704, "Lista de monstruos fugados") },
+      { id: "v01-ch06-entity-eina", name: "Eina Tulle", category: "character-candidate", sourceRef: v01Chapter06Ref(5670, 5694, "Eina coordina al personal del Gremio") },
+      { id: "v01-ch06-entity-misha", name: "Misha", category: "character-candidate", sourceRef: v01Chapter06Ref(5688, 5704, "Misha comparte información sobre los monstruos") },
+      { id: "v01-ch06-entity-ais", name: "Aizu Wallenstein", category: "character-candidate-source-variant", sourceRef: v01Chapter06Ref(5696, 5711, "Aizu llega para ayudar") },
+      { id: "v01-ch06-entity-loki", name: "Loki", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(5696, 5711, "Loki acompaña a Aizu") },
+      { id: "v01-ch06-entity-loki-familia", name: "Familia Loki", category: "organization-candidate", sourceRef: v01Chapter06Ref(6818, 6850, "Aizu y Loki en la búsqueda") },
+      { id: "v01-ch06-entity-guild", name: "Gremio", category: "organization-candidate", sourceRef: v01Chapter06Ref(5670, 5694, "El personal del Gremio responde a la emergencia") },
+      { id: "v01-ch06-entity-bell", name: "Bell Cranel", category: "character-candidate", sourceRef: v01Chapter06Ref(5714, 5814, "Bell y Hestia perseguidos") },
+      { id: "v01-ch06-entity-hestia", name: "Hestia", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(5714, 5814, "Hestia huye con Bell") },
+      { id: "v01-ch06-entity-dungeon", name: "Calabozo", category: "location-candidate", sourceRef: v01Chapter06Ref(6686, 6702, "Bell recuerda la explicación sobre las Piedras Mágicas") },
+      { id: "v01-ch06-entity-daedalus-street", name: "Calle Daedalus", category: "location-candidate", sourceRef: v01Chapter06Ref(5816, 5950, "Persecución del Silverback") },
+      { id: "v01-ch06-entity-status", name: "Estado", category: "progression-system-candidate", sourceRef: v01Chapter06Ref(6604, 6630, "Estado actualizado de Bell") },
+      { id: "v01-ch06-entity-dagger", name: "Daga de Hestia", category: "weapon-candidate-existing-record-check", sourceRef: v01Chapter06Ref(6122, 6380, "Bell recibe la daga") },
+      { id: "v01-ch06-entity-dagger-status", name: "Estado de la Daga de Hestia", category: "weapon-progression-system-candidate", sourceRef: v01Chapter06Ref(6632, 6660, "El arma tiene su propio Estado") },
+      { id: "v01-ch06-entity-magic-stone", name: "Piedra Mágica", category: "resource-candidate", sourceRef: v01Chapter06Ref(6726, 6760, "Piedra Mágica del Silverback") },
+      { id: "v01-ch06-entity-unbreakable-desire", name: "Deseo Inquebrantable", category: "skill-candidate", sourceRef: v01Chapter06Ref(6662, 6681, "Hestia considera la habilidad") },
+      { id: "v01-ch06-entity-freya", name: "Freya", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(6798, 6813, "Freya observa desde un tejado") },
+      { id: "v01-ch06-entity-hostess", name: "La Señora de la Abundancia", category: "location-and-organization-candidate", sourceRef: v01Chapter06Ref(6916, 6968, "Seal ayuda a Bell y Hestia") },
+      { id: "v01-ch06-entity-seal", name: "Seal Flover", category: "character-candidate", sourceRef: v01Chapter06Ref(6916, 6968, "Seal atiende a Bell y Hestia") },
+      { id: "v01-ch06-entity-hephaestus", name: "Hefesto", category: "deity-character-candidate", sourceRef: v01Chapter06Ref(7042, 7068, "Hestia explica la dogeza") },
+      { id: "v01-ch06-entity-encanto", name: "Encanto", category: "power-concept-candidate", sourceRef: v01Chapter06Ref(6970, 7008, "Los afectados no recuerdan al responsable") },
+      { id: "v01-ch06-entity-excelia", name: "Excelia", category: "progression-system-candidate", sourceRef: v01Chapter06Ref(6632, 6660, "La daga progresa con experiencia") }
+    ],
+    narrativeFindings: [
+      {
+        id: "v01-ch06-f01",
+        category: "monster-escape",
+        statement: "Durante el Festival de Monstruos, una integrante de la Familia Ganesha informa a Ganesha de que los establos han quedado vacíos y nueve monstruos capturados han escapado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5588, 5628, "Informe de la fuga a Ganesha")]
+      },
+      {
+        id: "v01-ch06-f02",
+        category: "ganesha-response",
+        statement: "Ganesha organiza la búsqueda de los monstruos fugados, solicita ayuda a otras Familias y ordena evitar que el público entre en pánico. Prioriza contener la emergencia y proteger a las personas antes que preservar la reputación del Festival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5630, 5668, "Respuesta de Ganesha a la fuga")]
+      },
+      {
+        id: "v01-ch06-f03",
+        category: "guild-coordination",
+        statement: "Eina coordina al personal del Gremio para pedir ayuda a las Familias y aventureros cercanos, mientras intenta identificar las criaturas que escaparon y reducir el riesgo para los asistentes.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5670, 5694, "Eina organiza la respuesta del Gremio")]
+      },
+      {
+        id: "v01-ch06-f04",
+        category: "escaped-monster-types",
+        statement: "Eina identifica entre los monstruos escapados un Sword Deer, un Troll y un Silverback. La lista recoge las criaturas que se nombran en esta conversación, no la identidad de los nueve fugitivos completos.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5696, 5704, "Eina enumera parte de los monstruos fugados")]
+      },
+      {
+        id: "v01-ch06-f05",
+        category: "eina-fears-for-bell",
+        statement: "Al saber que Bell está en la Calle Principal del Este, Eina teme que se encuentre con el Silverback. La preocupación se atribuye a Eina y a su conocimiento del nivel de peligro del monstruo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5704, 5711, "Eina piensa en la seguridad de Bell")]
+      },
+      {
+        id: "v01-ch06-f06",
+        category: "silverback-pursuit",
+        statement: "El Silverback persigue a Bell y Hestia por las calles de Orario, acercándose a ellos pese a los intentos de Bell de escapar y proteger a Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5714, 5814, "Comienza la persecución")]
+      },
+      {
+        id: "v01-ch06-f07",
+        category: "bell-protects-hestia",
+        statement: "Durante la persecución Bell prioriza mantener a Hestia a salvo y evita que ella quede expuesta al Silverback, aun cuando él mismo no puede igualar la fuerza del monstruo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5816, 5950, "Bell intenta proteger a Hestia")]
+      },
+      {
+        id: "v01-ch06-f08",
+        category: "hestia-updates-bell-status",
+        statement: "Hestia decide actualizar el Estado de Bell en medio de la persecución porque comprende que la situación exige aumentar sus posibilidades de sobrevivir.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(5952, 6120, "Hestia decide actualizar el Estado")]
+      },
+      {
+        id: "v01-ch06-f09",
+        category: "dagger-handover",
+        statement: "Hestia entrega a Bell la Daga de Hestia y le pide que la utilice contra el Silverback. Bell duda inicialmente porque considera que el arma es demasiado valiosa para aceptarla, pero Hestia insiste.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6122, 6380, "Hestia entrega la daga y Bell duda")]
+      },
+      {
+        id: "v01-ch06-f10",
+        category: "bell-status-values",
+        statement: "El Estado actualizado de Bell permanece en nivel 1 y muestra Fuerza E403, Resistencia H199, Destreza E412, Agilidad D512 y Magia I0. Estos valores pertenecen a este snapshot y no reemplazan los registros anteriores.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6604, 6630, "Valores del nuevo Estado de Bell")]
+      },
+      {
+        id: "v01-ch06-f11",
+        category: "dagger-own-status",
+        statement: "La Daga de Hestia tiene su propio Estado y se describe como un arma de crecimiento: acumula experiencia con el uso y puede evolucionar a medida que progresa su portador.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6632, 6660, "Estado propio y crecimiento de la daga")]
+      },
+      {
+        id: "v01-ch06-f12",
+        category: "dagger-familia-restriction",
+        statement: "La explicación de la Daga de Hestia vincula su uso a un miembro de la Familia Hestia. Se conserva como regla atribuida a la descripción de esta arma, no como una restricción general de todas las armas.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6632, 6660, "Condición de uso de la Daga de Hestia")]
+      },
+      {
+        id: "v01-ch06-f13",
+        category: "unbreakable-desire-and-weapon-growth",
+        statement: "Hestia considera que Deseo Inquebrantable puede contribuir al crecimiento de Bell y de la daga, pero el pasaje no afirma que la habilidad por sí sola determine el resultado del combate.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6662, 6681, "Hestia reflexiona sobre la habilidad y el crecimiento")]
+      },
+      {
+        id: "v01-ch06-f14",
+        category: "silverback-core-attack",
+        statement: "Bell decide contraatacar y recuerda que la Piedra Mágica es el núcleo del monstruo. Apunta al pecho del Silverback y utiliza la Daga de Hestia para atravesarlo.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6686, 6724, "Bell ataca al núcleo del Silverback")]
+      },
+      {
+        id: "v01-ch06-f15",
+        category: "silverback-defeat",
+        statement: "La daga atraviesa la Piedra Mágica del Silverback, que se rompe; el monstruo cae y desaparece. Los residentes celebran la victoria de Bell.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6726, 6760, "Derrota del Silverback y reacción de los residentes")]
+      },
+      {
+        id: "v01-ch06-f16",
+        category: "hestia-collapse",
+        statement: "Después de la derrota del Silverback, Hestia se desploma. Bell la sostiene y se retira con ella, mientras recoge la Daga de Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6762, 6793, "Hestia se desploma y Bell la sostiene")]
+      },
+      {
+        id: "v01-ch06-f17",
+        category: "freya-observes-aftermath",
+        statement: "Freya observa desde un tejado la victoria de Bell y la caída de Hestia. Reconoce que la situación que provocó dañó a Hestia, pero también expresa celos y felicita a Bell antes de retirarse.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6798, 6813, "Freya observa la escena")]
+      },
+      {
+        id: "v01-ch06-f18",
+        category: "ais-and-loki-hunt",
+        statement: "Aizu y Loki participan en la búsqueda de monstruos fugados y derrotan a un Troll. Comprueban que el Silverback era el último de los monstruos que buscaban.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6818, 6850, "Aizu y Loki en la búsqueda y combate contra un Troll")]
+      },
+      {
+        id: "v01-ch06-f19",
+        category: "ais-wants-to-apologize",
+        statement: "Al oír que un joven de cabello blanco derrotó al Silverback, Aizu reconoce que se trata de Bell y expresa que quiere encontrarlo para disculparse por la forma en que lo trató anteriormente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6852, 6911, "Aizu reconoce a Bell y quiere disculparse")]
+      },
+      {
+        id: "v01-ch06-f20",
+        category: "festival-casualty-outcome",
+        statement: "Después del incidente se informa que no hubo víctimas mortales y que Bell fue la persona que sufrió las lesiones más graves entre quienes participaron en el episodio narrado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6970, 7008, "Balance del incidente del Festival")]
+      },
+      {
+        id: "v01-ch06-f21",
+        category: "perpetrator-memory-gap",
+        statement: "El responsable de liberar a los monstruos no es identificado. Las personas afectadas por el Encanto, incluidos trabajadores y miembros de las organizaciones implicadas, no recuerdan quién provocó el incidente.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6970, 7008, "Falta de recuerdo del responsable")]
+      },
+      {
+        id: "v01-ch06-f22",
+        category: "seal-aids-bell",
+        statement: "Bell lleva a Hestia herida a La Señora de la Abundancia, donde Seal los ayuda a atenderse después de regresar del Festival.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(6916, 6968, "Bell lleva a Hestia al establecimiento y Seal los atiende")]
+      },
+      {
+        id: "v01-ch06-f23",
+        category: "bell-minimizes-his-heroism",
+        statement: "Seal elogia a Bell por haber derrotado al Silverback, pero Bell minimiza su acción y afirma que en realidad estaba huyendo. La diferencia entre la lectura de Seal y la explicación de Bell queda preservada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7010, 7040, "Seal elogia a Bell y él responde")]
+      },
+      {
+        id: "v01-ch06-f24",
+        category: "hestia-fatigue-explained",
+        statement: "Hestia explica que permaneció alrededor de treinta horas en dogeza ante Hefesto para conseguir la Daga de Hestia. Atribuye su agotamiento a ese esfuerzo prolongado.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7042, 7068, "Hestia explica la dogeza y el agotamiento")]
+      },
+      {
+        id: "v01-ch06-f25",
+        category: "dagger-made-for-bell",
+        statement: "Bell reconoce que la Daga de Hestia fue fabricada para él y se emociona al comprender el esfuerzo que Hestia hizo para conseguirla. El arma se vincula con el trabajo personal de Hefesto y la insistencia de Hestia.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7042, 7103, "Bell reconoce que la daga fue hecha para él")]
+      },
+      {
+        id: "v01-ch06-f26",
+        category: "bell-and-hestia-embrace",
+        statement: "Bell abraza a Hestia conmovido y ella corresponde al abrazo y expresa su afecto por él. La escena muestra cercanía y cariño, pero la interpretación posterior de Hestia sobre la reciprocidad no debe elevarse a una relación romántica confirmada.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7070, 7103, "Bell abraza a Hestia y ella responde")]
+      },
+      {
+        id: "v01-ch06-f27",
+        category: "hestia-misreads-mutual-love",
+        statement: "Hestia interpreta internamente que el amor entre ambos es mutuo, pero la voz narrativa indica que vuelve a equivocarse. La creencia pertenece a Hestia y no constituye confirmación objetiva de reciprocidad.",
+        status: "PENDING_HUMAN_VALIDATION",
+        sourceReviewStatus: "SOURCE_BACKED",
+        sourceRefs: [v01Chapter06Ref(7090, 7105, "Pensamiento final de Hestia y corrección del narrador")]
+      }
+    ],
+    interpretationLimits: [
+      "El aviso inicial cuantifica nueve monstruos escapados, pero Eina solo enumera algunos tipos; no se inventa una lista completa de los nueve.",
+      "Las medidas de Ganesha y del Gremio se atribuyen a quienes organizan la respuesta; no se presentan como un cierre completo de la investigación.",
+      "El Silverback supera inicialmente a Bell; la victoria solo ocurre después de la actualización del Estado y de la entrega de la Daga de Hestia.",
+      "Los valores de Estado son un snapshot de este capítulo. No reemplazan las cifras de actualizaciones anteriores.",
+      "La Daga de Hestia tiene un Estado propio y propiedades de crecimiento según la explicación del capítulo; no se extrapolan estas propiedades a todas las armas.",
+      "La condición de uso de la daga se conserva como descripción atribuida al arma y a la Familia Hestia, no como regla universal.",
+      "Hestia cree que Deseo Inquebrantable puede contribuir al crecimiento, pero el pasaje también reconoce la capacidad y decisión de Bell.",
+      "La caída de Hestia después del combate y la explicación posterior de su agotamiento se mantienen como momentos separados; no se atribuye una causa médica no indicada.",
+      "Freya observa el resultado desde fuera; sus pensamientos no se convierten en conocimiento de Bell o Hestia.",
+      "Aizu desea disculparse con Bell; no se afirma que la disculpa ya haya ocurrido.",
+      "El balance del Festival no informa víctimas mortales; no se generaliza a incidentes ajenos a este episodio.",
+      "El responsable de la fuga no queda identificado porque las personas afectadas no recuerdan quién actuó; no se infiere su identidad.",
+      "El abrazo y las expresiones de afecto no confirman por sí mismos una relación romántica recíproca; el narrador contradice expresamente la suposición final de Hestia."
+    ],
+    integration: {
+      characterRecordsCreated: 0,
+      eventRecordsCreated: 0,
+      atlasLinksCreated: 0,
+      continuityAssertionsCreated: 0
+    },
+    canonAssertions: []
+  });
+
+
+  const V01_EPILOGUE_TITLE = "Epílogo – El Mito de la Familia";
+  function v01EpilogueRef(lineStart, lineEnd, section) {
+    return {
+      volumeId: "v01",
+      path: SOURCES.v01.path,
+      expectedBlobSha: SOURCES.v01.expectedBlobSha,
+      lineStart,
+      lineEnd,
+      chapter: V01_EPILOGUE_TITLE,
+      sectionPath: [V01_EPILOGUE_TITLE, section]
+    };
+  }
+  const EPILOGUE_V01 = Object.freeze({
+    id: "dmr-066-v01-epilogue",
+    volumeId: "v01",
+    chapterNumber: 7,
+    unitType: "epilogue",
+    unitNumber: 1,
+    title: V01_EPILOGUE_TITLE,
+    lineStart: 7106,
+    lineEnd: 7234,
+    status: "SOURCE_REVIEW_COMPLETE_PENDING_HUMAN_VALIDATION",
+    sourceRef: v01EpilogueRef(7106, 7234, "Epílogo completo"),
+    summary: "El epílogo vuelve al primer encuentro entre Hestia y Bell. Hestia, después de fracasar en reclutar a alguien para su Familia, observa a Bell, que ha sido rechazado por varias Familias y busca un lugar al que pertenecer. Tras conversar, ambos aceptan formar una Familia. Hestia lleva a Bell a una librería cuya biblioteca le presta el propietario y allí le concede la Gracia. La ceremonia registra el Estado de Bell y marca el comienzo de la historia compartida de la Familia Hestia.",
+    segments: [{
+      id: "dmr-066-v01-epilogue-s01",
+      label: "El encuentro de Hestia y Bell y la fundación de la Familia",
+      lineStart: 7106,
+      lineEnd: 7234,
+      mappingStatus: "VERIFIED_UNIT_START",
+      reviewStatus: "SOURCE_REVIEW_COMPLETE",
+      humanReviewStatus: "PENDING_HUMAN_VALIDATION",
+      summary: "Hestia sigue a Bell, que busca ingresar en una Familia tras varios rechazos. Ambos se presentan, acuerdan formar la Familia Hestia y se dirigen a una librería. Con permiso del propietario, Hestia utiliza la biblioteca para concederle la Gracia a Bell y registrar su Estado. El cierre presenta el comienzo de la historia de ambos.",
+      evidenceRefs: [
+        v01EpilogueRef(7108, 7120, "Encuentro y situación de Bell"),
+        v01EpilogueRef(7122, 7156, "Conversación y decisión de formar la Familia"),
+        v01EpilogueRef(7162, 7176, "Librería y biblioteca prestada"),
+        v01EpilogueRef(7178, 7206, "Ceremonia de concesión de la Gracia"),
+        v01EpilogueRef(7208, 7234, "Estado y comienzo de la historia de la Familia")
+      ]
+    }],
+    entityCandidates: [
+      { id: "v01-epilogue-c01", name: "Hestia", category: "character", sourceRef: v01EpilogueRef(7108, 7158, "Hestia encuentra a Bell") },
+      { id: "v01-epilogue-c02", name: "Bell Cranel", category: "character", sourceRef: v01EpilogueRef(7110, 7156, "Bell es rechazado y acepta la invitación") },
+      { id: "v01-epilogue-c03", name: "Familia Hestia", category: "organization", sourceRef: v01EpilogueRef(7152, 7158, "Fundación de la Familia") },
+      { id: "v01-epilogue-c04", name: "Gracia de Dios", category: "system", sourceRef: v01EpilogueRef(7182, 7206, "Ceremonia de concesión") },
+      { id: "v01-epilogue-c05", name: "Estado", category: "system", sourceRef: v01EpilogueRef(7202, 7212, "Registro del Estado") },
+      { id: "v01-epilogue-c06", name: "librería y biblioteca", category: "location", sourceRef: v01EpilogueRef(7162, 7176, "Biblioteca prestada") },
+      { id: "v01-epilogue-c07", name: "Familias que rechazaron a Bell", category: "organization-group", sourceRef: v01EpilogueRef(7118, 7136, "Rechazos anteriores") }
+    ],
+    narrativeFindings: [
+      { id: "v01-epilogue-f01", category: "character-situation", statement: "Hestia encuentra a Bell después de que él haya sido rechazado por varias Familias mientras busca un lugar al que pertenecer.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "APPROVED", humanReview: { decision: "APPROVED", reviewedAt: "2026-12-29", reviewer: "user", channel: "ChatGPT conversation", note: "Aprobado expresamente sin cambios." }, sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7108, 7120, "Encuentro y soledad de Bell"), v01EpilogueRef(7118, 7136, "Rechazos de Bell")] },
+      { id: "v01-epilogue-f02", category: "character-action", statement: "Hestia sigue a Bell a cierta distancia, procurando no ser descubierta, porque se interesa por su situación.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "APPROVED", humanReview: { decision: "APPROVED", reviewedAt: "2026-12-29", reviewer: "user", channel: "ChatGPT conversation", note: "Aprobado expresamente sin cambios." }, sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7112, 7118, "Hestia sigue a Bell")] },
+      { id: "v01-epilogue-f03", category: "character-description", statement: "Bell es descrito como un chico humano de cabello blanco que parece deprimido y busca ingresar en una Familia.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "APPROVED", humanReview: { decision: "APPROVED", reviewedAt: "2026-12-30", reviewer: "user", channel: "ChatGPT conversation", note: "Aprobado expresamente sin cambios." }, sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7110, 7118, "Descripción y objetivo de Bell")] },
+      { id: "v01-epilogue-f04", category: "character-interaction", statement: "Hestia advierte a Bell que el callejón es peligroso; ambos conversan y Bell se disculpa después de descubrir que ella es una diosa.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7122, 7132, "Primer diálogo")] },
+      { id: "v01-epilogue-f05", category: "organization-foundation", statement: "Bell acepta ingresar en la Familia de Hestia y ambos fundan la Familia Hestia, que hasta ese momento no contaba con otro miembro.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7144, 7156, "Invitación y fundación")] },
+      { id: "v01-epilogue-f06", category: "location", statement: "Hestia lleva a Bell a una librería y solicita al propietario permiso para utilizar la biblioteca del segundo piso; el propietario se lo concede.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7162, 7176, "Acceso a la biblioteca")] },
+      { id: "v01-epilogue-f07", category: "grace-ceremony", statement: "En la biblioteca, Hestia pide a Bell que se quite la parte superior de la ropa y le concede la Gracia de Dios, grabando su Estado en su espalda.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7178, 7206, "Ceremonia y Estado")] },
+      { id: "v01-epilogue-f08", category: "character-motivation", statement: "Bell explica que desea ser aventurero por su anhelo de vivir un encuentro predestinado; atribuye a su abuelo la frase de que un harén es lo mejor.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7192, 7200, "Motivación de Bell y recuerdo del abuelo")] },
+      { id: "v01-epilogue-f09", category: "narrative-theme", statement: "Hestia contempla el Estado como el registro de la historia de Bell y expresa que continuará escribiéndola mientras él recorre su camino.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7204, 7212, "Estado como registro")] },
+      { id: "v01-epilogue-f10", category: "narrative-event", statement: "El epílogo presenta el inicio de la historia compartida de la Familia Hestia y deja el desarrollo posterior en manos de Bell y de los demás integrantes.", status: "PENDING_HUMAN_VALIDATION", humanReviewStatus: "PENDING_HUMAN_VALIDATION", sourceReviewStatus: "SOURCE_BACKED", sourceRefs: [v01EpilogueRef(7214, 7234, "Comienzo de la historia")] }
+    ],
+    openQuestions: [
+      "Confirmar si la cifra de rechazos de Bell se refiere a diez Familias o a diez reuniones según la redacción de la traducción; no normalizarla sin revisión.",
+      "Mantener la descripción de la soledad de Bell como pensamiento de Hestia, no como diagnóstico ni hecho objetivo.",
+      "No atribuir al propietario de la librería una identidad nominal que el pasaje no proporciona.",
+      "No convertir la metáfora narrativa del Estado como libro o historia en una mecánica adicional del sistema."
+    ],
+    integration: { characterRecordsCreated: 0, eventRecordsCreated: 0, atlasLinksCreated: 0, continuityAssertionsCreated: 0 },
+    canonAssertions: []
+  });
+
   const CHAPTERS = new Map([
+    ["v01:0", PROLOGUE_V01],
+    ["v01:1", CHAPTER_01_V01],
+    ["v01:2", CHAPTER_02_V01],
+    ["v01:3", CHAPTER_03_V01],
+    ["v01:4", CHAPTER_04_V01],
+    ["v01:5", CHAPTER_05_V01],
+    ["v01:6", CHAPTER_06_V01],
+    ["v01:7", EPILOGUE_V01],
     ["v03:1", CHAPTER],
     ["v03:2", CHAPTER_02],
     ["v03:3", CHAPTER_03],
